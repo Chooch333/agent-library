@@ -6,7 +6,7 @@ profiles: [harness]
 call_when: "the work changes what a graph means or how it is searched (entity types, predicates, a fact's shape and dates, which node a name is, duplicate cleanup, the fact shape a reader hands the loader, graph search in world-graph or cbrain's tuples), or lays agent work out as a graph: which steps are fixed code and which use the model, what routes to the next step or to Charles, loops and their caps, check steps, fan-out and merge, or what a run records of the route it took"
 altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:references/charter.md", "agent-library:references/skill-design-framework.md (Q7–Q10)", "agent-library:skills/workflow/SKILL.md (sections 1–3, 5)", "agent-library:skills/expert-desk/SKILL.md (How — review steps 3–6; CE job rules)", "agent-library:skills/stack-repairer/SKILL.md (The stack_repairs log; steps 2–4)", "agent-library:skills/orchestrate-build/SKILL.md (steps 5–7)", "cbrain:contracts/ENTITY_TYPE_REGISTRY.md", "cbrain:contracts/SCHEMA.md (Graph relationships; Predicate registry)", "world-graph:docs/contracts/WRITE_PACKAGE.md", "world-graph:docs/design/BB-2026-09-25-design-decisions.md", "world-graph:docs/design/BB-2026-09-13-feed-reader-collector-and-loader.md (Current state: Graphiti's no-AI save path)", "world-graph:requirements.txt (graphiti-core pin)", "cbrain:concepts/stack-map.md (flow_nodes world-graph, graph-mirror, nightly-loader)", "https://www.anthropic.com/engineering/building-effective-agents", "https://docs.langchain.com/oss/python/langgraph/graph-api"]
-version: 0.2.5
+version: 0.2.6
 status: active
 ---
 
@@ -74,6 +74,9 @@ Graph engineering in full. (a) What a knowledge graph means and how it is search
 24. ~ A run's route compared with a step list edited since the run: the record names step keys but not the step-list version it ran under, so drift between versions cannot show [EB-059; ai.engineer graph-engineering talk, chapters on distilled skills and persisted runs; TH-106; TH-064; ~ an outside idea with no decision of Charles's behind it, so a lens line, not an Our way line]
 25. A run record's grade and report links kept as free text the store never checks against a real id, so a spliced id gets written and only a later row's prose notices it; and a check that a link names a real id would still miss a real id that names the wrong item: a grade handed the graph facts' no-new-copies follow-through to the plan that checks articles saved twice [stack_repairs 3a5b1377, cc808024; stack_repairs table constraints, which check action and outcome only, read 2026-11-15; EB-239; stack_repairs f29b8fed; plan 0a194efb, title read 2026-11-22; EB-327]
 26. ~ A calibrated decision model's probability read as the self-rated confidence Our way 22 rules out, or trusted on a single answer: Jev's probabilities are calibrated across many answers, yet one answer can still be wrong, so a route that rests on one needs a threshold tuned on Charles's own examples with the unsure band sent to the route that exists today (jev Our way 5); untested in his stack, and no decision of his either way [docs.typesafe.ai/confidence; docs.typesafe.ai/concepts/system-one; EB-250]
+27. ~ Two forms of a search fingerprint coexist in the graph (the bulk save path writes the raw text where the single save wraps it in the query form), so a check that expects one form fails on real data, and a fix that covers only empty fingerprints leaves the other form standing [CB-701; plan 48a8c723; CB-711; EB-348]
+28. ~ A route that reads a named field is only as good as every producer filling that field: a draft captured from a chat left its open questions in the body, so the gate's field-based check saw none and called the draft question-free [CB-597; stack_repairs 34995ceb; EB-465]
+29. ~ An ask to Charles logged again on each run as a new first attempt has no count and no size-up step, so how long it has waited lives only in each row's prose [stack_repairs 34995ceb, 49c63516, 4e9673ba, 098f214c; Our way 24; EB-466]
 
 ## Procedure
 
@@ -111,6 +114,7 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.2.6 (2026-11-29): folded EB-400 (proved: CB-798, Charles 2026-11-25, the dispatcher retired into the night run; no line routes a step through it, so no line changes, and Our way 29's marker example stands as a pattern), EB-348, EB-465, EB-466 (Expert CE).
 - 0.2.5 (2026-11-22): folded EB-327 (proved: stack_repairs f29b8fed, plan 0a194efb title read; Lens 25 rewritten in place), EB-250 (Expert CE). EB-250 asked whether a route may rest on a calibrated probability; jev Our way 5 already answers it as Claude's call, so it lands as a ~ Lens line and no Our way line changes.
 - 0.2.4 (2026-11-15): folded EB-238 (proved: stack_repairs cc808024, graph_nodes mirror read; Lens 10 rewritten in place), EB-239 (proved: stack_repairs 3a5b1377 and cc808024, table constraints read) (Expert CE). EB-239 shares one line's ground with oversight's EB-231, from the store side.
 - 0.2.3 (2026-11-10): origin mark on every Our way line (13 Charles, 16 Claude), from each line's existing sources; `~ field default` becomes `field ·`. Build 77, BB-2026-11-09-expert-fold-rule (expert-brief 0.5.0).
