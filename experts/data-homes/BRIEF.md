@@ -6,7 +6,7 @@ profiles: [harness]
 call_when: "the work decides where a kind of data lives or is read from — cbrain pages, the Supabase index, Project State, the world-graph and its mirror, repo files, Storage — or keeps, rebuilds or removes a copy of it"
 altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:AGENT.md (Disambiguation rules)", "cbrain:concepts/stack-map.md (flow_nodes cbrain-pages, cbrain-index, project-state, world-graph, graph-mirror)", "cbrain:contracts/SCHEMA.md"]
-version: 0.1.6
+version: 0.1.7
 status: active
 ---
 
@@ -50,6 +50,9 @@ Which store holds each kind of data, where readers read it from, and how copies 
 13. ~ A copy's delete step that treats "could not find the source" as "the source is gone" (a check that failed to load, a lookup on the wrong path, a missing marker) deletes live data, and a recheck that uses the same lookup agrees with it; an unknown answer should keep the row [gbrain v0.60.511.0; gbrain v0.60.497.0; ~ cbrain rebuild.ts orphan sweep has this shape, no miss seen yet; EB-117]
 14. ~ A write that reaches its home through a queue or outbox counted as saved when its status stops at sent or pushed; it is done only when the home marks it applied, since the consumer may be gone or the commit stranded [gbrain v0.60.524.0 release notes; CB-543; EB-222]
 15. ~ A dormant second database, holding tables made from emails months ago with no Project State record behind it, taken as a home for a new source; it is a stale copy nothing updates, not a home [EB-396, read 2026-11-25]
+16. ~ A swap that retires the old copy and publishes the new one goes through even when the new copy does not cover the whole source, so a cleanup that races the write leaves readers nothing rather than something stale; the swap itself refuses a partial copy [gbrain v0.60.562.0, https://github.com/garrytan/gbrain/releases/tag/v0.60.562.0; EB-451]
+17. ~ A copy built from more than one read of its source (the header from one read, the body from another) mixes two revisions; every read is pinned to one revision, and the copy fails if the source moved in between [gbrain v0.60.560.0, https://github.com/garrytan/gbrain/releases/tag/v0.60.560.0; EB-452]
+18. ~ A source's home (file-first or database-only) re-inferred from a per-row marker instead of recorded once when the source is added, so a missing file lands the write database-only when it should hold it [gbrain v0.60.548.0, https://github.com/garrytan/gbrain/releases/tag/v0.60.548.0; EB-115; EB-453]
 
 ## Procedure
 
@@ -87,6 +90,7 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.1.7 (2026-11-29): folded EB-451, EB-452, EB-453 (Expert CE).
 - 0.1.6 (2026-11-26): folded EB-396 (proved: INV-001 and CB-785, Charles; CB-790 and CB-791, the subscriptions design; new Our way 16, none replaced). Its finding of a dormant second database lands as ~ Lens 15, without the names or the project ref (Expert CE).
 - 0.1.5 (2026-11-22): folded EB-310 (proved: cbrain services/lib/upsert.ts read; Lens 9 rewritten in place) (Expert CE)
 - 0.1.4 (2026-11-15): folded EB-222 (Expert CE)
