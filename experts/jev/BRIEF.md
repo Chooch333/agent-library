@@ -6,7 +6,7 @@ profiles: [harness]
 call_when: "the work uses, tests or weighs Jev (TypeSafe's System One model) for a yes/no, pick-one, score or image-box judgment in code instead of Claude, or looks for where in the stack such quick judgments, alone or many composed with plain code, could do a job: whether a step should go to it, how its questions, options, criteria and thresholds are written, how many calls are composed and what plain code does between them, which version is pinned, and what its probabilities may decide; where the step sits in a procedure is graph-engineering's, its key and host services', where it runs lanes', its cost and the money stop c-stack's"
 altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:references/charter.md", "agent-library:experts/c-stack/BRIEF.md (Our way: build or adopt, paying for AI, money for a new use case, when to stop for Charles)", "agent-library:experts/graph-engineering/BRIEF.md (Our way: fixed steps vs the model, what picks the next step)", "agent-library:experts/lanes/BRIEF.md (Our way: knowing what a lane can reach)", "cbrain:concepts/stack-map.md (meters:, lanes:, flow_nodes)", "https://typesafe.ai/blog/introducing-system-one-models-and-jev", "https://docs.typesafe.ai/concepts/system-one", "https://docs.typesafe.ai/concepts/how-to-build-with-system-one", "https://docs.typesafe.ai/models", "https://docs.typesafe.ai/confidence", "https://docs.typesafe.ai/model-jaggedness", "https://docs.typesafe.ai/patterns", "https://docs.typesafe.ai/agent-skill", "https://docs.typesafe.ai/cookbooks", "https://github.com/BenCaunt/jev-box-tracking", "https://github.com/MachinesWithThoughts/jev-video-play", "https://github.com/walidboulanouar/awesome-jev-use-cases", "https://madewithjev.com/categories/games-and-real-time"]
-version: 0.1.2
+version: 0.1.3
 status: active
 ---
 
@@ -44,6 +44,8 @@ Jev is TypeSafe AI's System One model: it takes a state (text, JSON or a list) a
 13. Questions that need several steps of reasoning, or a chain of lookups, put to Jev in one go: accuracy drops with indirection and multi-hop questions [docs/model-jaggedness]
 14. ~ Speed taken from the vendor before a call is timed from his own lanes: whether TypeSafe's API answers from his cloud lanes, and how long a round trip takes there, is untested [lanes Our way, knowing what a lane can reach; launch post; ~ no test yet]
 15. ~ A design whose saving only holds at today's price: the company says the price may be subsidized, so a use that barely pays off can turn into a loss [docs/models; launch post; ~ no price change seen yet]
+16. ~ A Jev call planned beside the email Reasoner as an app-code step on the API key after Charles moved email reading onto the Claude plan: once that step is no longer app code on a key, a Jev companion there needs a lane decision first; and no miss on a forwarded email's unanswered ask is on record yet, since the one cited was a chat-capture draft [CB-739, 2026-11-23; CB-597; EB-338; CB-782; EB-389]
+17. ~ A contradiction between two stored notes left for Charles to settle at a gate, when "do these two notes contradict each other" is a narrow yes/no plain code can feed pair by pair: a candidate for the stack walk, inferred until tested on his examples [stack_repairs 06daa814; EB-477]
 
 ## Procedure
 
@@ -81,6 +83,7 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.1.3 (2026-11-29): folded EB-389, EB-477 (Expert CE). EB-389 rests on CB-739 but changes no Our way line: Jev still runs only in app code on its own key, so the lane question lands as a ~ Lens line.
 - 0.1.2 (2026-11-22): folded EB-339 (proved: stack_repairs 2d251756; Build 87, plan 67f7ea60, whose repeats marker took that job in plain code; Our way 2 keeps its Charles mark) (Expert CE).
 - 0.1.1 (2026-11-20): folded EB-273 (proved: CB-616, charter.md read) (Expert CE).
 - 0.1.0 (2026-11-16): first version. Proposal EB-248 (Charles asked for the expert 2026-11-16); his steers the same day: extrapolate simple calls into sophisticated uses, and find new uses across his own stack; he approved adding it in advance. Draft EB-249.
