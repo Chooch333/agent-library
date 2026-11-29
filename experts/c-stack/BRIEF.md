@@ -6,7 +6,7 @@ profiles: [harness]
 call_when: "the work changes Charles's stack as a whole: what it costs or counts against, what Charles must hold, supply or approve, or whether to build or adopt a part"
 altitude: [concept, plan]
 reads: ["agent-library:references/charter.md", "cbrain:concepts/stack-map.md (meters:, lanes:)", "agent-library:references/skill-design-framework.md (Q10)", "agent-library:experts/INDEX.md"]
-version: 0.2.12
+version: 0.2.13
 status: active
 ---
 
@@ -20,7 +20,7 @@ The captain over the stack crafts (lanes, github-integrations, services, data-ho
 
 1. Build or adopt: search for existing tools first and show build-vs-adopt with sources before building any technical part; not build first, because that is the cbrain lesson [Charles · charter standing rules, moved here 2026-11-18]
 2. Paying for AI: Claude work runs on the subscription by default; Claude inside application code runs only on a capped API key. When paid API use would unlock real new capability or expand what Claude can do, evaluate it and bring it to Charles with what it would cost per month, so a few dollars a month never silently blocks a capability he'd want; not open API spend without him knowing, and not dismissing a paid capability just because it isn't on the subscription [Charles · charter, standing rules; Charles 2026-11-19: "I don't want this rule to block something that I might be willing to spend a couple bucks a month on if I learned about it and understood it." The money gate itself is charter item 4; CB-739, email reading moves onto the plan with all its functionality, 2026-11-23; EB-375]
-3. Stating cost: every scoped part carries its real-money cost and size unasked, per item and per week where it scales; not left for Charles to ask [Claude · design-assist rule 8]
+3. Stating cost: every scoped part carries its real-money cost and size unasked, per item and per week where it scales, and a cost line that names a service's plan or tier takes it from the services brief, the one place plans are kept; not left for Charles to ask, and not a plan read from receipts, account records or the stack map, because he won't maintain several sources [Charles · TH-625, 2026-11-28; EB-422; Claude: design-assist rule 8]
 4. Money for a new use case: decided per use case, free by default or a named cap per paid tool set at a money stop; not a standing default, because money is one of the three fields a use case decides with no default [Charles · TH-024; TH-076]
 5. A paid allowance runs out: wait for the reset or slow down; not raising the limit or buying a top-up, because raising a limit is Charles's call [Charles · CB-322; WG-130]
 6. A switch-off made to save an allowance: it stays off, and a lasting change waits for Charles's say; a timer it held moves to a Vercel cron or into a run that already starts by itself, per the two-engine rule (lanes Our way 1); not switched back on or routed around by a build, because he turned it off on purpose [Charles · TH-159; WG-233; WG-236; charter, standing rules; Claude: CB-562, Actions triggers off since 2026-10-12; EB-203]
@@ -55,6 +55,12 @@ The captain over the stack crafts (lanes, github-integrations, services, data-ho
 19. ~ Outside AI clients on Charles's doors left out of the picture of the harness: the Gemini and ChatGPT web apps reach his Custom GitHub server and may write, and their subscriptions are meters with no readable number [CB-666; CB-668; CB-679; EB-281]
 20. ~ A revision held to its round cap changes a rule in one section of a skill and leaves the skill's other mentions of it (its Progress tracking, its wiring) saying the old rule, so the skill disagrees with itself until someone next touches it [skills/step-in-scorer 0.4.2, S5b against Progress tracking; agent-library 49c8195a; CB-682; CB-683; EB-283]
 21. ~ A meter labelled free-only read as a brake: any run holding the TinyFish connector also holds its paid tools and a wallet top-up while the wallet has money, so the money gate rests on each run keeping to intake's Our way 3 [stack-map meters tinyfish; stack_repairs 08283c25; EB-293]
+22. ~ A build's disclosure of a call that is an expert's own, costs nothing and can be undone posted for design review, so it waits on Charles or becomes a card instead of going out as an FYI [C-J-486; CB-711; plan 48a8c723; EB-349]
+23. ~ A brief's Out list puts the stack map out of scope though nobody chose that exclusion, so a seat's fix to the map's picture of the part it touched is left as a leftover and the one picture of the wiring stays wrong [Our way 11; plan 2ae8a937; CB-713; EB-351]
+24. ~ A build's cost line that counts only the model meter, or trusts a skip-CI marker to save builds, when every connector commit to a Vercel-linked repo is its own production build, so the Vercel build count and the Actions minutes go missing or come out wrong [plan 490246b6; CB-747; plan a4d24783; TH-299; EB-156; EB-366; EB-383]
+25. ~ A contract between a skill and the check that reads its output (the exact tags on a run note a light reads) kept only in the checker's code and a map comment, so a later edit to the skill turns the light amber on a healthy part [plan 5ef27f57; CB-752; EB-368]
+26. ~ A standing builder rule with no decision found behind it (the night run's ban on the hand-started test workflow) overrides a brief that names the test run and Charles's call for that workflow, so a night build whose acceptance names its unit tests closes not-checked and nothing runs them later [skills/night-run step 4; coding Our way 18, TH-153; CB-747; CB-827; plan 844810f7; EB-366; EB-415; EB-416]
+27. ~ A part built to hold Claude-made data until Charles approves it is a standing request on him, which the charter rules out, and its dot turns each held item into a needs-you every window until the part itself is rewired [charter item 20; stack_repairs 34995ceb, 49c63516; stack-map email-approval-gate after Build 88; EB-428]
 
 ## Procedure
 
@@ -83,6 +89,7 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.2.13 (2026-11-29): folded EB-422 (proved: TH-625, Charles 2026-11-28; Our way 3 names the services brief as the one source for a plan or tier, and its origin mark moves to Charles), EB-352 (proved: CB-784 and CB-792, Charles 2026-11-25; Our way 8 already says it since 0.2.12 and plan 542163e4 is abandoned, so no line changes), EB-349, EB-351, EB-366, EB-383, EB-368, EB-415, EB-428 (Expert CE). EB-366 and EB-383 share Lens 24; EB-415's fix to night-run step 4 is a skill edit, not a brief line, so only its risk lands here (Lens 26). EB-420 left waiting: it carries no expert tag.
 - 0.2.12 (2026-11-26): folded EB-393 (proved: CB-784, CB-792 and CB-794, Charles 2026-11-25, built means done; Our way 8 extended in place) (Expert CE). EB-404 is a tool fact, filed as a field note; its pointer to EB-393 is this fold.
 - 0.2.11 (2026-11-25): folded EB-375 (proved: CB-753, Charles 2026-11-24, Operator joins the locked terms in Our way 10; CB-739, Charles 2026-11-23, email reading moves onto the plan, cited on Our way 2, whose wording already covers it) (Expert CE).
 - 0.2.10 (2026-11-22): folded EB-263 (proved: CB-627, charter.md read, item 5; CB-641 and CB-645; Our way 7 names a refused settings click, new Lens 17), EB-265 (proved: CB-657, CB-659; new Lens 18), EB-292 (proved: stack_repairs 8757c1a4 and ce1eeeff, CB-594; Lens 11 rewritten in place), EB-281, EB-283, EB-293 (Expert CE). EB-281 asked for a line in "What the harness is for", a section update mode never edits, so its claim lands as Lens 19; EB-283's skill fix itself is not a brief line. EB-285 is a tool fact, filed as field note EB-345.
