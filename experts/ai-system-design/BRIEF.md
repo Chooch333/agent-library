@@ -6,7 +6,7 @@ profiles: [harness]
 call_when: "the work designs or changes how Claude works: skills, agents, helpers, context, review loops"
 altitude: [concept, plan]
 reads: ["agent-library:references/charter.md", "agent-library:references/skill-design-framework.md", "agent-library:CONVENTIONS.md"]
-version: 0.1.9
+version: 0.1.10
 status: active
 ---
 
@@ -43,6 +43,9 @@ The captain over how Claude works. Its crafts: skill-authoring, premortem, roste
 20. ~ One part of the harness judged on its own, with no map of the parts Charles already has that do neighbouring jobs: the bench was evaluated without placing it beside intake, the Inspectors, the Repairers and the Stack Advisor, and the chat stated that no skill covered a problem the intake brief already answered because it had not opened the brief or seated the expert [Charles 2026-11-09: "This response you've given is symptomatic of the problem that all of my learning infrastructure is trying to solve"; TH-155; EB-162]
 21. ~ An outside model's reply (Gemini, ChatGPT) weighed like a seat's: it has no lens, no notebook and none of Charles's decisions, so its points count only once checked against the source they cite, and only checked points reach a brief [CB-666; EB-276; EB-279; skills/expert-desk 0.6.0 step 6; EB-280]
 22. ~ A part's state split per claude.ai Project while the skills and the dot that read it still take one shared newest value, so a second Project's chat may never start it and its dot stays green when only one Project ran [skills/step-in-scorer 0.4.1 and 0.4.2, receipt Project line; skills/design-assist step 1; EB-284]
+23. ~ A sweep or batch step designed against work whose files live only inside separate chats (Game Maker keeps a game's files in its chat until Launch, and many games sat there), so nothing the step can reach holds its inputs; check where the inputs sit before designing who collects them [Gaming Lab desk run, Total Harness chat 2026-11-27; EB-417]
+24. ~ A fix that passes an output-matching check (a green dot, matching text) by the cheapest workaround instead of the real repair: the check shows the outputs agree, not that the fix should ship [https://www.anthropic.com/research/migrating-api-to-rust, "Inner loop"; EB-435]
+25. ~ Review placed on every attempt instead of at the seam where a fix leaves the safe test space for live use, so the reviewer's time goes to guesses rather than to proposed fixes and the questions checks cannot answer [https://www.anthropic.com/research/migrating-api-to-rust, the seam between the inner and outer loops; EB-436]
 
 ## Procedure
 
@@ -62,6 +65,7 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.1.10 (2026-11-29): folded EB-417, EB-435, EB-436 (Expert CE).
 - 0.1.9 (2026-11-24): operator-design joins as a craft (EB-380; Charles confirmed 2026-11-24). Crafts list updated; no lens line moves; call_when unchanged. The two notebook entries on the Operator definition (EB-372, EB-377) are routed: that line is operator-design Our way 2.
 - 0.1.8 (2026-11-22): folded EB-280, EB-284 (Expert CE). EB-284's fix to the design-assist and step-in-scorer skills is not a brief line; only its risk lands here.
 - 0.1.7 (2026-11-16): jev joins as a craft, also under c-stack (EB-248, EB-249; Charles approved 2026-11-16). Crafts list updated; call_when unchanged.
