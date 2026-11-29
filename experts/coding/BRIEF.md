@@ -6,7 +6,7 @@ profiles: [harness, construction]
 call_when: "the work writes, restructures or reviews code in any of Charles's repos, whatever it is for (harness services and MCP servers, cbrain-ui, family apps and games, real-estate and work tools; TypeScript, Python or a one-file HTML game): how the code is split into files, its types and the contracts it reads, its tests, its libraries and their versions, a rename or reshuffle across files, or which checks and coding tools (typecheck, tests, style checker, language server) are used where Claude writes it, and why"
 altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:references/charter.md", "agent-library:skills/build/SKILL.md (Build execution — tool-first)", "agent-library:skills/orchestrate-build/SKILL.md (step 6; Standing rules: No browser tests)", "agent-library:skills/execute-build-task/SKILL.md (Worker rules)", "agent-library:skills/game-maker/SKILL.md (sections 1–2, 9.1–9.2)", "cbrain:services/package.json", "cbrain:services/tsconfig.json", "cbrain:.github/workflows/services-test.yml", "cbrain-ui:package.json (ref review)", "family-arcade:package.json", "family-arcade:kit/README.md", "world-graph:requirements.txt", "https://code.claude.com/docs/en/plugins/code-intelligence"]
-version: 0.1.7
+version: 0.1.8
 status: active
 ---
 
@@ -57,6 +57,8 @@ Outside this corner: hosting, deploy settings and keys (services); how a commit 
 16. ~ Repos with no test or typecheck script, where each fix's proof is a one-off script that nothing reruns: project-state-mcp's tag module broke twice, and each fix left its own scratch script [those repos' package.json; stack_repairs f8e950e7; project-state-mcp scripts/; C-055/C-056; ~ still untraced for Family-Trip-App and Chooch-Property-Analyzer, which have a style checker only; EB-145]
 17. ~ Each repo keeps its code its own way (exact pins plus a test and a checker in family-arcade, ranges plus typecheck and tests in cbrain services, a style checker only in the trip app), so a lesson learned in one never reaches the others [the package.json files under reads; ~ inferred]
 18. A record read through a library's fetch and saved back whole blanks every field the fetch left out (a graph fact's search fingerprint), and neither the typecheck nor a green job sees it; set only the fields that changed, and give the test a fake fetch that drops the same fields the real one does (the graph-library half is graph-engineering's Lens 8) [stack_repairs 7aa018a3; plan ea4ec481; world-graph 978eab7 pipeline/test_load_extracted_episodes.py; EB-243; CB-594; EB-332]
+19. ~ Server code pulled into the browser bundle through a shared model file the client imports, caught only by a seat; a test of the source-import boundary keeps client files off server modules, and an older chunk still ships a schema library to the browser [plan ad17fb9c; CB-779; CB-780; EB-387]
+20. ~ A fix whose live check meets no case it would act on proves only that nothing happened; the proof is a pair of unit tests, one case that must trigger and one look-alike that must not, the look-alike taken from a real near-miss in the data [stack_repairs c21db76e, e84a1fb5; plan 68308a57 Directive 2; world-graph pipeline/test_feed_pull.py; EB-470]
 
 ## Procedure
 
@@ -94,6 +96,7 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.1.8 (2026-11-29): folded EB-387, EB-470 (Expert CE). EB-387's report that no local test or typecheck ran, because the scheduled session could not clone cbrain-ui, is left in the note.
 - 0.1.7 (2026-11-22): folded EB-332 (proved: CB-594; Lens 18 gains it as a source) (Expert CE). EB-331 is a tool fact (a Vercel deploy reaches READY over type errors between files), filed as field note EB-344; Our way 15 is unchanged, since the record behind the note is no newer than the line.
 - 0.1.6 (2026-11-21): folded EB-282 (proved: TH-256, Charles 2026-11-20) (Expert CE).
 - 0.1.5 (2026-11-15): folded EB-183 and EB-184 (proved: KE-003, from Charles's question of 2026-11-11; TH-179), EB-243 (proved: stack_repairs 7aa018a3, plan ea4ec481, world-graph commit 978eab7) (Expert CE).
