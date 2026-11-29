@@ -6,7 +6,7 @@ profiles: [harness]
 call_when: "the work adds, removes or re-routes a running part (where or how often it runs), or decides how one is checked, how its failure or a wait on Charles reaches him, or what each run leaves behind to show it ran"
 altitude: [plan: risks-only, implementation: full]
 reads: ["cbrain:concepts/stack-map.md (## Stack Flow; flow_nodes stack-inspector, stack-repairer, email-approval-gate; each dot's ops.check)", "agent-library:skills/stack-repairer/SKILL.md", "agent-library:references/thread-checkin.md"]
-version: 0.1.9
+version: 0.1.10
 status: active
 ---
 
@@ -59,7 +59,12 @@ How a running part is watched and how Charles hears about it: its Stack Flow dot
 21. A grade or report link typed by hand and stitched from two rows' ids points at no row, so the real row looks ungraded or open with nothing in flight, and the ladder treats it that way; a check that every link points at a real row belongs with the log [stack_repairs 3a5b1377, cc808024; skills/stack-repairer step 2; EB-231]
 22. A watching row that points at a plan turns off the second-watching size-up even when the plan is a draft nothing will queue, so the dot is watched for good with no runner behind the fix [stack_repairs 5b0da05a; plan d0fdb70b, a draft; skills/stack-repairer "Reported problems"; EB-233]
 23. A build handed off with its own test suite already red, so the next revision is reverted for a failure that was there before it, and the revert never turns the suite green [CB-662; CB-663; EB-267]
-24. The Stack Repairer's short brief template puts the stack map out of scope while its own rule says an ongoing condition's fix adds a real check on the map, so a fix brief ships with its acceptance resting on a dot that was green through the fault and nothing left to watch for its return [skills/stack-repairer 0.5.2, Reported problems and Short brief template, read 2026-11-22; plan 48a8c723; CB-594; EB-321]
+24. The Stack Repairer's short brief template puts the stack map out of scope while its own rule says an ongoing condition's fix adds a real check on the map, so a fix brief ships with its acceptance resting on a dot that was green through the fault and nothing left to watch for its return; practice has moved past the template (the Video Reader fix put the map check in scope under the standing authorization, while the fingerprint refill followed the template and shipped with no check); a brief that keeps the map out still owes its `Stack Flow: no change` line and why; and an urgent brief that leaves the map check to its own follow-on brief says so only in the Receiving chat line, not in Scope [skills/stack-repairer 0.5.2, Reported problems and Short brief template, read 2026-11-22; plan 48a8c723; CB-594; EB-321; plan 5ef27f57, succeeded; CB-782; EB-388; plan 2ae8a937; CB-713; EB-350; plan 1a3ce9bd; EB-403]
+25. ~ A check change built in a night session, which holds no checker secret, so the dry-mode proof this brief asks for is skipped and the new path is proven by unit tests only, never through the real fetch [plan 5ef27f57; CB-752; EB-367]
+26. ~ A card closed under built means done while the file it stood for still says draft, so with the card gone nothing flips the file [plan a1567c66; skills/expert-desk 0.6.0, status draft; CB-792; EB-405]
+27. ~ A gate that lives only in a dashboard setting (Vercel's login in front of a sign-in page) with no check of its own, so relaxing the setting opens the page while every dot stays green; a plain request with no key that must not succeed is its check [plan e92c0898; CB-814; CB-808; EB-412]
+28. ~ A check added by a fix brief with no start date (`since:`) on it, so rows from before the fix can grade it, and an output check with a cadence, no row yet and an empty note reads grey before its start date is read [plan 844810f7; CB-827; skills/stack-repairer, Short brief template Scope line; EB-416]
+29. ~ A grade that can only be green or still red, so a fix whose real effect has not been seen yet is graded green, and the caveat sits in evidence text the recap and the size-up never read [stack_repairs c21db76e, 66dd6fd5; skills/stack-repairer step 7, "(back to green)"; EB-460]
 
 ## Procedure
 
@@ -97,6 +102,7 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.1.10 (2026-11-29): folded EB-388 (proved: plan 5ef27f57 succeeded, with the map check in scope; Lens 24 rewritten in place), EB-350 and EB-403 (into Lens 24, whose sources are not Charles's), EB-367, EB-405, EB-412, EB-416, EB-460 (Expert CE). EB-416's first point is c-stack's line (its Lens 26); EB-403's map-row and recap-count points are stack-map items, not brief lines. EB-411 routed to Charles: it would add an Our way line with no record behind it.
 - 0.1.9 (2026-11-26): folded EB-390 (proved: CB-784, Charles 2026-11-25; CB-792 for not-checked with a reason and no follow-up brief; new Our way 17, none replaced) (Expert CE).
 - 0.1.8 (2026-11-25): folded EB-373 (proved: CB-755, Charles 2026-11-17; new Our way 16, none replaced) (Expert CE).
 - 0.1.7 (2026-11-22): folded EB-256 (proved: WG-213, skills/stack-repairer 0.5.0 read, Build 88; point 1 into Our way 4, whose origin mark moves to Charles; point 4 was already in Our way 7 since 0.1.6; point 3 is c-stack's Lens 12; point 2, a by-hand check value, is a stack-map change, not a brief line), EB-264 (proved: skills/stack-repairer 0.5.0 "Before any needs-you" read, Build 87; its gmail_id leftover was done in Build 88, CB-663), EB-320 (proved: stack_repairs 8e1f15a1, 71246041, 38996dfd and bb8cfc8e, CB-595; Lens 3 rewritten in place), EB-267 (proved: CB-663 test runs; new Lens 23), EB-321 (proved: skills/stack-repairer 0.5.2 read; new Lens 24), EB-286 (point 1 repeats Lens 22, confirmed by the stack-repairer read, so no line changes; point 3 is a case of Lens 7) (Expert CE).
