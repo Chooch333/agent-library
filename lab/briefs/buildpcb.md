@@ -46,7 +46,7 @@ Made by SMART GLOBAL PROJECTION, S.L., Spain; launched 2026; marked beta. (Publi
 
 ## What we checked
 
-The saved post (caption only); the maker's home page, Connect page, about page, terms and manual, read today with the free page reader; two other addresses for the name answered nothing (one invalid, one 404). One built-in web search for the maker and one for users' work. **Tech Scout was not seated**: this first look ran in a session with no helper tool, so `could_unlock` is left empty and "Later" above is Claude's own, marked Inferred.
+The saved post (caption only); the maker's home page, Connect page, about page, terms and manual, read today with the free page reader; two other addresses for the name answered nothing (one invalid, one 404). One built-in web search for the maker and one for users' work. Tech Scout was seated afterward by the night session (full mode) and wrote `could_unlock` and "Later" above, both Inferred.
 
 ## What else does this job
 
