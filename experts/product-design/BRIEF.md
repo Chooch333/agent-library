@@ -2,11 +2,11 @@
 name: product-design
 level: captain
 under:
-profiles: [harness]
+profiles: [harness, kids-learning]
 call_when: "the work has a screen, page, artifact or anything Charles reads or clicks"
 altitude: [concept, plan]
 reads: ["agent-library:references/charter.md", "agent-library:skills/design-assist/references/brief-artifact-style.md"]
-version: 0.1.1
+version: 0.1.2
 status: active
 ---
 
@@ -47,5 +47,6 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.1.2 (2026-11-30): added to the kids-learning profile as its second captain, beside learning-design, for the Ed app's screens and pages.
 - 0.1.1 (2026-11-05): lens 15 (renamed screen parts vs tests reading the old wording, CB-382 and CB-402) moves to coding Lens 13 (EB-063).
 - 0.1.0 (2026-11-03): seed lens from BB-2026-11-02-expert-desk Appendix C, plus lines mined from the design-reviewer and design-consultation Pitfalls and lessons L-041, C-033, CB-382 and CB-402.
