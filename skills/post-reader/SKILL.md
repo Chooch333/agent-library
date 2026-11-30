@@ -147,33 +147,28 @@ Read `references/charter.md` before the first step.
       "pending". Read both back. Never edit data/feed_holds.json: the next
       nightly run sees the queue entry, marks the url seen and ends the
       hold.
-4. R&D inbox card: count posts with rd "waiting". If one or more,
-   Project State checkin as a job (source "job", kind "job",
-   thread_key "job:post-reader-rd-inbox", plain_name "R&D inbox from
-   shared posts", waiting_on "you", next_step "<N> shared post(s) are
-   waiting for a tech discovery. Start a chat in the R&D project with
-   'Tech discovery: inbox'."). If zero, close_thread on that key with
-   closed_how "inbox empty".
-5. No email, ever.
-6. One Project State note on world-graph (add_note, tag post-reader).
-   First line plain English, e.g. "Read 2 shared posts (1 to the R&D
-   inbox); 0 failed." Then counts and the paths written.
+4. No card and no email, ever. (The R&D inbox card is gone since
+   0.3.0: the night's First look takes waiting posts by itself.)
+5. One Project State note on world-graph (add_note, tag post-reader).
+   First line plain English, e.g. "Read 3 shared posts, 1 switched off
+   by your note (2 waiting for a first look); 0 failed." — always
+   "N shared posts, M switched off by your note". Then counts and the
+   paths written.
 
 ## Progress tracking
-None. This skill finishes in one run; the R&D inbox card is the
-Tech discovery skill's to close.
+None. This skill finishes in one run and opens no card.
 
 ## Setup
-Scheduled task "Post Reader", twice daily (morning and late afternoon,
-Indianapolis time). Prompt: "Post Reader run — follow
-Chooch333/agent-library skills/post-reader/SKILL.md." Needs the
-TinyFish, Custom GitHub and Project State connectors.
+Step 1 of the scheduled task "World Graph Reader", once a day at 9 am
+Indianapolis time (there is no separate "Post Reader" task). The task's
+prompt names this skill. Needs the TinyFish, Custom GitHub and Project
+State connectors.
 
 ## Language
-Plain English in the note, the pre-read and the card. Charles is not
-technical.
+Plain English in the note and the pre-read. Charles is not technical.
 
 ## Changelog
+- 0.3.0 (2026-11-30) — `pre_read` on every shared post, with a new `subject` (the one tool, product or technique the post shows off, or null). `rd: "waiting"` when the steer asks for R&D or `subject` is not null; an opt-out steer ("no tech review", "not tech", "skip R&D" or the like, unclear counts as opt-out) sets `rd: "dropped"`, `rd_reason: "your note"` first, whatever else it says. Old step 4 (the R&D inbox card) deleted: the night run's First look takes waiting posts by itself. The run note counts "N shared posts, M switched off by your note". Header, wiring and Setup now say what runs: step 1 of the once-a-day 9 am "World Graph Reader" task, not a twice-daily "Post Reader" task. Build 94 (BB-2026-11-29-first-look-runs-itself; CB-842).
 - 0.2.2 (2026-11-20) — Every run reads `references/charter.md` before the first step (CB-613). Build 87 (BB-2026-11-19-stop-false-asks).
 - 0.2.1 (2026-11-04) — Step 3c: reads feed items held in data/feed_holds.json with fetch_content, because OpenAI's pages answer the nightly Action with HTTP 403. Per BB-2026-11-03-feed-channel-fix (Build 66).
 - 0.2.0 (2026-11-04) — Step 3b: reads feed-less sites marked needs_tinyfish with fetch_content (free per page) and writes the article and state back. Per BB-2026-11-03-feed-channel-fix (Build 66).
