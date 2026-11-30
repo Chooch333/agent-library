@@ -9,6 +9,13 @@ brief: ""
 report: likeness-heat-map
 reviewed: 2026-10-25
 draft: false
+gives: [editable character.js, validated .glb]
+needs_beside: [likeness-heat-map, a drawing]
+waits_on: []
+stack_parts: [family-arcade, b07, b16, b17]
+reusable_idea: "Code-written 3D characters steered by a measured likeness score"
+could_unlock: ""
+inferred: [gives, needs_beside, waits_on, stack_parts, reusable_idea]
 ---
 ## Verdict history
 - 2026-10-25 · Adopt now (as the Character maker, run E workflow, the only mode) · likeness-heat-map; Charles: "Run E is the standard", Opus only; ~27 min at 84.5% with the heat map and build rules, no parts library
