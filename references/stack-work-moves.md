@@ -78,6 +78,7 @@ Moves for the Operators at `operators/chief-engineer/MANDATE.md` and `operators/
 **Log:** one `move` row; `detail.evidence` = how many posts wait, the oldest one's age in days, and how many failed.
 
 ## Changelog
+- 0.5.0 (2026-11-30): move 8 now reports how many shared posts wait for the night's automatic first look and names any `failed` one with its reason; it hands Charles the `Tech discovery: <link>` line only for a failed one, and there is no inbox card any more. Build 94 (BB-2026-11-29-first-look-runs-itself, step 12).
 - 0.4.0 (2026-11-29): moves 6 to 8 for the Chief Engineer's building blocks (Read the lab shelf, What deserves a test run, Work the R&D inbox), all read-only; four rules added (two shelves, a shelf row is not unfinished work, how they count on a run with no ask, where they report). Charles, 2026-11-29 (decision CB-843); seat: operator-design.
 - 0.3.0 (2026-11-25): shared with the Harness Pathfinder; scope comes from each mandate's Scope, so Total Harness records with no chat are placed by its mandate (operator-design seat, TH-302; draft note CB-800).
 - 0.2.0 (2026-11-25): renamed for the Chief Engineer; new move 5, Sort the cards (Charles, decision CB-783).
