@@ -42,6 +42,7 @@ The shelf row's field list lives only in this file. Skills and experts point her
 
 - **Never** is only a hard fact about the tech itself: Claude cannot run it, its licence forbids the use, or it is unsafe. A Never row still names the one fact that would have to change (`come_back_when`).
 - **Price is not a Never fact.** It makes a Shelf row whose when is Charles's yes to the figure.
+  Its `waits_on` lists the price as `price: $<n>/month`. The question reaches Charles once, as one closed choice with the monthly figure, when every other `waits_on` name is met (at once when there are none). The Chief Engineer's Lab shelf report carries it.
 - **"Nothing needs it" and "duplicates what we have"** describe today's stack, not the tech. They make a Shelf row with a "maybe, when…".
 - **A shortfall a test showed** makes a Shelf row whose when is the maturity it needs.
 
