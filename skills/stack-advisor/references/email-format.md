@@ -63,7 +63,9 @@ Not in the email (they stay in the ADV file and on the Stack screen): the
 six-section block, "What they found", the source line, the
 Checked/Assumed line, the Lens line, "How this run worked" and any git
 path. A zero-idea run with nothing done for you sends just the title line
-and the opening. A group with nothing in it is left out entirely.
+and the opening and the one Combinations line. A group with nothing in
+it is left out entirely, except Combinations, which always shows at least
+its one line ("COMBINATIONS" in the plain-text `body`).
 
 **STACK_URL** (one place to change at go-live):
 `https://cbrain-ui-git-review-chooch333s-projects.vercel.app/stack`
