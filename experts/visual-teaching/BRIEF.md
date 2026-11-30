@@ -6,7 +6,7 @@ profiles: [kids-learning]
 call_when: "the work teaches through a picture, model or animation: what is on screen at each moment, what is hidden or faded, the camera and how a boy moves it, scale cues, colour meaning, labels and cards, motion that shows how a thing works, or a page's look drifting from its siblings; building the model in code is three-js's, timing and clips motion-graphics's, page layout product-design's, and whether it is true the subject experts'"
 altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:references/charter.md", "kids-ed:kit/cell/PLAYBOOK.md", "kids-ed:kit/README.md"]
-version: 0.1.0
+version: 0.1.1
 status: active
 ---
 
@@ -18,7 +18,7 @@ Outside this corner: building the model or scene in code (three-js, a general cr
 
 ## Our way
 
-Origin marks, first in each bracket (expert-brief 0.5.0): **Charles ·** = he said or decided it. **Claude ·** = Claude's judgment, not yet his. **field ·** = settled practice in the field where his record is silent. Sources are chats in Charles's "Ed App." project unless named otherwise; EM- IDs are decisions on Project State project elliott-math-game.
+Origin marks, first in each bracket (expert-brief 0.5.0): **Charles ·** = he said or decided it. **Claude ·** = Claude's judgment, not yet his. **field ·** = settled practice in the field where his record is silent. Sources are chats in Charles's "Ed App." project unless named otherwise; EM- IDs are decisions on the math game's project on Project State.
 
 1. The general one first: show the general cell or object before the special kinds, then branch [Charles · "Kids' Ed explainers home design", 2026-11-11]
 2. One thing at a time: the part being taught is clear and everything else washes out [Charles · "Skeletal muscle cell explainer", 2026-11-13; "Red blood cell explainer feedback", 2026-11-12]
@@ -81,4 +81,5 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.1.1 (2026-11-30): the math game's Project State slug, which carries a son's first name, replaced by "math game" (public repo; operator-design seat on the Dean draft).
 - 0.1.0 (2026-11-30): new craft under learning-design (Ed app expert team proposal; Charles confirmed the seats and said go, 2026-11-30). Our way from the Explore cell explainer chats, "Kids' Ed explainers home design", "Summer learning app for kids" and kids-ed kit/cell/PLAYBOOK.md. three-js and motion-graphics stay general crafts this seat can call.
