@@ -104,6 +104,7 @@ Follows `references/thread-checkin.md` (naming convention and when to check in).
 2. Supabase MCP (projects, migrations, tables, keys) · Custom GitHub MCP (repos, commits, PRs) · Vercel MCP (deploys, env vars, logs) · Context7 MCP (current library docs before writing code).
 3. Plans, specs and Build Briefs name the specific MCP for each step, with the parameters that step needs; never tell Charles to do by hand what an MCP can do.
 4. When a needed MCP is unavailable or fails, flag the gap and fall back to instructions. Tool execution is the default; manual handoff is the exception.
+5. **Code is copied, tested, then pushed.** Any chat that changes code and has a workspace (a shell): attach the repo to the session (`add_repo`; a private repo will not clone until it is attached), clone it, install its packages, and run the repo's own typecheck, test and build in the foreground; push only when they pass, and before the turn ends (workspace files last only for the session; background programs stop minutes after the reply). A check run before install gives false failures. Then confirm the live deploy (Vercel READY plus the real output; READY is not a typecheck). The GitHub connector alone is for files nothing compiles (docs, skills, markdown, config), for unattended sessions, and as the fallback when the clone is refused: small commits, read back after each. A chat with no workspace says so in one line and uses that fallback. (Charles, 2026-11-30: "Yes, make that change."; decision CB-870; Expert Desk report CB-841.)
 
 ---
 
