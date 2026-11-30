@@ -105,7 +105,7 @@ FILING, WITH YOU (only after I approve the brief)
 
 ### Unattended mode
 
-Started by the night run's First look step on one shared post, never by a phrase. Nobody is watching.
+Started by the night run's First look step on one shared post, never by a phrase. Nobody is watching. Since Build 95 the item may instead be a **nomination**: a tool the Stack Advisor found with no shelf row (yt-relay `nominations/<slug>.json`, fields in its `README.md`), taken only when no post waits. A nomination has no saved article and no steer: read its `pre_read` first, then the maker's pages under the same reading cap, and everything below applies with "the post" read as "the nomination" (its `subject` is the tool itself; its `rd`, `rd_brief`, `attempts` and `failure_reason` are set the same way).
 
 - **Who does what.** A helper does the discovery and returns the brief and the shelf row as text, and writes nothing. The night session then seats Tech Scout on it (step 6 above; it fills `could_unlock` and "What we could use it for: later"), and files. No helper tool → the night session does the discovery itself, `could_unlock` stays empty, and the brief's "What we checked" says Tech Scout was not seated. The brief's front matter then gets `scout: pending`; the next night with a helper tool seats Tech Scout on the oldest such brief before a new post, files its `could_unlock` and Later line, and clears `scout: pending` (`skills/night-run` step 6d).
 - **No questions.** The three use-case answers (step 2) are Claude's own, marked Inferred.
