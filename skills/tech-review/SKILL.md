@@ -88,8 +88,9 @@ Comparing this tech with other tech ("what else does this job", "where it fits")
 
 VERDICTS
 - Adopt now: it passed a hands-on test, AND I have seen the test output and said I would use it, AND it serves the speed run or a block that is done, in progress or next in line, AND it is free or I approved the cost.
-- Shelf: useful, but its block is further down the order, or it is too new or untested to lean on. Name one trigger: a block number, a maturity milestone, or a date.
-- Never: it fails on a hard fact (Claude cannot run it, license or price, duplicates what we have, nothing needs it, unsafe). Name the one fact that would have to change.
+- Shelf: useful, but its block is further down the order, the test showed a shortfall, or nothing needs it today. Name the when: a block number, a maturity milestone, a date, a second piece arriving or something else changing. "Nothing needs it" and "duplicates what we have" are a Shelf with a "maybe, when…"; price is a Shelf whose when is my yes to the figure (the rule lives in `lab/README.md`, "Verdict rule").
+- Never: only a hard fact about the tech itself (Claude cannot run it, its licence forbids the use, it is unsafe). Name the one fact that would have to change.
+New or unproven, said once. I know I send experimental tech in. How new it is, how few stars or users it has, or that nobody else has tested it is one fact: state it once, in section 01 with the other facts. Do not repeat it as a caveat in other sections, and it is never by itself a reason for Never or a weaker verdict; what the test showed decides. A specific risk that follows from it is still said, once, in section 07: a named breaking change, a repo with no commits since a date, code that would run with access to something of mine. ("it doesn't need to kind of go on and on and on about it." Charles, 2026-11-30; decision CB-869)
 Only the speed run pulls a tool ahead of build order.
 
 R&D REPORT (plain words, no jargon; explain any term the first time it appears)
