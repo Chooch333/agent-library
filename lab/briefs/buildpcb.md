@@ -27,7 +27,7 @@ Made by SMART GLOBAL PROJECTION, S.L., Spain; launched 2026; marked beta. (Publi
 
 | Tool | Verdict | Come back when |
 |---|---|---|
-| BuildPCB (Connect, through a Claude connector) | Shelf | Charles's yes to $19 a month, once block 10 is scoped |
+| BuildPCB (Connect, through a Claude connector) | Shelf | Charles's yes to $19 a month, once block 10 is scoped and b09 is in place |
 
 ## Where it fits
 
