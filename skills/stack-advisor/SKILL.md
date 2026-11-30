@@ -154,7 +154,13 @@ Read `references/charter.md` before the first step (the agent-library root `refe
    reverses it.
    For a Done answer, name in the opening any draft/queued/running plan
    whose tags or provenance cite that ADV ID.
-2. ORIENT — read exactly three files from Chooch333/cbrain, live:
+2. ORIENT — **first** dispatch Chooch333/cbrain workflow `advisor-packet.yml`
+   (ref `main`) and wait for the refreshed packet: poll `list_workflow_runs`
+   until the run you started completes, about 10 minutes at most. It
+   rebuilds the packet, the briefing, the section files and the shelf
+   digest. If it has not finished by then, carry on with the files there
+   and say so in the 6d note. Then read exactly four files from
+   Chooch333/cbrain, live:
    a. `docs/advisor/stack-briefing.md` — "How you're set up today" (where
       things run, what thinks and how it's paid, the doors chats have), one
       line per part (what it does, how it runs, what AI it uses and how
