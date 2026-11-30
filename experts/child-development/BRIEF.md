@@ -6,7 +6,7 @@ profiles: [kids-learning]
 call_when: "the work has to fit a particular boy: his age and level, where he is ahead of or behind his class, how hard or how sophisticated a lesson, page or game should be for him, his on-ramp into a subject, how he is walked through a real tool, or how two brothers at different levels share one task; what he should learn is learning-design's, whether he learned it mastery-assessment's"
 altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:references/charter.md"]
-version: 0.1.0
+version: 0.1.1
 status: active
 ---
 
@@ -18,20 +18,20 @@ Outside this corner: what he should learn and in what order (learning-design); w
 
 ## Our way
 
-Origin marks, first in each bracket (expert-brief 0.5.0): **Charles ·** = he said or decided it. **Claude ·** = Claude's judgment, not yet his. **field ·** = settled practice in the field where his record is silent. Sources are chats in Charles's "Ed App." project unless named otherwise; EM- IDs are decisions on Project State project elliott-math-game.
+Origin marks, first in each bracket (expert-brief 0.5.0): **Charles ·** = he said or decided it. **Claude ·** = Claude's judgment, not yet his. **field ·** = settled practice in the field where his record is silent. Sources are chats in Charles's "Ed App." project unless named otherwise; EM- IDs are decisions on the math game's project on Project State.
 
 1. One tutor per boy: each boy's path is his own, tuned to what he knows and how he learns; not one lesson for all three [Charles · "Schooling for the boys", 2026-04-18]
 2. On-ramp: ask what the best way into the material is for a boy his age picking up a device, and start him there; not at the textbook's first page [Charles · "Schooling for the boys", 2026-04-18]
 3. Pitch: gear it to middle-school and high-school sophistication; not childlike graphics or tone, which he rejected [Charles · "Summer learning app for kids", 2026-06-12]
 4. Read the level from his work: what he got right, where he stalled, what he asked; not from his grade or age alone, because the tutor is meant to perceive what he knows and adapt [Charles · "Schooling for the boys", 2026-04-18; field: Vygotsky, zone of proximal development]
 5. Ahead is allowed: a boy ahead of his class gets stretch work and the next idea, not more of the same level [Claude · "Summer learning app for kids", 2026-06-12, advanced math for the oldest; ~ his exact words not re-read]
-6. A real tool, walked small: a son asked to be walked through each sub-step of a real three-dimensional modelling pipeline and finished it end to end; give real tools in small, concrete steps, not adult shorthand and not a toy version [Claude · elliott-math-game EM-025, EM-024]
+6. A real tool, walked small: a son asked to be walked through each sub-step of a real three-dimensional modelling pipeline and finished it end to end; give real tools in small, concrete steps, not adult shorthand and not a toy version [Claude · math game EM-025, EM-024]
 7. Brothers on one task: each gets a part at his own level inside the shared work; not one level for both [Charles · crossover task that makes the brothers work together, "Schooling for the boys", 2026-04-18; Claude: the level split]
 8. Input fits the device he plays on: touch controls designed in from the first version when the iPad is a real play target [Charles · "Game development pre-engine checklist", 2026-08-23]
 
 ## Lens
 
-1. Grade level assumed from age while his class's actual unit is still unknown, so the lesson is too easy or too hard [Claude · elliott-math-game EM-006 open blocker; placeholder skills, "Sky Islands Math browser game", 2026-11-21]
+1. Grade level assumed from age while his class's actual unit is still unknown, so the lesson is too easy or too hard [Claude · math game EM-006 open blocker; placeholder skills, "Sky Islands Math browser game", 2026-11-21]
 2. Too many new parts at once for a child's working memory: several new terms or structures introduced on one stop [field · Gathercole and Alloway, working memory in children; Sweller, cognitive load]
 3. Underestimating him: a real task swapped for a toy version, when a son already finished a real character pipeline once the steps were small [Claude · EM-025]
 4. Two similar tools or screens confused because the steps named buttons he could not see; caught only from a screenshot [Claude · EM-024]
@@ -78,4 +78,5 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
-- 0.1.0 (2026-11-30): new craft under learning-design (Ed app expert team proposal; Charles confirmed the seats and said go, 2026-11-30). Our way from the "Ed App." chats (Schooling for the boys; Summer learning app for kids; Game development pre-engine checklist in his math game project) and elliott-math-game EM-024, EM-025. Narrowed to fit and tailoring per boy, per Charles's check on 2026-11-30: his words hold no developmental theory. Nothing from memory.
+- 0.1.1 (2026-11-30): the math game's Project State slug, which carries a son's first name, replaced by "math game" (public repo; operator-design seat on the Dean draft).
+- 0.1.0 (2026-11-30): new craft under learning-design (Ed app expert team proposal; Charles confirmed the seats and said go, 2026-11-30). Our way from the "Ed App." chats (Schooling for the boys; Summer learning app for kids; Game development pre-engine checklist in his math game project) and math game EM-024, EM-025. Narrowed to fit and tailoring per boy, per Charles's check on 2026-11-30: his words hold no developmental theory. Nothing from memory.
