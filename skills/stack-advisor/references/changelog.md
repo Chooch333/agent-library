@@ -281,3 +281,18 @@ Newest last.
   The packet script now keeps combinations in the pool and ledger (a
   declined set of parts never returns) and is no longer described as
   nightly.
+- **v2.4.1** (2026-11-30) — Night seat after Build 95, report CB-866. Step
+  4c(a) skips Tech Scout only when the packet's new `waits_met_new` is empty
+  (met rows not shown before; the script marks them shown when a run is
+  folded), so "Nothing changed → no seat" can fire again and the email no
+  longer repeats the same missing-piece lines. 4c(c) also drops a
+  combination whose parts match the packet's new `closed_combination_keys`
+  (every declined or built one, no cap). Step 2d drops a digest entry whose
+  file is not in the shelf listing. 4d matches the maker's address against
+  a nomination's `maker_url` or a link in a name-matched row's brief
+  Sources. ORIENT and 6b poll the packet job once a minute, at most 10
+  polls. Combinations give money per month (a service's tier from the
+  services expert, else the shelf row's price) and end "Interested starts a
+  scoping chat; your yes to spend is asked there." The shelf digest reads an
+  unquoted `price: $n/month` in `waits_on` as its string; lab/README now
+  asks for it quoted.
