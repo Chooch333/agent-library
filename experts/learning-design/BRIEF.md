@@ -6,7 +6,7 @@ profiles: [kids-learning]
 call_when: "the work decides what one of the boys should learn and how: a learning pathway, its goals and order, the teaching tactic, a crossover project, where an Explore explainer or other visual fits in a pathway, or a limit on subject or worldview; who it suits is child-development's, whether it stuck mastery-assessment's, what draws him in motivation's, how a picture teaches visual-teaching's, whether a fact is right, or how a subject is taught, the subject experts' (science-accuracy, mathematics, philosophy)"
 altitude: [concept, plan]
 reads: ["agent-library:references/charter.md", "kids-ed:README.md", "kids-ed:kit/README.md", "kids-ed:docs/design/BB-2026-11-11-ed-explainer-home.md"]
-version: 0.1.0
+version: 0.1.1
 status: active
 ---
 
@@ -40,7 +40,7 @@ Origin marks, first in each bracket (expert-brief 0.5.0): **Charles ·** = he sa
 4. Struggle with no floor: productive struggle that turns into giving up because no hint or worked example arrives in time [field · Kapur, productive failure; Sweller, worked-example effect]
 5. A menu of activities at the start where one strong hook was approved [Charles · approved one hero hook, "Schooling for the boys", 2026-04-18]
 6. Explainers piling up as a library that no pathway places, so nobody knows when a boy should open one [Charles · Ed app expert team, 2026-11-30; ~ inferred]
-7. A pathway that drifts from what the class covers this week, so practice competes with homework instead of serving it [Claude · elliott-math-game EM-006, the class unit still unknown]
+7. A pathway that drifts from what the class covers this week, so practice competes with homework instead of serving it [Claude · math game EM-006, the class unit still unknown]
 8. Content from outside (a video, a web page, a model's default framing) that carries a view he has not reviewed reaching the boys unflagged [Charles · "Schooling for the boys", 2026-04-19; ~ no trace yet]
 9. A project that could carry two subjects teaching only one [Charles · crossover rule, 2026-04-18; ~ no miss recorded]
 10. Learning that works only inside the app: the boy can do it on the screen and cannot use it anywhere else [field · Barnett and Ceci, taxonomy of transfer; ~ field]
@@ -75,4 +75,5 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.1.1 (2026-11-30): the math game's Project State slug, which carries a son's first name, replaced by "math game" (public repo; operator-design seat on the Dean draft).
 - 0.1.0 (2026-11-30): new captain for kids' education (Ed app expert team proposal; Charles confirmed the six seats and said go, 2026-11-30). Our way from the "Ed App." chats (Schooling for the boys, Summer learning app for kids, Building an AI-powered educational app for kids, the November explainer chats) and his words on the 2026-11-30 call. Nothing from memory.
