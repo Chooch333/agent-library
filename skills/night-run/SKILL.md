@@ -14,7 +14,7 @@ wiring:
 
 # Night run
 
-Builds shelved briefs tagged Overnight, one at a time, in dependency order, then re-checks open cards on the Next steps list. Nobody is watching: decide, log, move on. Stop only at hard gates (keys, money, deleting data) — and then only that build stops.
+Builds shelved briefs tagged Overnight, one at a time, in dependency order, then re-checks open cards on the Next steps list. Nobody is watching: decide, log, move on. Stop only at what the charter's "Gates Claude works within" and "Talk with him first" sections name — and then only that build stops.
 
 Every build is seen by the stack experts (Seat step, below): before it when no design chat seated its brief (step 3a), and after it always (step 5a). An expert's objection is a revision instruction, applied the same night by a fresh builder, two rounds at most; whatever is left goes to that expert as a lens-note. None of it reaches Charles (Charles, 2026-11-12, decision TH-198: a gate "would turn most overnight builds into homework").
 
