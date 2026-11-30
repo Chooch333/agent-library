@@ -31,8 +31,8 @@ Made by SMART GLOBAL PROJECTION, S.L., Spain; launched 2026; marked beta. (Publi
 
 ## Where it fits
 
-- Harness steps: s06 Make on screen (the board, firmware and case are made in its studio) and s08 Make physical (the factory zip and the printed case). (Assumed)
-- Blocks: b10 Electronics bench; b14 Fabrication and parts accounts (orders go to a board factory); b09 Printer kit (the case comes as 3MF, STL or STEP); b07 Geometry stack, a later step that fits the case into a bigger printed body (Assumed)
+- Harness steps: s06 Make on screen (the board, firmware and case are made in its studio) and s08 Make physical (the factory zip and the printed case); s09, the real check, once b10 can load a board and read it back. (Assumed)
+- Blocks: b10 Electronics bench; b14 Fabrication and parts accounts (orders go to a board factory); b09 Printer kit (the case comes as 3MF, STL or STEP); b07 Geometry stack, a later step that fits the case into a bigger printed body. (Assumed)
 - Stack parts: `chats` — it would be one more door a chat has, beside the doors listed today. (Assumed)
 - It would replace: the blank-page part of designing a board, its firmware and its case. It would not replace the review before ordering, which the maker itself requires. (Published for the review)
 
