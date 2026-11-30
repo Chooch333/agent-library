@@ -5,7 +5,7 @@
 
 **Build:** 94
 **Skills:** none beyond the build skill (no new skill is created; existing skills are edited)
-**Seated:** revision 1, report CB-845, seats c-stack, tech-scout, lanes, intake, oversight, data-homes
+**Seated:** revision 2, report CB-845, seats c-stack, tech-scout, lanes, intake, oversight, data-homes
 
 **What this is:** A tech Charles shares from his phone gets a real first look the same night with no chat from him, lands on the R&D lab shelf as a building block, and is never written off because nothing needs it today.
 
