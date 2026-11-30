@@ -169,7 +169,19 @@ Read `references/charter.md` before the first step (the agent-library root `refe
    b. `docs/advisor/sections/<focus>.md` — full detail for today's section.
    c. `docs/advisor/run_packet.json` — live ideas, `index`,
       `ledger_status`, `next_pool_id`, `next_adv_id`, `last_brief`,
-      `field_notes_read_through`, `last_seats` and the waiting `items`.
+      `field_notes_read_through`, `last_seats`, the waiting `items`, and
+      (since 2.4.0) `combinations` (past ones with Charles's answers) and
+      `waits_met`.
+   d. `docs/advisor/shelf-digest.json` — every R&D lab shelf row, Never
+      rows included (`entries`), `waits_met` and `unknown_ids`; its
+      `header.built_at` says how fresh it is. Then list agent-library
+      `lab/shelf/` once (`get_file_contents` on the folder): any file whose
+      `sha` differs from its digest entry, or that has no entry, is read
+      directly and used in place of the entry (that is a new or changed
+      row for step 4c). A digest over 4 days old when the listing also
+      fails: say so in the brief's opening and carry on with it. No digest
+      at all: step 4c reads the listed shelf files directly, or is skipped
+      with `combinations: "unavailable"` if neither can be read.
    Nothing else: not the Master Roadmap (31fdcb9b), the Build Map Skeleton
    (076b64ca), `concepts/stack-map.md` or `get_entity('stack-map')`. If the
    briefing or section file is missing or its "Generated" date is over 3
