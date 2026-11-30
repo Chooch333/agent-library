@@ -63,6 +63,13 @@ whole.** Shapes: `cbrain/docs/advisor/README.md`.
   may cut or sharpen an idea; it never adds one or raises a score, and it
   never vetoes on "nothing says Charles wants this" or on cost (contract
   item 8).
+- **Combinations are Tech Scout's, never yours** (step 4c). It is the one
+  seat that adds ideas, at most two. You check the parts exist and put its
+  words into plain English; you never invent a combination or change its
+  substance.
+- **Tech discovery is the only shelf writer.** You read `lab/shelf/` and
+  may nominate one tool a run into the R&D inbox (step 4d); you never write
+  a shelf row or a Discovery Brief.
 - **The brief is the only email.** Never email Charles that a run failed.
   A failing run stops and, if it can, leaves the 6d Project State note on
   stack-map saying what failed. The Stack Advisor dot's output check goes
