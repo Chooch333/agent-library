@@ -132,7 +132,7 @@ Then one line: `Left out: {what Tech Scout left out, and why, in a few words}`.
   since the last run), or one line why none held (Tech Scout found none
   worth it, a combination named a part that does not exist, or no helper
   this run).
-- When the digest's `waits_met` names a row that no combination used, one
+- When the packet's `waits_met_new` names a row that no combination used, one
   line each: "The missing piece for {tool} is now here: {piece}."
 - A combination never carries a Done-for-you block or an `Expert check:`
   line, and it does not count toward the 6 ideas.
