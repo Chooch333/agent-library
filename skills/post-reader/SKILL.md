@@ -1,15 +1,15 @@
 ---
 name: post-reader
-version: 0.2.2
+version: 0.3.0
 status: draft
 triggers: ["Post Reader run"]
 owner: Charles
-updated: 2026-11-20
+updated: 2026-11-30
 source: BB-2026-10-28-social-post-share (Build 60)
-requires: [references/charter.md, references/project-state.md, references/thread-checkin.md]
+requires: [references/charter.md, references/project-state.md]
 wiring:
   runs: on-its-own
-  starts: "twice-daily schedule (morning and late afternoon, Indianapolis)"
+  starts: "step 1 of the once-a-day 9 am \"World Graph Reader\" scheduled task (Indianapolis)"
   runs_in: claude-cloud
   reads: [yt-relay-posts]
   writes: [world-graph-article-queue, yt-relay-posts, project-state]
@@ -21,10 +21,12 @@ wiring:
 # Post Reader
 
 ## What
-Twice a day, read X and Instagram posts Charles shared from his phone
-(yt-relay posts/*.json, status pending), save each one as an article
-the Collector already knows how to read, and put posts he steered as
-R&D tasks in the R&D inbox. Runs on Charles's Claude plan. Reads pages
+Once a day, as step 1 of the "World Graph Reader" task, read X and
+Instagram posts Charles shared from his phone (yt-relay posts/*.json,
+status pending), save each one as an article the Collector already
+knows how to read, and mark each post that shows off a tech as waiting
+for its first look (the night run's First look step takes it from
+there; no chat from Charles). Runs on Charles's Claude plan. Reads pages
 with TinyFish fetch_content only (free per page) — never TinyFish
 Agent, Browser or Research (metered), never the API key.
 
