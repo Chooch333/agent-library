@@ -70,12 +70,12 @@ Moves for the Operators at `operators/chief-engineer/MANDATE.md` and `operators/
 **Log:** one `move` row; `detail.evidence` = how many rows are ready and the file name recommended.
 
 ## 8 Work the R&D inbox
-**For:** a shared post whose file reads `rd: "waiting"`.
-1. List the waiting posts, oldest first: who posted it, the day he shared it, and the pre-read's one-line account of what it shows. Never the steer he typed: it is private. Say only that he steered it to R&D.
-2. Recommend one to look at first (the oldest, unless a newer one names a tool already on the lab shelf), and give him the line that starts it: `Tech discovery: inbox`, as a new chat's first message.
-3. Do not start the discovery and do not mark a post filed or dropped; both are Tech discovery's. He says to drop one → say that the Tech discovery chat does it.
-4. The Next steps card for the inbox and these posts are one thing: report it here, once, and do not count the card among the pieces of work.
-**Log:** one `move` row; `detail.evidence` = how many posts wait and the oldest one's age in days.
+**For:** shared posts whose file reads `rd: "waiting"` or `rd: "failed"`. Since Build 94 the night run gives one waiting post a night its first look by itself (`skills/night-run` step 6d), so nothing here waits on him.
+1. Report how many posts wait for their first look and the oldest one's age, in one line; the night takes them one a night. Never the steer he typed: it is private.
+2. Name every `failed` one: who posted it, the day he shared it, the pre-read's one-line account of what it shows, and its `failure_reason` in plain words. For a failed one only, give him the line that starts a chat on it: `Tech discovery: <the post's link>`, as a new chat's first message.
+3. Do not start the discovery and do not mark a post filed or dropped; both are Tech discovery's. He says to drop one → say that a Tech discovery chat does it, or that a "no tech review" steer does it on a new share.
+4. No Next steps card exists for the inbox; report it here, once, as one piece of work only when a post has failed.
+**Log:** one `move` row; `detail.evidence` = how many posts wait, the oldest one's age in days, and how many failed.
 
 ## Changelog
 - 0.4.0 (2026-11-29): moves 6 to 8 for the Chief Engineer's building blocks (Read the lab shelf, What deserves a test run, Work the R&D inbox), all read-only; four rules added (two shelves, a shelf row is not unfinished work, how they count on a run with no ask, where they report). Charles, 2026-11-29 (decision CB-843); seat: operator-design.
