@@ -9,6 +9,13 @@ brief: ""
 report: phasing-animation-revit-fbx
 reviewed: 2026-10-27
 draft: false
+gives: [phase-by-phase construction animations]
+needs_beside: [a Show All Revit FBX export, named camera views]
+waits_on: []
+stack_parts: [s06, b16]
+reusable_idea: "Read construction phases from the export itself and animate them"
+could_unlock: ""
+inferred: [gives, needs_beside, waits_on, stack_parts, reusable_idea]
 ---
 ## Verdict history
 - 2026-10-27 · Adopt now (Show All export; named camera views) · First review (phasing-animation-revit-fbx)
