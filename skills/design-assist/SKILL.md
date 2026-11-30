@@ -35,7 +35,7 @@ The session's source of truth is a single living artifact: a **draft Build Brief
 
 **Fire when:** Charles says "Design Assist" or its synonym "DA chat" in the prompt (case-insensitive, as AGENT.md lists them). Those are the only triggers. Do not auto-fire from adjacent phrases or a bare "DA".
 
-**Do not fire when:** the design is already shaped and he wants execution (build chat), viability interrogation (office-hours), or a one-shot multi-perspective read (brainstorm chat).
+**Do not fire when:** the design is already shaped and he wants execution (build chat), or viability interrogation (office-hours).
 
 **New workflows.** If the thing being designed is a new workflow — something Charles will start with one sentence or Start the Job — load `skills/workflow/SKILL.md` and follow it inside this loop. It runs a speed run first (`skills/speed-run`) when any step is unknown, and its parts list joins the completeness gate (gate 14). Changing an existing workflow stays an ordinary brief under rules 12-13.
 
