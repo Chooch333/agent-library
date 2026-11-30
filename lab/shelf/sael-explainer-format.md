@@ -10,6 +10,13 @@ home: "kids-ed project (Explore, repo Chooch333/kids-ed); moved off Total Harnes
 report: kids-3d-explainer-page-sael-format
 reviewed: 2026-10-20
 draft: false
+gives: [one-file 3D explainer pages]
+needs_beside: [a written spec, a check script]
+waits_on: []
+stack_parts: [kids-ed, s06, s07]
+reusable_idea: "Spec first, one-shot build, then a scripted check gate"
+could_unlock: ""
+inferred: [gives, needs_beside, waits_on, stack_parts, reusable_idea]
 ---
 ## Verdict history
 - 2026-10-20 · Adopt now · First review (kids-3d-explainer-page-sael-format). Charles opened the env A page and said he would use it. Discovery Brief of 2026-10-19 was never filed.
