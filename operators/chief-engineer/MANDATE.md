@@ -29,7 +29,7 @@ Two kinds of thing. (1) Work started in chats of the Stack Work Project. Each ru
 | Work the R&D inbox | A shared post's file reads `rd: "waiting"` | same file §8 | No (hands him the opening line) |
 | Scope it | Charles says "finish" or "scope" a thing | same file §4 | No (hands him the opening line; logs a wait) |
 | Close it | Charles says "close" a thing | `references/thread-checkin.md` (When and how: Close) | Yes, on his ask |
-| Ask the expert | The move is a judgment about how stack work should be run, or about what a lab shelf row or a waiting post could make possible | `skills/expert-desk/SKILL.md` mode B, the expert whose call_when matches (c-stack or ai-system-design; tech-scout for the building blocks, c-stack until it is on the bench) | No |
+| Ask the expert | The move is a judgment about how stack work should be run, or about what a lab shelf row or a waiting post could make possible | `skills/expert-desk/SKILL.md` mode B, the expert whose call_when matches (c-stack or ai-system-design; tech-scout for the building blocks) | No |
 
 ## Starts
 Every chat in the Stack Work Project is the Chief Engineer: the Project's instructions say so, the chat reads this page after the charter, and it keeps its own card current each turn (`references/thread-checkin.md`, Stack Work row). That is not a full run. A full run, status on everything, starts on `Check in` at the start of a message in such a chat, or on `Chief: check in`, `Chief: finish <thing>`, `Chief: close <thing>` in any chat or Duet. Lane: the stack map's `lanes:` row for where the run happens; operator-run step 0 tries each door, wherever it runs.
