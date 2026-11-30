@@ -255,3 +255,29 @@ Newest last.
 - **v2.3.1** (2026-11-20) — Every run reads `references/charter.md` before
   the first step (CB-613), and `requires:` names it. Build 87
   (BB-2026-11-19-stop-false-asks).
+- **v2.4.0** (2026-11-30) — The Advisor reads the R&D lab shelf and writes
+  Combinations (BB-2026-11-29-advisor-combinations, Build 95; Charles's
+  decisions CB-842 and CB-843; Expert Desk report CB-845). ORIENT first
+  dispatches `advisor-packet.yml` and waits for the refreshed packet (about
+  10 minutes; if it does not arrive, it carries on and says so in 6d), then
+  reads a fourth file, `docs/advisor/shelf-digest.json`, and lists
+  agent-library `lab/shelf/` once: a row whose sha differs from, or is
+  missing in, the digest is read directly (a digest over 4 days old with no
+  listing is named in the opening). New step 4c COMBINE, behind the same
+  helper probe: when something changed since the last run (a new or changed
+  shelf row, a new pooled idea or briefing part, or an entry in `waits_met`)
+  Tech Scout is seated once (Expert Desk mode B, full mode, outside the
+  3-seat cap) and names at most two combinations, each with five lines and
+  labelled Inferred, plus what it left out; every part named is checked
+  against the digest or briefing, the Advisor only rewords, and each kept one
+  is a `lane: combination` candidate with its own ADV id, outside the 6-idea
+  cap and never Done for you. Nothing changed → "Nothing new to combine". New
+  step 4d NOMINATE: at most one tool a run with no shelf row goes to yt-relay
+  `nominations/<slug>.json` for the night run's first look; the Advisor never
+  writes shelf rows. DELIVER: run_result.json gains `combinations` (a count
+  or `"unavailable"`) and `nominations`; the 6d note names both and what
+  Tech Scout left out. Wiring: `reads` + `lab-shelf`, `writes` + `rd-inbox`.
+  References: brief-format and email-format gain the Combinations section.
+  The packet script now keeps combinations in the pool and ledger (a
+  declined set of parts never returns) and is no longer described as
+  nightly.
