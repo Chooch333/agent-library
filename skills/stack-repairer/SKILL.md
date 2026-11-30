@@ -1,6 +1,6 @@
 ---
 name: stack-repairer
-version: 0.6.5
+version: 0.6.6
 status: draft
 triggers:
   - "Stack Repairer: run"
