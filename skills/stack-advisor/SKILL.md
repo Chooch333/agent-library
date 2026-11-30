@@ -474,11 +474,15 @@ Read `references/charter.md` before the first step (the agent-library root `refe
       confirm the refreshed packet shows `last_run_id` = your `run_id`
       (if not after ~10 minutes, say so in 6d).
    c. Gmail send — subject "Stack Advisor brief ADV-YYYY-MM-DD", Done for
-      you first, Ideas for you second (`references/email-format.md`).
+      you first, Ideas for you second, Combinations third
+      (`references/email-format.md`).
    d. Project State note on stack-map: one-paragraph digest + git path,
       focus section, packet bytes, items skimmed / deep-read, field notes
       read, seats (who judged what: passed / sharpened / cut, or
-      unavailable), new-capability result, and the Done-for-you plan ids.
+      unavailable), new-capability result, the Done-for-you plan ids, the
+      combinations count (or unavailable) with Tech Scout's "left out"
+      line, the nominations count with the file written, and whether the
+      ORIENT packet run arrived in time.
    e. Supabase copy for the Stack screen, per `references/deliver.md`
       (Done-for-you rows get status `building`; a cut idea gets no row).
 
