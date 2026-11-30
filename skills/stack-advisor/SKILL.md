@@ -1,6 +1,6 @@
 ---
 name: stack-advisor
-version: 2.4.0
+version: 2.4.1
 status: active
 triggers: ["Stack Advisor run"]
 owner: Charles
@@ -156,10 +156,11 @@ Read `references/charter.md` before the first step (the agent-library root `refe
    whose tags or provenance cite that ADV ID.
 2. ORIENT — **first** dispatch Chooch333/cbrain workflow `advisor-packet.yml`
    (ref `main`) and wait for the refreshed packet: poll `list_workflow_runs`
-   until the run you started completes, about 10 minutes at most. It
-   rebuilds the packet, the briefing, the section files and the shelf
-   digest. If it has not finished by then, carry on with the files there
-   and say so in the 6d note. Then read exactly four files from
+   (workflow_file `advisor-packet.yml`, per_page 3) once a minute until the
+   run you started completes, at most 10 polls. It rebuilds the packet,
+   the briefing, the section files and the shelf digest. If it has not
+   finished by then, carry on with the files there and say so in the 6d
+   note. Then read exactly four files from
    Chooch333/cbrain, live:
    a. `docs/advisor/stack-briefing.md` — "How you're set up today" (where
       things run, what thinks and how it's paid, the doors chats have), one
@@ -178,7 +179,8 @@ Read `references/charter.md` before the first step (the agent-library root `refe
       `lab/shelf/` once (`get_file_contents` on the folder): any file whose
       `sha` differs from its digest entry, or that has no entry, is read
       directly and used in place of the entry (that is a new or changed
-      row for step 4c). A digest over 4 days old when the listing also
+      row for step 4c). A digest entry whose `file` is not in the listing
+      is dropped for this run. A digest over 4 days old when the listing also
       fails: say so in the brief's opening and carry on with it. No digest
       at all: step 4c reads the listed shelf files directly, or is skipped
       with `combinations: "unavailable"` if neither can be read.
@@ -396,7 +398,8 @@ Read `references/charter.md` before the first step (the agent-library root `refe
    a. **Nothing changed → no seat.** Skip the seat when, since the last
       run, there is no new or changed shelf row (step 2d's sha check, or a
       `reviewed` date after the last run), no new pooled idea, no new
-      briefing part, and `waits_met` is empty. The section then reads
+      briefing part, and the packet's `waits_met_new` is empty. The
+      section then reads
       "Nothing new to combine" and `combinations: 0`.
    b. **Seat Tech Scout once** (Expert Desk mode B, **full** mode, outside
       the 3-seat cap of step 4a; `experts/tech-scout/BRIEF.md`; prompt from
@@ -423,7 +426,9 @@ Read `references/charter.md` before the first step (the agent-library root `refe
    c. **Check before writing.** Every part a combination names must appear
       in the digest (an entry's `file`) or the briefing (a part id, step
       `s01`–`s11` or block `b01`–`b21`). A miss drops that combination,
-      and the section says so in one line.
+      and the section says so in one line. A combination whose sorted part
+      slugs joined by `+` match `closed_combination_keys` is dropped the
+      same way.
    d. **Write.** Never change a combination's substance; only put its
       wording into "Writing for Charles". Each kept one becomes a
       candidate with `"lane": "combination"`, no `score`, `connects_to` =
@@ -438,8 +443,10 @@ Read `references/charter.md` before the first step (the agent-library root `refe
 4d. NOMINATE — at most **one** tool a run for the automatic first look. A
    candidate: a tool with no shelf row that a pooled idea of this run rests
    on, or one Tech Scout named in 4c as a missing half. Skip it when its
-   slug, its name or the maker's address already matches a shelf row (the
-   digest, or the step 2d listing) or a file in yt-relay `nominations/`. A
+   slug or its name matches a shelf row (the digest, or the step 2d
+   listing) or a file in yt-relay `nominations/`, or the maker's address
+   matches a nomination file's `maker_url`, or a link in the Sources of a
+   name-matched row's brief. A
    field note tagged `tech-discovery` is never a reason to nominate (that
    tool is already on the shelf). Write yt-relay
    `nominations/<shelf-slug>.json` (never overwrite one that exists;
@@ -470,9 +477,11 @@ Read `references/charter.md` before the first step (the agent-library root `refe
       `candidates` and `surfaced` with `"lane": "combination"`) and
       `nominations` (step 4d: a count, 0 or 1). Read it back. Only
       then set `consumed_at = now()` on every disposition row folded or
-      skipped in 1b. Dispatch `advisor-packet.yml` (ref `main`) and
-      confirm the refreshed packet shows `last_run_id` = your `run_id`
-      (if not after ~10 minutes, say so in 6d).
+      skipped in 1b. Dispatch `advisor-packet.yml` (ref `main`), poll
+      `list_workflow_runs` (workflow_file `advisor-packet.yml`, per_page 3)
+      once a minute until the run you started completes, at most 10 polls,
+      and confirm the refreshed packet shows `last_run_id` = your `run_id`
+      (if not after those 10 polls, say so in 6d).
    c. Gmail send — subject "Stack Advisor brief ADV-YYYY-MM-DD", Done for
       you first, Ideas for you second, Combinations third
       (`references/email-format.md`).
@@ -489,7 +498,12 @@ Read `references/charter.md` before the first step (the agent-library root `refe
 ## Progress tracking
 None. This skill finishes in one run and leaves nothing open.
 
-Changelog: `references/changelog.md`. Latest: **v2.4.0** (2026-11-30) — ORIENT
+Changelog: `references/changelog.md`. Latest: **v2.4.1** (2026-11-30) — night
+seat after Build 95 (report CB-866): 4c(a) waits on the packet's `waits_met_new`,
+4c(c) drops a combination in `closed_combination_keys`, 2d drops a digest entry
+missing from the listing, 4d matches the maker's address on nominations and brief
+Sources, and ORIENT and 6b poll once a minute, at most 10 polls. Before that,
+**v2.4.0** (2026-11-30) — ORIENT
 starts the packet job first and reads a fourth file, the lab shelf digest, with a
 sha check against `lab/shelf/`; new step 4c COMBINE (Tech Scout, full mode, outside
 the seat cap, at most two Combinations, each Inferred) and 4d NOMINATE (one tool a
