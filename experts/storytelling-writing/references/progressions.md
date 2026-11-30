@@ -14,8 +14,8 @@ The storytelling-writing expert reads this before it builds a writing pathway, j
 - Israelsen-Augenstein, Fox, Gillam, Holbrook and Gillam, "Narrative development in school-age children" (Monitoring Indicators of Scholarly Language), Frontiers in Education (2022): https://www.frontiersin.org/articles/10.3389/feduc.2022.918127
 - Wanzek, Gatlin, Al Otaiba and Kim, "The impact of transcription writing interventions for first-grade students" (2016), author manuscript: https://pmc.ncbi.nlm.nih.gov/articles/PMC5625629
 - Kundu and Barbosa, "Are Large Language Models Good Essay Graders?" (2024), abstract: https://arxiv.org/abs/2409.13120
-- The Dean: walk-through (skill maps, test-outs, scoring one subject during another, subject balance): https://claude.ai/artifact/Y7NxbBeEUdSxC7huhmwbyF
-- Explore: what to visualize next, idea 5, Story Theater: https://claude.ai/artifact/7kpbcXrxBWjNtyiAnvKbLZ
+- The Dean: walk-through (skill maps, test-outs, scoring one subject during another, subject balance) (private Claude Doc)
+- Explore: what to visualize next, idea 5, Story Theater (private Claude Doc)
 
 ## How the order was built
 
