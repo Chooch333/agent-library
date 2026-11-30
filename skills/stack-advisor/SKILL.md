@@ -34,11 +34,16 @@ Small, obvious upgrades that pass the Done-for-you rule (step 4b) the
 Advisor also puts on the overnight build shelf itself — at most 2 per run,
 and Charles has a day to say no. It never builds and never edits the
 stack map.
+Every run it also reads the R&D lab shelf, and Tech Scout says what two or
+three pieces could make together (step 4c): at most two Combinations, in
+their own short section of the email. A tool an idea rests on that has no
+shelf row goes to the automatic first look (step 4d, at most one a run).
 
-Code does the counting, you do the thinking. A nightly script
-(`cbrain/tools/advisor/`, workflow `advisor-packet.yml`) keeps the idea pool
-and ledger and writes the three files you read: `run_packet.json`,
-`stack-briefing.md` and `sections/<section>.md`. It folds your judgments back
+Code does the counting, you do the thinking. A script (`cbrain/tools/advisor/`,
+workflow `advisor-packet.yml`, which runs only when you start it: first thing
+at ORIENT and again at DELIVER) keeps the idea pool and ledger and writes the
+four files you read: `run_packet.json`, `stack-briefing.md`,
+`sections/<section>.md` and `shelf-digest.json`. It folds your judgments back
 from `docs/advisor/run_result.json`. **Never open `pool.json` or `LEDGER.md`
 whole.** Shapes: `cbrain/docs/advisor/README.md`.
 
