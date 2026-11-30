@@ -9,6 +9,13 @@ brief: game-dev-workflow-backbone
 report: ""
 reviewed: 2026-11-20
 draft: false
+gives: [3D models with surface materials from a picture]
+needs_beside: [a home graphics card or a GPU host]
+waits_on: [a test run, b11]
+stack_parts: [family-arcade, b07, b11, b16]
+reusable_idea: "A free self-run second route beside a paid picture-to-3D service"
+could_unlock: ""
+inferred: [gives, needs_beside, waits_on, stack_parts, reusable_idea]
 ---
 ## Verdict history
 - 2026-11-20 · Shelf (side by side with Meshy; licence not yet read) · Discovery (game-dev-workflow-backbone)
