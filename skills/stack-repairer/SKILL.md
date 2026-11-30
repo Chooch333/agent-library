@@ -141,7 +141,7 @@ Read `references/charter.md` before the first step.
 - *Recovery:* insert fails → retry once, then note the action in the run marker's `detail.unlogged`.
 
 **6. Run marker.**
-- *Action:* insert the one `_run` row described above. Always, even when nothing was red. On the 17:00 run, do step 7 first and write this marker after it, with `recap_sent`, `recap_message_id` (or the send error) already filled in — the marker is inserted once and never updated.
+- *Action:* insert the one `_run` row described above. Always, even when nothing was red. On the routine run, do step 7 first and write this marker after it, with `recap_sent`, `recap_message_id` (or the send error) already filled in — the marker is inserted once and never updated.
 
 **7. Daily recap (the routine run only).**
 - *Precondition:* this is the scheduled routine run (not a chat's "Stack Repairer: run"), and today's log has no `_run` row with `detail.recap_sent = true`. (Before 2026-11-25 this was "the 17:00 run"; wherever this file still says the 17:00 run, read the routine run.)
