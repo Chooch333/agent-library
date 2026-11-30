@@ -106,6 +106,18 @@ and quotes in all inserted text:
 <tr><td style="padding:0 0 28px 0;"><a href="{STACK_URL}?sel=advisor:ADV-NNN" style="color:#1a5fb4;font-weight:bold;">Open the full idea on the Stack screen →</a></td></tr>
 <!-- end per idea -->
 
+<!-- Combinations group (always one line at least, Build 95): -->
+<tr><td style="padding:0 0 18px 0;font-size:13px;font-weight:bold;letter-spacing:1px;text-transform:uppercase;color:#1a5fb4;">Combinations</td></tr>
+<!-- per combination (at most two): -->
+<tr><td style="padding:0 0 4px 0;font-size:20px;font-weight:bold;text-decoration:underline;">ADV-NNN · COMBINATION</td></tr>
+<tr><td style="padding:0 0 10px 0;font-size:16px;font-weight:bold;">{title}</td></tr>
+<tr><td style="padding:0 0 14px 0;"><b>Afterward you could</b> {…}<br><b>It joins</b> {…}<br><b>What would have to change</b> {…}<br><b>Seen working / assumed</b> {…}<br><b>Its own cost or gate</b> {…}</td></tr>
+<tr><td style="padding:0 0 10px 0;font-size:13px;color:#555555;">Inferred — put together by Tech Scout; nothing tested.</td></tr>
+<tr><td style="padding:0 0 28px 0;"><a href="{STACK_URL}?sel=advisor:ADV-NNN" style="color:#1a5fb4;font-weight:bold;">Open it on the Stack screen →</a></td></tr>
+<!-- end per combination -->
+<tr><td style="padding:0 0 24px 0;font-size:13px;color:#555555;">Left out: {…}{<br>The missing piece for {tool} is now here: {piece}.}</td></tr>
+<!-- or, with none: <tr><td style="padding:0 0 24px 0;">Nothing new to combine.</td></tr> -->
+
 <!-- Questions for Charles (only if any): -->
 <tr><td style="padding:0 0 8px 0;font-size:16px;font-weight:bold;text-decoration:underline;">Questions for you</td></tr>
 <tr><td style="padding:0 0 24px 0;"><ol style="margin:0;padding-left:20px;"><li>{question}</li></ol></td></tr>
