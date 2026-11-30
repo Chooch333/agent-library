@@ -1,6 +1,6 @@
 ---
 name: night-run
-version: 0.10.0
+version: 0.10.1
 status: draft
 requires: [references/charter.md, references/project-state.md, references/thread-checkin.md, skills/expert-desk/SKILL.md]
 wiring:
