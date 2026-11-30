@@ -9,6 +9,13 @@ brief: ""
 report: likeness-heat-map
 reviewed: 2026-10-25
 draft: false
+gives: [editable character.js, validated .glb]
+needs_beside: [the standing parts library]
+waits_on: [claude-code-character-opus]
+stack_parts: [family-arcade, b07, b16]
+reusable_idea: "A cheaper model builds well when a stronger one has written its parts library first"
+could_unlock: ""
+inferred: [gives, needs_beside, waits_on, stack_parts, reusable_idea]
 ---
 ## Verdict history
 - 2026-10-25 · Shelf (was Adopt now) · likeness-heat-map; Charles: "This is only an opus run. Nothing for fable." Run F (Fable with the heat map) scored 88.3% in ~26 min but with flat slab wrapper ends and fists off the hips
