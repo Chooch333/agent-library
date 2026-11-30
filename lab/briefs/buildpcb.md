@@ -39,7 +39,7 @@ Made by SMART GLOBAL PROJECTION, S.L., Spain; launched 2026; marked beta. (Publi
 ## What we could use it for
 
 - **Now:** nothing in the active work; no active speed run involves circuit boards. (Assumed)
-- **Later:** a first board, its program and its case from one description, once block 10 is open; a device with several boards and printed parts on the top plan. (Inferred; Tech Scout was not seated on this brief, see below)
+- **Later:** one sentence in a chat gives a small gadget's whole first draft: factory files for a board maker (b14), firmware for the board (b10) and a case to print (b09). That would cover s06 to s08 for gadgets, which nothing does today. Two steps on: the case comes out as STEP, so the Geometry stack (b07) could fit the board into a bigger printed body, which is the start of a drone or robot. Neither step can be checked for real until b10's board loading and read-back exist (s09); the maker itself requires an electronics review before ordering. What would have to change first: b10 is scoped, b09 is in place, and the price gets a yes. The whole-device top plan is the maker's claim, and no user has shown it working. (Inferred; Tech Scout, seated after the first look)
 - **Cannot:** check a board for real (no hands, no meter); certify anything with mains, radio or batteries, which the maker says still needs an engineer. (Published)
 
 **Use-case answers, Inferred** (unattended mode asks no one): (1) Who would use it: Claude in a chat, through the connector, not a person in the studio. (2) Which job: the first draft of a board plus firmware and case for block 10. (3) Worth paying for now: no, nothing waits on it today.
