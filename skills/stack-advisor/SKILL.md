@@ -1,18 +1,18 @@
 ---
 name: stack-advisor
-version: 2.3.1
+version: 2.4.0
 status: active
 triggers: ["Stack Advisor run"]
 owner: Charles
-updated: 2026-11-20
-source: BB-2026-08-27-stack-advisor (DA session 2026-08-27); pool/scoring system per BB-2026-09-03-advisor-idea-pool; run packet per BB-2026-10-05-advisor-reads-smarter; briefing, focus days and Frontier lane per BB-2026-10-05-advisor-thinks-bigger; new-capability lane per BB-2026-10-19-advisor-new-capability; done for you, two lenses and plainer writing per BB-2026-10-28-advisor-done-for-you; expert seats, field notes and the critic's retirement per BB-2026-11-12-funnel-advisor-seats
+updated: 2026-11-30
+source: BB-2026-08-27-stack-advisor (DA session 2026-08-27); pool/scoring system per BB-2026-09-03-advisor-idea-pool; run packet per BB-2026-10-05-advisor-reads-smarter; briefing, focus days and Frontier lane per BB-2026-10-05-advisor-thinks-bigger; new-capability lane per BB-2026-10-19-advisor-new-capability; done for you, two lenses and plainer writing per BB-2026-10-28-advisor-done-for-you; expert seats, field notes and the critic's retirement per BB-2026-11-12-funnel-advisor-seats; lab shelf, Combinations and nominations per BB-2026-11-29-advisor-combinations
 requires: [references/charter.md, references/project-state.md]
 wiring:
   runs: on-its-own
   starts: "Mon/Wed/Fri schedule"
   runs_in: claude-code-cloud
-  reads: [world-graph, project-state, cbrain, expert-bench]
-  writes: [idea-pool, advisor-tables, email, plans]
+  reads: [world-graph, project-state, cbrain, expert-bench, lab-shelf]
+  writes: [idea-pool, advisor-tables, email, plans, rd-inbox]
   stack: []
   origin: yours
   label: Stack Advisor
