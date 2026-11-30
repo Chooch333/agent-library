@@ -6,7 +6,7 @@ profiles: [kids-learning]
 call_when: "the work states or shows a science fact to the boys: what a cell, organ, plant, material or reaction is and does, which parts a model shows and how they move, a simplification or analogy, the sources behind an explainer, or a home experiment and its safety; how it is pictured is visual-teaching's, how a lesson is ordered is learning-design's"
 altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:references/charter.md", "kids-ed:kit/cell/PLAYBOOK.md"]
-version: 0.1.0
+version: 0.1.1
 status: active
 ---
 
@@ -18,7 +18,7 @@ Outside this corner: how it is pictured, framed and animated (visual-teaching); 
 
 ## Our way
 
-Origin marks, first in each bracket (expert-brief 0.5.0): **Charles ·** = he said or decided it. **Claude ·** = Claude's judgment, not yet his. **field ·** = settled practice in the field where his record is silent. Sources are chats in Charles's "Ed App." project unless named otherwise; EM- IDs are decisions on Project State project elliott-math-game.
+Origin marks, first in each bracket (expert-brief 0.5.0): **Charles ·** = he said or decided it. **Claude ·** = Claude's judgment, not yet his. **field ·** = settled practice in the field where his record is silent. Sources are chats in Charles's "Ed App." project unless named otherwise; EM- IDs are decisions on the math game's project on Project State.
 
 1. Follow the science over the request: when a request would show something untrue, say so and show the true version [Charles · approved, kids-ed kit/cell/PLAYBOOK.md]
 2. Admit every simplification: each explainer says plainly where the model differs from the real thing [Charles · "How the model is different" section, approved in the cell explainers]
@@ -80,4 +80,5 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.1.1 (2026-11-30): the math game's Project State slug, which carries a son's first name, replaced by "math game" (public repo; operator-design seat on the Dean draft).
 - 0.1.0 (2026-11-30): new craft under learning-design (Ed app expert team proposal; Charles confirmed the seats and said go, 2026-11-30). Our way from the cell explainer chats (Plant cell; Red blood cell; Leaf cell; Nerve cell; Skeletal muscle cell), the Salt, dish soap and hydrogen peroxide chat, and kids-ed kit/cell/PLAYBOOK.md. Built as one subject expert, with mathematics and philosophy as siblings.
