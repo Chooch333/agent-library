@@ -33,7 +33,7 @@ Agent, Browser or Research (metered), never the API key.
 ## Job boundary
 - Writes only: yt-relay posts/<key>.json (status and the fields below),
   world-graph data/articles/<article_id>.md and data/queue/<article_id>.json,
-  one Project State note, one Next steps check-in.
+  one Project State note. No Next steps card.
 - Never extracts facts (the Collector does), never writes to the graph,
   never touches queue/ (YouTube) or channels.json.
 - Never writes a steer into agent-library (public). yt-relay and
