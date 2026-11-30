@@ -489,9 +489,14 @@ Read `references/charter.md` before the first step (the agent-library root `refe
 ## Progress tracking
 None. This skill finishes in one run and leaves nothing open.
 
-Changelog: `references/changelog.md`. Latest: **v2.3.1** (2026-11-20) — every run
-reads `references/charter.md` before the first step (CB-613; Build 87,
-BB-2026-11-19-stop-false-asks). Before that, **v2.3.0** (2026-11-13) — Experts judge
+Changelog: `references/changelog.md`. Latest: **v2.4.0** (2026-11-30) — ORIENT
+starts the packet job first and reads a fourth file, the lab shelf digest, with a
+sha check against `lab/shelf/`; new step 4c COMBINE (Tech Scout, full mode, outside
+the seat cap, at most two Combinations, each Inferred) and 4d NOMINATE (one tool a
+run into yt-relay `nominations/`); DELIVER writes both counts (CB-842, CB-843, desk
+report CB-845; Build 95, BB-2026-11-29-advisor-combinations). Before that,
+**v2.3.1** (2026-11-20) — every run reads `references/charter.md` before the first
+step (CB-613; Build 87, BB-2026-11-19-stop-false-asks). Before that, **v2.3.0** (2026-11-13) — Experts judge
 the ideas: after selection, the matching expert from the Expert Desk (mode B, at most
 3 seats a run) passes, sharpens or cuts each idea before the email; a cut goes back
 through run_result.json's `cut` to the ledger's `cut` status. Expert field notes on
