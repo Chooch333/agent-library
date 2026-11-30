@@ -9,6 +9,13 @@ brief: ""
 report: revit-model-intake
 reviewed: 2026-10-27
 draft: false
+gives: [Blender scenes with materials from a Revit model]
+needs_beside: [a Revit model, the material script]
+waits_on: []
+stack_parts: [s06, b16]
+reusable_idea: "Rebuild materials from their names when an export drops them"
+could_unlock: ""
+inferred: [gives, needs_beside, waits_on, stack_parts, reusable_idea]
 ---
 ## Verdict history
 - 2026-10-27 · Adopt now (with the material script) · First review (revit-model-intake)
