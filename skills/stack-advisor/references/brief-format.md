@@ -99,6 +99,42 @@ e. Resurfaced ideas keep their original ID and add a `Raised again
 The committed ADV file ends with a short "How this run worked" section
 (rule 7): what was skimmed and deep-read, graph queries sent, reply
 checks, items still waiting in the packet, and the Done-for-you plan ids.
+Since Build 95 it also names the combinations count, what Tech Scout left
+out, the nomination written (or none), and whether the shelf digest was
+fresh.
+
+## Combinations section (Build 95)
+
+Comes right after the Ideas for you blocks (SKILL step 4c), headed
+`## Combinations`. At most two blocks, strongest first, each Tech Scout's
+substance in plain words (the Advisor rewords, never adds):
+
+```
+## ADV-NNN · COMBINATION
+**{plain title, rule 6}**
+
+**Afterward you could** {one sentence: what Charles could do once these are joined}
+**It joins** {the parts by what they do, ids in parentheses}
+**What would have to change** {one sentence}
+**Seen working / assumed** {which named piece has been seen working, which is assumed}
+**Its own cost or gate** {money, a sign-in, his click, or "none"}
+
+Inferred — Tech Scout put this together from the lab shelf and your stack; nothing here was tested.
+```
+
+Then one line: `Left out: {what Tech Scout left out, and why, in a few words}`.
+
+- It gets the same four answers on the Stack screen as any idea
+  (Interested, Declined, Scope it, Done). Declined means that set of parts
+  never comes back.
+- An empty section is one line: "Nothing new to combine" (nothing changed
+  since the last run), or one line why none held (Tech Scout found none
+  worth it, a combination named a part that does not exist, or no helper
+  this run).
+- When the digest's `waits_met` names a row that no combination used, one
+  line each: "The missing piece for {tool} is now here: {piece}."
+- A combination never carries a Done-for-you block or an `Expert check:`
+  line, and it does not count toward the 6 ideas.
 
 ## Writing for Charles
 Charles is not technical and reads these cold, often days later. Every
