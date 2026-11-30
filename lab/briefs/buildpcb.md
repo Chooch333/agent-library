@@ -13,7 +13,7 @@ Discovery Brief · 2026-11-30 · written unattended by the night's first look (n
 
 From a shared Instagram post by @buildpcb, a video post read from its caption only: this brief never describes what the video shows. Sources: the maker's own pages at buildpcb.tech, read today. Tags: Published = checked at the maker's site today. Assumed = our judgment. Inferred = Claude's own answer to a question it would normally ask Charles. Nothing here is tested.
 
-**Verdict · Shelf.** Come back when: **Charles says yes to the figure** (the Claude route starts at $19 a month), **once block 10, the Electronics bench, is being scoped**. Price is not a Never fact; nothing in the tech itself stops Claude from using it.
+**Verdict · Shelf.** Come back when: **Charles says yes to the figure** (the Claude route starts at $19 a month), **once block 10, the Electronics bench, is being scoped** and b09 is in place. Price is not a Never fact; nothing in the tech itself stops Claude from using it.
 
 ## What it is
 
