@@ -43,7 +43,21 @@ plain-text fallback). Subject: "Stack Advisor brief ADV-YYYY-MM-DD".
      then ` · Raised again because: {one clause}` only if resurfaced.
    - Link: `Open the full idea on the Stack screen →` to
      `{STACK_URL}?sel=advisor:ADV-NNN`.
-5. **Questions for Charles**, if any: one short numbered list, last.
+5. **Combinations** (SKILL step 4c, since Build 95). Group heading, then
+   at most two items, strongest first:
+   - Heading: `ADV-NNN · COMBINATION`, then the plain title.
+   - The five lines of `brief-format.md`'s Combinations block, one short
+     sentence each: *Afterward you could*, *It joins*, *What would have
+     to change*, *Seen working / assumed*, *Its own cost or gate*.
+   - One small line: `Inferred — put together by Tech Scout; nothing tested.`
+   - Link: `Open it on the Stack screen →` to
+     `{STACK_URL}?sel=advisor:ADV-NNN` (the same four answers as any idea).
+   Then one line `Left out: …`. With no combinations the group is one
+   line: "Nothing new to combine" or one line why none held. Each
+   "The missing piece for {tool} is now here: {piece}." line goes here,
+   after the items. A combination never delays the email: if step 4c did
+   not finish, the group reads "Not looked at this run".
+6. **Questions for Charles**, if any: one short numbered list, last.
 
 Not in the email (they stay in the ADV file and on the Stack screen): the
 six-section block, "What they found", the source line, the
