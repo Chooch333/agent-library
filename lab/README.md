@@ -17,16 +17,39 @@ Written by `Tech discovery:` chats (`skills/tech-discovery/SKILL.md`, the first 
 | `does` | One line: what it does. |
 | `verdict` | `adopt-now`, `shelf` or `never`. |
 | `verdict_note` | Short qualifier such as `as a trial`. May be empty. |
-| `come_back_when` | The one trigger for a shelf or never verdict. Empty for adopt-now. |
+| `come_back_when` | The trigger for a shelf or never verdict: one event, or a second piece arriving, or something else changing (e.g. "a newer Three.js ships and a world tool's export plugs into it"). Empty for adopt-now. |
 | `blocks` | Total Harness block numbers it touches, such as `[16, 17, 19]`. May be empty. |
 | `brief` | File name in `briefs/` without `.md`. May be empty (tools reviewed before 2026-10-14 have none). A test run finds the brief through this field. |
 | `report` | File name in `reports/` without `.md`. Empty until the tool has a test run. (Was `card` before 2026-10-14.) |
 | `reviewed` | Date of the latest review, `YYYY-MM-DD`. |
-| `draft` | `true` until Charles approves the card. Remove it or set `false` on approval. |
+| `draft` | One meaning only: a with-you discovery Charles has not approved yet (`true`). Remove it or set `false` on approval. An unattended row (the night's automatic first look) is `draft: false` with `inferred` filled. |
+
+**Building-block fields** (since 2026-11-29, Build 94; each optional). They let a row be read as a piece that joins with others, not only as a tool for one job.
+
+| Field | Meaning |
+|---|---|
+| `gives` | Plain nouns it puts out, a short list, e.g. `[circuit board files, parts list]`. |
+| `needs_beside` | A short list of what it needs next to it to be useful, e.g. `[a Blender run place]`. |
+| `waits_on` | A list of exact names it is waiting for: a shelf file name (`spark`), a stack-briefing part id (`night-builds`), or a plain name for a piece not seen yet. |
+| `stack_parts` | A list of the same ids the Stack Advisor's `connects_to` accepts: stack-briefing part ids, harness steps `s01`–`s11`, blocks `b01`–`b21`. Ids only; no client, job, person or investing names. |
+| `reusable_idea` | One line: the idea worth keeping from it even if the tool itself is never used. Any row, not only Never. |
+| `could_unlock` | One "afterward you could…" line. Written only by a discovery (with Tech Scout's seat) or a later combination, never by a backfill. Empty until one has earned it. |
+| `inferred` | A list of the field names Claude filled without Charles, e.g. `[gives, needs_beside, waits_on, stack_parts, reusable_idea]`. Shown on screen as Inferred. |
+
+The shelf row's field list lives only in this file. Skills and experts point here; they never copy it.
+
+## Verdict rule (2026-11-29)
+
+- **Never** is only a hard fact about the tech itself: Claude cannot run it, its licence forbids the use, or it is unsafe. A Never row still names the one fact that would have to change (`come_back_when`).
+- **Price is not a Never fact.** It makes a Shelf row whose when is Charles's yes to the figure.
+- **"Nothing needs it" and "duplicates what we have"** describe today's stack, not the tech. They make a Shelf row with a "maybe, when…".
+- **A shortfall a test showed** makes a Shelf row whose when is the maturity it needs.
 
 ## History line
 
 `- YYYY-MM-DD · <Verdict> (<note>) · <reason, or "First review (<card>)">`
+
+An unattended first look writes `- YYYY-MM-DD · <Verdict> · Discovery, unattended (<brief>)`. A verdict changed by a re-read under the verdict rule writes `- YYYY-MM-DD · <Verdict> (was <old>) · re-read under the 2026-11-29 Never rule, Inferred`.
 
 Newest on top. A line is never edited or deleted. A change of verdict adds a line such as `Shelf (was Adopt now)`.
 
