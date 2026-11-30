@@ -13,7 +13,7 @@ Moves for the Operators at `operators/chief-engineer/MANDATE.md` and `operators/
 - Plain words to Charles: things by their titles, no ids, tags, table or tool names.
 - The day marks below (14 and 7) are Inferred; nobody chose them. Change them in the mandate, not here.
 - Two shelves, never mixed up. "The shelf" in moves 1 to 5 is Project State's shelf of briefs. Moves 6 to 8 are about the R&D lab shelf (agent-library `lab/shelf/`, fields in `lab/README.md`) and the shared posts waiting for R&D (yt-relay `posts/`, fields in its `posts/README.md`); to Charles, "the lab shelf" and "the R&D inbox". Only an Operator whose Bench names moves 6 to 8 runs them.
-- A lab shelf row is not unfinished work. Only three things there are ever raised: a row whose own trigger reads "test run" with no report, a row still marked draft, and a waiting post. A row resting on any other trigger is never aged, chased or counted as hanging.
+- A lab shelf row is not unfinished work. Only four things there are ever raised: a row whose own trigger reads "test run" with no report, a row still marked draft, a waiting post, and a Shelf row whose `waits_on` holds a `price:` entry and whose other `waits_on` names are all met, raised once as one money choice with the figure per month. A row resting on any other trigger is never aged, chased or counted as hanging.
 - For a run with no ask, the lab shelf is two things (its new rows; its rows ready for a test run) and the R&D inbox is one. Never one move per shelf row or per post.
 - Moves 6 to 8 report in the "Lab shelf" part, after the five pieces of work, and never take one of the five places. They log no wait: each fact is read again live at the next run.
 
