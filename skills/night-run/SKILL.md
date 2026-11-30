@@ -8,7 +8,7 @@ wiring:
   starts: "Claude Code routine 'Night builds', daily 1 am America/Indiana/Indianapolis (Charles set 1 am, 2026-10-04)"
   runs_in: claude-code-cloud
   reads: [project-state, repos, vercel, open-threads, advisor-dispositions, charles-correction decisions, agent-library experts and skills]
-  writes: [plans, plan revisions and the experts-seated tag (seat step), night_runs, open-threads, email, lens-notes, punch-items, night-fold notes, expert-desk-report notes, night-revision notes, lab briefs and shelf rows (first look), field notes, yt-relay-posts, first-look marker]
+  writes: [plans, plan revisions and the experts-seated tag (seat step), night_runs, open-threads, email, lens-notes, punch-items, night-fold notes, expert-desk-report notes, night-revision notes, lab briefs and shelf rows (first look), field notes, yt-relay-posts, yt-relay-nominations, first-look marker]
   label: Night builds
 ---
 
