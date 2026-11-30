@@ -198,7 +198,7 @@ In: <the fix>; for an ongoing condition, also the check on the stack map that wo
 ## Examples
 
 ### Example 1: a flaky run
-`world-graph` is failing: `ingest_transcript.yml` failed 40 min ago. The job log shows a network timeout fetching a transcript; the run before succeeded. Not urgent-sized; a re-run fits → `run_workflow` (world-graph, ingest_transcript.yml, ref main, the same inputs) → log `rerun`. The 12:00 run grades it `green`.
+`world-graph` is failing: `ingest_transcript.yml` failed 40 min ago. The job log shows a network timeout fetching a transcript; the run before succeeded. Not urgent-sized; a re-run fits → `run_workflow` (world-graph, ingest_transcript.yml, ref main, the same inputs) → log `rerun`. The next day's routine run grades it `green`.
 
 ### Example 2: a real bug
 The same workflow fails three times in a row with the same `KeyError` in one file. Two re-runs already used today → size up. Video intake has stopped (Charles would feel it today) and the cause is one line → fix on main, re-run, log `fixed` with the commit. If the cause spans files → short brief, built now via orchestrate-build, log `built`.
