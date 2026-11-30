@@ -9,6 +9,13 @@ brief: ""
 report: phasing-animation-revit-fbx
 reviewed: 2026-10-27
 draft: false
+gives: [white-box motion preview frames]
+needs_beside: [a Blender scene, a cloud CPU run place]
+waits_on: []
+stack_parts: [s06, s07]
+reusable_idea: "Preview motion in flat white before spending time on final frames"
+could_unlock: ""
+inferred: [gives, needs_beside, waits_on, stack_parts, reusable_idea]
 ---
 ## Verdict history
 - 2026-10-27 · Adopt now (white-box motion previews) · First review (phasing-animation-revit-fbx)
