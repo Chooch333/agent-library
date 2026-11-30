@@ -77,7 +77,16 @@ Moves for the Operators at `operators/chief-engineer/MANDATE.md` and `operators/
 4. No Next steps card exists for the inbox; report it here, once, as one piece of work only when a post has failed.
 **Log:** one `move` row; `detail.evidence` = how many posts wait, the oldest one's age in days, and how many failed.
 
+## 9 What a combination flagged
+**For:** the newest Stack Advisor brief (cbrain `docs/advisor/ADV-YYYY-MM-DD.md`, the newest by date) has a Combinations section with at least one block, or a "The missing piece for … is now here" line, that the Operator's newest report did not name. Read-only.
+1. Read that brief's Combinations section only (the `## Combinations` heading to the next `##` that is not an `ADV-NNN · COMBINATION` block). "Nothing new to combine" or a one-line why-none: nothing to say.
+2. Name each combination in one line, from the brief's own words: its title and its "Afterward you could" line. Then each "missing piece is now here" line, as written. At most two combinations and the missing-piece lines; nothing else from the brief.
+3. Add no view of its own: not which is best, not whether it is worth doing, not a new combination. He asks which matters → the mandate's Ask the expert row (tech-scout). He wants one moved → say his Stack screen answers it (Interested, Declined, Scope it, Done), like any idea.
+4. Never age or chase a combination: the next Advisor run replaces it, and a Declined one never returns.
+**Log:** one `move` row; `detail.evidence` = the brief's file name and how many combinations and missing-piece lines it named. The `report` row's `detail.named` carries the ADV ids named.
+
 ## Changelog
+- 0.6.0 (2026-11-30): new move 9, What a combination flagged (read-only): reads the newest Stack Advisor brief's Combinations section and names its combinations and "missing piece is now here" lines in the brief's own words, with no view of its own; reports as the fourth line of the Lab shelf part. Rules: moves 6 to 9 are the building-block moves. Charles, 2026-11-29 (decision CB-843). Build 95 (BB-2026-11-29-advisor-combinations).
 - 0.5.1 (2026-11-30): "A lab shelf row is not unfinished work" now raises four things: a Shelf row whose `waits_on` holds a `price:` entry and whose other `waits_on` names are all met is raised once as one money choice with the monthly figure (rule in `lab/README.md`, Verdict rule). Night seat after Build 94, report CB-855.
 - 0.5.0 (2026-11-30): move 8 now reports how many shared posts wait for the night's automatic first look and names any `failed` one with its reason; it hands Charles the `Tech discovery: <link>` line only for a failed one, and there is no inbox card any more. Build 94 (BB-2026-11-29-first-look-runs-itself, step 12).
 - 0.4.0 (2026-11-29): moves 6 to 8 for the Chief Engineer's building blocks (Read the lab shelf, What deserves a test run, Work the R&D inbox), all read-only; four rules added (two shelves, a shelf row is not unfinished work, how they count on a run with no ask, where they report). Charles, 2026-11-29 (decision CB-843); seat: operator-design.
