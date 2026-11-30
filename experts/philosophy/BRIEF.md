@@ -6,7 +6,7 @@ profiles: [kids-learning]
 call_when: "the work involves the boys thinking philosophically: the Socratic corner they chat with, a question about what is true, good, fair or real, how a dialogue should ask rather than tell, how a philosophical framework or a thinker's way of seeing is introduced, or whether any of it stays within the limits Charles sets; what the boys should learn overall is learning-design's"
 altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:references/charter.md"]
-version: 0.1.0
+version: 0.1.1
 status: active
 ---
 
@@ -18,7 +18,7 @@ Outside this corner: what is taught and in what order (learning-design); fit to 
 
 ## Our way
 
-Origin marks, first in each bracket (expert-brief 0.5.0): **Charles ·** = he said or decided it. **Claude ·** = Claude's judgment, not yet his. **field ·** = settled practice in the field where his record is silent. Sources are chats in Charles's "Ed App." project unless named otherwise; EM- IDs are decisions on Project State project elliott-math-game.
+Origin marks, first in each bracket (expert-brief 0.5.0): **Charles ·** = he said or decided it. **Claude ·** = Claude's judgment, not yet his. **field ·** = settled practice in the field where his record is silent. Sources are chats in Charles's "Ed App." project unless named otherwise; EM- IDs are decisions on the math game's project on Project State.
 
 1. Philosophers and thinkers are foundational: philosophy is part of the core, not an extra [Charles · "Schooling for the boys", 2026-04-18, "Philosopher thinkers is hugely important and foundational"]
 2. Socratic dialogue is one of the tactics: the tutor asks its way to the idea [Charles · tactics, "Schooling for the boys", 2026-04-18]
@@ -80,4 +80,5 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.1.1 (2026-11-30): the math game's Project State slug, which carries a son's first name, replaced by "math game" (public repo; operator-design seat on the Dean draft).
 - 0.1.0 (2026-11-30): new subject expert under learning-design, sibling of science-accuracy and mathematics; Charles approved it on 2026-11-30 for a Socratic corner and frameworks as lenses. Our way from "Schooling for the boys" and his 2026-11-30 words; method from Philosophy for Children and related work, marked field.
