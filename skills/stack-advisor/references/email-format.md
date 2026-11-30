@@ -49,6 +49,10 @@ plain-text fallback). Subject: "Stack Advisor brief ADV-YYYY-MM-DD".
    - The five lines of `brief-format.md`'s Combinations block, one short
      sentence each: *Afterward you could*, *It joins*, *What would have
      to change*, *Seen working / assumed*, *Its own cost or gate*.
+   - *Its own cost or gate*: money is given per month. A service's plan or
+     tier comes from `experts/services/BRIEF.md`, otherwise the shelf
+     row's own price. It ends "Interested starts a scoping chat; your yes
+     to spend is asked there."
    - One small line: `Inferred — put together by Tech Scout; nothing tested.`
    - Link: `Open it on the Stack screen →` to
      `{STACK_URL}?sel=advisor:ADV-NNN` (the same four answers as any idea).
