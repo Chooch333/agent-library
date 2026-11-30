@@ -89,13 +89,28 @@ Read `references/charter.md` before the first step.
       never lists it), published, guidance ("" when none), status
       "pending", loaded false, requested_at, done_at null, loaded_at
       null. Read both back.
-   f. R&D steer: if the post's guidance asks for R&D work — tech
-      discovery, "what tech would this need", "R&D", evaluate a tool
-      for the harness — set rd "waiting" and write pre_read on the
-      post entry: {shows: 2-3 plain sentences on what the post shows
-      or claims, tech: [named tools, models, libraries, products],
-      links: [the linked pages' urls], media}. Plain words. From the
-      fetched text only.
+   f. Pre-read and first look. Write pre_read on EVERY shared post:
+      {shows: 2-3 plain sentences on what the post shows or claims,
+      subject: the one tool, product or technique the post shows off
+      or sells, or null, tech: [named tools, models, libraries,
+      products], links: [the linked pages' urls], media}. Plain words.
+      From the fetched text only. Hashtag-only names, passing
+      ingredients and things already in the stack stay in `tech`, never
+      `subject`. Then set `rd`, testing in this order:
+      1. Opt-out first. A steer that says he wants no tech review ("no
+         tech review", "not tech", "skip R&D", or words to that effect)
+         sets rd "dropped" with rd_reason "your note", whatever the
+         subject and even if the same steer also asks for R&D. A steer
+         unclear on this counts as an opt-out. The post is still saved
+         as an article as above; it never gets a first look. The phrase
+         switches off the automatic first look only, not the separate
+         hands-on Tech review.
+      2. Then an R&D ask: guidance asking for R&D work (tech discovery,
+         "what tech would this need", "R&D", evaluate a tool for the
+         harness) sets rd "waiting".
+      3. Then the subject: subject not null sets rd "waiting".
+      Otherwise no rd field. The night run's First look step
+      (skills/night-run) takes waiting posts from there.
    g. Flip the post entry to status "done" with article_id, title,
       media, done_at. Commit, read back.
 3. If the run is short on time, stop after the post in hand.
