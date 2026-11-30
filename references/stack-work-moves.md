@@ -49,7 +49,32 @@ Moves for the Operators at `operators/chief-engineer/MANDATE.md` and `operators/
 3. Set it through Project State's tool for a card's project. No such tool exists yet (2026-11-25: the field is written only from the Dev tab): until it does, write nothing and give the sorting in the report, one line per project with a count.
 **Log:** one `move` row; `detail.evidence` = how many cards had no project, how many were set or proposed.
 
+## 6 Read the lab shelf
+**For:** a lab shelf file reviewed on or after the day of the Operator's newest report and not named in that report, or a lab shelf file that reads `draft: true`.
+1. List `lab/shelf/` and read each file's front matter. Say how many were read; a file that would not read is said, not skipped.
+2. New rows: name up to three, newest review first, each in one line from its own fields: the tool, what it does, its verdict in plain words, and what it waits for. Count the rest. No newest report in the log (or no log door): say it cannot tell what he last heard, and name the three newest by review date.
+3. Draft rows: say how many wait on his approval and name the oldest. Approving is done in the Tech discovery or Tech review chat that wrote the row.
+4. Add nothing to a row: no new verdict, no view on what it could unlock. He asks what a row could make possible → the mandate's Ask the expert row.
+**Log:** one `move` row; `detail.evidence` = how many files read, how many new, how many draft. The `report` row's `detail.named` carries the shelf file names named.
+
+## 7 What deserves a test run
+**For:** a lab shelf file with verdict `shelf`, come_back_when `test run`, an empty `report` and no draft mark.
+1. Collect those rows. A row named in the Operator's last report is counted, not named again, until its file changes.
+2. Recommend one, by a readable order and no view of its own: first a row whose Discovery Brief ("Test run, if we do one") names a run place a chat already has (the chat workspace, or lab-run); among those, the newest review. A row with no brief comes last.
+3. Give him the one line that starts it: `Tech review: <tool>`, as a new chat's first message. Say how many more are ready. Do not start the test, and do not say which is most promising: he asks which matters most → Ask the expert.
+4. Nothing new to name: say only the count.
+**Log:** one `move` row; `detail.evidence` = how many rows are ready and the file name recommended.
+
+## 8 Work the R&D inbox
+**For:** a shared post whose file reads `rd: "waiting"`.
+1. List the waiting posts, oldest first: who posted it, the day he shared it, and the pre-read's one-line account of what it shows. Never the steer he typed: it is private. Say only that he steered it to R&D.
+2. Recommend one to look at first (the oldest, unless a newer one names a tool already on the lab shelf), and give him the line that starts it: `Tech discovery: inbox`, as a new chat's first message.
+3. Do not start the discovery and do not mark a post filed or dropped; both are Tech discovery's. He says to drop one → say that the Tech discovery chat does it.
+4. The Next steps card for the inbox and these posts are one thing: report it here, once, and do not count the card among the pieces of work.
+**Log:** one `move` row; `detail.evidence` = how many posts wait and the oldest one's age in days.
+
 ## Changelog
+- 0.4.0 (2026-11-29): moves 6 to 8 for the Chief Engineer's building blocks (Read the lab shelf, What deserves a test run, Work the R&D inbox), all read-only; four rules added (two shelves, a shelf row is not unfinished work, how they count on a run with no ask, where they report). Charles, 2026-11-29 (decision CB-843); seat: operator-design.
 - 0.3.0 (2026-11-25): shared with the Harness Pathfinder; scope comes from each mandate's Scope, so Total Harness records with no chat are placed by its mandate (operator-design seat, TH-302; draft note CB-800).
 - 0.2.0 (2026-11-25): renamed for the Chief Engineer; new move 5, Sort the cards (Charles, decision CB-783).
 - 0.1.0 (2026-11-24): first version, written by Team Builder operator mode from draft note CB-768 (Charles confirmed in the chat; decision CB-769). Seat: operator-design, report CB-767.
