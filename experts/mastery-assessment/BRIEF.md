@@ -6,7 +6,7 @@ profiles: [kids-learning]
 call_when: "the work has to show whether a lesson stuck: a check, quiz or in-game question, a hint ladder or worked solution, when to move a boy up or down a level, retrieval and spaced review, a close-out where he explains what he learned, or what Charles sees about the boys' progress; scoring Claude's own work is scoring-and-testing's"
 altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:references/charter.md"]
-version: 0.1.0
+version: 0.1.1
 status: active
 ---
 
@@ -18,16 +18,16 @@ Outside this corner: what is taught and in what order (learning-design); whether
 
 ## Our way
 
-Origin marks, first in each bracket (expert-brief 0.5.0): **Charles ·** = he said or decided it. **Claude ·** = Claude's judgment, not yet his. **field ·** = settled practice in the field where his record is silent. Sources are chats in Charles's "Ed App." project unless named otherwise; EM- IDs are decisions on Project State project elliott-math-game.
+Origin marks, first in each bracket (expert-brief 0.5.0): **Charles ·** = he said or decided it. **Claude ·** = Claude's judgment, not yet his. **field ·** = settled practice in the field where his record is silent. Sources are chats in Charles's "Ed App." project unless named otherwise; EM- IDs are decisions on the math game's project on Project State.
 
 1. Success is shown, not assumed: every pathway says how we will know it worked, because Charles is no educator and asked [Charles · "Schooling for the boys", 2026-04-20]
 2. Charles sees progress: a dashboard where the tutor updates progress and sums up what each boy is learning, how he is thinking and where he goes next [Charles · "Schooling for the boys", 2026-04-18]
-3. Levels: three tiers per skill (easy, grade level, stretch); up after three right in a row, down after two wrong in a row, never skipping a tier [Charles · approved, elliott-math-game EM-004, 2026-08-24]
+3. Levels: three tiers per skill (easy, grade level, stretch); up after three right in a row, down after two wrong in a row, never skipping a tier [Charles · approved, math game EM-004, 2026-08-24]
 4. Wrong answers: the first is a retry, the second brings a hint, the third a worked solution and then a fresh problem of the same kind [Charles · approved, EM-004]
 5. Hint ladders, interleaved retrieval and metacognitive close-outs belong in every pathway [Charles · approved, "Schooling for the boys", 2026-04-18]
 6. Mastery is cold passes: a skill counts as mastered after three passes on separate days with no hints, not one good session [Charles · accepted, "Summer learning app for kids", 2026-06-12]
 7. Teach-back as a check: the boy explains it back in his own words [Charles · tactics, "Schooling for the boys", 2026-04-18]
-8. A failed check costs time, never earned progress: losing restarts the island, no coins lost [Charles · elliott-math-game EM-009]
+8. A failed check costs time, never earned progress: losing restarts the island, no coins lost [Charles · math game EM-009]
 
 ## Lens
 
@@ -79,4 +79,5 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
-- 0.1.0 (2026-11-30): new craft under learning-design (Ed app expert team proposal; Charles confirmed the seats and said go, 2026-11-30). Our way from "Schooling for the boys", "Summer learning app for kids" and elliott-math-game EM-004 and EM-009. Nothing from memory.
+- 0.1.1 (2026-11-30): the math game's Project State slug, which carries a son's first name, replaced by "math game" (public repo; operator-design seat on the Dean draft).
+- 0.1.0 (2026-11-30): new craft under learning-design (Ed app expert team proposal; Charles confirmed the seats and said go, 2026-11-30). Our way from "Schooling for the boys", "Summer learning app for kids" and math game EM-004 and EM-009. Nothing from memory.
