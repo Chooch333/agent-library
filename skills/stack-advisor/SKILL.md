@@ -464,8 +464,11 @@ Read `references/charter.md` before the first step (the agent-library root `refe
       (`key`, `ids` copied from the packet, `rating`), `candidates` (with
       `lane`), `rescored`, `adopt`, `surfaced` (with `lane`; Done-for-you
       ideas too), `held`, `done_for_you` (step 4b), `seats` (step 4: a
-      number, or `"unavailable"`), `field_notes_read_through` (step 3b g)
-      and `cut` (step 4a). Read it back. Only
+      number, or `"unavailable"`), `field_notes_read_through` (step 3b g),
+      `cut` (step 4a), `combinations` (step 4c: a count, or
+      `"unavailable"`; the combination candidates themselves go in
+      `candidates` and `surfaced` with `"lane": "combination"`) and
+      `nominations` (step 4d: a count, 0 or 1). Read it back. Only
       then set `consumed_at = now()` on every disposition row folded or
       skipped in 1b. Dispatch `advisor-packet.yml` (ref `main`) and
       confirm the refreshed packet shows `last_run_id` = your `run_id`
