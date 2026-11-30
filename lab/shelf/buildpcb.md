@@ -3,7 +3,7 @@ tool: BuildPCB
 does: "Paid web studio where an AI designs a circuit board from plain words, plus its firmware and a 3D-printable case; reachable from Claude as a custom connector"
 verdict: shelf
 verdict_note: "price; no active speed run needs boards yet"
-come_back_when: "Charles says yes to $19 a month for the Claude route, once Block 10 (Electronics bench) is being scoped"
+come_back_when: "Charles says yes to $19 a month for the Claude route, once Block 10 (Electronics bench) is being scoped and b09 is in place"
 blocks: [7, 9, 10, 14]
 brief: buildpcb
 report: ""
