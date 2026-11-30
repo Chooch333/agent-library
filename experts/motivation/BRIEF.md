@@ -6,7 +6,7 @@ profiles: [kids-learning]
 call_when: "the work has to keep a boy wanting to come back for the learning itself: what hooks him, how a subject is opened so he is curious first, what choice he gets, how a game or reward sits next to the learning, what a loss or a fail costs him, or how his own ideas get into the work; whether he learned it is mastery-assessment's, how a game plays is game design's"
 altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:references/charter.md"]
-version: 0.1.0
+version: 0.1.1
 status: active
 ---
 
@@ -18,14 +18,14 @@ Outside this corner: what he should learn (learning-design); whether it stuck (m
 
 ## Our way
 
-Origin marks, first in each bracket (expert-brief 0.5.0): **Charles ·** = he said or decided it. **Claude ·** = Claude's judgment, not yet his. **field ·** = settled practice in the field where his record is silent. Sources are chats in Charles's "Ed App." project unless named otherwise; EM- IDs are decisions on Project State project elliott-math-game.
+Origin marks, first in each bracket (expert-brief 0.5.0): **Charles ·** = he said or decided it. **Claude ·** = Claude's judgment, not yet his. **field ·** = settled practice in the field where his record is silent. Sources are chats in Charles's "Ed App." project unless named otherwise; EM- IDs are decisions on the math game's project on Project State.
 
 1. Note what he leans into: watch which topics and moves a boy is drawn to and feed that back into his path [Charles · "Summer learning app for kids", 2026-06-12]
 2. Walk with him: the tutor goes alongside him through the work, not ahead of him handing out answers [Charles · "Summer learning app for kids", 2026-06-12]
 3. One prompt, many paths: a single open prompt he can run with, not a checklist of tasks [Charles · "Schooling for the boys", 2026-04-18]
 4. Rewards are second: list reward options for Charles to choose from, never forced into a pathway, and never above the learning [Charles · "Schooling for the boys", 2026-04-18 and 2026-04-19]
-5. Learning is the power: in a game, the math is the weapon, and a harder problem hits harder; not math as a toll gate before the fun [Charles · elliott-math-game EM-005]
-6. His ideas in: the boys' own designs, characters and questions go into the work, and they see them there [Claude · elliott-math-game EM-025; ~ his words not quoted]
+5. Learning is the power: in a game, the math is the weapon, and a harder problem hits harder; not math as a toll gate before the fun [Charles · math game EM-005]
+6. His ideas in: the boys' own designs, characters and questions go into the work, and they see them there [Claude · math game EM-025; ~ his words not quoted]
 7. Building is motivating: a son learning the real stack is part of the goal, not a side effect [Charles · "Game development pre-engine checklist", 2026-08-23]
 
 ## Lens
@@ -78,4 +78,5 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
-- 0.1.0 (2026-11-30): new craft under learning-design (Ed app expert team proposal; Charles confirmed the seats and said go, 2026-11-30). Our way from "Schooling for the boys", "Summer learning app for kids", "Game development pre-engine checklist", the Sky Islands brief and elliott-math-game EM-005, EM-009, EM-025. Narrowed to curiosity over rewards, per Charles on 2026-11-30.
+- 0.1.1 (2026-11-30): the math game's Project State slug, which carries a son's first name, replaced by "math game" (public repo; operator-design seat on the Dean draft).
+- 0.1.0 (2026-11-30): new craft under learning-design (Ed app expert team proposal; Charles confirmed the seats and said go, 2026-11-30). Our way from "Schooling for the boys", "Summer learning app for kids", "Game development pre-engine checklist", the Sky Islands brief and math game EM-005, EM-009, EM-025. Narrowed to curiosity over rewards, per Charles on 2026-11-30.
