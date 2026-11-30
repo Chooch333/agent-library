@@ -118,6 +118,7 @@ substance in plain words (the Advisor rewords, never adds):
 **What would have to change** {one sentence}
 **Seen working / assumed** {which named piece has been seen working, which is assumed}
 **Its own cost or gate** {money, a sign-in, his click, or "none"}
+  ← Money is given per month. A service's plan or tier comes from `experts/services/BRIEF.md`, otherwise the shelf row's own price. It ends "Interested starts a scoping chat; your yes to spend is asked there."
 
 Inferred — Tech Scout put this together from the lab shelf and your stack; nothing here was tested.
 ```
