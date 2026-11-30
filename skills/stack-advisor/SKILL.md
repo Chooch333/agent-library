@@ -390,6 +390,65 @@ Read `references/charter.md` before the first step (the agent-library root `refe
    The idea's ADV block gets the Done-for-you lines
    (`references/brief-format.md`), and it leads the email
    (`references/email-format.md`).
+4c. COMBINE — what pieces could make together. Behind the same probe as
+   step 4: no Agent tool → skip, `combinations: "unavailable"` in
+   run_result.json, and the section says "Not looked at this run".
+   a. **Nothing changed → no seat.** Skip the seat when, since the last
+      run, there is no new or changed shelf row (step 2d's sha check, or a
+      `reviewed` date after the last run), no new pooled idea, no new
+      briefing part, and `waits_met` is empty. The section then reads
+      "Nothing new to combine" and `combinations: 0`.
+   b. **Seat Tech Scout once** (Expert Desk mode B, **full** mode, outside
+      the 3-seat cap of step 4a; `experts/tech-scout/BRIEF.md`; prompt from
+      `skills/expert-desk/references/seat-template.md` "Review seat").
+      Situation: "Stack Advisor run ADV-YYYY-MM-DD: what could two or
+      three pieces of Charles's stack make together?" Goal: "Name at most
+      two combinations worth his attention, or none." Hand it, whole: the
+      digest with every row (the directly read rows in place of their
+      entries); the stack briefing with its Generated date, saying which
+      parts the briefing marks retired or planned; the harness "stops me"
+      lines; this run's ideas and the packet's live ideas under the pass
+      mark, each with its `connects_to`; the packet's `combinations` with
+      Charles's answers (a declined set of parts never comes back); what
+      changed since the last run; `waits_met`; any money stop or his-only
+      click a row names (a `price:` wait, a sign-in). It may pair two
+      running parts with no shelf row. Ask for at most two possibilities,
+      strongest first (zero is legal, with one line why), each as five
+      lines: "Afterward you could…" · the parts it joins (ids) · what would
+      have to change · which named piece has been seen working and which is
+      assumed · its own cost or gate — labelled Inferred; then one line
+      naming what it left out. Start it in one message, `subagent_type:
+      general-purpose`, foreground; a seat that fails is retried once, then
+      the section says "Not looked at this run".
+   c. **Check before writing.** Every part a combination names must appear
+      in the digest (an entry's `file`) or the briefing (a part id, step
+      `s01`–`s11` or block `b01`–`b21`). A miss drops that combination,
+      and the section says so in one line.
+   d. **Write.** Never change a combination's substance; only put its
+      wording into "Writing for Charles". Each kept one becomes a
+      candidate with `"lane": "combination"`, no `score`, `connects_to` =
+      every part it joins, `topic_key` = the sorted part slugs joined by
+      `+`, `sources` `[{kind: "shelf", files: [...]}]` and/or `{kind:
+      "records", ...}`; it gets the next ADV id and a `surfaced` entry
+      (`"lane": "combination"`). Combinations sit outside the 6-idea cap,
+      are never Done for you, and are not judged by step 4a's seats.
+   e. **File** the seat's reply in the step 4a report note (or, when 4a
+      seated no one, its own note with the same tags plus
+      `expert-tech-scout`).
+4d. NOMINATE — at most **one** tool a run for the automatic first look. A
+   candidate: a tool with no shelf row that a pooled idea of this run rests
+   on, or one Tech Scout named in 4c as a missing half. Skip it when its
+   slug, its name or the maker's address already matches a shelf row (the
+   digest, or the step 2d listing) or a file in yt-relay `nominations/`. A
+   field note tagged `tech-discovery` is never a reason to nominate (that
+   tool is already on the shelf). Write yt-relay
+   `nominations/<shelf-slug>.json` (never overwrite one that exists;
+   fields in yt-relay `nominations/README.md`): `{tool, maker_url,
+   source: "stack-advisor", adv_id, requested_at, rd: "waiting",
+   attempts: 0, pre_read: {shows, tech, links, subject}}`, in plain words,
+   nothing private (no client, job, person or investing names). Read it
+   back. The night run's first look picks it up after shared posts; you
+   never write the shelf row yourself.
 5. ASK IF UNSURE. If a current build's purpose can't be stated in one
    sentence, add "Questions for Charles" — max 3, closed choices with a
    recommendation each. Never block on them. An idea Charles's records
