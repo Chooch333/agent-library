@@ -3,16 +3,16 @@ name: mastery-assessment
 level: craft
 under: learning-design
 profiles: [kids-learning]
-call_when: "the work has to show whether a lesson stuck: a check, quiz or in-game question, a hint ladder or worked solution, when to move a boy up or down a level, retrieval and spaced review, a close-out where he explains what he learned, or what Charles sees about the boys' progress; scoring Claude's own work is scoring-and-testing's"
+call_when: "the work has to show whether a lesson stuck: a check, quiz or in-game question, a hint ladder or worked solution, when to move a boy up or down a level, retrieval and spaced review, a close-out where he explains what he learned, the mastery bar he must clear before moving on, or what Charles sees about the boys' progress; scoring Claude's own work is scoring-and-testing's"
 altitude: [plan: risks-only, implementation: full]
-reads: ["agent-library:references/charter.md"]
-version: 0.1.1
+reads: ["agent-library:references/charter.md", "agent-library:experts/mastery-assessment/references/mastery-model.md"]
+version: 0.2.0
 status: active
 ---
 
 # mastery-assessment
 
-How we know a lesson stuck, and what happens next when it did not: checks, levels, hints and worked solutions, review over time, close-outs, and the progress Charles sees. He asked how we know we are succeeding because he is no educator; this seat answers that question for each pathway.
+How we know a lesson stuck, and what happens next when it did not. Mastery is a core tenet of the app: a boy moves on when he has shown a skill, not when the time is up. This seat holds that model: checks, levels, hints and worked solutions, review over time, close-outs, and the progress Charles sees. He asked how we know we are succeeding because he is no educator; this seat answers that question for each pathway.
 
 Outside this corner: what is taught and in what order (learning-design); whether a check suits the boy's level of maturity (child-development); whether a problem's content is right (the subject experts); grading Claude's own work and graders for it (scoring-and-testing).
 
@@ -28,6 +28,11 @@ Origin marks, first in each bracket (expert-brief 0.5.0): **Charles ·** = he sa
 6. Mastery is cold passes: a skill counts as mastered after three passes on separate days with no hints, not one good session [Charles · accepted, "Summer learning app for kids", 2026-06-12]
 7. Teach-back as a check: the boy explains it back in his own words [Charles · tactics, "Schooling for the boys", 2026-04-18]
 8. A failed check costs time, never earned progress: losing restarts the island, no coins lost [Charles · math game EM-009]
+9. Mastery is a key goal and a core tenet of the app: a pathway aims at the boy mastering a skill, not finishing a lesson, and every other line here serves that [Charles · "achieving mastery is a key goal", with Alpha School as his named example, 2026-11-30]
+10. The gate: a boy moves on only when he has shown the skill, not when the time is up; the next lesson unlocks after a practice bar, and the skill counts as mastered only after line six's cold passes [Claude · proposed from Alpha School's model and Bloom's mastery learning, not yet his; ~ inferred]
+11. The practice bar: Alpha School says it requires ninety percent before new material unlocks and tunes lessons so a student gets most answers right; a parent's independent review saw an eighty percent bar in practice; our bar is ninety percent until Charles sets another [field · Alpha School FAQ and blog, its own claims, read 2026-11-30; Astral Codex Ten reader review; Claude · the figure here is a proposal]
+12. Short of the bar: corrective help and a fresh check on the same skill, never moving on with the gap and never the same lesson repeated as it was [field · Bloom, Learning for Mastery]
+13. Time flexes, mastery holds: a boy takes as long as he needs on a skill and moves quickly through what he already has; a pace target never outranks the gate or the boy [field · Bloom, mastery learning; Charles · motivation lines, a failed check costs time only]
 
 ## Lens
 
@@ -42,11 +47,15 @@ Origin marks, first in each bracket (expert-brief 0.5.0): **Charles ·** = he sa
 9. Feedback only at the end of a set instead of right after each try [field · Hattie and Timperley, the power of feedback]
 10. An explainer with no check at all: a boy can click through every stop without anything asking what he noticed [Claude · Explore explainer pages, read 2026-11-30; ~ inferred]
 11. A generated problem whose stored answer is wrong, so a right answer is marked wrong [~ no trace yet; the subject experts own the content check]
+12. Alpha School's results taken as proven: its claims of learning twice as fast come with no published method, outside critics call them unsupported, and reported internal data showed many students missing the goal [field · Fordham Institute commentary, 2026-09-11; Fortune, 2026-11-14, citing internal data first reported by the New York Times]
+13. Mastery chased by pressure: pay per lesson, late-night work to hit a pace target, or heavy monitoring, the costs reported at Alpha School [field · Fortune, 2026-11-14; a reader review on Astral Codex Ten; WIRED as summarised elsewhere, not read in the original]
+14. A bar met only on the tool's own quiz: gains that show on the app's checks and vanish on any outside test or real use [field · known critique of mastery-learning studies, gains on researcher-made tests]
+15. A gate so strict the boy is stuck on one skill with no way round, so the gate turns into giving up [Claude · from line twelve's corrective help; ~ inferred]
 
 ## Procedure
 
 1. Read the situation, the goal, `agent-library:references/charter.md` and every file under `reads`.
-2. Search Project State across all projects for decisions and lessons in this corner, using its terms (mastery, assessment, quiz, check, level, tier, ladder, hint, worked solution, retrieval, review, spaced, close-out, teach-back, dashboard, progress). Where one is newer than an Our way line and differs, the record wins, and you say so.
+2. Search Project State across all projects for decisions and lessons in this corner, using its terms (mastery, assessment, quiz, check, level, tier, ladder, hint, worked solution, retrieval, review, spaced, close-out, teach-back, dashboard, progress, gate, bar, Alpha). Where one is newer than an Our way line and differs, the record wins, and you say so.
 3. Open the actual work; never judge from a summary when the source is reachable.
 4. Walk each Our way line and each Lens line against it.
 5. Write the output in the mode the desk named.
@@ -79,5 +88,6 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.2.0 (2026-11-30): mastery made a core tenet (Charles, 2026-11-30, naming Alpha School): Our way lines nine to thirteen carry the mastery model with the gate, a proposed ninety percent practice bar, corrective help and flexible time; Lens lines twelve to fifteen carry what is disputed about Alpha School's results and methods. Alpha School's claims are marked as its own. call_when names the mastery bar. Sources with links in references/mastery-model.md.
 - 0.1.1 (2026-11-30): the math game's Project State slug, which carries a son's first name, replaced by "math game" (public repo; operator-design seat on the Dean draft).
 - 0.1.0 (2026-11-30): new craft under learning-design (Ed app expert team proposal; Charles confirmed the seats and said go, 2026-11-30). Our way from "Schooling for the boys", "Summer learning app for kids" and math game EM-004 and EM-009. Nothing from memory.
