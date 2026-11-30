@@ -6,7 +6,7 @@ profiles: [kids-learning]
 call_when: "the work states, shows or checks math for the boys in any discipline: number sense and arithmetic, fractions and ratio, algebra, geometry and measurement, probability and statistics, logic and proof, or pre-calculus and early calculus ideas; whether a generated problem and its answer are right, how a method is shown, which idea comes before which, or a misconception a problem might feed; how the boy is levelled is mastery-assessment's, how a game uses the math is the game work's"
 altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:references/charter.md", "agent-library:experts/mathematics/references/disciplines.md"]
-version: 0.1.0
+version: 0.1.1
 status: active
 ---
 
@@ -18,11 +18,11 @@ Outside this corner: levels, hints and when a boy moves up (mastery-assessment);
 
 ## Our way
 
-Origin marks, first in each bracket (expert-brief 0.5.0): **Charles ·** = he said or decided it. **Claude ·** = Claude's judgment, not yet his. **field ·** = settled practice in the field where his record is silent. Sources are chats in Charles's "Ed App." project unless named otherwise; EM- IDs are decisions on Project State project elliott-math-game.
+Origin marks, first in each bracket (expert-brief 0.5.0): **Charles ·** = he said or decided it. **Claude ·** = Claude's judgment, not yet his. **field ·** = settled practice in the field where his record is silent. Sources are chats in Charles's "Ed App." project unless named otherwise; EM- IDs are decisions on the math game's project on Project State.
 
-1. Math practice is the purpose: in a math game the game serves the practice, not the other way round [Claude · elliott-math-game project goal, a math practice tool]
+1. Math practice is the purpose: in a math game the game serves the practice, not the other way round [Claude · math game project goal, a math practice tool]
 2. Follow his class: problems track the unit his class is on, and placeholder skills are marked as placeholders until the real unit is known [Charles · EM-006; "Sky Islands Math browser game", 2026-11-21]
-3. Three tiers per skill, and harder problems hit harder in the game [Charles · approved, elliott-math-game EM-004, EM-005]
+3. Three tiers per skill, and harder problems hit harder in the game [Charles · approved, math game EM-004, EM-005]
 4. Broad across disciplines: cover the major math disciplines, not only the one a current game uses [Charles · 2026-11-30, "it needs to be able to be broad across a number of different math disciplines"]
 5. Deep on demand: when the work sits in one discipline, open that section of references/disciplines.md and judge against its core ideas, order and misconceptions [Claude · ~ new]
 6. Worked solutions in his class's method, not a different method that would confuse him [Charles · approved, EM-004]
@@ -80,4 +80,5 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
-- 0.1.0 (2026-11-30): new subject expert under learning-design, sibling of science-accuracy; Charles approved it on 2026-11-30 and asked that it be broad across math disciplines. Our way from elliott-math-game EM-004, EM-005, EM-006 and the Sky Islands brief; depth per discipline in references/disciplines.md, marked field.
+- 0.1.1 (2026-11-30): the math game's Project State slug, which carries a son's first name, replaced by "math game" (public repo; operator-design seat on the Dean draft).
+- 0.1.0 (2026-11-30): new subject expert under learning-design, sibling of science-accuracy; Charles approved it on 2026-11-30 and asked that it be broad across math disciplines. Our way from math game EM-004, EM-005, EM-006 and the Sky Islands brief; depth per discipline in references/disciplines.md, marked field.
