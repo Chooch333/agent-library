@@ -1,6 +1,6 @@
 ---
 name: tech-discovery
-version: 0.7.0
+version: 0.7.1
 status: draft
 triggers: ["Tech discovery:"]
 dependencies: []
