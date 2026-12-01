@@ -1,6 +1,6 @@
-# Stack work moves — bench page for the Chief Engineer and the Harness Pathfinder (0.6.0)
+# Stack work moves — bench page for the Chief Engineer and the Harness Pathfinder (0.6.1)
 
-Moves for the Operators at `operators/chief-engineer/MANDATE.md` and `operators/harness-pathfinder/MANDATE.md`, run by `skills/operator-run/SKILL.md`. A run fetches this page only when its Bench picks one of these moves, and reads only that section. No skill owns the Next steps list, the shelf and the board together, so this page sits beside `references/thread-checkin.md` (operator-design seat, 2026-11-24).
+Moves for the Operators at `operators/chief-engineer/MANDATE.md` and `operators/harness-pathfinder/MANDATE.md` (the Dean, `operators/dean/MANDATE.md`, also runs moves 1 and 4 on its Ed App chats), run by `skills/operator-run/SKILL.md`. A run fetches this page only when its Bench picks one of these moves, and reads only that section. No skill owns the Next steps list, the shelf and the board together, so this page sits beside `references/thread-checkin.md` (operator-design seat, 2026-11-24).
 
 ## Rules for every move
 - Writes nothing but the run's own log rows. No card is opened, reworded, closed or reopened here; no brief is shelved.
@@ -86,6 +86,7 @@ Moves for the Operators at `operators/chief-engineer/MANDATE.md` and `operators/
 **Log:** one `move` row; `detail.evidence` = the brief's file name and how many combinations and missing-piece lines it named. The `report` row's `detail.named` carries the ADV ids named.
 
 ## Changelog
+- 0.6.1 (2026-12-01): the Dean also runs moves 1 (Read a chat) and 4 (Scope it), on the Ed App chats its mandate's Scope names; its own moves are in `references/dean-moves.md`. Wording only. Team Builder operator mode, draft notes CB-872 and CB-880.
 - 0.6.0 (2026-11-30): new move 9, What a combination flagged (read-only): reads the newest Stack Advisor brief's Combinations section and names its combinations and "missing piece is now here" lines in the brief's own words, with no view of its own; reports as the fourth line of the Lab shelf part. Rules: moves 6 to 9 are the building-block moves. Charles, 2026-11-29 (decision CB-843). Build 95 (BB-2026-11-29-advisor-combinations).
 - 0.5.1 (2026-11-30): "A lab shelf row is not unfinished work" now raises four things: a Shelf row whose `waits_on` holds a `price:` entry and whose other `waits_on` names are all met is raised once as one money choice with the monthly figure (rule in `lab/README.md`, Verdict rule). Night seat after Build 94, report CB-855.
 - 0.5.0 (2026-11-30): move 8 now reports how many shared posts wait for the night's automatic first look and names any `failed` one with its reason; it hands Charles the `Tech discovery: <link>` line only for a failed one, and there is no inbox card any more. Build 94 (BB-2026-11-29-first-look-runs-itself, step 12).
