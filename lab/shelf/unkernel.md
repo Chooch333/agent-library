@@ -19,3 +19,4 @@ inferred: [verdict, verdict_note, come_back_when, blocks, gives, needs_beside, w
 ---
 ## Verdict history
 - 2026-12-02 · Shelf · Discovery, unattended (unkernel)
+- 2026-12-02 · Shelf · Discovery, unattended (unkernel)
