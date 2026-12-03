@@ -25,7 +25,7 @@ to the record (a decision or lesson ID, a build, a cbrain entity) instead of quo
 ---
 name: <slug>
 level: captain | craft
-under: <captain slug>              # craft: required. No craft without a captain. A craft that serves two fields names both, comma-separated (`c-stack, ai-system-design`), the same text in the index's Under column; it counts as under each, so either captain's A.1 run can seat it (Charles 2026-11-04, graph-engineering).
+under: <captain slug>              # craft: required. No craft without a captain. List every captain whose field calls it, comma-separated (`c-stack, ai-system-design`), the same text in the index's Under column; no limit on how many. `under` is the craft's home address: whose brief lists it, whose notebook catches what it misses, and (c-stack) which CE stack reads it gets. It never limits who may seat it: every mode seats by call_when across the whole index (Charles 2026-11-04, graph-engineering; Charles 2026-12-03, "Build all three").
 profiles: [harness]
 call_when: <one line; the desk routes on this only>
 altitude: [concept, plan]          # craft: [plan: risks-only, implementation: full]
