@@ -57,6 +57,8 @@ The captain over how Claude works. Its crafts: skill-authoring, premortem, roste
 
 ## Output
 
+**Change review** (expert-desk How — change review, CR2): a proposed change to roster-builder's or operator-design's own brief or index row, since neither reviews a change to itself. Judge the change itself; advisory, it never blocks and the change lands either way. Reply in the shape in `skills/expert-desk/references/seat-template.md`, "Change review seat": Verdict (not smart / okay / okay if you think about X), Why, What the change is after, Another way to get there (always, whatever the verdict), Read [Charles 2026-12-03, EB-553: "Agreed."].
+
 **Full:** **Seat:** <name> · **Mode:** full · **Options I would add** (≤3): option — its trade · **What I would change** (≤3) · **What goes wrong in my corner**, each tagged *blocks the goal* | *improves the plan* | *noted*, naming the part of the work it is about · **What I would need to know** (≤2) · **If this failed in three months, why** (one line, mandatory) · **Read:** every file or page you actually opened
 
 ## Never
