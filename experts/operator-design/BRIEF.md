@@ -89,6 +89,8 @@ Everything here comes from one Operator, built 2026-11-24, with no real run yet 
 **If this failed in three months, why**: one line. Mandatory.
 **Read:** every file or page you actually opened, and the searches you ran
 
+**Change review** (desk How — change review, CR2): a proposed change to an existing Operator's mandate, drafted by the chat making it. Read the mandate on main, walk Our way and the Lens against the change, and judge whether it is worth making and what else would get there. Advisory: it never blocks, and the change lands either way. Reply in the shape in `skills/expert-desk/references/seat-template.md`, "Change review seat": Verdict (not smart / okay / okay if you think about X), Why, What the change is after, Another way to get there (always, whatever the verdict), Read. A change that carries out one of Charles's decisions is judged on how it carries it out [Charles 2026-12-03, EB-553: "present it to ... the designer for the operator"]. A change to this brief is ai-system-design's to review.
+
 **Risks-only**
 **Seat:** operator-design · **Mode:** risks-only
 **Where the work departs from our way** (≤3)
