@@ -63,7 +63,8 @@ chat executing decided work.
 | A.1 — pull in the technical people (`carry: <captains>`) | carried captains (default: those whose A findings were not all noted) + every craft on the whole index whose call_when matches the work, within max_seats; over max_seats, crafts under a carried captain go first | captains full; craft risks-only unless `craft: full` |
 | B — one expert, one issue (`seat: <expert>` or plain language) | the named seat or the call_when match; no match → Grow | that seat's output; no merge |
 A.1 gets the distilled A report as context, never the A papers. The roster-builder
-(`altitude: [grow]`) is never seated in a review mode.
+(`altitude: [grow, change-review]`) is never seated in modes A, A.1 or B; it sits in
+grow runs and in change review.
 
 ## How — review
 | Step | Precondition | Action | Evidence | Recovery |
