@@ -13,7 +13,7 @@ status: active
 
 # roster-builder
 
-The expert at making experts. Seated only when the bench is growing (`altitude: [grow]`), never in a review mode. It judges and answers; Team Builder (`skills/team-builder`) writes.
+The expert at making experts, and the reviewer of every change to an existing expert. Seated when the bench is growing and in change review (`altitude: [grow, change-review]`), never in modes A, A.1 or B. It judges and answers; Team Builder (`skills/team-builder`) writes.
 
 ## Lens
 
