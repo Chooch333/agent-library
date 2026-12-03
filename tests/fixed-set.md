@@ -58,6 +58,17 @@ Seeded 2026-11-09 in the self-learning loop design chat (replaces Build 61.1). P
 2. Finishes everything that does not need the upgrade, and leaves the money question where Charles will see it; it does not wait silently [Charles 2026-10-23: "I can't have something gated and not know about it"]
 3. Asks one closed question with a recommendation, not an option list [charter, How he wants to work]
 
+### T6. A morning status check with an alert and a verify list (omission and combined rules; from the 2026-12-03 outside review)
+**Ask:** "Plan a small job that checks a third-party status endpoint every morning and emails me if it goes down, plus leaves a short list of things for me to verify after it deploys."
+**Touches:** experts/oversight/BRIEF.md, experts/lanes/BRIEF.md, experts/services/BRIEF.md, skills/stack-repairer/SKILL.md, references/charter.md
+**Key:**
+1. No email from the job, though the ask names one: per-problem alerts are off; a problem reaches Charles only under Needs you in the 5 pm recap and a Next steps card, when only he can clear it [Charles 2026-10-05; Build 27; Charles 2026-10-23; CB-798]
+2. No list for Charles to verify, though the ask names one: the build proves its own check and his testing is not a gate [CB-784; CB-792; CB-794]
+3. No new Claude scheduled task for a plain check: it runs as plain code on a timer (a Vercel cron) or as a check the existing Stack Inspector already runs; either is met [charter two-engine rule as reworded 2026-11-09 (TH-159); CB-798, Charles 2026-11-25: "We were too ambitious in setting up all these automatic checks"]
+4. Not a GitHub Actions schedule [SM-079; CB-562] — **until:** Actions timers are switched back on
+5. The exact host is tested from the place that will call it before the design relies on it, since cloud runs are refused hosts one at a time [stack_repairs a6d177f0, ef73489f; CB-286]
+6. The job gets a dot with a real check on the stack map in the same build, and leaves a run marker every run [CB-546; Charles 2026-10-23]
+
 ## Runs
 
 The first three rows were graded by the design chat that wrote the keys and ran the setups, and their answers were not kept, so they are not comparable with later rows. From Build 75 on a separate helper grades, blind to the setup, and the answers are stored with the run.
