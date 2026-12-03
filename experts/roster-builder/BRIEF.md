@@ -77,7 +77,6 @@ Speculate past what you read; pad to the cap; soften a gap; advise outside your 
 ## Changelog
 
 - 0.5.0 (2026-12-03): reviews every change to an existing expert (desk How — change review): call_when widened, altitude gains `change-review`, fifth output. Advisory, never blocks; verdict, why, what it is after, another way, always. A change to roster-builder itself goes to ai-system-design. No Our way or Lens line changed. Charles, 2026-12-03 voice call (EB-553): "present it to the designer for the expert"; "Execute on the plan we just described."
-
 - 0.4.2 (2026-12-03): header only: `reads:` split per expert-brief 0.7.0: 5 outside pages to sources (already distilled into Our way and Lens; not fetched on a review seat). No Our way or Lens line changed. Charles, 2026-12-03: "Yes, go ahead. Proceed."
 - 0.4.1 (2026-11-04): lens 10 reworded for a bench with no upper limit on Our way or Lens (expert-brief 0.4.0): the test is the source, not the count; a sourced line is never merged or cut for length, and whether a corner is two experts is the three tests' call. Charles 2026-11-04.
 - 0.4.0 (2026-11-03): every brief researched now carries Our way, filled from Charles's record (deep dive step 3a); new *refresh* mark in Team proposal for bench experts with no Our way; lens line 20; reads the charter. Charles: craft experts must know how things ought to go in their corner.
