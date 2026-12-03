@@ -112,7 +112,7 @@ Steps 1 to 7 above apply, with these writes at step 2 and these registrations at
 - No names of jobs, clients, people or companies in the mandate or a bench page (the repo is public).
 - Authority: "Never" includes sending to anyone but Charles and judging its own goal.
 - Standing check names a checker that is not the Operator.
-- Bench: at least two rows that are different kinds of move; every "Use when" names a fact a run can read; every File path exists (fetch each); every "Yes" under Writes matches an "Only on Charles's ask" entry.
+- Bench: at least two rows that are different kinds of move; every "Use when" names a fact a run can read; every File path exists (fetch each); every "Yes" under Writes matches an Authority entry ("May, alone" or "Only on Charles's ask").
 - Each start phrase appears in no other AGENT.md row, or a Disambiguation line is written.
 - The slug is not an existing Operator's, skill's or expert's name; the title is not a locked word.
 - Run by is `skills/operator-run/SKILL.md`.
