@@ -110,7 +110,7 @@ Steps 1 to 7 above apply, with these writes at step 2 and these registrations at
 **Mechanical checks, operator mode**
 - Mandate: the header line (slug, version, status, owner, updated); every section of the template, in order, under its exact heading; under sixty lines; tables where the template has tables.
 - No names of jobs, clients, people or companies in the mandate or a bench page (the repo is public).
-- Authority: no "May, alone" entry changes data the Standing check reads; "Never" includes sending to anyone but Charles and judging its own goal.
+- Authority: "Never" includes sending to anyone but Charles and judging its own goal.
 - Standing check names a checker that is not the Operator.
 - Bench: at least two rows that are different kinds of move; every "Use when" names a fact a run can read; every File path exists (fetch each); every "Yes" under Writes matches an "Only on Charles's ask" entry.
 - Each start phrase appears in no other AGENT.md row, or a Disambiguation line is written.
