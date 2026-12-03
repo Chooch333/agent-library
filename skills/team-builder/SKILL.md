@@ -1,6 +1,6 @@
 ---
 name: team-builder
-version: 0.11.0
+version: 0.11.1
 status: draft
 triggers: ["Loaded by the Expert Desk at grow step G3 (expert mode)", "Loaded by skills/operator-setup at its Build step, pointed at an operator-draft note (operator mode)", "Loaded by the Expert Desk at team grow step T4 (team mode)", "Loaded by a build chat when its Build Brief names a new skill under Skills: (skill mode)", "Loaded by the Expert Desk's CE job at its Fold step (after the Sunday 00:00 Run all or the 01:00 catch-up of the scheduled task \"Expert CE\"), pointed at the waiting lens-notes on expert-bench (update mode)", "Loaded by a helper of the night run at its fold step 6b, with only: the day's lens-notes that cite a charles-correction decision (update mode with only:)"]
 dependencies: []
@@ -134,7 +134,7 @@ Expert mode, once per expert, in the team note's build order: captains before th
 - Header: all nine fields; `under` empty only for a captain; `status: active`.
 - Our way: a craft has at least 5 lines, a captain 0 or more, with no upper limit (never merge or cut a sourced line for length); most important first; each line names a job, how we do it, and ends with a source in brackets that starts with its origin mark, `Charles ·`, `Claude ·` or `field ·` (`references/expert-brief.md`; several sources take the highest, Charles then Claude then field; unclear is Claude, never Charles by guess); a line without a mark, or still marked `~ field default`, is a FAIL; a `{<home> · <strength>}` label, when a line has one, names `general` or existing profile card names and one of `hard rule`, `strong default`, `best practice`, `suggestion`, and an `· Inferred` label is no stronger than `best practice` (else a FAIL; a line with no label passes); no digits outside a date or an ID; no client, job or employer names (the repo is public).
 - Lens: at least 10 lines, no upper limit; every line ends with a source in brackets; no digits outside a date or an ID (the claim and the pointer, never the figure); an uncertain line marked ~.
-- Every path under `reads` exists (fetch each one).
+- Every path under `reads` and `references` exists (fetch each one); no outside URL under `reads` or `references`; a `sources` entry is checked for form only (an http or https URL).
 - No more than three lens lines shared with any brief on the bench (word-overlap, then eyeball the hits).
 - `call_when` present and one line; the index row matches it word for word.
 - The name is not a locked word in CONVENTIONS and not an existing expert's name.
@@ -177,6 +177,7 @@ Update mode 0.4.0, a dry sort of the seventeen notes behind Comms Table posts EB
 - A line whose author was not recorded reads as settled when it may be an inference; every Our way line carries its origin mark, and a run that cannot tell marks it Claude, never Charles. [BB-2026-11-09-expert-fold-rule]
 
 ## Changelog
+- **0.11.1** (2026-12-03): the expert-mode reads check covers `references` and `sources` (expert-brief 0.7.0).
 - **0.11.0** (2026-12-03): the sweep gets a second pass for reworded copies. Candidate lines (same corner or the record's key terms, line by line) are each asked one yes or no question, can the line and the overturned rule both be followed; a yes is filed as a `sweep-candidate` lens-note, never edited in the same run, and is folded only when a later run asks again and gets yes again. From an outside review (agent-library docs/reviews/2026-12-02-expert-desk-and-bench-review-gemini.md, follow-up answer 2026-12-03); Charles, 2026-12-03: "Yes, go ahead. Proceed."
 - **0.10.0** (2026-12-03): Our way lines carry an optional `{<home> · <strength>}` label (expert-brief 0.6.0). Update mode (e) sets it from the note (a reused-well note adds a home; Claude-chosen strength is Inferred and no stronger than best practice; no home given → general); the expert-mode check refuses a label with an unknown home or strength, or an Inferred one above best practice. Existing unlabeled lines pass and are not relabeled wholesale. Charles, 2026-12-03, Stack Work chat on cross-domain crafts: "Build all three." Seat: ai-system-design.
 - **0.9.0** (2026-12-03): update mode sort (e) sweeps. After each proved fold, the claim it removed is searched in every active brief on main, the folded brief included; each line still stating it is folded in the same run under (e), cited to the same record: a restated copy of another expert's line becomes a pointer to it, and a line whose only claim is gone is cut. Waiting notes on a swept line fold with it; the receipt lists swept lines; `only:` runs still sweep the whole bench. Fixes the two stale lines folds left behind: coding Our way 5 after lanes folded EB-408, and operator-design Lens 1, 8 and 9, which its own 0.1.1 fold saw and could not write (EB-534, EB-535). Fold rule TH-155; one owner per line (expert-brief.md); no new scheduled task (CB-798). Seat: ai-system-design (Stack Work chat 2026-12-03); Charles, "proceed with all three".

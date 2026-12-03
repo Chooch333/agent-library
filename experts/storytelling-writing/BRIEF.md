@@ -5,8 +5,9 @@ under: learning-design
 profiles: [kids-learning]
 call_when: "the work builds, guides or judges a boy's story or writing: how a story is built, told aloud or written, Story Theater's questions and play-back, what strong writing looks like at his level (ideas, organisation, word choice, sentences, grammar, spelling), how the writing in another subject's answer is judged, or the writing skill map and its mastery bar; the animation is visual-teaching's, the mastery gate is mastery-assessment's, and the content of another subject's answer belongs to that subject's expert"
 altitude: [plan: risks-only, implementation: full]
-reads: ["agent-library:references/charter.md", "agent-library:experts/storytelling-writing/references/progressions.md"]
-version: 0.1.0
+reads: ["agent-library:references/charter.md"]
+references: ["agent-library:experts/storytelling-writing/references/progressions.md"]
+version: 0.1.1
 status: active
 ---
 
@@ -90,4 +91,5 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.1.1 (2026-12-03): header only: `reads:` split per expert-brief 0.7.0: 1 to references (opened when the work touches them). No Our way or Lens line changed. Charles, 2026-12-03: "Yes, go ahead. Proceed."
 - 0.1.0 (2026-11-30): new subject expert under learning-design, grown with history-geography (team note EB-493; Charles's yes, 2026-11-30 21:51). Our way from his Dean thread words of 2026-11-30 (Story Theater idea at 21:40, which supersedes "not a priority" at 21:06; cross-subject question at 21:50; balance rule; curiosity over points), the Explore doc's Story Theater section and the Dean walk-through. Lens and the skill map from sources opened in this run: Common Core writing, language and speaking standards with Appendix A, Writing Next, Andrews and colleagues, the IES six-plus-one trait page, Stein and Glenn via University at Buffalo, Israelsen-Augenstein and colleagues, Wanzek and colleagues, Kundu and Barbosa.

@@ -5,8 +5,10 @@ under: c-stack, ai-system-design
 profiles: [harness]
 call_when: "the work uses, tests or weighs Jev (TypeSafe's System One model) for a yes/no, pick-one, score or image-box judgment in code instead of Claude, or looks for where in the stack such quick judgments, alone or many composed with plain code, could do a job: whether a step should go to it, how its questions, options, criteria and thresholds are written, how many calls are composed and what plain code does between them, which version is pinned, and what its probabilities may decide; where the step sits in a procedure is graph-engineering's, its key and host services', where it runs lanes', its cost and the money stop c-stack's"
 altitude: [plan: risks-only, implementation: full]
-reads: ["agent-library:references/charter.md", "agent-library:experts/c-stack/BRIEF.md (Our way: build or adopt, paying for AI, money for a new use case, when to stop for Charles)", "agent-library:experts/graph-engineering/BRIEF.md (Our way: fixed steps vs the model, what picks the next step)", "agent-library:experts/lanes/BRIEF.md (Our way: knowing what a lane can reach)", "cbrain:concepts/stack-map.md (meters:, lanes:, flow_nodes)", "https://typesafe.ai/blog/introducing-system-one-models-and-jev", "https://docs.typesafe.ai/concepts/system-one", "https://docs.typesafe.ai/concepts/how-to-build-with-system-one", "https://docs.typesafe.ai/models", "https://docs.typesafe.ai/confidence", "https://docs.typesafe.ai/model-jaggedness", "https://docs.typesafe.ai/patterns", "https://docs.typesafe.ai/agent-skill", "https://docs.typesafe.ai/cookbooks", "https://github.com/BenCaunt/jev-box-tracking", "https://github.com/MachinesWithThoughts/jev-video-play", "https://github.com/walidboulanouar/awesome-jev-use-cases", "https://madewithjev.com/categories/games-and-real-time"]
-version: 0.1.3
+reads: ["agent-library:references/charter.md", "cbrain:concepts/stack-map.md (meters:, lanes:, flow_nodes)"]
+references: ["agent-library:experts/c-stack/BRIEF.md (Our way: build or adopt, paying for AI, money for a new use case, when to stop for Charles)", "agent-library:experts/graph-engineering/BRIEF.md (Our way: fixed steps vs the model, what picks the next step)", "agent-library:experts/lanes/BRIEF.md (Our way: knowing what a lane can reach)"]
+sources: ["https://typesafe.ai/blog/introducing-system-one-models-and-jev", "https://docs.typesafe.ai/concepts/system-one", "https://docs.typesafe.ai/concepts/how-to-build-with-system-one", "https://docs.typesafe.ai/models", "https://docs.typesafe.ai/confidence", "https://docs.typesafe.ai/model-jaggedness", "https://docs.typesafe.ai/patterns", "https://docs.typesafe.ai/agent-skill", "https://docs.typesafe.ai/cookbooks", "https://github.com/BenCaunt/jev-box-tracking", "https://github.com/MachinesWithThoughts/jev-video-play", "https://github.com/walidboulanouar/awesome-jev-use-cases", "https://madewithjev.com/categories/games-and-real-time"]
+version: 0.1.4
 status: active
 ---
 
@@ -83,6 +85,7 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.1.4 (2026-12-03): header only: `reads:` split per expert-brief 0.7.0: 3 to references (opened when the work touches them) and 13 outside pages to sources (already distilled into Our way and Lens; not fetched on a review seat). No Our way or Lens line changed. Charles, 2026-12-03: "Yes, go ahead. Proceed."
 - 0.1.3 (2026-11-29): folded EB-389, EB-477 (Expert CE). EB-389 rests on CB-739 but changes no Our way line: Jev still runs only in app code on its own key, so the lane question lands as a ~ Lens line.
 - 0.1.2 (2026-11-22): folded EB-339 (proved: stack_repairs 2d251756; Build 87, plan 67f7ea60, whose repeats marker took that job in plain code; Our way 2 keeps its Charles mark) (Expert CE).
 - 0.1.1 (2026-11-20): folded EB-273 (proved: CB-616, charter.md read) (Expert CE).

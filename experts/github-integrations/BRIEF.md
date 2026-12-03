@@ -5,8 +5,9 @@ under: c-stack
 profiles: [harness]
 call_when: "the work runs, changes, dispatches or chains a GitHub Actions workflow, writes files through the GitHub MCP, uses branches, commits with nobody present, or keeps a queue as files in a repo folder"
 altitude: [plan: risks-only, implementation: full]
-reads: ["agent-library:references/gotchas.md", "cbrain:concepts/stack-map.md (lanes: github-action; world-graph and github-mcp dots)", "agent-library:skills/checkpoint-deploy/SKILL.md", "agent-library:skills/wire-new-app/SKILL.md", "https://docs.github.com/en/actions/writing-workflows/choosing-what-your-workflow-does/control-the-concurrency-of-workflows-and-jobs", "https://docs.github.com/en/actions/writing-workflows/choosing-when-your-workflow-runs/events-that-trigger-workflows", "https://docs.github.com/en/actions/managing-workflow-runs-and-deployments/managing-workflow-runs/skipping-workflow-runs"]
-version: 0.2.4
+reads: ["agent-library:references/gotchas.md", "cbrain:concepts/stack-map.md (lanes: github-action; world-graph and github-mcp dots)", "agent-library:skills/checkpoint-deploy/SKILL.md", "agent-library:skills/wire-new-app/SKILL.md"]
+sources: ["https://docs.github.com/en/actions/writing-workflows/choosing-what-your-workflow-does/control-the-concurrency-of-workflows-and-jobs", "https://docs.github.com/en/actions/writing-workflows/choosing-when-your-workflow-runs/events-that-trigger-workflows", "https://docs.github.com/en/actions/managing-workflow-runs-and-deployments/managing-workflow-runs/skipping-workflow-runs"]
+version: 0.2.5
 status: active
 ---
 
@@ -89,6 +90,7 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.2.5 (2026-12-03): header only: `reads:` split per expert-brief 0.7.0: 3 outside pages to sources (already distilled into Our way and Lens; not fetched on a review seat). No Our way or Lens line changed. Charles, 2026-12-03: "Yes, go ahead. Proceed."
 - 0.2.4 (2026-11-15): folded EB-210 (proved: world-graph nightly.yml read, WG-233, Build 72), EB-157 (proved: yt-relay workflows and vercel.json read, Build 72), EB-197 (proved: TH-219), EB-191 (proved: github-mcp-server route.ts read; C-J-261) (Expert CE). Our way 2 now agrees with intake Our way 9, which never said the video step waits for a hand run.
 - 0.2.3 (2026-11-10): origin mark on every Our way line (4 Charles, 13 Claude), from each line's existing sources; `~ field default` becomes `field ·`. Build 77, BB-2026-11-09-expert-fold-rule (expert-brief 0.5.0).
 - 0.2.2 (2026-11-09): folded EB-170, EB-171 by hand in a Total Harness chat at Charles's word ("Add them yourself now"): Lens 15 and 16 added.

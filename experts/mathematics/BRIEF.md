@@ -5,8 +5,9 @@ under: learning-design
 profiles: [kids-learning]
 call_when: "the work states, shows or checks math for the boys in any discipline: number sense and arithmetic, fractions and ratio, algebra, geometry and measurement, probability and statistics, logic and proof, or pre-calculus and early calculus ideas; whether a generated problem and its answer are right, how a method is shown, which idea comes before which, or a misconception a problem might feed; how the boy is levelled is mastery-assessment's, how a game uses the math is the game work's"
 altitude: [plan: risks-only, implementation: full]
-reads: ["agent-library:references/charter.md", "agent-library:experts/mathematics/references/disciplines.md"]
-version: 0.1.1
+reads: ["agent-library:references/charter.md"]
+references: ["agent-library:experts/mathematics/references/disciplines.md"]
+version: 0.1.2
 status: active
 ---
 
@@ -80,5 +81,6 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.1.2 (2026-12-03): header only: `reads:` split per expert-brief 0.7.0: 1 to references (opened when the work touches them). No Our way or Lens line changed. Charles, 2026-12-03: "Yes, go ahead. Proceed."
 - 0.1.1 (2026-11-30): the math game's Project State slug, which carries a son's first name, replaced by "math game" (public repo; operator-design seat on the Dean draft).
 - 0.1.0 (2026-11-30): new subject expert under learning-design, sibling of science-accuracy; Charles approved it on 2026-11-30 and asked that it be broad across math disciplines. Our way from math game EM-004, EM-005, EM-006 and the Sky Islands brief; depth per discipline in references/disciplines.md, marked field.

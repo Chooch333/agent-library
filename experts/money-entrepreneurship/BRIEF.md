@@ -5,8 +5,10 @@ under: learning-design
 profiles: [kids-learning]
 call_when: "the work teaches, shows or checks money or enterprise for the boys: earning, spending, saving, investing as an idea, borrowing and interest, risk and insurance, a price or budget decision, a business or selling project, or the money and entrepreneurship skill map and its mastery bar; whether the arithmetic is right is mathematics', game coins and rewards are motivation's, and Charles's own investing is investing's and never lesson material"
 altitude: [plan: risks-only, implementation: full]
-reads: ["agent-library:references/charter.md", "agent-library:experts/money-entrepreneurship/references/progressions.md", "agent-library:experts/mastery-assessment/references/mastery-model.md", "https://www.jumpstart.org/wp-content/uploads/2023/04/2021_Natl_Standards_Downloadable_final.pdf", "https://home.treasury.gov/system/files/231/092016_cfpb_BuildingBlocksReportBrief_web.pdf", "https://openspace.etf.europa.eu/sites/default/files/2019-09/EntreCompFramework%2520ENG.pdf"]
-version: 0.1.0
+reads: ["agent-library:references/charter.md"]
+references: ["agent-library:experts/money-entrepreneurship/references/progressions.md", "agent-library:experts/mastery-assessment/references/mastery-model.md"]
+sources: ["https://www.jumpstart.org/wp-content/uploads/2023/04/2021_Natl_Standards_Downloadable_final.pdf", "https://home.treasury.gov/system/files/231/092016_cfpb_BuildingBlocksReportBrief_web.pdf", "https://openspace.etf.europa.eu/sites/default/files/2019-09/EntreCompFramework%2520ENG.pdf"]
+version: 0.1.1
 status: active
 ---
 
@@ -94,4 +96,5 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.1.1 (2026-12-03): header only: `reads:` split per expert-brief 0.7.0: 2 to references (opened when the work touches them) and 3 outside pages to sources (already distilled into Our way and Lens; not fetched on a review seat). No Our way or Lens line changed. Charles, 2026-12-03: "Yes, go ahead. Proceed."
 - 0.1.0 (2026-11-30): new subject expert under learning-design (team proposal, added rows; Charles: "Yes, definitely.", 2026-11-30). Our way from the Dean thread's record (EB-494), the Dean walk-through's objectives, test-out, cross-subject and subject-balance sections, the charter, and the learning-design, mastery-assessment and mathematics briefs; the Ed App chats could not be read in this run. Lens and references/progressions.md from the National Standards for Personal Financial Education 2021, the CFPB building blocks, EntreComp, Fernandes and colleagues, Kaiser and colleagues, Stango and Zinman, Frederick and colleagues, Martin and colleagues, Oosterbeek and colleagues, and Zendle and Cairns, each opened. Nothing from memory.

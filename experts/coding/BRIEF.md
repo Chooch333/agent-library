@@ -5,8 +5,9 @@ under: c-stack
 profiles: [harness, construction]
 call_when: "the work writes, restructures or reviews code in any of Charles's repos, whatever it is for (harness services and MCP servers, cbrain-ui, family apps and games, real-estate and work tools; TypeScript, Python or a one-file HTML game): how the code is split into files, its types and the contracts it reads, its tests, its libraries and their versions, a rename or reshuffle across files, or which checks and coding tools (typecheck, tests, style checker, language server) are used where Claude writes it, and why"
 altitude: [plan: risks-only, implementation: full]
-reads: ["agent-library:references/charter.md", "agent-library:skills/build/SKILL.md (Build execution — tool-first)", "agent-library:skills/orchestrate-build/SKILL.md (step 6; Standing rules: No browser tests)", "agent-library:skills/execute-build-task/SKILL.md (Worker rules)", "agent-library:skills/game-maker/SKILL.md (sections 1–2, 9.1–9.2)", "cbrain:services/package.json", "cbrain:services/tsconfig.json", "cbrain:.github/workflows/services-test.yml", "cbrain-ui:package.json (ref review)", "family-arcade:package.json", "family-arcade:kit/README.md", "world-graph:requirements.txt", "https://code.claude.com/docs/en/plugins/code-intelligence"]
-version: 0.1.8
+reads: ["agent-library:references/charter.md", "agent-library:skills/build/SKILL.md (Build execution — tool-first)", "agent-library:skills/orchestrate-build/SKILL.md (step 6; Standing rules: No browser tests)", "agent-library:skills/execute-build-task/SKILL.md (Worker rules)", "agent-library:skills/game-maker/SKILL.md (sections 1–2, 9.1–9.2)", "cbrain:services/package.json", "cbrain:services/tsconfig.json", "cbrain:.github/workflows/services-test.yml", "cbrain-ui:package.json (ref review)", "family-arcade:package.json", "family-arcade:kit/README.md", "world-graph:requirements.txt"]
+sources: ["https://code.claude.com/docs/en/plugins/code-intelligence"]
+version: 0.1.9
 status: active
 ---
 
@@ -96,6 +97,7 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.1.9 (2026-12-03): header only: `reads:` split per expert-brief 0.7.0: 1 outside pages to sources (already distilled into Our way and Lens; not fetched on a review seat). No Our way or Lens line changed. Charles, 2026-12-03: "Yes, go ahead. Proceed."
 - 0.1.8 (2026-11-29): folded EB-387, EB-470 (Expert CE). EB-387's report that no local test or typecheck ran, because the scheduled session could not clone cbrain-ui, is left in the note.
 - 0.1.7 (2026-11-22): folded EB-332 (proved: CB-594; Lens 18 gains it as a source) (Expert CE). EB-331 is a tool fact (a Vercel deploy reaches READY over type errors between files), filed as field note EB-344; Our way 15 is unchanged, since the record behind the note is no newer than the line.
 - 0.1.6 (2026-11-21): folded EB-282 (proved: TH-256, Charles 2026-11-20) (Expert CE).

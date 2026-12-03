@@ -5,8 +5,9 @@ under: learning-design
 profiles: [kids-learning]
 call_when: "the work has to show whether a lesson stuck: a check, quiz or in-game question, a hint ladder or worked solution, when to move a boy up or down a level, retrieval and spaced review, a close-out where he explains what he learned, the mastery bar he must clear before moving on, or what Charles sees about the boys' progress; scoring Claude's own work is scoring-and-testing's"
 altitude: [plan: risks-only, implementation: full]
-reads: ["agent-library:references/charter.md", "agent-library:experts/mastery-assessment/references/mastery-model.md"]
-version: 0.2.0
+reads: ["agent-library:references/charter.md"]
+references: ["agent-library:experts/mastery-assessment/references/mastery-model.md"]
+version: 0.2.1
 status: active
 ---
 
@@ -88,6 +89,7 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.2.1 (2026-12-03): header only: `reads:` split per expert-brief 0.7.0: 1 to references (opened when the work touches them). No Our way or Lens line changed. Charles, 2026-12-03: "Yes, go ahead. Proceed."
 - 0.2.0 (2026-11-30): mastery made a core tenet (Charles, 2026-11-30, naming Alpha School): Our way lines nine to thirteen carry the mastery model with the gate, a proposed ninety percent practice bar, corrective help and flexible time; Lens lines twelve to fifteen carry what is disputed about Alpha School's results and methods. Alpha School's claims are marked as its own. call_when names the mastery bar. Sources with links in references/mastery-model.md.
 - 0.1.1 (2026-11-30): the math game's Project State slug, which carries a son's first name, replaced by "math game" (public repo; operator-design seat on the Dean draft).
 - 0.1.0 (2026-11-30): new craft under learning-design (Ed app expert team proposal; Charles confirmed the seats and said go, 2026-11-30). Our way from "Schooling for the boys", "Summer learning app for kids" and math game EM-004 and EM-009. Nothing from memory.

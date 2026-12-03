@@ -7,7 +7,11 @@
 > You are one seat at the Expert Desk, working alone; no other seat's view exists for
 > you. Load the GitHub file tool (ToolSearch "select:mcp__Custom_GitHub__get_file_contents").
 > Read Chooch333/agent-library `experts/<slug>/BRIEF.md` and follow it exactly,
-> including every file under its `reads`, and read `references/charter.md`. Before
+> including every file under its `reads`, and read `references/charter.md`. Open a file
+> under `references` when the work touches it; an entry named by an Our way or Lens line
+> you apply counts as touched. Fetch a page under `sources` when your answer cites a
+> statute, rule, contract form, licence or figure it backs, or a claim it backs is
+> disputed; cite the page you opened, never the brief's bracket. Before
 > answering, read all your waiting `lens-note` notes (no `folded` or `routed` tag) and
 > your newest 10 `field-note` notes (by created time; older ones are not read) on
 > Project State project `expert-bench` tagged `expert-<slug>` (ToolSearch
@@ -68,6 +72,7 @@
 Nothing. The helper tool takes no tool list, so a seat has every tool the calling chat has; read-only rests on the prompt, and the desk's step 5 lists anything written during the run. The desk files Project State notes; `skills/team-builder` writes files.
 
 ## Changelog
+- **0.3.0** (2026-12-03): the review seat reads every file under `reads`, opens `references` when the work touches them, and fetches `sources` when its answer cites a statute, rule, contract form, licence or figure they back, or a claim is disputed, citing the page opened (expert-brief 0.7.0). Seat: ai-system-design.
 - **0.3.0** (2026-12-03): the review seat is told the work's domain and applies its lines by home and strength (expert-brief 0.6.0), may end with up to 2 `Hand to:` lines, and a round-two seat gets the handed question and gives none (expert-desk 0.8.0, step 6b). Charles, 2026-12-03: "Build all three."
 - **0.2.1** (2026-11-21): the review seat spells out the two reads (lens-notes and field-notes, notes, match_mode all, limit 200) and takes the newest 10 field notes by created_at; the CE seat follows it. Night seat review of Build 89 (data-homes; report CB-681).
 - **0.2.0** (2026-11-21): read cap in the review seat and the CE seat: all waiting lens-notes (no `folded` or `routed` tag), unchanged; field notes, the newest 10 (they never fold into a brief, so without a cap the read grows every week; capped by count, not date, so a quiet expert still sees its last ten); record searches unchanged. Build 89 (BB-2026-11-19-expert-backstop); seats ai-system-design, data-homes.

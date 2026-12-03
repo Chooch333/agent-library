@@ -1,4 +1,4 @@
-# Expert brief format (0.6.0, draft)
+# Expert brief format (0.7.0, draft)
 
 An expert's brief is the instructions for one seat at the Expert Desk. The desk
 (`skills/expert-desk`) seats it in a fresh helper (subagent) that answers and writes
@@ -16,12 +16,12 @@ Folder: `experts/<slug>/BRIEF.md`. Longer material may go in `experts/<slug>/ref
 Facts about a tool (what it exposes, accepts, refuses or returns) live in the expert's
 field notes on `expert-bench` (tag `field-note`), filed with no approval gate and labelled
 Inferred, never copied into the brief; a cbrain `concepts/` page that already exists may
-still be listed under `reads`.
+still be listed under `reads` or `references`.
 agent-library is public: no client, job, employer or person specifics in a brief. Point
 to the record (a decision or lesson ID, a build, a cbrain entity) instead of quoting it
 (Charles, 2026-11-03, design-build-delivery).
 
-## Header (nine fields; `under` is empty only for a captain)
+## Header (nine fields, plus `references` and `sources` when the brief has them; `under` is empty only for a captain)
 ---
 name: <slug>
 level: captain | craft
@@ -29,7 +29,9 @@ under: <captain slug>              # craft: required. No craft without a captain
 profiles: [harness]
 call_when: <one line; the desk routes on this only>
 altitude: [concept, plan]          # craft: [plan: risks-only, implementation: full]
-reads: [<repo>:<path> | <url>, ...] # read at run time; only what exists
+reads: [<repo>:<path>, ...]          # always read, every seat: the charter and internal files that change between runs (stack-map sections, skills, schemas, contracts, kit READMEs, tests); never an outside URL; only what exists
+references: [<repo>:<path>, ...]     # optional: depth files under experts/ (this brief's own references/, other experts' briefs), opened when the work touches them
+sources: [<url>, ...]                # optional: outside pages whose claims are distilled into Our way and Lens; fetched when an answer cites a statute, rule, contract form, licence or figure they back, or a claim is disputed; two a week are re-checked by the CE job
 version: 0.2.0
 status: active                     # an expert is active from the day it lands; no check gate (Charles, 2026-11-04)
 ---
@@ -158,6 +160,7 @@ A seat still never edits its own brief. A note goes to the expert that owns the 
 no line is owned by two experts.
 
 ## Changelog
+- 0.7.0 (2026-12-03): `reads:` split three ways: reads (always read, internal only), references (depth files, opened when the work touches them) and sources (outside pages, fetched when an answer cites what they back; the CE job re-checks two a week). A must-read list a seat cannot finish teaches it to skip instructions (outside review, 2026-12-02 and its 2026-12-03 follow-up). Every brief migrated mechanically the same day; no Our way or Lens line changed. Seat: ai-system-design. Charles, 2026-12-03: "Yes, go ahead. Proceed."
 - 0.6.0 (2026-12-03): `under` is a home address listing every captain whose field calls
   the craft, no limit, and never limits who may seat it; Our way lines may carry
   `{<home> · <strength>}` (a guardrail at home, a resource elsewhere; Claude-chosen

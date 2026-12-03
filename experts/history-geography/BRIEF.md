@@ -5,8 +5,10 @@ under: learning-design
 profiles: [kids-learning]
 call_when: "the work states, shows or checks history or geography for the boys: when and in what order events happened, what caused them, what the sources say and how far to trust them, how people of the time saw things, a map, place, route, region or scale, the world history timeline, a battle or explorer reconstruction, or the history and geography skill map and its mastery bar; how it is pictured is visual-teaching's, the worldview limits are Charles's, how the answer is written is storytelling-writing's, and which artist, musician or work anchors a period, with its maker, date and place made, is art-music's"
 altitude: [plan: risks-only, implementation: full]
-reads: ["agent-library:references/charter.md", "agent-library:experts/history-geography/references/progressions.md", "agent-library:experts/mastery-assessment/references/mastery-model.md", "https://www.lacoe.edu/content/dam/lacoeedu/documents/curriculum-instruction/hss/c3-framework/C3%20Framework%20Social%20Studies%202018.pdf", "https://education.nationalgeographic.org/resource/national-geography-standards-index/", "https://www.thecanadianencyclopedia.ca/en/article/historical-thinking-concepts"]
-version: 0.1.0
+reads: ["agent-library:references/charter.md"]
+references: ["agent-library:experts/history-geography/references/progressions.md", "agent-library:experts/mastery-assessment/references/mastery-model.md"]
+sources: ["https://www.lacoe.edu/content/dam/lacoeedu/documents/curriculum-instruction/hss/c3-framework/C3%20Framework%20Social%20Studies%202018.pdf", "https://education.nationalgeographic.org/resource/national-geography-standards-index/", "https://www.thecanadianencyclopedia.ca/en/article/historical-thinking-concepts"]
+version: 0.1.1
 status: active
 ---
 
@@ -95,4 +97,5 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.1.1 (2026-12-03): header only: `reads:` split per expert-brief 0.7.0: 2 to references (opened when the work touches them) and 3 outside pages to sources (already distilled into Our way and Lens; not fetched on a review seat). No Our way or Lens line changed. Charles, 2026-12-03: "Yes, go ahead. Proceed."
 - 0.1.0 (2026-11-30): new subject expert under learning-design (team proposal for history-geography and storytelling-writing; Charles: "Yes, you should.", 2026-11-30). Our way from the Dean thread's timeline, battle, subject-balance, learning-objective and art-and-music messages and the two pages built from them; lens and references/progressions.md from C3, Geography for Life, Seixas, the historical thinking chart, Barton and Levstik, Lee and Ashby, Kastens and Liben, and World History for Us All, each opened. Nothing from memory.

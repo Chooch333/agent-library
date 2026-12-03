@@ -5,8 +5,10 @@ under: c-stack, ai-system-design
 profiles: [harness]
 call_when: "the work weighs what a new, emerging or shelved tech, or a part Charles already runs, could make possible for his stack or the Total Harness beyond its first direct use: what it unlocks combined with one to three other parts or shelf rows, what would have to change for it to matter, whether its verdict should be a 'maybe, when…' and what the when is, or what others are already building with it; whether to build or adopt it and what it costs go to c-stack, how its source is fetched and read to intake, one tech's own usage rules to that tech's craft (Jev to jev), how Claude's parts fit together to ai-system-design; running the scan, the discovery and the shelf are the Stack Advisor's, Tech discovery's and the Chief Engineer's jobs, not a seat"
 altitude: [concept: full, plan: risks-only]
-reads: ["agent-library:references/charter.md", "agent-library:experts/c-stack/BRIEF.md (What the harness is for; Our way: build or adopt, paying for AI, how things are wired)", "agent-library:experts/ai-system-design/BRIEF.md (Our way: saying how a part works)", "agent-library:experts/jev/BRIEF.md (Our way: weighing Jev for a job, finding new uses)", "agent-library:skills/stack-advisor/SKILL.md", "agent-library:skills/tech-discovery/SKILL.md", "agent-library:lab/README.md", "agent-library:lab/shelf/", "agent-library:lab/briefs/", "agent-library:lab/speed-run.md", "cbrain:docs/advisor/stack-briefing.md", "cbrain:docs/advisor/README.md (fold rules)", "cbrain:concepts/harness-map.md", "https://www.edge.org/conversation/w_brian_arthur-does-technology-evolve", "https://fs.usda.gov/nrs/pubs/jrnl/2015/nrs_2015_bengston_002.pdf", "https://www.thoughtworks.com/en-ca/radar/faq"]
-version: 0.1.0
+reads: ["agent-library:references/charter.md", "agent-library:skills/stack-advisor/SKILL.md", "agent-library:skills/tech-discovery/SKILL.md", "agent-library:lab/README.md", "agent-library:lab/shelf/", "agent-library:lab/briefs/", "agent-library:lab/speed-run.md", "cbrain:docs/advisor/stack-briefing.md", "cbrain:docs/advisor/README.md (fold rules)", "cbrain:concepts/harness-map.md"]
+references: ["agent-library:experts/c-stack/BRIEF.md (What the harness is for; Our way: build or adopt, paying for AI, how things are wired)", "agent-library:experts/ai-system-design/BRIEF.md (Our way: saying how a part works)", "agent-library:experts/jev/BRIEF.md (Our way: weighing Jev for a job, finding new uses)"]
+sources: ["https://www.edge.org/conversation/w_brian_arthur-does-technology-evolve", "https://fs.usda.gov/nrs/pubs/jrnl/2015/nrs_2015_bengston_002.pdf", "https://www.thoughtworks.com/en-ca/radar/faq"]
+version: 0.1.1
 status: active
 ---
 
@@ -91,4 +93,5 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.1.1 (2026-12-03): header only: `reads:` split per expert-brief 0.7.0: 3 to references (opened when the work touches them) and 3 outside pages to sources (already distilled into Our way and Lens; not fetched on a review seat). No Our way or Lens line changed. Charles, 2026-12-03: "Yes, go ahead. Proceed."
 - 0.1.0 (2026-11-29): first version. Proposal EB-483 (drafted as tech-foresight); Charles confirmed it the same day with one change, the name Tech Scout (EB-484). Our way from his words of 2026-11-29, CB-842, CB-843, TH-322, TH-258, the charter, the Stack Advisor and Tech discovery skills and the lab's shelf and briefs; the field lines from Arthur, Bengston and the Thoughtworks Radar FAQ. Seed lens lines on foresight for existing parts, the plain "afterward you could…" sentence, and cuts for cost or "nobody asked" became Our way lines, since a lens line does not repeat one.

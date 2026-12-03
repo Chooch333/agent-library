@@ -5,8 +5,9 @@ under: c-stack, ai-system-design
 profiles: [harness]
 call_when: "the work changes what a graph means or how it is searched (entity types, predicates, a fact's shape and dates, which node a name is, duplicate cleanup, the fact shape a reader hands the loader, graph search in world-graph or cbrain's tuples), or lays agent work out as a graph: which steps are fixed code and which use the model, what routes to the next step or to Charles, loops and their caps, check steps, fan-out and merge, or what a run records of the route it took"
 altitude: [plan: risks-only, implementation: full]
-reads: ["agent-library:references/charter.md", "agent-library:references/skill-design-framework.md (Q7–Q10)", "agent-library:skills/workflow/SKILL.md (sections 1–3, 5)", "agent-library:skills/expert-desk/SKILL.md (How — review steps 3–6; CE job rules)", "agent-library:skills/stack-repairer/SKILL.md (The stack_repairs log; steps 2–4)", "agent-library:skills/orchestrate-build/SKILL.md (steps 5–7)", "cbrain:contracts/ENTITY_TYPE_REGISTRY.md", "cbrain:contracts/SCHEMA.md (Graph relationships; Predicate registry)", "world-graph:docs/contracts/WRITE_PACKAGE.md", "world-graph:docs/design/BB-2026-09-25-design-decisions.md", "world-graph:docs/design/BB-2026-09-13-feed-reader-collector-and-loader.md (Current state: Graphiti's no-AI save path)", "world-graph:requirements.txt (graphiti-core pin)", "cbrain:concepts/stack-map.md (flow_nodes world-graph, graph-mirror, nightly-loader)", "https://www.anthropic.com/engineering/building-effective-agents", "https://docs.langchain.com/oss/python/langgraph/graph-api"]
-version: 0.2.6
+reads: ["agent-library:references/charter.md", "agent-library:references/skill-design-framework.md (Q7–Q10)", "agent-library:skills/workflow/SKILL.md (sections 1–3, 5)", "agent-library:skills/expert-desk/SKILL.md (How — review steps 3–6; CE job rules)", "agent-library:skills/stack-repairer/SKILL.md (The stack_repairs log; steps 2–4)", "agent-library:skills/orchestrate-build/SKILL.md (steps 5–7)", "cbrain:contracts/ENTITY_TYPE_REGISTRY.md", "cbrain:contracts/SCHEMA.md (Graph relationships; Predicate registry)", "world-graph:docs/contracts/WRITE_PACKAGE.md", "world-graph:docs/design/BB-2026-09-25-design-decisions.md", "world-graph:docs/design/BB-2026-09-13-feed-reader-collector-and-loader.md (Current state: Graphiti's no-AI save path)", "world-graph:requirements.txt (graphiti-core pin)", "cbrain:concepts/stack-map.md (flow_nodes world-graph, graph-mirror, nightly-loader)"]
+sources: ["https://www.anthropic.com/engineering/building-effective-agents", "https://docs.langchain.com/oss/python/langgraph/graph-api"]
+version: 0.2.7
 status: active
 ---
 
@@ -114,6 +115,7 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.2.7 (2026-12-03): header only: `reads:` split per expert-brief 0.7.0: 2 outside pages to sources (already distilled into Our way and Lens; not fetched on a review seat). No Our way or Lens line changed. Charles, 2026-12-03: "Yes, go ahead. Proceed."
 - 0.2.6 (2026-11-29): folded EB-400 (proved: CB-798, Charles 2026-11-25, the dispatcher retired into the night run; no line routes a step through it, so no line changes, and Our way 29's marker example stands as a pattern), EB-348, EB-465, EB-466 (Expert CE).
 - 0.2.5 (2026-11-22): folded EB-327 (proved: stack_repairs f29b8fed, plan 0a194efb title read; Lens 25 rewritten in place), EB-250 (Expert CE). EB-250 asked whether a route may rest on a calibrated probability; jev Our way 5 already answers it as Claude's call, so it lands as a ~ Lens line and no Our way line changes.
 - 0.2.4 (2026-11-15): folded EB-238 (proved: stack_repairs cc808024, graph_nodes mirror read; Lens 10 rewritten in place), EB-239 (proved: stack_repairs 3a5b1377 and cc808024, table constraints read) (Expert CE). EB-239 shares one line's ground with oversight's EB-231, from the store side.

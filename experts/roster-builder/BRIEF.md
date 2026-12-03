@@ -5,8 +5,9 @@ under: ai-system-design
 profiles: [harness]
 call_when: "Charles asks for an expert, no expert on the index matches a call, or a craft is named with no brief"
 altitude: [grow]
-reads: ["agent-library:references/charter.md", "agent-library:references/expert-brief.md", "agent-library:references/expert-deep-dive.md", "agent-library:references/skill-design-framework.md", "agent-library:experts/INDEX.md", "agent-library:experts/<captain>/BRIEF.md (the captain the proposal names)", "agent-library:skills/expert-desk/profiles/", "https://arxiv.org/html/2606.05976v1", "https://arxiv.org/pdf/2512.05858", "https://arxiv.org/abs/2604.02460", "https://arxiv.org/abs/2407.00215", "https://search.isc.ac/inventory/49/1384039.htm"]
-version: 0.4.1
+reads: ["agent-library:references/charter.md", "agent-library:references/expert-brief.md", "agent-library:references/expert-deep-dive.md", "agent-library:references/skill-design-framework.md", "agent-library:experts/INDEX.md", "agent-library:experts/<captain>/BRIEF.md (the captain the proposal names)", "agent-library:skills/expert-desk/profiles/"]
+sources: ["https://arxiv.org/html/2606.05976v1", "https://arxiv.org/pdf/2512.05858", "https://arxiv.org/abs/2604.02460", "https://arxiv.org/abs/2407.00215", "https://search.isc.ac/inventory/49/1384039.htm"]
+version: 0.4.2
 status: active
 ---
 
@@ -71,6 +72,7 @@ Speculate past what you read; pad to the cap; soften a gap; advise outside your 
 
 ## Changelog
 
+- 0.4.2 (2026-12-03): header only: `reads:` split per expert-brief 0.7.0: 5 outside pages to sources (already distilled into Our way and Lens; not fetched on a review seat). No Our way or Lens line changed. Charles, 2026-12-03: "Yes, go ahead. Proceed."
 - 0.4.1 (2026-11-04): lens 10 reworded for a bench with no upper limit on Our way or Lens (expert-brief 0.4.0): the test is the source, not the count; a sourced line is never merged or cut for length, and whether a corner is two experts is the three tests' call. Charles 2026-11-04.
 - 0.4.0 (2026-11-03): every brief researched now carries Our way, filled from Charles's record (deep dive step 3a); new *refresh* mark in Team proposal for bench experts with no Our way; lens line 20; reads the charter. Charles: craft experts must know how things ought to go in their corner.
 - 0.3.0 (2026-11-03): grow a team. Two new outputs, Team proposal (desk T1) and Fit (desk T3); Research stays in its own row when handed a team note; reads the profile cards; lens line 19. Build 65, BB-2026-11-03-team-grow.

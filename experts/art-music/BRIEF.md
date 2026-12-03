@@ -5,8 +5,10 @@ under: learning-design
 profiles: [kids-learning]
 call_when: "the work teaches art or music to the boys: which artists, musicians and works anchor a period and place and why they matter, balance, composition and colour theory as things he learns, how music is built (rhythm, melody, phrase, form), a reproduction or recording he is shown, or the art and music skill map and its mastery bar; where a point sits on the timeline or map is history-geography's, and how the app's own pictures teach is visual-teaching's"
 altitude: [plan: risks-only, implementation: full]
-reads: ["agent-library:references/charter.md", "agent-library:experts/art-music/references/progressions.md", "agent-library:experts/mastery-assessment/references/mastery-model.md", "https://nationalartsstandards.org/index.php/node/425", "https://www.metmuseum.org/en/policies/image-resources"]
-version: 0.1.0
+reads: ["agent-library:references/charter.md"]
+references: ["agent-library:experts/art-music/references/progressions.md", "agent-library:experts/mastery-assessment/references/mastery-model.md"]
+sources: ["https://nationalartsstandards.org/index.php/node/425", "https://www.metmuseum.org/en/policies/image-resources"]
+version: 0.1.1
 status: active
 ---
 
@@ -90,4 +92,5 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.1.1 (2026-12-03): header only: `reads:` split per expert-brief 0.7.0: 2 to references (opened when the work touches them) and 2 outside pages to sources (already distilled into Our way and Lens; not fetched on a review seat). No Our way or Lens line changed. Charles, 2026-12-03: "Yes, go ahead. Proceed."
 - 0.1.0 (2026-11-30): new subject expert under learning-design, light (team note EB-494; Charles's "Yes, definitely.", 2026-11-30). Our way from his Dean thread words (art and music from history, anchored in time and place; balance, composition, colour theory and the structure of music; "not a significant part of the app"), the Dean walk-through (interest leads, floors, skill maps), the Explore doc (parallel-lanes timeline and the battle animator's source rule) and the subjects doc. The Ed App chats could not be read in this run. Lens and the skill map from sources opened in this run: National Core Arts Standards anchor standards, New York State music standards at a glance, California's grade five visual arts Responding standard, Getty principles of design, Britannica on primary colour, the MIT List Center and Princeton University Art Museum pages on Albers, Open Music Theory form and popular-music chapters, Sala and Gobet, the OECD's Art for Art's Sake? overview, Myers on world art history, the Met's Open Access policy and the Musopen article.

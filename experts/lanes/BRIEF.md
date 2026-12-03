@@ -5,8 +5,9 @@ under: c-stack
 profiles: [harness]
 call_when: "the work decides where a job runs — chat, scheduled task, PC task, GitHub Action, Vercel cron or API pipeline — or assumes what that place can reach, approve or remember"
 altitude: [plan: risks-only, implementation: full]
-reads: ["agent-library:references/charter.md", "cbrain:concepts/stack-map.md (lanes:)", "https://code.claude.com/docs/en/routines", "https://code.claude.com/docs/en/desktop-scheduled-tasks"]
-version: 0.2.11
+reads: ["agent-library:references/charter.md", "cbrain:concepts/stack-map.md (lanes:)"]
+sources: ["https://code.claude.com/docs/en/routines", "https://code.claude.com/docs/en/desktop-scheduled-tasks"]
+version: 0.2.12
 status: active
 ---
 
@@ -100,6 +101,7 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.2.12 (2026-12-03): header only: `reads:` split per expert-brief 0.7.0: 2 outside pages to sources (already distilled into Our way and Lens; not fetched on a review seat). No Our way or Lens line changed. Charles, 2026-12-03: "Yes, go ahead. Proceed."
 - 0.2.11 (2026-11-29): folded EB-399 (proved: CB-798, Charles 2026-11-25, the dispatcher retired into the night run and Claude creating and replacing tasks itself; new Our way 15, none replaced; Lens 3 stays as a past trace), EB-362 (proved: INV-002, 2026-11-23, Invest memory readable only inside its Project; Lens 9 rewritten in place and INV-002 added to Our way 11's sources; MB-007 kept for the half it still carries), EB-364, EB-369, EB-370, EB-371, EB-376, EB-444 (Expert CE). EB-371 and EB-376 rewrite Lens 15 and Lens 19 in place; CB-696 was not found by search, so Lens 19 keeps its ~. EB-376's point that CB-600 sits on the map's scheduled lane but in no Our way line is a stack-map item, not a brief line.
 - 0.2.10 (2026-11-26): folded EB-408 (proved: CB-794 and CB-792, Charles 2026-11-25, his own testing is not a gate and What to check lists go; Our way 10 rewritten in place) (Expert CE).
 - 0.2.9 (2026-11-25): folded EB-378 (proved: CB-761, Charles 2026-11-24; new Our way 14, none replaced) (Expert CE).
