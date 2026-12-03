@@ -28,7 +28,7 @@ level: captain | craft
 under: <captain slug>              # craft: required. No craft without a captain. List every captain whose field calls it, comma-separated (`c-stack, ai-system-design`), the same text in the index's Under column; no limit on how many. `under` is the craft's home address: whose brief lists it, whose notebook catches what it misses, and (c-stack) which CE stack reads it gets. It never limits who may seat it: every mode seats by call_when across the whole index (Charles 2026-11-04, graph-engineering; Charles 2026-12-03, "Build all three").
 profiles: [harness]
 call_when: <one line; the desk routes on this only>
-altitude: [concept, plan]          # craft: [plan: risks-only, implementation: full]
+altitude: [concept, plan]          # craft: [plan: risks-only, implementation: full]; `grow` (roster-builder only); `change-review` for the three that review changes to experts and Operators (roster-builder, operator-design, ai-system-design; skills/expert-desk, How — change review)
 reads: [<repo>:<path>, ...]          # always read, every seat: the charter and internal files that change between runs (stack-map sections, skills, schemas, contracts, kit READMEs, tests); never an outside URL; only what exists
 references: [<repo>:<path>, ...]     # optional: depth files under experts/ (this brief's own references/, other experts' briefs), opened when the work touches them
 sources: [<url>, ...]                # optional: outside pages whose claims are distilled into Our way and Lens; fetched when an answer cites a statute, rule, contract form, licence or figure they back, or a claim is disputed; two a week are re-checked by the CE job
