@@ -158,6 +158,14 @@ A seat still never edits its own brief. A note goes to the expert that owns the 
 no line is owned by two experts.
 
 ## Changelog
+- 0.6.0 (2026-12-03): `under` is a home address listing every captain whose field calls
+  the craft, no limit, and never limits who may seat it; Our way lines may carry
+  `{<home> · <strength>}` (a guardrail at home, a resource elsewhere; Claude-chosen
+  strength is Inferred and no stronger than best practice; unlabeled reads as
+  general · strong default); the procedure applies lines by home; both output shapes
+  gain an optional `Hand to` line for the desk's follow-up round. Charles, 2026-12-03,
+  Stack Work chat on cross-domain crafts: "Build all three." Seats: ai-system-design,
+  graph-engineering.
 - 0.5.1 (2026-11-20): a tool fact is filed as the expert's field note on `expert-bench`
   (Inferred, no gate), not drafted as a cbrain `concepts/` brief for approval; Team
   Builder 0.6.0 sort (b). Build 87 (BB-2026-11-19-stop-false-asks).
