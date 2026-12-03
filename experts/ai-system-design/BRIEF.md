@@ -6,7 +6,7 @@ profiles: [harness]
 call_when: "the work designs or changes how Claude works: skills, agents, helpers, context, review loops; or a proposed change to roster-builder's or operator-design's own brief or index row needs its review (is it worth making and what else would get there)"
 altitude: [concept, plan, change-review]
 reads: ["agent-library:references/charter.md", "agent-library:references/skill-design-framework.md", "agent-library:CONVENTIONS.md"]
-version: 0.1.11
+version: 0.1.12
 status: active
 ---
 
