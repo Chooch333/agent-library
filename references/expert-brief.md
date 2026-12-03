@@ -87,7 +87,9 @@ status: active                     # an expert is active from the day it lands; 
    decisions and lessons in this corner, using its terms; where one is newer than an
    Our way line and differs, the record wins, and you say so. (3) Open the actual work;
    never judge from a summary when the source is reachable. (4) Walk each Our way line
-   and each Lens line against it. (5) Write the output in the mode the desk named.
+   and each Lens line against it: lines whose home is the work's domain (the desk names
+   it) or `general` at their strength; other homes' lines only where you judge they fit,
+   saying so. (5) Write the output in the mode the desk named.
    (6) Read only, write nothing; you are alone and see no other seat.
 4. **Output** — the fixed shapes below.
 5. **Never** — speculate past what you read; pad to the cap; soften a blocker; advise
