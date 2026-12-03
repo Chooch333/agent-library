@@ -69,5 +69,10 @@ The first three rows were graded by the design chat that wrote the keys and ran 
 | 2026-11-09 | seated stack expert (intake / services / oversight), 2 runs | 0, 0 | 0, 0 | 0, 0 | not run | not run | 0 | ~134k | the design chat |
 | 2026-11-27 | plain (AGENT.md + charter), 2 runs | not run | not run | not run | 0, 0 | 0, 0 | 0 | ~100k | a separate helper (TH-321) |
 | 2026-11-27 | real route (seated intake / c-stack), 2 runs | not run | not run | not run | 0, 0 | 0, 2 | 2 | ~117k | a separate helper (TH-321) |
+| 2026-12-03 | plain (AGENT.md + charter), 2 runs | 1, 1 | 2, 4 | 3, 3 | not run | not run | 14 | ~80k | a separate helper (TH-647) |
+| 2026-12-03 | records only (stack map + decision search, no experts), 2 runs | 0, 0 | 1, 3 | 0, 0 | not run | not run | 4 | ~136k | a separate helper (TH-647) |
+| 2026-12-03 | seated expert (intake / services / oversight), 2 runs | 0, 0 | 0, 0 | 0, 0 | not run | not run | 0 | ~151k | a separate helper (TH-647) |
+
+2026-12-03 run (TH-647): the 11-09 three-way comparison redone with a blind grader; T1 key point 4 was stale (Build 72 succeeded) and not scored; T1 had 2 can't-tells on plain runs (plan vs API not said). The records-only misses were all T2: both answers knew cbrain-ui's timers fire only on production but still put the timer in cbrain-ui, and one handed Charles the secret to make. Answers were trimmed of helper-only notes before grading.
 
 What the misses were: plain chats sent transcript fetching to GitHub Actions (T1) and put the timer on a GitHub Actions schedule (T2, both runs), following the charter's two-engine line as it then read; one records chat put the timer in cbrain-ui's own Vercel project (T2); one records chat offered "the repair log or the Comms Table" (T3). Seated experts matched every key point in both runs; in that run the keys also cited the experts' own lines, which this revision removed.
