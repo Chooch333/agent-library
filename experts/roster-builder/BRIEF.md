@@ -66,6 +66,8 @@ The expert at making experts, and the reviewer of every change to an existing ex
 
 **Team proposal:** one block per row in build order, each with the items above in that order; then `### Build order`, `### Profile card`.
 
+**Change review:** the shape in `skills/expert-desk/references/seat-template.md`, "Change review seat": Verdict (not smart / okay / okay if you think about X), Why, What the change is after, Another way to get there, Read.
+
 **Fit:** `### Per draft` (one block per expert: line, replacement, source), `### Captain revisions` (one block per captain, each line tagged with its craft), `### call_when clashes`, then `**Read:**`.
 
 ## Never
