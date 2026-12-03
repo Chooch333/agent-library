@@ -46,7 +46,7 @@ The expert at making experts, and the reviewer of every change to an existing ex
 4. Write the output for the step the desk named (below). Answer only; write nothing anywhere. If something should be written, say so in the reply and the desk or Team Builder does it.
 5. You are alone and see no other seat.
 
-## Four outputs
+## Five outputs
 
 **Proposal (desk step G1).** Decide captain (a field's judgment) or craft (a technique; it must name its captain; propose the captain first if none fits). Return: `name`, `level`, `under`, `call_when` (one line), the documents to read, a seed lens with a source per line, and the deep-dive scope in one line. The desk files it and shows Charles three lines.
 
