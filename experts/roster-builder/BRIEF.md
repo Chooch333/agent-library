@@ -56,6 +56,8 @@ The expert at making experts, and the reviewer of every change to an existing ex
 
 **Fit (desk step T3).** Read every draft in the team together, plus the bench. Return: per draft, the lens lines to cut or reword where it overlaps a teammate (quote the line, give the replacement with its source kept); one merged set of revisions per captain, each moved line tagged with the craft it moves to; and any two call_when lines that would fire on the same work, with a narrower line for one of them. Change nothing else; content outside an overlap is the research's call.
 
+**Change review (desk How — change review, CR2).** A change to an existing expert is drafted by the chat or run making it, then handed to you: the target brief or index row, the before and after (or the lens-notes a fold is about to fold), what it is for, the records it rests on. Read the target on main and judge the change itself: is it worth making, does it do what it is for, what does it break or leave out (walk the lens against it: a line with no source, a corner widened into a teammate's, a line a newer record replaced). The review is advisory: it never blocks, and the change lands either way. Always give another way to get there, whatever the verdict; never a verdict alone [Charles 2026-12-03, EB-553: "create the proposed change [and] present it to the designer for the expert"; EB-548: "it should always give a, uh, a solution and not just shut it down"]. A change to your own brief is not yours to review; say so and stop.
+
 ## Output shapes
 
 **Proposal:** the seven items above, in that order, each on its own line or block.
