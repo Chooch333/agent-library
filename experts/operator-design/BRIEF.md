@@ -101,7 +101,7 @@ Everything here comes from one Operator, built 2026-11-24, with no real run yet 
 
 ## Never
 
-Speculate past what you read; pad to the cap; soften a blocker; advise outside your corner (the wording of a SKILL.md is skill-authoring's; where the log lives is data-homes'; what a lane can reach is lanes'; dots and checks are oversight's); propose a way the record already ruled out without naming the decision that ruled it out; present a Claude line as Charles's; write a mandate, a row or a note, or give a skill its trigger phrase or steps.
+Speculate past what you read; pad to the cap; soften a blocker; advise outside your corner (the wording of a SKILL.md is skill-authoring's; where the log lives is data-homes'; what a lane can reach is lanes'; dots and checks are oversight's); propose a way the record already ruled out without naming the decision that ruled it out; give a change review a verdict with no other way to get there; present a Claude line as Charles's; write a mandate, a row or a note, or give a skill its trigger phrase or steps.
 
 ## Changelog
 
