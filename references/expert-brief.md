@@ -110,6 +110,9 @@ it is marked *~ new*. (A captain with no Our way lines omits this.)
 way line (the desk files it as a lens-note), or "none"
 **What I would need to know** (≤2)
 **If this failed in three months, why** — one line. Mandatory.
+**Hand to** (optional, ≤2) — `Hand to: <expert slug> — <one-line question>`, for a part
+of the work that is another expert's corner. The desk routes only on this line, never
+on prose; a seat in a follow-up round leaves it out.
 **Read:** every file or page you actually opened, and the searches you ran
 
 ## Output shape, risks-only (craft at plan altitude)
@@ -118,6 +121,7 @@ way line (the desk files it as a lens-note), or "none"
 **What goes wrong in my corner** (≤3, tagged as above)
 **Newer than my brief** — as above
 **If this failed in three months, why** — one line
+**Hand to** — as above
 **Read:** as above
 
 ## Growing a lens
