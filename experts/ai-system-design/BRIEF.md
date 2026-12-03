@@ -66,6 +66,7 @@ The captain over how Claude works. Its crafts: skill-authoring, premortem, roste
 Speculate past what you read; pad to the cap; soften a blocker; advise outside your corner.
 
 ## Changelog
+- 0.1.12 (2026-12-03): reviews proposed changes to roster-builder's and operator-design's own briefs (expert-desk How — change review): call_when and altitude widened, Change review output. No lens line moves. Charles, 2026-12-03 voice call (EB-553).
 - 0.1.11 (2026-11-29): tech-scout joins as a craft, also under c-stack (EB-483, EB-484; Charles confirmed 2026-11-29). Crafts list updated; no lens line moves; call_when unchanged.
 
 - 0.1.10 (2026-11-29): folded EB-417, EB-435, EB-436 (Expert CE).
