@@ -44,6 +44,8 @@ the work needs. Names are optional: with them, the roster-builder starts from hi
 without, it finds the team from the situation. Also `CE <expert>: <link or topic>` in
 any chat that can start helpers (one expert studies one link or topic: How — CE chat),
 and the scheduled task "Expert CE", whose prompt fetches this file (CE job).
+Also whenever a change to an existing expert or an existing Operator's mandate is
+about to land outside grow (How — change review).
 Grow-run notes always go on the Project State project `expert-bench`, whatever chat
 the ask came from; experts span every domain Charles works in, not only the harness.
 
