@@ -104,6 +104,36 @@ is all they get of it.
 block. A finding Charles tags *wrong*, or a miss that reaches him later, becomes a
 `lens-note` (`references/expert-brief.md`, "Growing a lens").
 
+## How — change review (advisory)
+Charles, 2026-12-03 (EB-553): a change to an existing expert or an existing Operator is
+drafted by the chat or run making it, then reviewed by its designer. Advisory: the
+review never blocks and the change lands either way. Every review gives a verdict,
+why, what the change is after, and another way to get there, whatever the verdict
+(the shape lives in `references/seat-template.md`, "Change review seat").
+
+| The change | Reviewer |
+|---|---|
+| An existing expert's `BRIEF.md`, its index row, or a captain's revisions | roster-builder |
+| An existing Operator's `operators/<slug>/MANDATE.md` | operator-design |
+| roster-builder's or operator-design's own brief or index row | ai-system-design |
+
+A change that touches an expert and a mandate seats both reviewers, in one message. The
+designer reviews even when it helped shape the change (Charles: "an assessment on a
+change isn't an assessment on the designer's work").
+
+**Runs on** every path that changes one of these outside grow: an edit in a chat
+(Charles asks for one, or AGENT.md's corrections rule applies one), the CE fold (F2),
+the night fold (`skills/night-run` step 6b) and a sweep. **Not** grow or team grow
+(roster-builder already wrote the draft and the captain's revisions), and not a new
+Operator (`skills/operator-setup` seats operator-design at its step 3).
+
+| Step | Precondition | Action | Evidence | Recovery |
+|---|---|---|---|---|
+| CR1 Draft | a change to one of the above is about to be written | Write the change as text: the target file, before and after (or the lens-notes a fold is about to fold), what it is for, and the records it rests on. Note the time. | The draft | — |
+| CR2 Seat | draft written; the Agent tool is in this session | One seat per reviewer from the table, mode B, prompt `references/seat-template.md` "Change review seat", foreground. A fold sends all its changes to one seat per reviewer, not one seat per change. | One reply per reviewer | No Agent tool, or a seat fails after one retry: the change still lands; say "no review ran" and why, in the chat or the run's receipt. |
+| CR3 File | reply in | File the reply, with the draft, as one note on `expert-bench`, tags `change-review`, `expert-desk-report`, `expert-<reviewer>`, plus `expert-<target>` or `operator-<target>`. | Note id | — |
+| CR4 Land | filed | The change is written by whoever writes it (Team Builder for a brief or index row; the edit Charles directed for a mandate), whatever the verdict. In a chat, show Charles the change and the review together: the verdict in the reviewer's words, why, and the other way; he decides whether to change course. In a scheduled run, its receipt names the review note. Never rework the change to match the review unasked. | Commit and review note named together | — |
+
 ## How — CE chat
 `CE <expert>: <link or topic>`, a message that starts with it, in any chat that can start
 helpers. One expert studies one link or topic now instead of waiting for the weekly run.
