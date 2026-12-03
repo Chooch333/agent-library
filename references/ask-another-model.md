@@ -1,18 +1,51 @@
 # Ask another model
 
-*Version 0.1.0 (2026-11-24), draft: not yet run.* Read when Charles asks for ChatGPT's or Gemini's view on something. The topics are still his to define ("TBD", Charles, 2026-11-24); this holds the steps until the first real run. Getting to the page follows `references/browser-use.md`; read it first.
+*Version 0.2.0 (2026-12-03).* Read when Charles asks for ChatGPT's or Gemini's view on something, and for the weekly Gemini spot check of the Expert Desk. Getting to the page follows `references/browser-use.md`; read it first. The Gemini steps are proven (R&D Report `lab/reports/outside-analyzer-gemini.md`, 2026-12-03); ChatGPT has not been run yet and uses the same steps until its first run says otherwise.
+
+## Where it runs
+
+- **His Chrome, PC on.** The PC is on and awake, Chrome open, the Claude extension connected, Google signed in. Charles does not need to be at it (decision CB-893, his correction of 2026-12-03). Free: no API, no paid model (Gemini's "Code & complex work" is a $99.99/month upgrade; money stops).
+- **Nothing depends on it.** No other step waits on another model's answer. A run that gets no answer is "not graded", never a zero.
+- **File upload only.** Claude writes one self-contained file and attaches it. A pasted GitHub link is not read (Google's help says so). Gemini's Import code shows file names only, not contents.
 
 ## Steps
 
-1. Write the question so it stands alone: the other model has none of this chat. Include the material it needs; never a key, and nothing Charles has marked withheld.
-2. One new chat in ChatGPT or Gemini, one question, read the whole answer.
-3. Bring it back as "<Model>'s view", labelled Inferred, in your own words and short. Its claims count only once checked against the source they cite; say which were checked.
-4. Where it disagrees with Claude, say so plainly, and say which Claude thinks is right and why. Don't blend the two into one answer.
+1. **Build the file.** One file of raw records, word for word, with no notes of Claude's in it (notes steered Gemini's verdicts in a test). Only public or Charles's own material: never client or employer work, never a key, nothing he has marked withheld. The question stands alone: the other model has none of the chat.
+2. **Ping first.** In a new chat, send "Reply with the single word OK" on the job's first model, then on the other if that fails: Everyday help (4 Hydrogen) first for grading Expert Desk work (Deeper analysis refused the grading prompt), Deeper analysis (4 Neon) first for anything else. Both fail: stop, "no answer", and the job is never sent.
+3. **Send** in a new chat on the model that passed, named, never Auto (Auto refused the job and doesn't say which model answered). Attach the file, wait about 3 seconds, paste the prompt, send. Wait up to 6 minutes.
+4. **Retry by kind.** A refusal: switch models. An error or a hang: ping again, then a new chat. At most 3 sends, about 15 minutes in all.
+5. **His clicks are not failures.** A sign-in, phone code or "are you human" check gets one line to Charles and waits until he does it. It never uses up a try. In a run with nobody there, the stop ends the run as "no answer"; the receipt names the site and the stop.
+6. **Check before use.** A script makes three checks on every line, the same every run: (a) each cited record id appears in that entry's later evidence; (b) each quote, split at any "...", appears in the file (in the entry's report for the expert's words, keep and noise; in its later evidence for evidence words), comparing lower case with quote marks, backticks, asterisks and extra spaces removed; (c) every expert asked about has a line. A failing line becomes "unchecked". Over a quarter failing: the answer is unusable.
+7. **Weigh it** (below), then bring it back as "<Model>'s view", labelled Inferred, short, in Claude's own words. Where it disagrees with Claude, say which Claude thinks is right and why; never blend the two.
+8. **Receipt.** One Project State note per run on `expert-bench`, tagged `ask-another-model` (the weekly run also `gemini-check`). First line: `Gemini check — graded N, kept K, overruled O`, or `Gemini check — not graded` with the tries. Then models tried, times, errors, file and prompt version, the lines flagged, the catches as counts per expert, and each overruled Gemini line quoted word for word beside Claude's one-sentence reason. No answer: one line in the chat that asked, no card.
 
-## Keeping this file right
+## The reviewer Gemini plays
 
-After the first real run, the chat that ran it rewrites these steps from what happened and drops "draft".
+A know-it-all, not a naysayer. ("The Gemini persona should be more of like a know-it-all and not like cranky and crotchety... it's gonna be smarter than the expert and of course the expert missed this or that... it's not just a naysayer... it's gonna be happy to go into the detail of why... the expert's wrong and it is right." Charles, 2026-12-03.) Every criticism quotes the evidence and gives its reason; it also says what the expert got right. The grading prompt, version 2 (keep it word for word; a change bumps the version):
+
+> You are the senior reviewer. You know this field better than the experts whose reports are in the attached file, and you are happy to show it: where an expert missed something or got it wrong, explain in detail why you are right and they are not. You are not a naysayer: when an expert was right, say so plainly, and name what you would keep. Each ENTRY has an Expert Desk REPORT (what each seated expert said) and LATER EVIDENCE (records written after it). Judge every expert in every entry against the later evidence only. Every criticism must quote the later evidence's own words and cite its record id; a criticism with no quote does not count. Charles approving an expert's own idea is not proof it was right. Return one line per expert per entry, in this form: entry | expert | verdict (caught, missed, overruled, held or no signal) | evidence id or - | evidence words, quoted exactly, or - | the expert's own words, quoted exactly, or - | why you are right, 40 words at most | keep: the expert point worth keeping, or none | noise: a point in that expert's report that added nothing, or none. Then at most 3 lines naming any expert who found something the others missed, with the evidence id.
+
+Tested 2026-12-03: Everyday help answered in under a minute with 22 of 22 lines grounded; Deeper analysis refused this prompt once.
+
+## Who weighs it
+
+Gemini is a second read, not the judge. The scoring-and-testing expert reviews Gemini's critiques and decides each line; the oversight expert reviews scoring-and-testing's own answers, so it never grades itself ("Yes." Charles, 2026-12-03, to that split). Both are seated mode B through the Expert Desk. They decide each line knowing the persona leans toward "the expert was wrong" (in the first run 16 of 22 lines said overruled, several only because Charles chose differently). Charles choosing another path is not by itself the expert being wrong.
+
+- **Two measures** (Charles, 2026-12-03): did the expert find something the others missed; did it avoid clutter (points that added nothing).
+- **Overrule log.** Each time a line is overruled, the receipt quotes Gemini's line and gives the reason in one sentence, so Charles can spot-check.
+- **What each verdict becomes:** missed → a miss; caught → a catch; a noise point other than "none" → clutter. Overruled, held and no signal file nothing on their own.
+
+## Weekly spot check of the Expert Desk
+
+Once a week, on that week's Expert Desk runs, just before the Sunday fold, so the critique feeds the brief updates ("Yes. Weekly is correct." Charles, 2026-12-03).
+
+- **When:** Saturday evening, Indianapolis time, before the scheduled task "Expert CE" runs at Sunday 00:00. PC on; nobody needs to be there. No scheduled task runs it yet: setting one up waits for Charles's yes. A session that starts it without the Chrome tools: "no answer", receipt only.
+- **What:** a spot check, not a scour ("it's a spot check... try to get at least one or two of each of the experts that were engaged that week." Charles, 2026-12-03). From this week's `expert-desk-report` notes in Project State, pick one or two answers per expert seated, from reports at least two days old (a newer one has no later evidence yet), each with the later records about it, into one raw file.
+- **Run:** the steps above with the grading prompt.
+- **Out:** for each upheld miss or clutter, one `lens-note` on `expert-bench` (tags `lens-note`, `expert-<slug>`, `gemini-check`; one line, marked "Inferred", naming the brief line it would change, record id cited). The Sunday fold reads it like any lens-note. Catches go in the receipt as counts, not lens-notes. No answer: the receipt says "not graded", no lens-notes.
+- **Which browser with nobody there:** `references/browser-use.md`, "Nobody at the PC".
 
 ## Changelog
 
+- **0.2.0** (2026-12-03): rewritten from the first real runs (tech review "Outside Analyzer - Gemini"). Adds where it runs (CB-893), file upload only, the ping, retries, the citation check, receipts, the know-it-all reviewer and its prompt, who weighs it (scoring-and-testing, checked by oversight), and the weekly spot check. Final review: lanes, oversight, ai-system-design (mode B). Charles: "I want to get this thing tied up" (2026-12-03).
 - **0.1.0** (2026-11-24): moved out of `references/browser-use.md` 0.1.0 at Charles's word (that file is navigation rules only).
