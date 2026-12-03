@@ -1,6 +1,6 @@
 # Browser use
 
-*Version 0.3.0 (2026-11-25), draft.* Read before the first browser tool call in a chat. One way, every chat. ("I want to standardize browser use so Claude does it the same every time... I don't want a new chat to have to figure it out, or do it wrong." Charles, 2026-11-24.)
+*Version 0.3.1 (2026-12-03), draft.* Read before the first browser tool call in a chat. One way, every chat. ("I want to standardize browser use so Claude does it the same every time... I don't want a new chat to have to figure it out, or do it wrong." Charles, 2026-11-24.)
 
 This file is only the rules for getting around in the browser: which browser, which PC, what to do when a page stops. What a job does once the page is open lives with that job ("this was just about rules around navigating through the browser use specifically", Charles, 2026-11-24):
 - Pages only Charles can click (keys, tokens, permissions): `references/his-only-clicks.md`
@@ -10,7 +10,7 @@ This file is only the rules for getting around in the browser: which browser, wh
 ## Never
 
 - Type, read back, screenshot or hold a password, key or token. Those clicks are Charles's (charter 5).
-- Switch browsers without saying so. Never pick between browsers yourself.
+- Switch browsers without saying so. Never pick between browsers yourself (one exception: "Nobody at the PC", below).
 - Tell Charles a browser job can't be done before step 1 of "Which PC".
 
 ## Which browser
@@ -38,6 +38,7 @@ Chrome lists his browsers only as "Browser 1", "Browser 2", "Browser 3" and so o
    - Ask one tappable question: "Which site do you see?" with the site names as choices plus "None of them". Never "Browser 1".
    - The browser whose site he sees is the PC he's at. Use that tab for the job (navigate it), close the sweep tabs in the others, and write the result into the table in the same turn (id, PC, date).
    - "None of them": Chrome on the PC he's at isn't connected. Say so in one line and ask him to open the Claude extension there.
+4. **Nobody at the PC** (a run that works while Charles is away, such as the weekly Gemini check in `references/ask-another-model.md`; added 2026-12-03, the one exception to "never pick between browsers yourself"): one browser connected: use it. More than one: open the job's site in each, one at a time, and use the first that shows Charles's personal Google account signed in (the account menu, never a work account); close the other tabs. None connected, none signed in, or no Chrome tools in the session: the job ends as "no answer". Never the three-site sweep: it needs him at the PC.
    - His message already names a PC ("on my work PC") does not skip the sweep when several are connected: the name tells you which row to write, the sweep tells you which id it is.
 4. **Say it**: "Using Chrome on your work PC." One line, before the first real page opens.
 5. **Re-check before each burst of browser work**: list again; if the browser in use is not the one chosen in this chat, select it again and say so. (Another open chat may have moved it. ~ Whether one chat's choice moves the others is reported publicly, not yet tested here.)
@@ -77,6 +78,7 @@ This file learns where it is used. When a browser step fails, surprises, or work
 
 ## Changelog
 
+- **0.3.1** (2026-12-03): "Which PC" step 4, nobody at the PC: pick the browser signed in to his personal Google account, else no answer (for the weekly Gemini check; Charles: weekly, PC on, he needn't be at it, CB-893).
 - **0.3.0** (2026-11-25): the three-site sweep replaces "ask Work PC or home PC" and the single test tab: one tab per connected browser on Wikipedia, Weather.gov, NASA (Library of Congress for a fourth), and Charles says which site he sees (Charles: "I like this method. Make this a learning"). Three or four browsers may be connected at once. Yesterday's work-PC match did not hold: the work PC is now a different id, the old one is unknown, and a third id appeared. A sign-in page now means "check the PC first".
 - **0.2.1** (2026-11-24): "When this has outgrown a file": the editing chat counts stop rows and changelog entries; past 10 rows or 8 entries it tells Charles once and files a `grow-ask` note, so he never has to monitor it (Charles, 2026-11-24).
 - **0.2.0** (2026-11-24): cut to navigation rules only at Charles's word. The three jobs moved out (his-only clicks and ask-another-model to their own reference files, the finish pass into arch-render). "Never run unattended" removed. "Which browser" cut from a table to one line. Added: Signing in (sites auto sign in; not a hurdle), the phone-code stop, and "Keeping this file right".
