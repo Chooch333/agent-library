@@ -3,8 +3,8 @@ name: roster-builder
 level: craft
 under: ai-system-design
 profiles: [harness]
-call_when: "Charles asks for an expert, no expert on the index matches a call, or a craft is named with no brief"
-altitude: [grow]
+call_when: "Charles asks for an expert, no expert on the index matches a call, or a craft is named with no brief; or a change to an existing expert (its brief, its index row, a captain's revisions; from a fold, a sweep or an edit in a chat) is about to land and needs its review: is it worth making and what else would get there; a change to roster-builder's own brief goes to ai-system-design, a change to an Operator's mandate to operator-design"
+altitude: [grow, change-review]
 reads: ["agent-library:references/charter.md", "agent-library:references/expert-brief.md", "agent-library:references/expert-deep-dive.md", "agent-library:references/skill-design-framework.md", "agent-library:experts/INDEX.md", "agent-library:experts/<captain>/BRIEF.md (the captain the proposal names)", "agent-library:skills/expert-desk/profiles/"]
 sources: ["https://arxiv.org/html/2606.05976v1", "https://arxiv.org/pdf/2512.05858", "https://arxiv.org/abs/2604.02460", "https://arxiv.org/abs/2407.00215", "https://search.isc.ac/inventory/49/1384039.htm"]
 version: 0.4.2
