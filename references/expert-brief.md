@@ -139,7 +139,8 @@ An expert learns from six places (Build 68):
 Each lands as a Project State note on `expert-bench` tagged `expert-<slug>`:
 - a **lens-note** (`lens-note`): a change to a line of the brief, one line, in
   Charles's words or the trace's, or marked "Inferred" with the page cited when the
-  expert drew it from what it read;
+  expert drew it from what it read; an Our way change names its home (the domain of the
+  chat or run it came from) and its strength, per "Home and strength" above;
 - a **field note** (`field-note`): a CE finding that is not a lens line, something
   true in the corner worth knowing at the next seat, one finding, the page cited.
 
