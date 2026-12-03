@@ -34,7 +34,7 @@ How Charles creates a new Operator by saying one phrase. An Operator is, in his 
 
 ## When
 **Fire when:** a message starts "I need an operator for" or "I need an operator to", in any chat that can start helpers.
-**Don't fire when:** he wants an existing Operator run (`skills/operator-run`); he wants an existing mandate changed (seat operator-design on the change, mode B, then an ordinary edit he directs); he wants an expert ("I need an expert in": `skills/expert-desk`); the chat cannot start helpers (say "Setting up an Operator needs a chat that can start helpers," and stop).
+**Don't fire when:** he wants an existing Operator run (`skills/operator-run`); he wants an existing mandate changed (the chat drafts the change, operator-design reviews it per `skills/expert-desk`, How — change review, then the edit he directs lands whatever the verdict, shown to him with the review); he wants an expert ("I need an expert in": `skills/expert-desk`); the chat cannot start helpers (say "Setting up an Operator needs a chat that can start helpers," and stop).
 
 ## How
 | Step | Action | Evidence | Recovery |
