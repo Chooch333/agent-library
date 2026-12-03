@@ -60,6 +60,23 @@ status: active                     # an expert is active from the day it lands; 
    Builder's mechanical checks. The claim and the pointer, never the figure. Our way
    points to the record; it is not a copy of it. At run time the seat checks the live
    record, and a newer decision beats the brief.
+
+   **Home and strength** (Charles, 2026-12-03). A line may open with a label in braces:
+   `{<home> · <strength>} <job>: …`. *Home* is where the lesson was learned: `general`
+   or a profile card's name (`harness`, `kids-learning`, `construction`, `civic`,
+   `invest`; a line may name two, `harness, kids-learning`). *Strength* is one of
+   `hard rule`, `strong default`, `best practice`, `suggestion`. At home the line holds
+   at its strength, so work in that domain stays consistent: departing from a hard rule
+   *blocks the goal*; a strong default is departed from only with a stated reason; a
+   best practice is expected; a suggestion is weighed. Outside its home a line is a
+   resource, never a barrier: the seat may reuse it when it judges it fits and says so
+   in its answer, and never applies it there as a rule. A line reused well in a second
+   domain earns that domain's name in its home. Strength comes from Charles's words
+   where he gave it ("always", "never", "I prefer"); where Claude chooses it, the label
+   ends `· Inferred` and is no stronger than `best practice`. A line with no label
+   reads as `{general · strong default}` (today's meaning) until a fold labels it;
+   nobody relabels a brief wholesale. ("a guardrail, but not a barrier to cross-domain
+   use. A guardrail for consistency." Charles, 2026-12-03)
 2. **Lens** — at least 10 named ways work in this corner goes wrong (no upper limit; most important first). One line each, ending
    with its source in brackets: a trace (chat, build, ID), a document, or [research].
    The claim and the pointer, never the figure: numbers age, the paper does not.
