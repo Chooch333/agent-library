@@ -58,7 +58,7 @@ chat executing decided work.
 | Mode | Seated | Output |
 |---|---|---|
 | A — evaluate and plan | profile's default captains + up to 2 by call_when | full |
-| A.1 — pull in the technical people (`carry: <captains>`) | carried captains (default: those whose A findings were not all noted) + each craft under them on the index whose call_when matches the work, within max_seats | captains full; craft risks-only unless `craft: full` |
+| A.1 — pull in the technical people (`carry: <captains>`) | carried captains (default: those whose A findings were not all noted) + every craft on the whole index whose call_when matches the work, within max_seats; over max_seats, crafts under a carried captain go first | captains full; craft risks-only unless `craft: full` |
 | B — one expert, one issue (`seat: <expert>` or plain language) | the named seat or the call_when match; no match → Grow | that seat's output; no merge |
 A.1 gets the distilled A report as context, never the A papers. The roster-builder
 (`altitude: [grow]`) is never seated in a review mode.
