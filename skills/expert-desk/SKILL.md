@@ -195,6 +195,7 @@ Filled from Build 61.1 run 1 before `status: active`. Grow: the roster-builder r
 - The fire text comes as a later turn, so a first turn with no text is not proof the fire had none. Deciding the job on the first turn ran an extra expert per copy and, at Sunday hour 00, would have chained copies of the task. [EB-040, EB-041]
 - Project State find_by_tags expands tags fuzzily, so a search for `expert-ce` also returns `expert-ce-chat` notes; a CE chat receipt taken as a weekly receipt would move the read-through point. Keep only rows whose tags match exactly. [find_by_tags tool description; Build 68]
 - Figures in lens lines went stale within a day; a lens-note keeps the claim and the pointer, never the number. [TH-139]
+- A craft seated in A.1 only when listed under a carried captain: coding (under c-stack only) was never seated in a kids-learning run, and a seat that found it needed another craft could only mention it, so the question died in the report. A.1 matches the whole index and step 6b routes `Hand to:` lines. [Charles 2026-12-03; seats ai-system-design, graph-engineering]
 - An expert seated only on a typed phrase, while its call_when sits in a file no chat opens until then: a plain question in a FAW chat went unseated, and "I need an expert in <x>" for an expert on the bench started a grow. [EB-069; Charles 2026-11-05]
 
 ## Changelog
