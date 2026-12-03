@@ -6,7 +6,7 @@ triggers:
   - "I need an operator for <x>" / "I need an operator to <x>" (a message that starts with it, in any chat that can start helpers, mid-chat included)
 dependencies: [expert-desk, team-builder]
 owner: Charles
-updated: 2026-11-24
+updated: 2026-12-03
 requires: [references/charter.md, references/operator-mandate.md, experts/operator-design/BRIEF.md]
 wiring:
   runs: with-you
