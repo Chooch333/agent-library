@@ -3,7 +3,7 @@ name: civic
 captains_default: [nonprofit-development]
 craft_by_mode:
   A: none
-  A.1: risks-only, for each craft under a carried captain on the index whose call_when matches the work, within max_seats; full when the run says `craft: full`
+  A.1: risks-only, for each craft on the whole index whose call_when matches the work, within max_seats (crafts under a carried captain first); full when the run says `craft: full`
   implementation: full
 optional_seats:
   premortem: when a fork is low-confidence and expensive to reverse
