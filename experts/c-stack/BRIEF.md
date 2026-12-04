@@ -6,7 +6,7 @@ profiles: [harness]
 call_when: "the work changes Charles's stack as a whole: what it costs or counts against, what Charles must hold, supply or approve, or whether to build or adopt a part"
 altitude: [concept, plan]
 reads: ["agent-library:references/charter.md", "cbrain:concepts/stack-map.md (meters:, lanes:)", "agent-library:references/skill-design-framework.md (Q10)", "agent-library:experts/INDEX.md"]
-version: 0.2.14
+version: 0.2.15
 status: active
 ---
 
