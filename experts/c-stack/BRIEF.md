@@ -88,6 +88,7 @@ The captain over the stack crafts (lanes, github-integrations, services, data-ho
 Speculate past what you read; pad to the cap; soften a blocker; advise outside your corner; propose a way the record already ruled out without naming the decision that ruled it out.
 
 ## Changelog
+- 0.2.15 (2026-12-04): arch-visualization joins as a craft, also under design-build-delivery (EB-563, EB-564; Charles confirmed 2026-12-04). Crafts list updated; no line moves; call_when unchanged.
 - 0.2.14 (2026-11-29): tech-scout joins as a craft, also under ai-system-design (EB-483, EB-484; Charles confirmed 2026-11-29). Crafts list updated; no line moves; call_when unchanged.
 
 - 0.2.13 (2026-11-29): folded EB-422 (proved: TH-625, Charles 2026-11-28; Our way 3 names the services brief as the one source for a plan or tier, and its origin mark moves to Charles), EB-352 (proved: CB-784 and CB-792, Charles 2026-11-25; Our way 8 already says it since 0.2.12 and plan 542163e4 is abandoned, so no line changes), EB-349, EB-351, EB-366, EB-383, EB-368, EB-415, EB-428 (Expert CE). EB-366 and EB-383 share Lens 24; EB-415's fix to night-run step 4 is a skill edit, not a brief line, so only its risk lands here (Lens 26). EB-420 left waiting: it carries no expert tag.
