@@ -87,7 +87,7 @@ Grass instanced on a fixed rectangle (visible edge in the aerial; covered the wa
 - Untested: frame-to-frame flicker at 16 spp (per-frame denoising), cloud session lifetime over multi-hour renders.
 
 ## AI finish pass (draft, not yet run by Claude)
-Charles did this by hand with ChatGPT and judged it very successful (a plaza model with photo-wrapped buildings; ChatGPT cleaned the whole image to read as a photo). On his subscriptions it costs nothing extra. Getting to the page follows `references/browser-use.md`.
+Charles did this by hand with ChatGPT and judged it very successful (a plaza model with photo-wrapped buildings; ChatGPT cleaned the whole image to read as a photo). On his subscriptions it costs nothing extra. FAW client renders may be sent for this pass ("Yes, Ok to sent images." Charles, 2026-12-04, decision EB-560); the ask-another-model rule against sending client work covers asking for a model's view, not this. Getting to the page follows `references/browser-use.md`.
 1. The still has passed its checks and is filed.
 2. Open ChatGPT or Gemini in a new tab. Gemini is his pick for images when both would do.
 3. Get the render to the model. Two routes, both unproven; the first real run tries A, then B, and this section keeps the one that works:
