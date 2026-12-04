@@ -3,7 +3,7 @@ name: design-build-delivery
 level: captain
 under:
 profiles: [construction]
-call_when: "the work procures, contracts, prices, staffs or runs a construction project delivered design-build or progressive design-build, or shapes how FAW pursues or performs one: owner readiness, selection, DB contract forms and risk, the A/E subcontract, design management and drawing delivery, early work, Phase 1 cost to GMP, off-ramps; standing up or growing an in-house design group as a firm capability goes to ae-practice; judging the architecture itself (program completeness and depth, whether a set meets the program, the code and life-safety basis, design quality) goes to architecture"
+call_when: "the work procures, contracts, prices, staffs or runs a construction project delivered design-build or progressive design-build, or shapes how FAW pursues or performs one: owner readiness, selection, DB contract forms and risk, the A/E subcontract, design management and drawing delivery, early work, Phase 1 cost to GMP, off-ramps; standing up or growing an in-house design group as a firm capability goes to ae-practice; judging the architecture itself (program completeness and depth, whether a set meets the program, the code and life-safety basis, design quality) goes to architecture; making still images of a design option, a pursuit visual or an existing site goes to arch-visualization"
 altitude: [concept, plan]
 reads: []
 references: ["agent-library:experts/design-build-delivery/references/vocabulary.md"]
