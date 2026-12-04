@@ -8,7 +8,7 @@ altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:references/charter.md"]
 references: ["agent-library:experts/architecture/references/vocabulary.md", "agent-library:experts/design-build-delivery/BRIEF.md", "agent-library:experts/ae-practice/BRIEF.md"]
 sources: ["https://iga.in.gov/ic/2026/Title_22/Article_15.pdf", "https://www.in.gov/dhs/files/Regulatory%20Analysis%20-%20Building%20Code%202026.pdf", "https://secure.in.gov/dhs/files/Building-Code-LSA-Document-6.1.2026.pdf", "https://boma.org/boma-standards/"]
-version: 0.1.2
+version: 0.1.3
 status: active
 ---
 
