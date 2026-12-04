@@ -51,6 +51,7 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.1.5 (2026-12-04): the new craft arch-visualization joins under this captain and c-stack (EB-563, EB-564; Charles confirmed 2026-12-04); call_when hands image-making to it. No lens line moves.
 - 0.1.4 (2026-12-03): header only: `reads:` split per expert-brief 0.7.0: 1 to references (opened when the work touches them) and 13 outside pages to sources (already distilled into Our way and Lens; not fetched on a review seat). No Our way or Lens line changed. Charles, 2026-12-03: "Yes, go ahead. Proceed."
 - 0.1.3 (2026-11-06): the new craft architecture joins under this captain and ae-practice (EB-081, EB-082, EB-083); call_when hands judging the architecture itself to architecture. No lens lines move: lines 3, 5 and 16 stay here, next to architecture lens lines that cite them. Line 16's slide pointer corrected (the contractor cost source is slide 143, not 142).
 - 0.1.2 (2026-11-06): folded EB-073, EB-074 (Expert CE chat on NCARB088-03, folded by hand in the calling chat on Charles's ask): line 1 reads the budget as the owner's total project budget; new line 16, a program its budget cannot buy.
