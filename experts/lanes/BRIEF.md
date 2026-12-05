@@ -7,7 +7,7 @@ call_when: "the work decides where a job runs — chat, scheduled task, PC task,
 altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:references/charter.md", "cbrain:concepts/stack-map.md (lanes:)"]
 sources: ["https://code.claude.com/docs/en/routines", "https://code.claude.com/docs/en/desktop-scheduled-tasks"]
-version: 0.2.12
+version: 0.2.13
 status: active
 ---
 
@@ -32,6 +32,7 @@ Where a job runs, and what that place can reach, approve or remember. GitHub Act
 13. A no-Claude timer job on the PC (Windows Task Scheduler, as the yt-relay intake job): plan it as running only while Charles is signed in, with no view of its runs from elsewhere, and as the only git writer in its clones; not set to run whether or not he is signed in, because a signed-out run cannot reach the stored git credentials and its push fails with no visible error [Claude · WG-058; yt-relay SETUP.md, read 2026-11-15; EB-158; ~ the only-writer half rests on the note's read of run_intake.py on 2026-11-09, not re-read here]
 14. Starting regular things, Operators first: Claude's Duet starts them, on a cadence or on demand, and the run reports back to Charles in Duet or by email, his choice; what Duet can reach (his custom connectors, an unattended email send) is tested live before anything relies on it; not on demand from chats first with one scheduled task later, because Charles chose Duet as his chief of staff for regular things [Charles · CB-761, 2026-11-24; EB-378]
 15. Changing the scheduled tasks: Claude creates, replaces and deletes tasks itself, a task's time included, and keeps them few; due wake lines run once a night inside Night builds, not on an hourly dispatcher, which is retired; not asking Charles to set or edit a task's time, because he cannot edit times once set, and not a task per check, because he said "We were too ambitious in setting up all these automatic checks" [Charles · CB-798, 2026-11-25; Claude: CB-797; EB-399]
+16. {general · hard rule} A package install (or other workspace step) refused in a chat when the same step went through in another chat: a per-chat approval stop, not a missing capability, so Our way 11's fallback does not apply; retry once, then ask Charles in one line to approve it in that chat; in an unattended run, where nobody can give that approval (Lens 2), stop that step and leave one needs-you naming it; not a lesser route or a different file asked of him, because "I don't want that push back ever again" and "Its not ok to lose functionality over time"; what a DWG file never falls back to is arch-visualization's Our way 10 [Charles · EB-559, 2026-12-04; Claude: unattended clause from Lens 2, change review EB-567; EB-562]
 
 ## Lens
 
@@ -101,6 +102,7 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.2.13 (2026-12-05): folded EB-562 (proved: EB-559, Charles 2026-12-04; new Our way 16, the general refused-install rule only; the DWG wording stays arch-visualization's Our way 10 and Lens 4, so no line is owned by two experts; the note's home "FAW render work / Stack" names no profile card, so general, matching arch-visualization Our way 10; the unattended clause squares the line with Lens 2, per change review EB-567) (Expert CE, night fold, only: EB-562, EB-566). The per-chat install observation is a tool fact, filed as field note EB-568. Sweep: the fold removes no claim; second pass on lanes Our way 11, Lens 2 and arch-visualization Our way 10, Lens 4 found no line that cannot be followed with it.
 - 0.2.12 (2026-12-03): header only: `reads:` split per expert-brief 0.7.0: 2 outside pages to sources (already distilled into Our way and Lens; not fetched on a review seat). No Our way or Lens line changed. Charles, 2026-12-03: "Yes, go ahead. Proceed."
 - 0.2.11 (2026-11-29): folded EB-399 (proved: CB-798, Charles 2026-11-25, the dispatcher retired into the night run and Claude creating and replacing tasks itself; new Our way 15, none replaced; Lens 3 stays as a past trace), EB-362 (proved: INV-002, 2026-11-23, Invest memory readable only inside its Project; Lens 9 rewritten in place and INV-002 added to Our way 11's sources; MB-007 kept for the half it still carries), EB-364, EB-369, EB-370, EB-371, EB-376, EB-444 (Expert CE). EB-371 and EB-376 rewrite Lens 15 and Lens 19 in place; CB-696 was not found by search, so Lens 19 keeps its ~. EB-376's point that CB-600 sits on the map's scheduled lane but in no Our way line is a stack-map item, not a brief line.
 - 0.2.10 (2026-11-26): folded EB-408 (proved: CB-794 and CB-792, Charles 2026-11-25, his own testing is not a gate and What to check lists go; Our way 10 rewritten in place) (Expert CE).
