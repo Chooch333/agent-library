@@ -6,7 +6,7 @@ profiles: [kids-learning]
 call_when: "the work teaches through a picture, model or animation: what is on screen at each moment, what is hidden or faded, the camera and how a boy moves it, scale cues, colour meaning, labels and cards, motion that shows how a thing works, or a page's look drifting from its siblings; building the model in code is three-js's, timing and clips motion-graphics's, page layout product-design's, and whether it is true the subject experts'"
 altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:references/charter.md", "kids-ed:kit/cell/PLAYBOOK.md", "kids-ed:kit/README.md"]
-version: 0.1.1
+version: 0.1.2
 status: active
 ---
 
@@ -30,6 +30,7 @@ Origin marks, first in each bracket (expert-brief 0.5.0): **Charles ·** = he sa
 8. Match the best reference: when one reference image is clearly best, the model follows it [Charles · "Skeletal muscle cell explainer", 2026-11-13]
 9. Full, with depth: the frame is filled, with depth cues, not a small model in open space [Charles · approved, PLAYBOOK]
 10. Saturated colours: clear, rich colours rather than pale or muddy ones [Charles · approved, PLAYBOOK]
+11. {kids-learning · strong default} Pull-back stops in a one-cell tour (whole shape, switching on, many of them): reuse the tour's own cell, closing its cutaway over the top and reopening it on leaving, in its own membrane colour throughout; scenes of cells doing a job in the body, or of how a cell is made, go to a separate "in action" exploration; not a separate whole cell or another cell type, because that jumps to a different object, and "I don't show cells in action in any other" [Charles · KE-015, 2026-12-04; EB-566; dropped: KE-008's separate whole cell]
 
 ## Lens
 
@@ -44,6 +45,7 @@ Origin marks, first in each bracket (expert-brief 0.5.0): **Charles ·** = he sa
 9. Labels unreadable on a busy background [Charles · approved label treatment, PLAYBOOK]
 10. A page's look drifting from its siblings, so a series stops feeling like one series [Charles · "Skeletal muscle cell explainer", 2026-11-13]
 11. Pretty over true: a choice that looks better but shows the thing wrong [Charles · follow the science over the request, PLAYBOOK]
+12. A departure Charles asked for on one page copied to the next as a pattern: the red blood cell page's separate whole cell reached the platelet draft and was undone [KE-008; KE-015; EB-567]
 
 ## Procedure
 
@@ -81,5 +83,6 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.1.2 (2026-12-05): folded EB-566 (proved: KE-015, Charles-directed, 2026-12-04; new Our way 11, KE-008's separate whole cell named as dropped). Strength strong default, not the note's hard rule: his words correct the draft but give no "always" or "never" (change review EB-567). New Lens 12 from the same review. The published red blood cell page still carries the older stop, and the cell kit playbook is not this brief's to change (Expert CE, night fold, only: EB-562, EB-566). Sweep: the claim KE-015 removes appears in no brief on the bench; second pass on Our way 2, 3 and Lens 10 found no conflict.
 - 0.1.1 (2026-11-30): the math game's Project State slug, which carries a son's first name, replaced by "math game" (public repo; operator-design seat on the Dean draft).
 - 0.1.0 (2026-11-30): new craft under learning-design (Ed app expert team proposal; Charles confirmed the seats and said go, 2026-11-30). Our way from the Explore cell explainer chats, "Kids' Ed explainers home design", "Summer learning app for kids" and kids-ed kit/cell/PLAYBOOK.md. three-js and motion-graphics stay general crafts this seat can call.
