@@ -7,7 +7,7 @@ call_when: "Charles asks for an expert, no expert on the index matches a call, o
 altitude: [grow, change-review]
 reads: ["agent-library:references/charter.md", "agent-library:references/expert-brief.md", "agent-library:references/expert-deep-dive.md", "agent-library:references/skill-design-framework.md", "agent-library:experts/INDEX.md", "agent-library:experts/<captain>/BRIEF.md (the captain the proposal names)", "agent-library:skills/expert-desk/profiles/", "agent-library:skills/expert-desk/references/seat-template.md (Change review seat)"]
 sources: ["https://arxiv.org/html/2606.05976v1", "https://arxiv.org/pdf/2512.05858", "https://arxiv.org/abs/2604.02460", "https://arxiv.org/abs/2407.00215", "https://search.isc.ac/inventory/49/1384039.htm"]
-version: 0.5.0
+version: 0.5.1
 status: active
 ---
 
@@ -19,7 +19,7 @@ The expert at making experts, and the reviewer of every change to an existing ex
 
 1. Two experts whose lenses flag the same things; a review perspective exists so each reader stands in for one stakeholder, ~ and finds what the others miss [Shull, Rus, Basili 2000, PBR abstract; ~ the second clause is not in the abstract, and "less overlap finds more" is Basili et al. 1996, not opened]
 2. A craft with no captain to pull it; captain only if it would ever need to overrule a captain [Charles 2026-11-02, plan "Asked for"; framework doc "Three tests"]
-3. A lens line with no source, or a source cited for a claim its opened text does not make (seed line 2's overlap claim; seed line 12's length claim) [TH-136 provenance check; deep dive 2026-11-02]
+3. A lens line with no source, or a source cited for a claim its opened text does not make (seed line 2's overlap claim; seed line 12's length claim); ~ the same holds for an Our way line: one that overstates or misreads the record it cites goes live as settled practice and is repeated at every seat; the first weekly Expert CE run found four within days of the stack wiring team landing (lanes Our way 5 and 6, services Lens 3, github-integrations Our way 2) [TH-136 provenance check; deep dive 2026-11-02; EB-019; EB-020; EB-047; EB-031; EB-150; EB-161]
 4. An expert built before any gap showed; three tests first: enough specific failures to fill a lens can be written, it will be used more than once, no overlap with an existing lens [framework doc "Three tests"; skill-design-framework Q11]
 5. A call_when too vague to route on, or so broad it always fires; the desk routes on that one line and nothing else [plan Appendix A expert-brief.md header; TH-134 line 14]
 6. A corner drawn so narrow the seat withholds what it knows: narrow role instructions made a model decline a share of its trials [Wharton GAIL Dec 2025, refusals]
@@ -37,6 +37,7 @@ The expert at making experts, and the reviewer of every change to an existing ex
 18. A job attached to an expert because a chat once did it while seated as that expert: the check job rode on this brief from dry run 1 until Build 64 moved it to the skill that writes [TH-136 "ROSTER CHECK"; Build 64]
 19. Teammates grown in one run, each blind to the others, claim the same corner, and two crafts joining one captain each rewrite its brief; one chat seeding two briefs in a day already shared lines [TH-139; Charles 2026-11-03, Build 65]
 20. A craft built as a critic only: a lens of what goes wrong and no Our way, so it cannot say how Charles does the job or what he already decided, and every design chat re-derives it [Charles 2026-11-03, expert CE design chat; expert-brief.md 0.2.0]
+21. ~ A domain expert in a field Charles cannot check himself, grown with no anchor sources: it needs two to three sources Charles or a practitioner names, at least one the expert can open at run time, and one read of its lines by someone who does that work; without them it is a reading list, not an expert [Charles 2026-11-09 as the note records it: likes the anchoring principle, wants two to three sources; ~ the practitioner read and the run-time rule are inferred; EB-150; TH-155; EB-160]
 
 ## Procedure
 
@@ -76,6 +77,7 @@ Speculate past what you read; pad to the cap; soften a gap; advise outside your 
 
 ## Changelog
 
+- 0.5.1 (2026-12-06): folded EB-161 (Lens 3 rewritten in place to cover Our way lines), EB-160 (new Lens 21) (Expert CE). Neither rests on a record this run could confirm beyond the notes, so both land as ~ Lens lines. Change review EB-644 (ai-system-design) read: it would soften EB-160's practitioner read and drop its example; update mode folds the note as written.
 - 0.5.0 (2026-12-03): reviews every change to an existing expert (desk How — change review): call_when widened, altitude gains `change-review`, fifth output. Advisory, never blocks; verdict, why, what it is after, another way, always. A change to roster-builder itself goes to ai-system-design. No Our way or Lens line changed. Charles, 2026-12-03 voice call (EB-553): "present it to the designer for the expert"; "Execute on the plan we just described."
 - 0.4.2 (2026-12-03): header only: `reads:` split per expert-brief 0.7.0: 5 outside pages to sources (already distilled into Our way and Lens; not fetched on a review seat). No Our way or Lens line changed. Charles, 2026-12-03: "Yes, go ahead. Proceed."
 - 0.4.1 (2026-11-04): lens 10 reworded for a bench with no upper limit on Our way or Lens (expert-brief 0.4.0): the test is the source, not the count; a sourced line is never merged or cut for length, and whether a corner is two experts is the three tests' call. Charles 2026-11-04.
