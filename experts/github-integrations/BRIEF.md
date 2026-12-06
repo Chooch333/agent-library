@@ -7,7 +7,7 @@ call_when: "the work runs, changes, dispatches or chains a GitHub Actions workfl
 altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:references/gotchas.md", "cbrain:concepts/stack-map.md (lanes: github-action; world-graph and github-mcp dots)", "agent-library:skills/checkpoint-deploy/SKILL.md", "agent-library:skills/wire-new-app/SKILL.md"]
 sources: ["https://docs.github.com/en/actions/writing-workflows/choosing-what-your-workflow-does/control-the-concurrency-of-workflows-and-jobs", "https://docs.github.com/en/actions/writing-workflows/choosing-when-your-workflow-runs/events-that-trigger-workflows", "https://docs.github.com/en/actions/managing-workflow-runs-and-deployments/managing-workflow-runs/skipping-workflow-runs"]
-version: 0.2.5
+version: 0.2.6
 status: active
 ---
 
@@ -37,7 +37,7 @@ GitHub used as a worker and as a store: workflows, dispatch, concurrency, branch
 
 ## Lens
 
-1. Silence read as success: Actions goes dark through the billing lock or a disabled workflow (dispatch refused, no run created), and nobody lists recent runs before trusting a trigger [gotchas; CB-427; CB-502]
+1. Silence read as success: Actions goes dark through the billing lock or a disabled workflow (dispatch refused, no run created), and nobody lists recent runs before trusting a trigger; ~ a green run is not proof either: a step that swallows an error and carries on (the graph-mirror export hit a server error on a duplicate-key upsert, stayed green and left the mirror half-written) needs its output checked against the source [gotchas; CB-427; CB-502; CB-898; EB-588]
 2. A concurrency group trusted to hold every waiting run: by default one run waits, and an older waiting run is cancelled when another queues [GitHub concurrency docs, read 2026-11-03; CB-406 item 5]
 3. Two builds editing one repo or file at once: a 409 race mid-build, or branches that fast-forward-only merges cannot reconcile [c-stack 17; WG-085; CB-291]
 4. A large matched block replaced, silently deleting what sat inside it, or an anchor swallowing the opening of the next block [CB-045; E-192]
@@ -53,6 +53,7 @@ GitHub used as a worker and as a store: workflows, dispatch, concurrency, branch
 14. A Node `fetch()` step failing on runners over IPv6 while curl steps pass [CB-144]
 15. ~ A self-hosted runner on Windows installed as a service when its job needs a desktop window or the graphics card; the setup in use is one repo, a login-start shortcut and Idle on the repo's Runners page as the sign of life, and the service limit is assumed, not tested here [GitHub docs, adding self-hosted runners, read 2026-11-09; TH-154; EB-170]
 16. Self-hosted runner minutes assumed to be billed or to draw down the included minutes: GitHub's billing page lists them as free and outside included usage, a per-minute fee was announced and then postponed, so the page is re-read before a design leans on it [GitHub Actions billing docs and changelog of 2025-12-16, read 2026-11-09; EB-171]
+17. ~ A graph writer that commits a growing SQLite or other binary file reaches GitHub's hard per-file size limit: the push is refused and the whole run's output is stranded, a re-run fails the same way, and a vacuum won't help when the rows are real; look for tables appended every run and put a size guard before the push [CB-598; plan 9d921c44, succeeded; EB-587]
 
 ## Procedure
 
@@ -90,6 +91,7 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.2.6 (2026-12-06): folded EB-587 (proved: plan 9d921c44 succeeded, lesson CB-598; new Lens 17), EB-588 (Lens 1 widened in place to a green run whose step swallowed an error) (Expert CE). Sweep: the fold removes no claim; the second pass found no line that cannot be followed with Lens 17.
 - 0.2.5 (2026-12-03): header only: `reads:` split per expert-brief 0.7.0: 3 outside pages to sources (already distilled into Our way and Lens; not fetched on a review seat). No Our way or Lens line changed. Charles, 2026-12-03: "Yes, go ahead. Proceed."
 - 0.2.4 (2026-11-15): folded EB-210 (proved: world-graph nightly.yml read, WG-233, Build 72), EB-157 (proved: yt-relay workflows and vercel.json read, Build 72), EB-197 (proved: TH-219), EB-191 (proved: github-mcp-server route.ts read; C-J-261) (Expert CE). Our way 2 now agrees with intake Our way 9, which never said the video step waits for a hand run.
 - 0.2.3 (2026-11-10): origin mark on every Our way line (4 Charles, 13 Claude), from each line's existing sources; `~ field default` becomes `field ·`. Build 77, BB-2026-11-09-expert-fold-rule (expert-brief 0.5.0).
