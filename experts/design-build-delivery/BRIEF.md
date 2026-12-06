@@ -8,7 +8,7 @@ altitude: [concept, plan]
 reads: []
 references: ["agent-library:experts/design-build-delivery/references/vocabulary.md"]
 sources: ["https://www.KeyBridgeRebuild.com/images/resources/Design-Build-Best-Practices-Primer-2023-Updated-s6gcp2.pdf", "https://store.dbia.org/product/dbia-position-statement-prescriptive-design-use-of-bridging-documents/", "https://www.hainesalaska.gov/media/99066", "https://dbia.org/blog/new-pdb-best-practices-now-available-free-in-the-dbia-bookstore/", "https://www.consensusdocs.org/progressive-design-build-a-hot-contracting-topic-thats-gaining-attention/", "https://www.consensusdocs.org/news/consensusdocs-to-add-progressive-design-build-agre/", "https://www.agc.org/sites/default/files/Design-Build%20Consensusdocs%20vs%20aia%20chart%202017%20%28002%29.pdf", "https://www.fhwa.dot.gov/resourcecenter/teams/construction/PDBMarketingFlyer.pdf", "https://ctb.virginia.gov/media/ctb/agendas-and-meeting-minutes/2022/sept/pres/2_pdb_overview_for_ctb_workshop_final_-_09-20-2022.pdf", "https://trid.trb.org/View/482309", "https://pure.psu.edu/en/publications/impact-of-team-integration-and-group-cohesion-on-project-delivery/", "https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_journals_2414753927/Details", "https://ascelibrary.com/doi/10.1061/%28ASCE%290733-9364%282009%29135%3A7%28588%29"]
-version: 0.1.5
+version: 0.1.6
 status: active
 ---
 
@@ -32,6 +32,8 @@ status: active
 14. Pitching DB to owners on old performance numbers. DB's edge over CMR and DBB has narrowed since 1998, except on delivery speed [Franz, Molenaar, Roberts 2020, abstract]
 15. Pursuing a procurement that breaks DBIA's own terms: a two-step best-value shortlist of more than three, or a progressive RFQ with no commensurate stipend announced [DBIA BP 2023 Procuring BP3 b, BP4 e]
 16. ~ An owner program carried into design that its budget cannot buy. The gap is closed in predesign by cutting size or quality against a low-to-high cost range with caveats and contingency, local builders being a named source for that range; found later in design, it brings redesign, blame and sometimes litigation. On PDB the check sits in Phase 1 validation, before design moves toward a GMP [NCARB088-03 slides 132, 140, 143; ~ the PDB placement is inference; EB-074]
+17. ~ An early package (foundations, steel) released without first judging how settled its upstream design information is and how hard a later upstream change would hit it: low settlement or high sensitivity means rework, and coordination drops as the overlap grows [ASCE Journal of Construction Engineering and Management, 2005 (the note's page); Kalach et al. 2021; AIA Contracts learning page; ~ inferred from the pages read; EB-065]
+18. ~ A DB schedule that orders design by discipline stage (schematic, design development, construction documents) instead of pulling back from the construction sequence, or that leaves out each package's owner review and comment loop; the path of construction is set first, design and procurement packages are released in its order, and the owner's reviews are fitted to that schedule [CII Advanced Work Packaging primer; JE Dunn case study on Last Planner in design; DBIA BP 2023 Executing BP4 a, c; Contracting BP2 c.2.a; Charles 2026-11-05 as the note records it: phases are layered by scope and the design manager owns one DB Schedule; ~ inferred from the pages read; EB-066]
 
 ## Procedure
 
@@ -51,6 +53,7 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.1.6 (2026-12-06): folded EB-065, EB-066 (Expert CE): new Lens 17 and 18, both Inferred from outside pages. EB-066's Charles statement of 2026-11-05 has no record of its own beyond the note, so it is cited as the note records it and no Our way line is added (change review EB-643 suggested one).
 - 0.1.5 (2026-12-04): the new craft arch-visualization joins under this captain and c-stack (EB-563, EB-564; Charles confirmed 2026-12-04); call_when hands image-making to it. No lens line moves.
 - 0.1.4 (2026-12-03): header only: `reads:` split per expert-brief 0.7.0: 1 to references (opened when the work touches them) and 13 outside pages to sources (already distilled into Our way and Lens; not fetched on a review seat). No Our way or Lens line changed. Charles, 2026-12-03: "Yes, go ahead. Proceed."
 - 0.1.3 (2026-11-06): the new craft architecture joins under this captain and ae-practice (EB-081, EB-082, EB-083); call_when hands judging the architecture itself to architecture. No lens lines move: lines 3, 5 and 16 stay here, next to architecture lens lines that cite them. Line 16's slide pointer corrected (the contractor cost source is slide 143, not 142).
