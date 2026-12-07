@@ -282,6 +282,11 @@ Plain English in the Project State note. Charles is not
 technical. One technical clause per point, max.
 
 ## Changelog
+- **v1.6.4** (2026-12-07) -- Step 3c: a reused entity stays out of
+  `entities[]`; its facts name its `uuid` directly, and `entities[]`
+  lists only new entities. Re-listing an existing entity under another
+  spelling no longer renames it: the loader keeps the existing node and
+  flags the alias. BB-2026-12-06-graph-ids night revision, round two.
 - **v1.6.3** (2026-12-07) -- Step 3c names the action, not the result:
   make every new id with one Bash call (`python3` uuid4 x N), copy each
   from its output once, never type one, and if the call fails leave the
