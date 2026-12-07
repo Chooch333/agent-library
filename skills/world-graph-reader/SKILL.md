@@ -1,6 +1,6 @@
 ---
 name: world-graph-reader
-version: 1.6.3
+version: 1.6.4
 status: active
 triggers: ["world-graph-reader run"]
 owner: Charles
