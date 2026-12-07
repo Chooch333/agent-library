@@ -99,6 +99,7 @@ Follows `references/thread-checkin.md` (naming convention and when to check in).
 - Closes when: `pass-stills` sets the run `done`, or nothing on it waits on Charles (`close_thread`, closed_how "nothing left for you"; Closing out in `references/thread-checkin.md`)
 
 ## Changelog
+- 0.3.3 (2026-12-07) — The scheduled task was recreated outside any Project as `trig_01BRoXMMsZCJwuVEy2ZXpU9t`; the old `trig_01E8MroafhN6j3BXVSh5A2AD` was deleted 2026-12-07. The new task is not yet bound to the laptop, and repo access from its runs is unverified (see The scheduled task).
 - 0.3.2 (2026-11-26) — Header fix: the triggers line is written as one quoted item so the header parses as YAML (it failed at line 4). Wording unchanged in meaning; status stays draft. Build 78.1 (BB-2026-11-10-closing-out-followup).
 - 0.3.1 (2026-11-10) — Build 78 (BB-2026-11-09-closing-out): the card finish no longer waits on Charles clicking Done; it closes itself once nothing on it waits on him (references/thread-checkin.md 0.4.0, Closing out).
 - 0.3.0 (2026-10-27) — FBX path runs: intake.py and render_revit.py steps replace the 'not built yet' stop (Build 53)
