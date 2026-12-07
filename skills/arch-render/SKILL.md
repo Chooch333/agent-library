@@ -89,7 +89,7 @@ Grass instanced on a fixed rectangle (visible edge in the aerial; covered the wa
 ## AI finish pass (draft, not yet run by Claude)
 Charles did this by hand with ChatGPT and judged it very successful (a plaza model with photo-wrapped buildings; ChatGPT cleaned the whole image to read as a photo). On his subscriptions it costs nothing extra. FAW client renders may be sent for this pass ("Yes, Ok to sent images." Charles, 2026-12-04, decision EB-560); the ask-another-model rule against sending client work covers asking for a model's view, not this. Getting to the page follows `references/browser-use.md`.
 1. The still has passed its checks and is filed.
-2. Open ChatGPT or Gemini in a new tab. Gemini is his pick for images when both would do.
+2. Open ChatGPT in a new tab: it fills the finish slot today. Claude or Gemini may take the slot only after a side-by-side on the same approved render (arch-visualization Our way 2-3; decision TH-656).
 3. Get the render to the model. Two routes, both unproven; the first real run tries A, then B, and this section keeps the one that works:
    - **A. Claude carries it**: upload the render into the chat page (the upload tool takes 3.8 MB a call; shrink above that), ask for the finish, download the result through Chrome, bring it back over the PC link and file it beside the render. Needs the PC link up on the PC being driven.
    - **B. The model fetches and saves back** through its own connection to his GitHub (his decision of 2026-11-20 for Gemini). Unproven for image files.
