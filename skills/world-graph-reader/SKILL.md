@@ -104,7 +104,9 @@ Ids: never type a uuid; make them with the Bash call in 3c.
       `Method`, `Metric`, `Topic` -- generic fallback stays on; never
       invent a 9th type or a topical type). For every entity that matches
       a real dedupe candidate from 3b, reuse its existing `uuid` -- never
-      mint a new one for something already in the mirror. Only genuinely
+      mint a new one for something already in the mirror. A reused entity
+      stays out of `entities[]`; its facts name its `uuid` directly.
+      `entities[]` lists only new entities. Only genuinely
       new entities/facts get freshly generated uuids.
       Every new entity's and fact's `uuid` is a fresh uuid4, never a placeholder.
       Never type a uuid yourself. Before writing an article's file, count
