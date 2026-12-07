@@ -1,6 +1,6 @@
 ---
 name: world-graph-reader
-version: 1.6.2
+version: 1.6.3
 status: active
 triggers: ["world-graph-reader run"]
 owner: Charles
@@ -10,7 +10,7 @@ requires: [references/charter.md, references/project-state.md]
 wiring:
   runs: on-its-own
   starts: "daily ~13:00 UTC schedule"
-  runs_in: cowork
+  runs_in: claude-code
   reads: [rss-queue, graph-mirror]
   writes: [world-graph-load-file]
   stack: []
@@ -48,6 +48,8 @@ against the API.
 ## Each run, in order
 
 Read `references/charter.md` before the first step.
+
+Ids: never type a uuid; make them with the Bash call in 3c.
 
 1. ORIENT -- read live, keep nothing cached:
    a. `pipeline/entity_types.py` in `Chooch333/world-graph`, or
@@ -103,12 +105,17 @@ Read `references/charter.md` before the first step.
       invent a 9th type or a topical type). For every entity that matches
       a real dedupe candidate from 3b, reuse its existing `uuid` -- never
       mint a new one for something already in the mirror. Only genuinely
-      new entities/facts get freshly generated uuids. Every new entity's
-      and fact's `uuid` is a fresh uuid4, never a placeholder -- not a
-      counter or short id like f0001, not a made-up pattern like
-      b1a1c001-0002-4000-8000-idcbrief00001, and never reused across
-      entities, facts or files. The loader refuses any other id, and a
-      reused fact id makes several different facts share one id.
+      new entities/facts get freshly generated uuids.
+      Every new entity's and fact's `uuid` is a fresh uuid4, never a placeholder.
+      Never type a uuid yourself. Before writing an article's file, count
+      the new entities and new facts it needs (N) and make their ids with
+      one Bash call, `python3 -c "import uuid; [print(uuid.uuid4()) for _ in range(N)]"`,
+      then copy each id from that output and use it once. Never reuse one
+      across entities, facts or files. An id written by hand is a
+      placeholder even when it looks like a uuid4 (…1a2b3c4d5e07, …5e08),
+      and it can collide with another fact's; the loader refuses ids that
+      are malformed or already taken. If the Bash call fails, leave the
+      item pending, never type ids instead, and say so in the step 7 note.
    d. Self-audit each fact's faithfulness against the source article text
       read in 3a -- the same verdict schema `auditor/judge.py` uses
       (`verified_against_source` / `quarantine` + one-sentence
@@ -126,7 +133,7 @@ Read `references/charter.md` before the first step.
       `{article_id, summary, entities: [{uuid, name, type, summary,
       attributes}], facts: [{uuid, source_uuid, target_uuid, fact,
       valid_at, verdict, reasoning, invalidates}]}` (`uuid` on entities
-      and facts: fresh uuid4, see 3c). Read the commit back
+      and facts: from the Bash call in 3c). Read the commit back
       to verify it landed (write-before-done) before flipping the queue
       entry.
 
@@ -273,6 +280,17 @@ Plain English in the Project State note. Charles is not
 technical. One technical clause per point, max.
 
 ## Changelog
+- **v1.6.3** (2026-12-07) -- Step 3c names the action, not the result:
+  make every new id with one Bash call (`python3` uuid4 x N), copy each
+  from its output once, never type one, and if the call fails leave the
+  item pending. The same rule sits near the top of "Each run, in order",
+  and 3e's schema line points to the Bash call. After v1.6.2, 36 node and
+  40 fact ids were found typed by hand in sequential patterns; they are
+  uuid4-shaped, so the shape check passed them, and the loader now also
+  refuses ids already taken. Wiring `runs_in` corrected from cowork to
+  claude-code: the Reader runs as the Claude Code cloud scheduled task
+  "World Graph Reader" (cbrain `concepts/stack-map.md`).
+  BB-2026-12-06-graph-ids night revision (seat report WG-331).
 - **v1.6.2** (2026-12-07) -- Step 3c: every new entity's and fact's
   `uuid` is a fresh uuid4, never a placeholder (f0001, made-up patterns)
   and never reused; step 3e's schema line says so. On 2026-12-05 reused
