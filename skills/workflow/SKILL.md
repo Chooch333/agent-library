@@ -79,9 +79,8 @@ As many Build Briefs as the work needs (arch renders took eleven), each a normal
 ## 5. Rehearse, then canonize
 The last brief's last acceptance check is a **cold-start rehearsal**: a fresh chat, Charles's one sentence, real input, no help; the finish line met inside the touch budget; Charles's minutes counted; a fix list.
 
-A workflow is **canonized** when the rehearsal passes and Charles says it's approved. Then, in one daytime step:
+The use-case skill already lands `status: active` when it's built (item 1); Charles's rehearsal is review, not a gate (CB-794, CB-784: built means done). A workflow is **canonized** once the rehearsal has run and any fixes it found have landed. Then, in one daytime step:
 - screen: the `workflows` row's status goes `in-design` → `live` (`testing` while rehearsals run);
-- the use-case skill's `status: draft` → `active`, changelog line "canonized <date>";
 - one Project State decision on total-harness: "<Title> workflow canonized" with the rehearsal's minutes and fix list.
 Lessons from runs after that go into the use-case skill; lessons about making workflows go into this skill.
 
