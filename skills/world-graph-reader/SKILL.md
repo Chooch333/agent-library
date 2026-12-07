@@ -1,10 +1,10 @@
 ---
 name: world-graph-reader
-version: 1.6.1
+version: 1.6.2
 status: active
 triggers: ["world-graph-reader run"]
 owner: Charles
-updated: 2026-11-20
+updated: 2026-12-07
 source: BB-2026-09-13-world-graph-reader (DA session 2026-09-13, feed-reader redesign); pattern copied from skills/stack-advisor/SKILL.md v1.3.0
 requires: [references/charter.md, references/project-state.md]
 wiring:
@@ -103,7 +103,12 @@ Read `references/charter.md` before the first step.
       invent a 9th type or a topical type). For every entity that matches
       a real dedupe candidate from 3b, reuse its existing `uuid` -- never
       mint a new one for something already in the mirror. Only genuinely
-      new entities/facts get freshly generated uuids.
+      new entities/facts get freshly generated uuids. Every new entity's
+      and fact's `uuid` is a fresh uuid4, never a placeholder -- not a
+      counter or short id like f0001, not a made-up pattern like
+      b1a1c001-0002-4000-8000-idcbrief00001, and never reused across
+      entities, facts or files. The loader refuses any other id, and a
+      reused fact id makes several different facts share one id.
    d. Self-audit each fact's faithfulness against the source article text
       read in 3a -- the same verdict schema `auditor/judge.py` uses
       (`verified_against_source` / `quarantine` + one-sentence
@@ -120,7 +125,8 @@ Read `references/charter.md` before the first step.
       the sibling brief this role hands off to):
       `{article_id, summary, entities: [{uuid, name, type, summary,
       attributes}], facts: [{uuid, source_uuid, target_uuid, fact,
-      valid_at, verdict, reasoning, invalidates}]}`. Read the commit back
+      valid_at, verdict, reasoning, invalidates}]}` (`uuid` on entities
+      and facts: fresh uuid4, see 3c). Read the commit back
       to verify it landed (write-before-done) before flipping the queue
       entry.
 
@@ -267,6 +273,11 @@ Plain English in the Project State note. Charles is not
 technical. One technical clause per point, max.
 
 ## Changelog
+- **v1.6.2** (2026-12-07) -- Step 3c: every new entity's and fact's
+  `uuid` is a fresh uuid4, never a placeholder (f0001, made-up patterns)
+  and never reused; step 3e's schema line says so. On 2026-12-05 reused
+  stand-in fact ids made 34 different facts share 7 ids; the loader now
+  refuses any other id. BB-2026-12-06-graph-ids (PL-048).
 - **v1.6.1** (2026-11-20) -- Every run reads `references/charter.md`
   before the first step (CB-613). Build 87 (BB-2026-11-19-stop-false-asks).
 - **v1.6.0** (2026-11-04) -- Step 3a: on a `kind: rollup` article keep
