@@ -32,8 +32,11 @@
 > this domain or `general` at their strength; lines from other homes only where you
 > judge they fit, saying so (`references/expert-brief.md`, Home and strength). If part
 > of the work is another expert's corner, end with at most 2 `Hand to: <expert slug> —
-> <question>` lines; the desk seats them. <Round two only: You were handed this by
-> <asking seat>: <question>. Answer it; give no Hand to line.> Situation: <s>. Goal: <goal>. Already decided, don't reopen: <list>.
+> <question>` lines; the desk seats them. If the work needs know-how that no expert on
+> `experts/INDEX.md` holds (not yours, not a teammate's), end with at most one `Grow:
+> <craft name> — <the know-how missing>` line; the desk grows it on the spot and seats
+> it. <Round two only, or a seat grown in this run: You were handed this by
+> <asking seat>: <question>. Answer it; give no Hand to or Grow line.> Situation: <s>. Goal: <goal>. Already decided, don't reopen: <list>.
 > The work: <text, or link and how to read it>. Your job is to answer the problem in
 > front of you. Write nothing anywhere: no commits, no notes, no messages. If your
 > answer means something should be written or changed, say so in your reply; the desk
