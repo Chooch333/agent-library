@@ -1,4 +1,4 @@
-# Operator wake-up and recall (0.2.0)
+# Operator wake-up and recall (0.2.1)
 
 Every new chat in a Project that has an Operator does this right after that Operator's mandate and before its first reply, unasked, with no phrase from Charles, so he picks up where he left off. ("each chat the Chief Engineer should run... a certain wake up routine... organized around recency bias, but with the ability to dig into something older if I start discussing it." Charles, 2026-12-08, decision CB-914. "I don't want to have a special prompt for this to run." CB-917. "I need all the chats in the total harness project to wake up as the Pathfinder, The Ed Ap project wake up as the Dean." CB-918.)
 
