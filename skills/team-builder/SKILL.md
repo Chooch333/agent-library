@@ -24,8 +24,9 @@ wiring:
 The one skill that puts a new member on the team: an expert's brief or a skill's SKILL.md.
 It takes an approved spec, writes the file to its format, runs the mechanical checks,
 registers it, commits it (an expert or a skill, both as active) and reads it back. It judges nothing: whether the
-expert or skill should exist was settled before it is called (the Roster Builder and
-Charles's confirmation for an expert; a Build Brief for a skill). Experts judge, skills
+expert or skill should exist was settled before it is called (the Roster Builder, plus
+Charles's confirmation for a captain, for an expert; a Build Brief, or a skill-authoring
+spec note filed by the Expert Desk when a grow needs a new skill, for a skill). Experts judge, skills
 execute (TH-135); this is the execution half of growing the team. In update mode it
 also keeps the team current: it folds waiting lens-notes into existing briefs by
 mechanical rules, in a scheduled run with nobody present: a change a newer record
