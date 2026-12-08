@@ -24,7 +24,7 @@ Chrome lists his browsers only as "Browser 1", "Browser 2", "Browser 3" and so o
 | Device id | PC | Confirmed |
 |---|---|---|
 | `4379809c-c9a3-43d8-b323-1f153ce55980` | Work PC | Charles, three-site sweep, 2026-11-25 (he saw Weather.gov) |
-| `09d7cdd3-26d0-465e-ab6c-db2822f87102` | Unknown | Matched to the work PC by a test tab on 2026-11-24, but on 2026-11-25 Charles at his work PC did not see its tab. Not his work PC that day |
+| `09d7cdd3-26d0-465e-ab6c-db2822f87102` | Unknown | Matched to the work PC by a test tab on 2026-11-24, but on 2026-11-25 Charles at his work PC did not see its tab. Not his work PC that day. 2026-12-07 evening: the only browser connected, and Charles saw its tabs (PC not named) |
 | `1257f9d2-0e31-4b05-a6da-dfc3f91f43ca` | Unknown | First seen 2026-11-25; its tab was not on the work PC |
 
 1. **List** the connected browsers. None: say Chrome isn't open on any PC, ask him to open it, stop.
