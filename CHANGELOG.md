@@ -2,6 +2,8 @@
 
 History of routing changes to `AGENT.md`, newest first. Moved out of AGENT.md on 2026-10-15 (Build 39). Older lines keep their original wording.
 
+- **2026-12-08** — App Build registered (`skills/app-build` 0.1.0; Charles, 2026-12-08: "1) yes"; decisions EB-683, EB-680, EB-692, EB-694): new "Apps (any)" row, `Build app: <app>` → `skills/app-build/SKILL.md`; new disambiguation line "Build app vs the rest"; the Dean line names App Build and the Apps row among the makers' openers; natural sequence "From idea to app". Screen Maker 0.2.0 fitted to it (plan first, Sketch and Look modes, Pins). One Workflows card, App Build (cbrain `workflows` row, kind chat, in-design).
+
 - **2026-12-08** — Screen Maker registered (`skills/screen-maker` 0.1.0, decision EB-672): new "Screens (any app)" row; the design-consultation, design-shotgun and design-html rows removed (their design phrases moved to Screen Maker; "generate HTML", "write the HTML", "what should this look like" and "design from scratch" dropped); natural sequence and the design and Dean disambiguation lines updated.
 
 - **2026-12-08** — No routing change. Grow on the spot (expert-desk 0.10.0; Charles, 2026-12-08: "agreed, change rule", EB-673). "Every chat, every message — experts": when Charles calls work in a field weak, wrong or missing and no active expert covers it, the chat grows the expert on the spot and seats it (a craft with no stop, a captain with his one yes asked now). "Charles's corrections and decisions": with no captain's field covering a rule, the chat grows the expert instead of filing a `grow-ask`; only a chat without helpers files one, with a Next steps card.
