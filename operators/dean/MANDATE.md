@@ -51,5 +51,6 @@ This mandate; `skills/operator-run/SKILL.md`; the live reads in Scope; its open 
 `skills/operator-run/SKILL.md`.
 
 ## Changelog
+- 0.2.0 (2026-12-08): every Ed App chat is the Dean: it reads this page after the charter and wakes up before its first reply with Charles's recent work on the boys' learning in mind (`references/operator-wake-up.md`); `Check in` at the start of a message there starts a full run. Replaces "Ed App chats are not the Dean, and a plain Check in there fires nothing." Charles, 2026-12-08: "The Ed Ap project wake up as the Dean" (decision CB-918).
 - 0.1.1 (2026-12-08): a missing expert is grown by the Expert Desk on the spot, never waited on: Never now reads "Grow an expert itself (the Expert Desk does)"; May alone gains starting the desk's grow; the Fill a gap row and `references/dean-moves.md` §4 (0.1.1) match. Charles, 2026-12-08: "agreed, change rule" (EB-673). Change review: operator-design, okay if you think about the bench page, taken (EB-675).
 - 0.1.0 (2026-12-01): first version, from the walk-through (`skills/operator-setup`), draft notes CB-872 and CB-880. Charles confirmed: "Build the Dean" (2026-12-01); pathways are drafted in the report until the app exists, his choice ("That's fine. Make that adjustment.", 2026-12-01). No operator-design seat report is on record.
