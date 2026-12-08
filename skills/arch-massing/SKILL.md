@@ -20,6 +20,8 @@ wiring:
 
 Turns a 2D plan set into a white-box 3D model Charles can check against the sheets. Gate 1 reads the sheet index and scale. Gate 2 builds the model, with openings, and every part named and typed.
 
+In the arch render workflow (`skills/arch-render`, the six-slot walk) this skill is the `read-plan-set` part of slot 1 (`skills/arch-render/parts/read-plan-set.md`) and its takeoff is the input of the `model-from-drawings` part of slot 2 (`skills/arch-render/parts/model-from-drawings.md`).
+
 ## Default reader: the takeoff (Build 35)
 - On the Pascal route (skill `arch-renders-run`) the sheets are read into a **takeoff**: `arch-renders/pipeline/pascal/takeoff.schema.json`. Every number is `{v, src}` with the sheet it came from, or `src: "assumed"`; finishes map to material library slugs with their sheet.
 - A fresh checker agent grades the takeoff against the sheets, at most two fix rounds. `generate.mjs` turns it into the Pascal scene.
