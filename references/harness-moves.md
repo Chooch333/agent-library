@@ -3,7 +3,7 @@
 Moves for the Operator at `operators/harness-pathfinder/MANDATE.md`, run by `skills/operator-run/SKILL.md`. A run fetches this page only when its Bench picks one of these moves, and reads only that section. No skill owns the Total Harness plans, the R&D handoffs and the lab files together, so this page sits beside `references/stack-work-moves.md`, whose Rules for every move (matching a chat to its card, paging the chats, five pieces per report, plain words, Inferred day marks) apply here too.
 
 ## Rules for every move
-- Writes nothing but the run's own log rows. No card, brief, question, decision or lab file is written here.
+- Writes nothing but the run's own log rows, except §6 Keep house (cards, decisions and memory lines, as its steps say). No brief, question or lab file is written here.
 - A push is the mandate's (Scope). All the briefs and builds of one speed run are one push: name it once.
 - Never run, check or restart a workflow, and never open a follow-up build for a check.
 
