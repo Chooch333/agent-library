@@ -148,7 +148,7 @@ Follows `references/thread-checkin.md` (naming convention and when to check in).
 - build: the use studied + the tech + "test", e.g. "Flythrough renderer Blender test" (thread_key "tech-review:<tech slug>")
 - Opens when: the first turn, once the tech and its brief are found
 - Checks in: end of every turn
-- Closes when: the R&D Report is filed, and on Adopt now the handoff question is filed too (`close_thread`, closed_how "R&D Report filed")
+- Closes when: the R&D Report is filed (labelled Inferred where I have not confirmed it, never held for my approval), and on Adopt now the handoff question is filed too (`close_thread`, closed_how "R&D Report filed"). The card never waits on Charles (TH-715).
 
 ## Examples
 
