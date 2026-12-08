@@ -161,6 +161,7 @@ A seat still never edits its own brief. A note goes to the expert that owns the 
 no line is owned by two experts.
 
 ## Changelog
+- 0.7.2 (2026-12-08): opening paragraph: a captain's brief is confirmed once by Charles; a craft's is grown on the spot (expert-desk 0.10.0; Charles, "agreed, change rule", EB-673).
 - 0.7.1 (2026-12-03): altitude names `grow` and `change-review`. Charles, 2026-12-03 voice call (EB-553): a change to an expert or an Operator is reviewed by its designer.
 - 0.7.0 (2026-12-03): `reads:` split three ways: reads (always read, internal only), references (depth files, opened when the work touches them) and sources (outside pages, fetched when an answer cites what they back; the CE job re-checks two a week). A must-read list a seat cannot finish teaches it to skip instructions (outside review, 2026-12-02 and its 2026-12-03 follow-up). Every brief migrated mechanically the same day; no Our way or Lens line changed. Seat: ai-system-design. Charles, 2026-12-03: "Yes, go ahead. Proceed."
 - 0.6.0 (2026-12-03): `under` is a home address listing every captain whose field calls
