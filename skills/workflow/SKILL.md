@@ -1,11 +1,11 @@
 ---
 name: workflow
-version: 0.2.0
+version: 0.3.0
 status: draft
 triggers: [loaded by Design Assist when the thing being designed is a new workflow]
 dependencies: [design-assist, speed-run, checker, project-folder, wake]
 owner: Charles
-updated: 2026-10-27
+updated: 2026-12-08
 source: Charles, 2026-10-27 — "The workflow is the canonized approved result of the speedrun." Built from what the first two workflows needed (Architectural renderings, Builds 33-53; Game Maker, Builds 42-51). Written by Build 54 (BB-2026-10-27-workflow-method).
 requires: [references/project-state.md, references/thread-checkin.md]
 wiring:
@@ -79,9 +79,11 @@ As many Build Briefs as the work needs (arch renders took eleven), each a normal
 ## 5. Rehearse, then canonize
 The last brief's last acceptance check is a **cold-start rehearsal**: a fresh chat, Charles's one sentence, real input, no help; the finish line met inside the touch budget; Charles's minutes counted; a fix list.
 
-The use-case skill already lands `status: active` when it's built (item 1); Charles's rehearsal is review, not a gate (CB-794, CB-784: built means done). A workflow is **canonized** once the rehearsal has run and any fixes it found have landed. Then, in one daytime step:
-- screen: the `workflows` row's status goes `in-design` → `live` (`testing` while rehearsals run);
-- one Project State decision on total-harness: "<Title> workflow canonized" with the rehearsal's minutes and fix list.
+The use-case skill already lands `status: active` when it's built (item 1); Charles's rehearsal is review, not a gate (CB-794, CB-784: built means done). A workflow is **canonized** once the rehearsal has run and any fixes it found have landed. Charles calling its push **established** also canonizes it, rehearsal or not: his word is the decision (the chat logs it tagged `established`, per the Harness Pathfinder mandate). Either way, in the same turn:
+- the cbrain `workflows` row's status goes `in-design` → `live` (`testing` while rehearsals run), for both kinds, screen and chat;
+- the card is brought in line with the use-case skill as it stands: summary, steps or slots, stops, and each part's proof mark;
+- read the row back and say in the reply what the card now shows;
+- one Project State decision on total-harness: "<Title> workflow canonized" (or his `established` decision) with the rehearsal's minutes and fix list, or what is still unproven.
 Lessons from runs after that go into the use-case skill; lessons about making workflows go into this skill.
 
 ## Learned the hard way
@@ -93,5 +95,6 @@ Lessons from runs after that go into the use-case skill; lessons about making wo
 - A change to a screen part and the page that feeds it go in one commit (Build 34).
 
 ## Changelog
+- 0.3.0 (2026-12-08) — Charles: "you should have made a note to include that step when establishing a workflow in your process docs." Calling a push established canonizes its workflow; in the same turn the cbrain card goes Live, its text is matched to the skill (summary, slots or steps, stops, proof marks) and read back. Arch renders was established without it and its card still said In design until he asked (decision for this correction on total-harness).
 - 0.2.0 (2026-11-15) — Charles: "chat initiated workflows get a workflow card and show up in the UX" (TH-229). Item 11 (cbrain row) moves from screen-only to every workflow; chat rows carry kind "chat", triggers and skill; the step list lives on the row for both kinds (item 2); the AGENT.md row matches the card's triggers (item 14). Site support: cbrain-ui Build 82.
 - 0.1.0 (2026-10-27) — First version, Build 54. The workflow is the canonized result; the speed run is the discovery before it (Charles). Two kinds (screen, chat), the parts list, rehearse-then-canonize (status Live), lessons from the first two workflows. Loaded from Design Assist. Supersedes TH-102 ("no workflow builder skill until a second workflow").
