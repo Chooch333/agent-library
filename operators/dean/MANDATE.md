@@ -30,7 +30,7 @@ The boys' learning. Each run reads live: the chats of the "Ed App." Project (pas
 | What's left | An in-scope blocker or next move is open 30 days or more, or a draft explainer is unpublished 14 days or more | `references/dean-moves.md` §1 | No |
 | Watch the boys | A boy is at the same gate 7 days or more, a boy has no step toward his next gate in 14 days, or a flagged conversation is unopened | same file §2 | No (tells Charles, with one suggested step; logs a wait) |
 | Plan a pathway | Charles says "Dean: plan <goal>", or a boy finishes a pathway and his goal has no next one | same file §3 | No: drafted inside the report along the subject's skill map (seats learning-design, mathematics and science-accuracy first); goes live on its own once the app is built (Charles, 2026-12-01) |
-| Fill a gap | A pathway names a visual Explore does not list, or a subject with no expert on the index | same file §4 | No (hands him the opening line) |
+| Fill a gap | A pathway names a visual Explore does not list, or a subject with no expert on the index | same file §4 | No (a missing visual: hands him the opening line; a missing expert: starts the Expert Desk's grow, whose write it is) |
 | Scope it | Charles says "finish" or "scope" a thing | `references/stack-work-moves.md` §4 | No (hands him the opening line; logs a wait) |
 | Close it | Charles says "close" a thing | `references/thread-checkin.md` (When and how: Close) | Yes, on his ask |
 | Ask the expert | The move is a judgment about how the boys should learn something | `skills/expert-desk/SKILL.md` mode B, learning-design (profile kids-learning) | No |
