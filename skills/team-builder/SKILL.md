@@ -37,7 +37,8 @@ and only what it may not write goes to him.
 **Fire when:** the Expert Desk reaches grow step G3 with an `expert-draft` note
 (expert mode); the Expert Desk reaches team grow step T4 with a team note, its draft
 notes and a fit note (team mode); a build chat is executing a Build Brief whose `Skills:` header or
-scope names a new skill (skill mode); or the Expert Desk's CE job reaches its Catch-up
+scope names a new skill, or the Expert Desk's grow step G3 hands it a `skill-spec` note
+from a skill-authoring seat (skill mode); or the Expert Desk's CE job reaches its Catch-up
 and fold step (the Sunday 01:00 firing of the scheduled task "Expert CE") with lens-notes
 waiting on `expert-bench` (update mode); or a helper of the night run reaches its fold
 step 6b with `only:` the day's correction lens-notes (update mode with `only:`).
