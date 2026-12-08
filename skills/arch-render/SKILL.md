@@ -1,133 +1,155 @@
 ---
 name: arch-render
-version: 0.2.6
-status: draft
-triggers: [used by builds when an arch-renders run reaches gate 3 (materials stills) or gate 4 (output stills and clip frames); no chat trigger]
-dependencies: [arch-massing, arch-materials, pascal-editor]
+version: 0.3.0
+status: active
+triggers: ["Renders:"]
+dependencies: [arch-massing, arch-materials, pascal-editor, arch-renders-run]
 owner: Charles
-updated: 2026-11-10
+updated: 2026-12-08
 requires: [references/thread-checkin.md, references/browser-use.md]
 wiring:
-  runs: inside-builds
-  reads: [gate-2 model.glb (typed parts), material assignment, site settings, cbrain workflows.conventions (cameras, look), asset kit]
-  writes: [arch-renders outputs/, cbrain workflow_assets, cbrain workflow_gate_results]
+  runs: chat
+  starts: "\"Renders:\" at the start of a message, in any chat, mid-chat included"
+  runs_in: claude-chat
+  runs_in_note: "also used inside builds: arch-renders-run's render recipe is the cycles-stills part (parts/cycles-stills.md)"
+  reads: [what Charles drops in (DWG, plan-set PDF, Revit FBX, survey, site photos, an existing job's front door), the job's HANDOFF.md, cbrain workflows.conventions (cameras, look), asset kit, Chooch333/arch-renders pipeline/]
+  writes: [the job's folder in Chooch333/faw-renders (FAW jobs) or Chooch333/arch-renders jobs/ (personal jobs), arch-renders outputs/ (screen runs), cbrain workflow_assets, cbrain workflow_gate_results]
   stack: [total-harness]
   origin: yours
-  label: Render
+  label: Arch renders
 ---
 
-# Render
+# Arch renders
 
-Turns the passed white-box model plus its material assignment into photo-like exterior stills: real textures, real sky, aimed sun, site, trees, grass, haze. Proven in the render lab of 2026-10-10 (Total Harness chat); Charles judged the result "great" and settled the rendering route.
+Makes still images of buildings and sites for Charles: design options on an existing site, a new building from drawings, or a new building on a real site. One workflow, six slots walked in order. At each slot this skill picks the part (or parts) that fit what Charles dropped in and what he asked for, says which and why in one line, and asks only what the files can't answer. No route through the slots is fixed in advance: parts are picked per job and may be combined (Charles, 2026-12-07: "I don't like committing to 3 paths… I do like the slots though"; slots locked the same day).
 
-Reference implementation: `Chooch333/arch-renders/lab/cycles-house/house.py` (one file, whole scene). Method notes: `lab/cycles-house/README.md`.
+## Trigger
+`Renders:` at the start of a message, in any chat, mid-chat included, with a job's files or a link, or the name of an existing job. Mentioning renders without it loads nothing. Inside builds, arch-renders-run uses the `cycles-stills` part as its render recipe; that use has no trigger.
 
-## Route (settled)
-- **Stills: Blender Cycles, in the cloud workspace.** `pip install --break-system-packages bpy==5.2.2`. CPU only (no graphics card), 2 processors, 7 GB.
-- Ruled out for stills: the browser scene (real-time, visibly game-like) and EEVEE (runs, but software-emulated: 55 s for one cube at 320×180).
-- AI finish pass (gate 4 option): after a still passes its checks, Claude can drive ChatGPT or Gemini in Chrome on Charles's PC to make it read as a photo, per "AI finish pass" below (draft until its first real run). On his subscriptions it costs nothing extra; a paid API route is still a money stop. Downloads and which PC also follow that file.
+## How the walk works
+1. **Read what came in and the direction.** Charles drops material and gives direction together; more direction can come at any slot. Read every file before asking anything. Never ask for another file format (a DWG is read directly).
+2. **At each slot, pick the part(s).** Say which and why in one line ("Slot 2: photo-matched site, because a survey and twelve site photos came in and the ask is options on the existing plaza"). Parts may be combined across what used to be separate routes (for example photo skins on a model from drawings).
+3. **Ask only what the files can't answer**, in one turn: FAW or personal job; options or not; which views matter. Never ask something a file or the message already answers.
+4. **Close calls go to the expert.** When a slot's choice is close, seat the architectural visualization expert (AGENT.md, experts rule). The expert is the judgment; this skill is the house.
+5. **Write as you go.** Every fix and finding goes into the job's `HANDOFF.md` the same turn. Every number is marked verified (with its source) or assumed.
 
-## Asset kit
-Everything comes from Poly Haven (CC0). Textures at 2k JPG with four maps: `diff`, `nor_gl`, `rough`, `disp`. Sky: a `*_puresky_4k.hdr`.
-- The cloud shell cannot reach Poly Haven or ambientCG (checked 2026-10-10). Fetch through **Chrome on Charles's PC** (Claude in Chrome), so Claude handles the save dialog itself. Do not use the Claude app's built-in browser for downloads: its save dialogs need Charles's click, and it allows one automatic download per site.
-- Bundle many files into one download (fetch in the page, concatenate into one Blob with a JSON index, save once), then `device_stage_files` it to the cloud (86 MB staged fine) and unpack.
-- Tile size per texture = Poly Haven API `info/<id>.dimensions` (mm). Use it; never guess scale.
-- Trees and shrubs: EZ-Tree 1.1.0 (npm, MIT) presets exported to glTF from headless Chrome (`@sparticuz/chromium` + `puppeteer-core`, GLTFExporter; wait ~4 s for leaf textures). Keep one season: no Aspen presets (autumn yellow). `Bush 3` and some `Bush 1/2` seeds flower yellow — limit to 1 in 4.
+## The six slots
 
-## Materials (how a texture becomes a believable surface)
-- Principled BSDF with all four maps: colour, roughness, normal (Normal Map node), and displacement as bump (distance 0.01 m).
-- Map in **real-world size**: Object coordinates → Mapping scale `1/tile_m` → Image Texture with **Box projection, blend 0.15**. No UV unwrapping needed for walls.
-- Roofs: real displaced geometry. Grid mesh (500×200), UVs in metres / tile size, Displace modifier from the `disp` map (strength 0.035 m), Solidify 0.18 m. Seat the ridge cap on the slabs (no gap).
-- Crop texture edges that carry non-repeating features. `roof_slates_03` has a flashing strip and a ridge course in its top 140 px; cropped → no band across the roof.
-- Grass photos on Poly Haven are dry/brown: desaturate (0.25) and multiply by green (0.42, 0.60, 0.22).
-- Tint, don't hand-paint: painted siding = plank texture, saturation 0, value ×1.6, tint.
-- Interiors behind glass must not be brick: cut the wall shell with an `interior`-material cutter (the boolean copies the cutter's material onto the inner faces). Add a dim warm area light (≈90 W) and curtains so windows read as rooms, not voids.
-- Glass: Principled, transmission 1, roughness 0.02, IOR 1.5.
+### 1 Brief in
+Charles drops material and gives direction together. More direction can come at any slot.
 
-## Geometry detail that matters (model it; don't fake it)
-Recessed windows (frame set back 0.11 m) with frames, mullions, sloped sills and lintels · lap siding as individual boards tilted 4° · fascia, rakes, gutters, downspout · stoop and steps · mulch beds with shrubs along the foundation · small bevels (4–30 mm) on trim and stone.
+| Part | Use it when | Page |
+|---|---|---|
+| `read-dwg` | A DWG came in. Read it directly; never ask for another format, never use its preview image | [parts/read-dwg.md](parts/read-dwg.md) |
+| `read-plan-set` | A plan-set PDF came in (arch-massing's takeoff reader) | [parts/read-plan-set.md](parts/read-plan-set.md) |
+| `read-revit` | A Revit FBX came in | [parts/read-revit.md](parts/read-revit.md) |
+| `read-site-photos` | A survey and site photos came in (existing site) | [parts/read-site-photos.md](parts/read-site-photos.md) |
 
-## Site
-- **Sun: an explicit Sun lamp**, aimed from the conventions' "look" (default: front-left, azimuth ≈245° to the sun when the front faces −y, elevation ≈38°), strength 4, angle 0.8°, colour (1.0, 0.95, 0.88).
-- **Sky: the HDRI**, clamped with Vector Math MINIMUM (8,8,8) so its own sun doesn't cast a second shadow. Do not aim the sun by rotating the HDRI: it was unreliable (three wrong tries).
-- Check before rendering: the sun must light the facades the cameras see (dot(facade normal, sun dir) > 0.3 for the main facade).
-- **Ground:** 400 m plane, lawn material plus large-scale noise variation (scale 0.06).
-- **Grass blades:** one modeled clump of 36 blades (5–11 cm), instanced by geometry nodes (Distribute Points on Faces, density ≈450/m², random rotation and scale 0.7–1.4) over the ground the cameras see. Mask it with a vertex group fed to **Selection** (Density Factor only works in Poisson mode). Particle hair at visible density runs out of memory (2.6 M strands killed the 7 GB machine).
-- **Tree line:** ~140 instanced trees at 60–120 m behind and beside the building, plus ~9 near trees placed to frame, never in front of the entry.
-- **Haze:** mist pass (start 25 m, depth 220 m, quadratic) mixed toward (0.62, 0.70, 0.80) at 0.35 in the compositor (Blender 5: `scene.compositing_node_group`, NodeGroupOutput).
+### 2 Base
+First output, then feedback rounds until the site or building is locked (a frozen lock). The feedback loop lives inside this slot. Draft camera views may start here.
 
-## Cameras
-- From `workflows.conventions` (`aerial-34`, `street` eye level 1.6 m, `entry`).
-- **Level camera, lens shift for framing** (rotation x = 90°, `shift_y = (target_z − cam_z)/dist × focal/36`): verticals stay vertical.
-- Focal 26–32 mm on a 36 mm sensor. Street: ~20 m out at ~30° off the facade, not square-on and not 25 m+ away (the house reads small).
+| Part | Use it when | Page |
+|---|---|---|
+| `photo-matched-site` | The base is an existing site: survey sets shape, photos set look (uses `photo-solved-views`) | [parts/photo-matched-site.md](parts/photo-matched-site.md) |
+| `model-from-drawings` | The base is a new building from a plan set: Pascal on Charles's PC, library materials | [parts/model-from-drawings.md](parts/model-from-drawings.md) |
+| `revit-model` | The base is a building from a Revit FBX, used as-is with library materials | [parts/revit-model.md](parts/revit-model.md) |
 
-## Render settings
-Cycles CPU · 64 samples stills, adaptive threshold 0.02 · OpenImageDenoise · light tree on · bounces 8 (diffuse 3, glossy 3, transmission 6, transparent 16) · AgX, look "Medium High Contrast" · PNG.
+### 3 Options
+Optional. Each option starts from the locked base and must match the base renders before any change. Options may bring their own camera views.
 
-Measured (2 CPU, 1600×900, 64 spp, full site): eye level 12–14 min, aerial 14–15 min, entry 12.5 min. Scene build adds ~1 min. Low-res checks (800×450, 16–24 spp) take 45–80 s: use them for every fix round, full size only at the end.
+| Part | Use it when | Page |
+|---|---|---|
+| `option-folders` | Design options on a locked base: one folder, script, notes file and chat per option | [parts/option-folders.md](parts/option-folders.md) |
+| `building-into-site` | *Inferred · untested.* A new building (from drawings or FBX) placed into a surveyed site by CAD fit on fixed points | [parts/building-into-site.md](parts/building-into-site.md) |
 
-## Checks before Charles sees a still
-1. Sun lights the main facade (see Site).
-2. No hard edge where the grass instances end; the grass field covers everything in frame or fades out.
-3. Walks and paving stay clear of grass (mask them).
-4. No band or seam repeating across any large surface.
-5. Ridge cap seated; no sky showing between roof parts.
-6. Rooms behind glass read as rooms (not brick, not black).
-7. One season; shrubs not dominated by yellow.
-8. Verticals vertical (level camera).
-9. A fresh checker agent grades the stills against the drawings and this list; up to two fix rounds.
+### 4 Lock cameras
+A view gets the next Camera View number when first rendered (marked draft). The base lock freezes the views its renders used; slot 4 settles the drafts. At least one view is shared across every option so they compare side by side. Only Charles redefines a numbered view. Cameras stay level and frame with lens shift.
 
-## Known open flaws (lab, 2026-10-10)
-Grass instanced on a fixed rectangle (visible edge in the aerial; covered the walk) · interiors plain · leaves slightly dark up close · no asphalt shingles on Poly Haven (slate used).
+| Part | Use it when | Page |
+|---|---|---|
+| `standard-views` | No reference photo to match: aerial, street and entry from the workflow's conventions | [parts/standard-views.md](parts/standard-views.md) |
+| `photo-solved-views` | A view must match a site photo: lens and position solved from the photo (also used in slot 2) | [parts/photo-solved-views.md](parts/photo-solved-views.md) |
 
-## Animation
-- Quality holds frame for frame: 1280×720, 16 spp + denoise ≈ **2.8 min/frame** (measured, aerial camera). Looks close to the 64 spp still.
-- Cost: 24 fps × 20 s = 480 frames ≈ 22 h on the cloud workspace. Not viable as the default.
-- Default clip method: short true camera moves (4–6 s) rendered as frames, plus camera drift over the approved stills (EffectCraft). Faster frames need a graphics card (Charles's PC or a rented GPU): an R&D question with a money stop.
-- Untested: frame-to-frame flicker at 16 spp (per-frame denoising), cloud session lifetime over multi-hour renders.
+### 5 Render
+Stills. Small fast rounds, full size at the end; Camera View 1 approved first.
 
-## AI finish pass (draft, not yet run by Claude)
-Charles did this by hand with ChatGPT and judged it very successful (a plaza model with photo-wrapped buildings; ChatGPT cleaned the whole image to read as a photo). On his subscriptions it costs nothing extra. FAW client renders may be sent for this pass ("Yes, Ok to sent images." Charles, 2026-12-04, decision EB-560); the ask-another-model rule against sending client work covers asking for a model's view, not this. Getting to the page follows `references/browser-use.md`.
-1. The still has passed its checks and is filed.
-2. Open ChatGPT in a new tab: it fills the finish slot today. Claude or Gemini may take the slot only after a side-by-side on the same approved render (arch-visualization Our way 2-3; decision TH-656).
-3. Get the render to the model. Two routes, both unproven; the first real run tries A, then B, and this section keeps the one that works:
-   - **A. Claude carries it**: upload the render into the chat page (the upload tool takes 3.8 MB a call; shrink above that), ask for the finish, download the result through Chrome, bring it back over the PC link and file it beside the render. Needs the PC link up on the PC being driven.
-   - **B. The model fetches and saves back** through its own connection to his GitHub (his decision of 2026-11-20 for Gemini). Unproven for image files.
-4. The ask: keep the geometry, camera, buildings and signage exactly; change only what reads as computer-made (surfaces, light, plants, people, sky). One image per render.
-5. Check the result against the render before Charles sees it: same building, same camera, nothing added or removed. A changed design is a fail, not a nicer picture.
-6. File both; label the finished one "Inferred · finish pass by <model>".
-After the first real run, the chat that ran it rewrites these steps from what happened and drops "draft".
+| Part | Use it when | Page |
+|---|---|---|
+| `cycles-stills` | Every job today: Blender Cycles in the cloud workspace | [parts/cycles-stills.md](parts/cycles-stills.md) |
 
-## Stop rule
-Three failed tries at the same check means stop, write down what was tried, and report. Never relax a check to pass.
+### 6 Post-production
+The fixed last slot, used as needed. One tool per job, the same ask every time, one image per render in a fresh chat each, checked against the render before Charles sees it.
 
-## The Pascal GLB route (Build 35, from the 2026-10-11 run)
-- The model now comes from **Pascal**: a scene file (`arch-renders/pipeline/pascal/generate.mjs`) exported to GLB by Pascal **on Charles's PC** (skill `pascal-editor`; the cloud export is broken). Blender 5.2.2 imports it with every wall, window and door as a named part (`wall_<id>`, `window_<id>`, `door_<id>`).
-- The renderer is `pipeline/pascal/render.py`. It reads cameras, sun, site kit, output and look from `workflows.conventions` **data**, and maps materials by **signature** (`sign_glb.mjs`, calibrated per Pascal version into `materials.pascal_signature`), never by name or image order.
-- **Revit models (FBX):** render with `pipeline/revit-intake/render_revit.py` (same arguments and outputs, `--blend` in place of `--glb`); `render.py` stays the Pascal/PDF renderer.
-- Modes: `preview` (800×450, 16 samples), `idpass` (one flat colour per part, no anti-aliasing, plus a colour→part map so a pin on a preview names a part), `still` (1600×900, 64 samples).
-- Measured 2026-10-11 (two-storey commercial building, simpler near site): check renders 50–60 s each; stills 5.9–7.8 min each.
+| Part | Use it when | Page |
+|---|---|---|
+| `finish-chatgpt` | Today's tool (draft until its first real run) | [parts/finish-chatgpt.md](parts/finish-chatgpt.md) |
 
-## Fix rules (the four check-render fixes of 2026-10-11, now in render.py)
-1. The facade line comes from **wall parts only**: canopies and other blocks project past the walls and opened a lawn gap at the front.
-2. Drives are **always flat asphalt**: a textured drive read as stone pavers.
-3. Lawn brightness comes from the library (value 0.8), so the lawn is **not lighter than the grass blades**.
-4. Walk slabs **meet edge to edge, never overlap**: overlapping slabs rendered a black patch.
-Also: every site item not on the sheets (walks, curb, drive, trees, lawn) is listed on the run as `assumed`.
+**Swap rule.** Gemini or Claude takes the slot only after a side-by-side on the same approved renders, at least one per Camera View, with the same ask; both results pass the overlay check; Charles picks by eye. The tool then stays fixed for the whole job.
 
-## Gotchas
-- **Never name a bpy script `inspect.py`**: it shadows the stdlib module bpy imports and crashes Blender.
-- Blender adds `.001` to repeated names: strip it before matching a part or a signature.
+## Stops
+Each reaches Charles in the chat; nothing waits silently.
+- A refused DWG reader install (retry once, then one line asking him to approve it in that chat).
+- Base lock (end of slot 2).
+- A design flag from an option (slot 3).
+- Camera lock (slot 4).
+- Camera View 1 approval (slot 5).
+- Each finished image, shown beside its render (slot 6).
+- Any paid image route: a money stop, with its monthly cost.
+
+## Rules
+- **Shape from measured sources, look from photos and AI.** Survey, CAD, plan sets and Revit models set every position and height; photos and AI images set only the look. Where an image and the survey disagree, the survey wins unless Charles says otherwise. Never measure geometry off an AI-cleaned photo.
+- **Every number is marked** verified (sheet, survey or photo named) or assumed. Every site item not on the drawings is listed as assumed.
+- **One front door per job** (`HANDOFF.md`), read first by every chat on the job; a fix or learning is written there the same turn.
+- **A job's own site rules** (what is shown, removed or never modelled on that site) stay in its front door, never in this skill.
+- **Site photos cleaned by Charles by hand** (for example in ChatGPT) stay his step, outside this workflow. The permission to send FAW work out covers finished renders for slot 6 only (Charles, 2026-12-04).
+- **Post-production route:** Claude uploads and downloads in Chrome on Charles's PC, never through cbrain. Each finished image is labelled "Inferred · finish pass by <tool>".
+- **Overlay check** (slot 6): a fresh checker agent, never the maker. Size and aspect first: a reframed or stretched result fails; never rescale to fit. Then the render's edges (or id pass) over the finished image; count risers, piers, wall tops and openings. It flags; it never passes on its own.
+- **No client names, site names, dimensions or sheets in agent-library** or any public place. Client files stay in the job's home.
+- **Stop rule:** three failed tries at the same check means stop, write down what was tried, and report. Never relax a check to pass.
+
+## Job layout
+Every job, FAW or personal:
+```
+jobs/<slug>/
+  HANDOFF.md        front door; opens with a table of contents
+  cad/              drawings (for screen jobs: records the Drive file and revision, not a copy)
+  source-images/    site photos, survey, Charles's cleaned images
+  model/            the model and its build scripts
+  cameras/          camera-view-<n>.json + change log
+  base/             the locked base renders
+  options/<n>/      script, OPTION.md, renders/ (each render beside its finished version)
+```
+
+## Homes
+- **FAW jobs:** private `Chooch333/faw-renders`, `jobs/<slug>/`.
+- **Personal jobs:** `Chooch333/arch-renders`, `jobs/<slug>/`.
+- **Method code:** once, in `Chooch333/arch-renders` `pipeline/` (`existing-site/`, `pascal/`, `revit-intake/`), called at a pinned commit named in the job's `HANDOFF.md`.
+- **Branches:** one live branch per job; frozen `<slug>/base-vN` branches are the locks (tag pushes are blocked).
+- FAW jobs never use arch-renders' `lab-run` workflow (it commits into the personal repo).
+- Screen jobs (the Architectural renderings screen and its runner, `skills/arch-renders-run`) keep their own fixed order and folders (`arch-renders-runs`); they use the `read-plan-set` / `read-revit`, `model-from-drawings` / `revit-model`, `standard-views` and `cycles-stills` parts.
+
+## Worked example: the first plaza job
+Design options on an existing campus plaza (an FAW job, 2026-11). Its front door today: `Chooch333/arch-renders`, branch `lab/plaza-test-inputs`, `lab/plaza-test-inputs/HANDOFF.md`. Moving it into `faw-renders` is its own daytime brief ("Arch renders: move the plaza job into the FAW home"), which repoints this line.
+
+| Slot | Part it used |
+|---|---|
+| 1 Brief in | `read-site-photos` (survey + site photos), later `read-dwg` (option DWGs) |
+| 2 Base | `photo-matched-site` with `photo-solved-views`, locked four times |
+| 3 Options | `option-folders` (as one branch per option then; folders from now on) |
+| 4 Lock cameras | `photo-solved-views` for the matched images, then two numbered Camera Views shared across options |
+| 5 Render | `cycles-stills` (the job's own render script) |
+| 6 Post-production | by Charles, by hand in ChatGPT; not yet run by Claude |
 
 ## Progress tracking
 Follows `references/thread-checkin.md` (naming convention and when to check in).
 - kind: job
-- build: the building's name + "renders", e.g. "Sample duplex renders"
-- Opens when: a still set stops on the stop rule, or is posted for Charles's review (gate 3 or gate 4 under review)
-- Checks in: when a run leaves something open (thread_key "job:arch-render-<run slug>")
-- Closes when: Charles passes gate 4 on the run, or nothing on it waits on Charles (`close_thread`, closed_how "nothing left for you"; Closing out in `references/thread-checkin.md`)
+- build: the job's plain name + "renders", e.g. "Sample duplex renders"
+- Opens when: the walk reaches its first stop (see Stops)
+- Checks in: at each stop (thread_key "job:arch-render-<job slug>"; next_step says what Charles should look at or decide)
+- Closes when: nothing on it waits on Charles (`close_thread`, closed_how "nothing left for you"; Closing out in `references/thread-checkin.md`)
 
 ## Changelog
+- 0.3.0 (2026-12-08) — The workflow's house (BB-2026-12-07-render-kit; Charles, decisions TH-681 and TH-682): `Renders:` trigger, `runs: chat`, `status: active`. This page is the six-slot walk; each part has its own page in `parts/` with the same seven headings and a proof mark. No fixed routes through the slots. Where 0.2.6's sections went: Route (settled), Asset kit, Materials, Geometry detail, Site, Render settings, Checks before Charles sees a still, Known open flaws, Animation, The Pascal GLB route, Fix rules, Gotchas → `parts/cycles-stills.md` (unchanged in substance); Cameras → `parts/cycles-stills.md` and `parts/standard-views.md`; the Pascal GLB route's model source → also `parts/model-from-drawings.md`, the Revit line → also `parts/revit-model.md`; AI finish pass → `parts/finish-chatgpt.md` (the fixed ask and overlay check added); Stop rule → Rules here and in `parts/cycles-stills.md`; Progress tracking → here (opens at the first stop, thread_key by job slug). Rules restored from the brief's first revision: shape vs look, verified vs assumed, one front door, job rules stay in the job, Charles's photo cleanup outside the kit, job layout, homes.
 - 0.2.6 (2026-12-04) — AI finish pass: FAW client renders may be sent (Charles, decision EB-560).
 - 0.2.5 (2026-11-24) — New section "AI finish pass" (draft): the steps moved here from `references/browser-use.md`, which is navigation rules only (Charles, 2026-11-24).
 - 0.2.4 (2026-11-24) — Requires `references/browser-use.md`. The AI finish pass line now points there (Claude drives ChatGPT or Gemini in Chrome; free on his subscriptions; draft until first real run); the old "money stop" wording was about a paid route, not his rule. Charles's decision in a Stack Work chat, 2026-11-24.
