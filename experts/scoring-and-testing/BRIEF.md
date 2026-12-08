@@ -7,7 +7,7 @@ call_when: "the work writes or changes how Claude's work is scored or tested (a 
 altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:references/charter.md", "agent-library:tests/fixed-set.md", "agent-library:references/step-in-rubric.md", "agent-library:docs/design/BB-2026-11-09-step-in-scorer.md", "agent-library:docs/design/BB-2026-11-09-fixed-test-set.md", "agent-library:docs/design/BB-2026-11-09-inspector-reads-step-ins.md", "agent-library:skills/checker/SKILL.md", "agent-library:skills/inspector/SKILL.md (steps 2a, 4 to 6)", "agent-library:skills/stack-repairer/SKILL.md (The stack_repairs log; step 2)", "agent-library:skills/advisor-critic/SKILL.md (What, Rules, step 3)", "agent-library:references/skill-design-framework.md (Q2, Q11)"]
 sources: ["https://anthropic.com/engineering/demystifying-evals-for-ai-agents", "https://platform.claude.com/docs/en/test-and-evaluate/develop-tests", "https://arxiv.org/html/2411.00640v1"]
-version: 0.1.3
+version: 0.1.4
 status: active
 ---
 
