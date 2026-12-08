@@ -11,8 +11,9 @@ The helper writes nothing. It returns text; the desk files it; `skills/team-buil
 writes the files.
 
 ## Inputs
-The confirmed proposal note (name, level, under, call_when, seed lens, documents,
-deep-dive scope) and, for a craft, the captain's brief.
+The proposal note (name, level, under, call_when, seed lens, documents,
+deep-dive scope; confirmed by Charles for a captain, while a craft goes straight on,
+`skills/expert-desk` How — grow, Charles 2026-12-08) and, for a craft, the captain's brief.
 
 ## Steps (the Domain Expansion method, compressed)
 1. Map the subject: its parts, the practices people use, the roles involved, where it
