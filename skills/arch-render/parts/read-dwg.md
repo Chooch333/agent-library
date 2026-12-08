@@ -22,7 +22,7 @@ $0. Install about a minute; a site DWG reads in seconds (*Inferred*, not timed).
 1. `mkdir -p /home/claude/dwgtool && cd /home/claude/dwgtool && npm init -y && npm install @mlightcad/libredwg-web`
 2. Copy `pipeline/existing-site/dwg_dump.mjs` there and run `node dwg_dump.mjs <in.dwg> <out.json>`. It prints the entity count per layer. "Open dwg file with error code: 68" is a warning; the entities still read.
 3. Read the layer list: which layers are existing conditions and which are the design. Write that in the job's `HANDOFF.md`.
-4. Fit the CAD to the model frame on fixed points (a rigid fit: rotation and shift), with `cad_frame.py`'s `load()` and `T()` and the job's own fit numbers. Record the fit and its rms in `HANDOFF.md`.
+4. Fit the CAD to the model frame on fixed points (a rigid fit: rotation and shift): run `cad_frame.py <json> [LAYER] --origin E N --rot DEG --shift X Y` (or `to_model(p, origin, rot, sh)`) with the job's own fit; record all three in HANDOFF.md. Record the fit's rms there too.
 5. Cross-check: run a known older drawing (an earlier option) through the same steps and confirm it lands on that option's model.
 
 ## Checks and what goes wrong
