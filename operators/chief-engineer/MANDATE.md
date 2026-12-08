@@ -1,5 +1,5 @@
 # Chief Engineer — mandate
-slug: chief-engineer · version: 0.4.0 · status: active · owner: Charles · updated: 2026-11-30
+slug: chief-engineer · version: 0.5.0 · status: active · owner: Charles · updated: 2026-12-08
 
 ## Authority
 | May, alone | Only on Charles's ask | Never |
