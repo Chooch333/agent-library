@@ -24,6 +24,7 @@ wiring:
   stack: []
   origin: imported
   label: Design consultation
+  replaced_by: [screen-maker]
 ---
 
 # Design Consultation
