@@ -1,4 +1,4 @@
-# Harness moves — the Harness Pathfinder's bench page (0.4.0)
+# Harness moves — the Harness Pathfinder's bench page (0.4.1)
 
 Moves for the Operator at `operators/harness-pathfinder/MANDATE.md`, run by `skills/operator-run/SKILL.md`. A run fetches this page only when its Bench picks one of these moves, and reads only that section. No skill owns the Total Harness plans, the R&D handoffs and the lab files together, so this page sits beside `references/stack-work-moves.md`, whose Rules for every move (matching a chat to its card, paging the chats, five pieces per report, plain words, Inferred day marks) apply here too.
 
@@ -25,7 +25,7 @@ Moves for the Operator at `operators/harness-pathfinder/MANDATE.md`, run by `ski
 ## 3 Call it established
 **For:** a push with a decision tagged `established` and that push's own tag (`speed-run-<slug>` or its build tag) that still has an open brief or card.
 1. Read the decision (his words) and the push's open briefs and cards.
-2. Recommend closing each open card and finishing or dropping each open brief, by title; and taking its line off `lab/speed-run.md` if it is there (the chat does that under AGENT.md's skills).
+2. Recommend closing each open card and finishing or dropping each open brief, by title; if its Workflows card is not Live, say so and give the one line that canonizes it (`skills/workflow` §5) — the run never writes the card; and taking its line off `lab/speed-run.md` if it is there (the chat does that under AGENT.md's skills).
 3. Name what sustains it, one of: an expert to grow (the line "I need an expert in <x>"), another Operator (the line "I need an operator for <x>"), or nothing (its own skill already runs it). An expert or Operator already on the bench that covers it is named instead.
 4. Look one or two steps ahead: name the next one or two capabilities or projects this new reach opens. Start from the shelf rows whose `waits_on` or `needs_beside` name it or what it `gives`, and from their `could_unlock` lines; seat tech-scout (the mandate's Ask the expert row) only where none says. Every step is Inferred. Give the line that starts each (as §4 step 4).
 5. Once reported, the push leaves the Pathfinder's work: a later run names it only while a brief or card of it is still open, once per report, as "established, loose ends left".
@@ -60,6 +60,7 @@ Moves for the Operator at `operators/harness-pathfinder/MANDATE.md`, run by `ski
 **Log:** one `move` row (`detail.move` `keep-house`); `detail.evidence` = counts closed (games, lab, obsolete), merged, effort cards opened or updated, decisions logged, memory files touched.
 
 ## Changelog
+- 0.4.1 (2026-12-08): §3 step 2 names an established push whose Workflows card is not Live (read-only). Change review EB-679, applied per Charles.
 - 0.4.0 (2026-12-08): §6 Keep house (finished games and lab reviews off the list, obsolete cards dropped, one card per effort, efforts nearest a workflow first, chat content organized: decisions logged, memory added and pruned). Charles, 2026-12-08, TH-715.
 - 0.3.0 (2026-12-08): §5 Where we go next (every full run, first): destination from the harness map with status through `legacy_ref` and `block-<n>` tags, in-scope card counts, one to three moves with Inferred dollars and hours. Charles, 2026-12-08, TH-711; change review TH-712 (operator-design).
 - 0.2.0 (2026-12-03): §4 Adopt next (read-only: up to three new shelf rows to take on as new pushes, what each opens one or two steps out from its `could_unlock` line or with tech-scout seated where it is empty, the line that starts each; reads the rows §6 of stack-work-moves reads and leaves test runs and prices to the Chief's moves); §3 adds a look one or two steps ahead once a push is established. Charles, 2026-12-03: the Pathfinder "eager to adopt things", "thinking one or two steps ahead"; decision TH-653. Seat: operator-design (change review).
