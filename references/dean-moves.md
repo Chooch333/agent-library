@@ -1,4 +1,4 @@
-# Dean moves — the Dean's bench page (0.1.0)
+# Dean moves — the Dean's bench page (0.1.1)
 
 Moves for the Operator at `operators/dean/MANDATE.md`, run by `skills/operator-run/SKILL.md`. A run fetches this page only when its Bench picks one of these moves, and reads only that section. No skill owns the learning projects, Explore's registry, the Ed App chats and the boys' app records together, so this page sits beside `references/stack-work-moves.md`, whose Rules (matching a chat to its card, paging the chats, five pieces per report, plain words) apply here too.
 
