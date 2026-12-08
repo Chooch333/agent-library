@@ -104,6 +104,7 @@ Whether key values may ever go in a spreadsheet, and where a long-term labeled l
 
 ## Changelog
 
+- **0.2.0** (2026-12-07) — `secret_only_name` input: passes one Supabase secret key into an existing Vercel project under a chosen name, no deploy. Built when a chat nearly had Charles hand-copy Explore's key (Charles: "I thought I set something up in github that worked around sharing keys"; kids-ed decision, 2026-12-07). First run found `SUPABASE_ACCESS_TOKEN` refused (401): refreshed per step g.
 - **0.1.3** (2026-11-24) — Requires `references/his-only-clicks.md`, where the "his-only clicks" steps now live (browser-use is navigation rules only; Charles, 2026-11-24).
 - **0.1.2** (2026-11-24) — Requires `references/browser-use.md`: when a token needs refreshing (step g) or Vercel needs GitHub access, open the pages for Charles on the PC he's at and give him the one card of exact clicks, per its "his-only clicks" job. Charles's decision in a Stack Work chat, 2026-11-24 (standardize browser use).
 - **0.1.1** (2026-10-23) — Progress tracking section. Per BB-2026-10-21-next-steps-panel.
