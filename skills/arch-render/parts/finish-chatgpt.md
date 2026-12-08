@@ -24,7 +24,7 @@ $0 on his subscriptions. A paid image API is a money stop brought to him with it
 3. Get the render to the model. Two routes, both unproven; the first real run tries A, then B, and this page keeps the one that works:
    - **A. Claude carries it**: upload the render into the chat page (the upload tool takes 3.8 MB a call; shrink above that), ask for the finish, download the result through Chrome, bring it back over the PC link and file it beside the render. Needs the PC link up on the PC being driven.
    - **B. The model fetches and saves back** through its own connection to his GitHub (his decision of 2026-11-20 for Gemini). Unproven for image files.
-     Personal jobs only. FAW jobs use route A; no outside AI's GitHub connection is given faw-renders.
+     Personal jobs only. FAW jobs use route A. Never ask ChatGPT or Gemini to read or write faw-renders: they reach GitHub through the same open GitHub MCP address as the chats, so only this rule keeps them out.
    Never route the image through cbrain.
 4. **The fixed ask** (draft), word for word, for every render of a job, one image per render, in a fresh chat each:
    > "Make this architectural render read as a real photograph. Keep the geometry, camera, framing, buildings, stairs, walls, ramps, piers and the layout of materials exactly as they are. Do not add, remove, move or resize anything. Change only what reads as computer-made: surface texture, light, sky, plants and people. Return one image the same size and shape as this one."
