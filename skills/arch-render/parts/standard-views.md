@@ -20,7 +20,7 @@ $0. Seconds to place; a check render 45–80 s.
 ## How to run it
 1. Place `aerial-34` (three-quarter aerial from the front-left), `street` (eye level 1.6 m, front-left) and `entry` (eye level 1.6 m at the main entry) from the conventions data.
 2. **Level camera, lens shift for framing** (rotation x = 90°, `shift_y = (target_z − cam_z)/dist × focal/36`): verticals stay vertical. Focal 26–32 mm on a 36 mm sensor. Street: ~20 m out at ~30° off the facade, not square-on and not 25 m+ away.
-3. Each view takes the next Camera View number when first rendered (marked draft) and is written as `cameras/camera-view-<n>.json` with `name`, `description`, `added`, `position`, `aim`, `lens`, `image` (format in `pipeline/existing-site/README.md`).
+3. Each view takes the next Camera View number when first rendered (marked draft). Until slot 4 settles it, the chat may adjust a draft view and logs it in `change_log`; a dropped draft's number is retired, never reused. Each view is written as `cameras/camera-view-<n>.json` with `name`, `description`, `added`, `position`, `aim`, `lens`, `image` (format in `pipeline/existing-site/README.md`).
 4. The base lock freezes the views its renders used; slot 4 settles the drafts. At least one view is shared across every option.
 5. Stop: Charles locks the cameras.
 
