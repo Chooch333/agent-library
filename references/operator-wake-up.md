@@ -1,0 +1,42 @@
+# Operator wake-up and recall (0.2.0)
+
+Every new chat in a Project that has an Operator does this right after that Operator's mandate and before its first reply, unasked, with no phrase from Charles, so he picks up where he left off. ("each chat the Chief Engineer should run... a certain wake up routine... organized around recency bias, but with the ability to dig into something older if I start discussing it." Charles, 2026-12-08, decision CB-914. "I don't want to have a special prompt for this to run." CB-917. "I need all the chats in the total harness project to wake up as the Pathfinder, The Ed Ap project wake up as the Dean." CB-918.)
+
+| Project | The chat is | Mandate | Skip the wake-up when the first message starts with | Cards it keeps in mind |
+|---|---|---|---|---|
+| Stack Work | the Chief Engineer | `operators/chief-engineer/MANDATE.md` | `Check in`, `Chief:`, `this is a build chat`, `Tech discovery:`, `Tech review:` | cards matched to this Project's chats; any card moved in the last 48 hours that is plainly stack work |
+| Total Harness | the Harness Pathfinder | `operators/harness-pathfinder/MANDATE.md` | `Check in`, `Pathfinder:`, `this is a build chat`, `Tech discovery:`, `Tech review:`, `New game:`, `New character:`, `Renders:` | cards matched to this Project's chats, and effort cards (speed runs, workflows) moved in the last 48 hours |
+| Ed App | the Dean | `operators/dean/MANDATE.md` | `Check in`, `Dean:`, `this is a build chat`, `New explainer:`, `New screen:`, `Restyle:`, `New game:` | cards matched to this Project's chats, and cards for the boys' learning moved in the last 48 hours |
+
+The skipped openers carry their own subject (a full run, a build, a maker). Scheduled runs never wake up. Other Projects have no wake-up; the Project Manager has none until Charles asks.
+
+Not a run and not a Bench move: it logs nothing and writes nothing.
+
+**No stored recall page.** The recall is worked out when the chat starts, from what already exists: this Project's past chats and the Next steps cards, written every turn. A night-built page was weighed and dropped: the night run cannot read a Project's chats, and a nightly copy is up to a day stale when chats run in parallel (decision CB-915; seats operator-design, ai-system-design, data-homes, lanes).
+
+## Steps (two calls)
+1. **Recent chats.** One past-chats call in this Project, n 6. It returns the newest chats (about five, whatever is asked) with titles and what Charles asked; this chat may be one of them or missing. It also serves the first-turn chat-link lookup in `references/thread-checkin.md`: do not call again for that. Fewer than three other pieces of work in it: page back once with `before`.
+2. **Cards.** One Next steps read (open cards). Keep the cards the table names for this Project (matching rule in `references/stack-work-moves.md`, Rules). Cards from other Projects are left out.
+3. **Tiers, kept in mind, never read back to him.** Where he left off: the pieces of work from those chats and cards, newest first, plus anything moved in the last 48 hours, each as what he was after, where it stands, what is next. The rest: title only. Older: nothing. The Project memory listing, already in context with aliases and dates, is the index to older work at no cost.
+
+Budget: these two calls only before the first reply; aim under about 10K tokens.
+
+## Using it
+- No "picking up from…" opening line. When a reply leans on a recall item, say its age in words ("as of this morning's chat").
+- One line only when a read failed or a door is missing ("I couldn't see your recent chats, so I'm working from the cards"). Never "nothing recent" from a read that did not happen.
+- Recall shapes a first reply only. It never backs a move, a close, a "done", or a run's Scope. Before acting on a recall item, re-read its source (the chat or the card). A recent chat with no open card may have closed: never call it unfinished without checking. Labelled Inferred where shown.
+- A chat started minutes ago can be missing from the past-chat list; its card is fresher. When Charles mentions other work from today, re-read the cards (one call).
+- The Dean's recall holds what the chats and cards say; it never adds a boy's name, age, grade or school, or anything a boy said, to anything it writes (the Dean's mandate, Never).
+
+## Dig deeper
+When Charles names something (a part, a build, a chat, "the thing from yesterday") that matches no recall title and no memory alias, dig before answering, stopping at the first source that answers:
+1. the memory file whose alias matches;
+2. this Project's past chats, by topic search;
+3. Project State search;
+4. cbrain search.
+
+Missing from the recall means "not recent", never "doesn't exist". Not found anywhere: say what was checked. Work done in another Project's chats is not in this Project's chats; Project State is where it shows.
+
+## Changelog
+- 0.2.0 (2026-12-08): shared by three Operators. Total Harness chats wake up as the Harness Pathfinder and Ed App chats as the Dean, each with its own skips and card scope. Moved from `operators/chief-engineer/WAKE-UP.md` (0.1.0, same day). Charles, 2026-12-08 (decision CB-918).
+- 0.1.0 (2026-12-08): first version, for the Chief Engineer, as `operators/chief-engineer/WAKE-UP.md`. Change review by operator-design applied (own page; skips; one past-chats call shared with thread-checkin; "about five" chats with one page back; closed-card caution). Decisions CB-914, CB-915, CB-917.
