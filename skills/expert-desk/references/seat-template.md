@@ -101,6 +101,7 @@
 Nothing. The helper tool takes no tool list, so a seat has every tool the calling chat has; read-only rests on the prompt, and the desk's step 5 lists anything written during the run. The desk files Project State notes; `skills/team-builder` writes files.
 
 ## Changelog
+- **0.5.0** (2026-12-08): the review seat may end with one `Grow: <craft> — <know-how missing>` line when no expert on the index holds what the work needs; the desk grows it on the spot (expert-desk 0.10.0). Round-two seats and seats grown in the run give none. Charles, 2026-12-08: "agreed, change rule" (EB-673).
 - **0.4.0** (2026-12-03): new Change review seat, the one place the review shape lives (verdict, why, what the change is after, another way to get there, always all four). Charles, 2026-12-03 (EB-553): the chat drafts a change to an expert or an Operator and its designer reviews it; advisory, never blocks, always the reason and an alternate.
 - **0.3.0** (2026-12-03): the review seat reads every file under `reads`, opens `references` when the work touches them, and fetches `sources` when its answer cites a statute, rule, contract form, licence or figure they back, or a claim is disputed, citing the page opened (expert-brief 0.7.0). Seat: ai-system-design.
 - **0.3.0** (2026-12-03): the review seat is told the work's domain and applies its lines by home and strength (expert-brief 0.6.0), may end with up to 2 `Hand to:` lines, and a round-two seat gets the handed question and gives none (expert-desk 0.8.0, step 6b). Charles, 2026-12-03: "Build all three."
