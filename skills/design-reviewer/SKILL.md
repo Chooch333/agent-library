@@ -188,7 +188,7 @@ One issue at a time. STOP.
 
 Rate 0-10: Does the plan align with an existing DESIGN.md / design system?
 
-Fix to 10: Annotate with specific tokens/components. If no design system exists, flag the gap and recommend running `design-consultation`. Flag any new component — does it fit the existing vocabulary?
+Fix to 10: Annotate with specific tokens/components. If no design system exists, flag the gap and recommend `New screen:` / `Restyle:` (screen-maker), which writes the app's DESIGN.md. Flag any new component — does it fit the existing vocabulary?
 
 One issue at a time. STOP.
 
