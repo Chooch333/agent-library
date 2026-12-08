@@ -165,6 +165,7 @@ must choose."). Close the card, or rewrite it as the closed choice he must make.
 
 ## Changelog
 
+- 0.7.2 (2026-12-08) — Closing out bin 3: an App Build chat may shelve a brief too (skills/app-build step 13 writes its own build briefs from Design Assist's template; EB-692).
 - 0.7.1 (2026-12-08) — Change review (operator-design): Ed App chat cards use
   thread_key `ed-app:<build>` so Keep house and the Dean tell them apart; a
   maker's own opener keeps its own card; no boy's name or words on a card or
