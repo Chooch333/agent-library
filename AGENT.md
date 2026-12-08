@@ -99,8 +99,6 @@ Needs the Agent tool. A chat without it answers itself and says in one line whic
 |---|---|
 | `review this PR`, `review the diff`, `pre-PR review`, `review before merge`, `code review`, `ship review` | `skills/pr-reviewer/SKILL.md` |
 | `investigate this bug`, `debug this`, `find the root cause`, `why is this broken`, `what's causing`, `trace this issue` | `skills/investigate/SKILL.md` |
-| `design shotgun`, `design variants`, `show me different design directions`, `give me design options` | `skills/design-shotgun/SKILL.md` |
-| `generate HTML`, `implement this design`, `write the HTML`, `code this design`, `design to HTML` | `skills/design-html/SKILL.md` |
 
 ### Release + deploy
 
