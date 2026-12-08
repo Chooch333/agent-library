@@ -165,6 +165,10 @@ must choose."). Close the card, or rewrite it as the closed choice he must make.
 
 ## Changelog
 
+- 0.7.1 (2026-12-08) — Change review (operator-design): Ed App chat cards use
+  thread_key `ed-app:<build>` so Keep house and the Dean tell them apart; a
+  maker's own opener keeps its own card; no boy's name or words on a card or
+  its chat label (the label is left out when the first line names a boy).
 - 0.7.0 (2026-12-08) — A chat in the Ed App Project with no skill checks in
   as kind `chat` once work can be left open, with its `chats` label, the same
   as Stack Work and Total Harness, so the Dean's wake-up and runs can match
