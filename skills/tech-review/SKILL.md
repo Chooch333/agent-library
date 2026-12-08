@@ -112,8 +112,8 @@ Published as an artifact page and filed as `lab/reports/<review>.md`. The templa
 - 09 Sources. The Discovery Brief is the first source when there is one.
 Output files keep stable names (`<output>_<engine>_<machine>.<ext>`, e.g. `clip_cycles_pc.mp4`). The filed report lists them in its front matter (`clips`, `report_url`) so the R&D tab can show them.
 
-FILING (only after I approve the report)
-- Only after I approve the report, write `lab/reports/<review>.md` and one `lab/shelf/<tool>.md` per tool or variant with a verdict, using GitHub `create_or_update_file`. Set the report's `brief` front matter to the brief's file name when there is one. On the shelf row, set `report` and keep `brief`.
+FILING (when the report is done; never held for my approval, TH-715)
+- When the report is done, write `lab/reports/<review>.md` and one `lab/shelf/<tool>.md` per tool or variant with a verdict, using GitHub `create_or_update_file`. Set the report's `brief` front matter to the brief's file name when there is one. On the shelf row, set `report` and keep `brief`.
 - The filed report is the whole report, word for word with the published page: every section, every result row and every evidence mark. Do not condense it. Write each result environment as its own `###` heading with its numbers as bold-labelled bullets, and give each clip an `anchor` in the front matter (the page's row id) so the R&D tab can link to it. Name the comparison image in `image`. Clips and images stay on the published page and in private storage, never in this repo. When the report is revised, edit the page and the filed copy together.
 - Never edit the Discovery Brief. It records the first look; the report records the test.
 - A changed verdict (after I approve it) edits the shelf file (`verdict`, `verdict_note`, `come_back_when`, `reviewed`) and adds one dated line at the top of its `## Verdict history`, for example `2026-11-02 · Shelf (was Adopt now) · <reason>`. Never edit or remove a history line.
