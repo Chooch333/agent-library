@@ -17,24 +17,6 @@ Moves for the Operators at `operators/chief-engineer/MANDATE.md` and `operators/
 - For a run with no ask, the lab shelf is two things (its new rows; its rows ready for a test run) and the R&D inbox is one. Never one move per shelf row or per post.
 - Moves 6 to 9 report in the "Lab shelf" part, after the five pieces of work, and never take one of the five places. They log no wait: each fact is read again live at the next run. Move 9 reads the newest Stack Advisor brief (cbrain `docs/advisor/`); only an Operator whose Bench names it runs it.
 
-## Wake-up and recall (the Chief, every Stack Work chat)
-**For:** every chat in the Stack Work Project, right after the mandate and before its first reply, so Charles picks up where he left off (Charles, 2026-12-08, decision CB-914). Not a run and not a move: it logs nothing and writes nothing. Skipped when the first message starts `Check in` or `Chief:` (the full run reads everything live) and in scheduled runs. Only the Chief does it; other Operators do not, unless Charles asks.
-
-No stored recall page. The recall is worked out at read time from the records each chat already keeps: its own Next steps card, written every turn, and this Project's past chats. (A night-built page was weighed and dropped: the night run cannot read this Project's chats, and a nightly copy is up to a day stale on the days Charles runs chats in parallel. Seats: operator-design, ai-system-design, data-homes, lanes, 2026-12-08.)
-
-1. **Recent chats.** One past-chats call in this Project, n 6, no paging. This gives the last pieces of work touched however long ago (so a weekend gap does not empty it), with titles and what Charles asked.
-2. **Cards.** One Next steps read (open cards). Keep the cards that match those chats (the matching rule above), plus any card moved in the last 48 hours that is plainly Stack Work work. Cards from other Projects are left out.
-3. **Tiers, kept in mind, never read back to him.** Where he left off: the newest five pieces of work plus anything moved in the last 48 hours, each as what he was after, where it stands, what is next. The rest of the last 14 days: title only. Older: nothing; the Project memory listing, already in context with its aliases and dates, is the index to it at no cost.
-4. **Budget.** Two calls; aim under about 10K tokens. Nothing else before the first reply.
-
-**Using it.**
-- No "picking up from…" opening line. When a reply leans on a recall item, say its age in words ("as of this morning's chat").
-- One line only when a read failed or a door is missing ("I couldn't see your recent chats, so I'm working from the cards"). Never "nothing recent" from a read that did not happen.
-- Recall shapes a first reply only. It never backs a move, a close, a "done", or a run's Scope: before acting on a recall item, re-read its source (the chat or the card). Labelled Inferred where it is shown.
-- A chat started minutes ago can be missing from the past-chat list (lanes, 2026-12-08); its card is fresher. When Charles mentions other work from today, re-read the cards (one call).
-
-**Dig deeper.** When Charles names something (a part, a build, a chat, "the thing from yesterday") that matches no recall title and no memory alias, dig before answering, stopping at the first source that answers: (1) the memory file whose alias matches, (2) this Project's past chats by topic search, (3) Project State search, (4) cbrain search. Missing from the recall means "not recent", never "doesn't exist". Not found anywhere: say what was checked. Work done in a Total Harness or FAW chat is not in this Project's chats; Project State is where it shows.
-
 ## 1 Read a chat
 **For:** a Project chat that has no card, open or closed.
 1. Open the chat at its start and at its last turns (two reads at most).
