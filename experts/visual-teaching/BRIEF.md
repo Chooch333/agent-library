@@ -83,6 +83,7 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.1.3 (2026-12-08): call_when narrowed: "a page's look drifting from its siblings" becomes an explainer's look drifting from its sibling explainers; an app screen's look goes to interface-design, new craft (EB-668, EB-670, EB-672). Outside this corner names it. No Our way or Lens line changed.
 - 0.1.2 (2026-12-05): folded EB-566 (proved: KE-015, Charles-directed, 2026-12-04; new Our way 11, KE-008's separate whole cell named as dropped). Strength strong default, not the note's hard rule: his words correct the draft but give no "always" or "never" (change review EB-567). New Lens 12 from the same review. The published red blood cell page still carries the older stop, and the cell kit playbook is not this brief's to change (Expert CE, night fold, only: EB-562, EB-566). Sweep: the claim KE-015 removes appears in no brief on the bench; second pass on Our way 2, 3 and Lens 10 found no conflict.
 - 0.1.1 (2026-11-30): the math game's Project State slug, which carries a son's first name, replaced by "math game" (public repo; operator-design seat on the Dean draft).
 - 0.1.0 (2026-11-30): new craft under learning-design (Ed app expert team proposal; Charles confirmed the seats and said go, 2026-11-30). Our way from the Explore cell explainer chats, "Kids' Ed explainers home design", "Summer learning app for kids" and kids-ed kit/cell/PLAYBOOK.md. three-js and motion-graphics stay general crafts this seat can call.
