@@ -78,7 +78,25 @@ grow runs and in change review.
 | 6b Hand-offs | merged; any reply carries a `Hand to:` line | Collect the `Hand to:` lines (never hand-offs read from prose or from call_when wording). Drop a target already seated in this run, not on the index, or a stub (a stub is reported, never grown mid-review). Seat the rest, at most 2 new seats, in one message, mode B: the same context block, plus the question handed and the name of the seat that asked, never that seat's reply. Round-two seats give no `Hand to:` line. One follow-up round per run. Merge again as step 6 and file one report. | The route in the report: round-one seats; each `Hand to:` (who asked, whom, the question); which ran; which were dropped and why; prose hand-offs seen with no `Hand to:` line, listed and not acted on | A round-two seat fails: retry once, then report it missing. More than 2 targets: seat the 2 asked by most seats (ties: first asked), list the rest as dropped (cap). |
 | 7 Report | drafted | Give the report to the calling chat, raw replies collapsed under it. | One page | — |
 
-## How — grow (one gate)
+## How — grow (a craft on the spot; one gate for a captain)
+Charles, 2026-12-08 ("agreed, change rule"; decision EB-673): a missing craft is grown in
+the middle of the work with no stop, and he is told after; a new captain still gets his
+one yes, asked in the chat on the spot.
+
+**Starts when**, in any chat that can start helpers: Charles says "I need an expert in
+<x>"; Charles calls work in a field weak, wrong or missing and no active expert's
+call_when covers it (AGENT.md, "Charles's corrections and decisions"; the surest sign,
+since a seat cannot see a gap its brief never mentions); review step 2 finds no match; a
+seat's reply ends with a `Grow:` line (step 6b); or a `Hand to:` target is a stub (step 6b).
+
+**Guards.**
+- At most one grow per run. A second need is filed as below and named to Charles.
+- A seat grown in this run writes no `Grow:` or `Hand to:` line.
+- The roster-builder's three tests are the gate: its Proposal may answer *extend <expert>* or *not needed*, and the desk follows it.
+- A stub is filled on the spot even with no captain: the roster-builder places it.
+- **Where it can't run.** Unattended runs (the night run, Expert CE, any scheduled task) and chats that cannot start helpers never grow. They file one `grow-ask` note on `expert-bench` (the field, the work, Charles's words) and open a Next steps card: `checkin`, kind job, source job, thread_key `job:grow-<slug>`, waiting_on `you`, next step the closed choice "Grow a <field> expert: yes or no". The next chat he answers it in runs G1 (a "yes" there counts as a captain's confirmation).
+- **Keep or cut.** A craft marked `grown on the spot` that has no `expert-desk-report` note naming it after its first job, 30 days on, gets one Next steps card at the CE fold (F2): "keep or cut <expert>". Cutting is his; the desk never removes an expert.
+
 | Step | Precondition | Action | Evidence | Recovery |
 |---|---|---|---|---|
 | G1 Propose | a start in "Starts when" above, and no expert on the index matches <x> by slug, name or call_when | Read `experts/INDEX.md` before starting any helper. If <x> matches an expert on the bench: tell Charles in one line it is already on the bench, and run review mode B with that seat on the chat's question (no question in the chat yet: say how it gets seated, and stop). Grow only when nothing matches. Note the time. Start a roster-builder helper for its Proposal output, given the ask in Charles's words and the work it came from. It returns name, level, under, call_when, documents, seed lens and deep-dive scope as text, or *extend <expert>* or *not needed* (its three tests). The desk files that as a Project State note on `expert-bench` (`expert-proposal`, `expert-<slug>`) and shows Charles three lines: name, level + under, call_when. **A craft: no stop; go straight to G2 in the same turn.** **A captain: stop until he confirms**, asked in this chat now, never left in a note. *Extend <expert>*: draft the lines as a change to that brief, run change review, and Team Builder writes it; G2 and G3 are skipped. *Not needed*: tell him in one line why and go back to the work. | Note id; for a captain, his one-line confirmation | He changes the level or the line: update the note and continue. He cuts (at any step before G3 commits): stop; nothing is written. |
