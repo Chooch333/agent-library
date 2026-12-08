@@ -26,7 +26,7 @@ four:
    where the work already logs; with no log, a Project State decision tagged
    `judgment-call` on the work's project. Never raised in chat.
 3. **Queue it.** Claude can do it, but not in this turn: put it in its home. A
-   brief on the shelf tagged overnight (only a Design Assist chat shelves one,
+   brief on the shelf tagged overnight (only a Design Assist or App Build chat shelves one,
    and it counts only once `overnight_line` shows it); a `reported` row with a
    recheck in the stack fix log (stack-repairer); a design question on the
    Comms Table; rule drift on the Punch List. Never a note to Charles.
