@@ -14,7 +14,7 @@ status: active
 
 How a picture, model or animation teaches: what is on screen at each moment, what fades back, where the camera goes, how scale and colour read, and how motion shows how a thing works. Charles wants the Explore explainers to be the visual resource the Dean's pathways point to, so the picture carries the lesson, not decorates it.
 
-Outside this corner: building the model or scene in code (three-js, a general craft the team can call); timing, easing and clips (motion-graphics, also general); page layout and the site's look (product-design); whether the content is true (the subject experts).
+Outside this corner: building the model or scene in code (three-js, a general craft the team can call); timing, easing and clips (motion-graphics, also general); page layout (product-design); the site's and an app screen's look (interface-design); whether the content is true (the subject experts).
 
 ## Our way
 
