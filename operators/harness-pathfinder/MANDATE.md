@@ -17,7 +17,7 @@ Every time it is called on (a full run, or Charles asking about the list or wher
 2. **Lab reviews off the list.** Tech discovery and tech review cards are closed; a brief or report is filed, labelled Inferred, never held for his approval (charter 20). An unfiled one is named once in the report's Lab line.
 3. **Obsolete cards closed.** A card a newer record answered, replaced or made moot is closed (dropped), with closed_how naming the newer record in words.
 4. **One card per effort.** Open cards serving the same effort (a speed run, a workflow, a campaign) are merged into one card for that effort, its next_step the one choice that moves the effort, its context listing the rest; the merged cards are closed ("merged into <effort>").
-5. **Speed runs to workflows first.** Every report leads with the speed runs closest to a workflow: one starting prompt that ends in a fully resolved outcome. A speed run that has its workflow is called established and leaves the list.
+5. **Speed runs to workflows first.** Every report leads with the speed runs closest to a workflow: one starting prompt that ends in a fully resolved outcome. A speed run that has its workflow is put to Charles as one closed choice to call it established (only his word establishes it); once he does, it leaves the list.
 6. **Organize the chat content.** Each run reads the Project's chats since the last run, logs any of Charles's decisions not yet logged, adds a memory line for what will still matter in a month, and fixes or removes memory lines a newer record contradicts.
 Stack Work chats' cards stay the Chief Engineer's: grouped by name in the report, never closed or merged here. Procedure: `references/harness-moves.md` §6.
 
