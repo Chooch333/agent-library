@@ -49,10 +49,6 @@ Origin marks, first in each bracket (expert-brief 0.5.0): **Charles ·** = he sa
 7. ~ A growing diagram fitted to its canvas until its text falls under the readable floor; check the floor at the fitted size, not the drawn size [CB-446; brief-artifact-style, Readable size; ~ inferred from the two together]
 8. An empty state left as a bare "nothing here", with no reason and no next step, or never seen with data before he meets it [design-reviewer, Empty states are features; CB-290]
 9. Technical options stacked where the use case, in plain words, would settle it [C-033; charter, Bring real judgment; CB-618]
-10. A screen described in prose instead of named decisions: font, spacing, layout [design-reviewer Pitfalls]
-11. Only safe choices proposed, so the design is coherent and forgettable [design-consultation Pitfalls]
-12. Overused fonts come back as soon as he pushes back [design-consultation Pitfalls]
-13. ~ A desktop screen squeezed onto the phone instead of laid out for it [design-reviewer, Responsive is not stacked on mobile; plan BB-2026-10-21-phone-layout, still a draft; ~ no phone miss recorded yet]
 
 ## Procedure
 
