@@ -23,7 +23,7 @@ wiring:
 
 ## What
 
-The test run of one tech in the R&D lab. Charles's first message is "Tech review: <name or link>". The tech has usually had a discovery run already (`skills/tech-discovery/SKILL.md`), so Claude finds its Discovery Brief itself and builds on it, then tests the tech across its own variants and ends with one verdict per test environment (Adopt now, Shelf or Never) and an R&D Report. Charles does not have to name the brief. Nothing is filed until Charles approves the report, except in Unattended mode (below), where the report is filed as a draft for him to read later. The lab's record lives as plain files in `lab/` in this repo, so the shelf and the speed-run brief can change without editing this skill.
+The test run of one tech in the R&D lab. Charles's first message is "Tech review: <name or link>". The tech has usually had a discovery run already (`skills/tech-discovery/SKILL.md`), so Claude finds its Discovery Brief itself and builds on it, then tests the tech across its own variants and ends with one verdict per test environment (Adopt now, Shelf or Never) and an R&D Report. Charles does not have to name the brief. The report is filed when it is done, never held for Charles's approval: what he has not confirmed is labelled Inferred (TH-715). In Unattended mode (below) it is filed as a draft for him to read later. The lab's record lives as plain files in `lab/` in this repo, so the shelf and the speed-run brief can change without editing this skill.
 
 ## When
 
