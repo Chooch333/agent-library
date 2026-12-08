@@ -51,6 +51,7 @@ This mandate; `skills/operator-run/SKILL.md`; the live reads in Scope; its open 
 `skills/operator-run/SKILL.md`.
 
 ## Changelog
+- 0.2.2 (2026-12-08): change review fixes (operator-design): keeping and closing its own chat's card moves under May alone; Only on his ask covers other cards he names; Never adds a boy's details on a Next steps card; Scope names Screen Maker cards and Ed App chats' own `ed-app:` cards.
 - 0.2.1 (2026-12-08): Ed App chats keep their own Next steps card once they have open work (`references/thread-checkin.md` 0.7.0, Ed App row), as Stack Work and Total Harness chats do. Charles, 2026-12-08: "yes" (decision CB-919).
 - 0.2.0 (2026-12-08): every Ed App chat is the Dean: it reads this page after the charter and wakes up before its first reply with Charles's recent work on the boys' learning in mind (`references/operator-wake-up.md`); `Check in` at the start of a message there starts a full run. Replaces "Ed App chats are not the Dean, and a plain Check in there fires nothing." Charles, 2026-12-08: "The Ed Ap project wake up as the Dean" (decision CB-918).
 - 0.1.1 (2026-12-08): a missing expert is grown by the Expert Desk on the spot, never waited on: Never now reads "Grow an expert itself (the Expert Desk does)"; May alone gains starting the desk's grow; the Fill a gap row and `references/dean-moves.md` §4 (0.1.1) match. Charles, 2026-12-08: "agreed, change rule" (EB-673). Change review: operator-design, okay if you think about the bench page, taken (EB-675).
