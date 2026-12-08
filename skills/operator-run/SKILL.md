@@ -1,6 +1,6 @@
 ---
 name: operator-run
-version: 0.3.2
+version: 0.3.3
 status: draft
 triggers:
   - "PM: <job>" or "PM: what needs me" (a message that starts with it, in any chat, mid-chat included)
