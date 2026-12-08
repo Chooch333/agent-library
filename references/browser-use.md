@@ -79,6 +79,7 @@ This file learns where it is used. When a browser step fails, surprises, or work
 
 ## Changelog
 
+- **0.3.2** (2026-12-08): new stop row: a project thread has no Chrome tools and can't reach his PCs (trusted-device setting). Proven in the Kids' Ed project; use the exact-clicks card with direct links there.
 - **0.3.1** (2026-12-03): "Which PC" step 4, nobody at the PC: pick the browser signed in to his personal Google account, else no answer (for the weekly Gemini check; Charles: weekly, PC on, he needn't be at it, CB-893).
 - **0.3.0** (2026-11-25): the three-site sweep replaces "ask Work PC or home PC" and the single test tab: one tab per connected browser on Wikipedia, Weather.gov, NASA (Library of Congress for a fourth), and Charles says which site he sees (Charles: "I like this method. Make this a learning"). Three or four browsers may be connected at once. Yesterday's work-PC match did not hold: the work PC is now a different id, the old one is unknown, and a third id appeared. A sign-in page now means "check the PC first".
 - **0.2.1** (2026-11-24): "When this has outgrown a file": the editing chat counts stop rows and changelog entries; past 10 rows or 8 entries it tells Charles once and files a `grow-ask` note, so he never has to monitor it (Charles, 2026-11-24).
