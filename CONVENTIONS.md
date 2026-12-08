@@ -83,7 +83,7 @@ Before writing a new SKILL.md, answer the twelve questions in `references/skill-
 
 ### Expert briefs
 
-`experts/<slug>/BRIEF.md` follows `references/expert-brief.md` instead of the seven-section body. Briefs are seated by the Expert Desk and never routed by AGENT.md. A build with a Build Brief edits them, the same as skills; a new one is created active by `skills/team-builder` (no check gate; experts are refined as they are used, Charles 2026-11-04) after Charles confirms the roster-builder's reframe, and the captain's brief is revised in the same run.
+`experts/<slug>/BRIEF.md` follows `references/expert-brief.md` instead of the seven-section body. Briefs are seated by the Expert Desk and never routed by AGENT.md. A build with a Build Brief edits them, the same as skills; a new one is created active by `skills/team-builder` (no check gate; experts are refined as they are used, Charles 2026-11-04) after the roster-builder's reframe (a captain's once Charles confirms it; a craft's straight away, grown on the spot, Charles 2026-12-08), and the captain's brief is revised in the same run.
 
 ## Optional wiring block
 
