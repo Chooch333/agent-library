@@ -51,4 +51,5 @@ This mandate; `skills/operator-run/SKILL.md`; the live reads in Scope; its open 
 `skills/operator-run/SKILL.md`.
 
 ## Changelog
+- 0.1.1 (2026-12-08): a missing expert is grown by the Expert Desk on the spot, never waited on: Never now reads "Grow an expert itself (the Expert Desk does)"; May alone gains starting the desk's grow; the Fill a gap row and `references/dean-moves.md` §4 (0.1.1) match. Charles, 2026-12-08: "agreed, change rule" (EB-673). Change review: operator-design, okay if you think about the bench page, taken (EB-675).
 - 0.1.0 (2026-12-01): first version, from the walk-through (`skills/operator-setup`), draft notes CB-872 and CB-880. Charles confirmed: "Build the Dean" (2026-12-01); pathways are drafted in the report until the app exists, his choice ("That's fine. Make that adjustment.", 2026-12-01). No operator-design seat report is on record.
