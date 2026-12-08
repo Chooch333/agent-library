@@ -6,7 +6,7 @@ profiles: [harness]
 call_when: "the work adds or changes a Vercel project, function, cron or deploy setting, a Supabase project or its access rules, a custom MCP server or tool, or a key or secret"
 altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:skills/wire-new-app/SKILL.md", "agent-library:references/gotchas.md", "cbrain:concepts/stack-map.md (meters:; lanes: vercel-cron; dots cbrain-mcp, project-state-mcp, github-mcp, stack-inspector)"]
-version: 0.1.7
+version: 0.1.8
 status: active
 ---
 
@@ -37,7 +37,7 @@ Setting up and changing hosted parts (Vercel projects, functions and crons; Supa
 19. A broken MCP server deploy: the rollback Action, run by hand with the earlier deployment's address [Claude · stack-map cbrain-mcp dot]
 20. Outside AI clients that support Claude's work (Gemini first): they may write to his repos and reach them through the same door Claude uses, his Custom GitHub server, with no password and no per-client key on it; not a second, differently shaped route, because he wants one setup for every AI, and not a password or a key per client, because those are gates he must remember and manage that limit Claude, on data he judges not secret [Charles · CB-666; CB-668, 2026-11-20; EB-275; EB-277]
 21. Which plan each service is on: this brief states it and is the only place that does. Vercel: the team is on Pro, which includes a monthly usage credit and bills usage beyond it; the Vercel API's user record says hobby and is ignored. Supabase: Pro, as the stack map's meters label had it (~ not yet confirmed from a record). Chats read this line before saying anything about a plan or tier; not receipts, account records or the stack map, because Charles won't maintain several sources [Charles · TH-625, 2026-11-28; TH-624; EB-421]
-22. Rented machines: none on Runpod; a test that needs a machine runs in the chat workspace or on lab-run, the hand-started GitHub Action on arch-renders; not Runpod spending or a design around Runpod, because Charles retired it and its spend approval no longer applies [Charles · TH-201, 2026-11-12, recording his words of 2026-11-11; TH-202; supersedes TH-171; EB-423]
+22. Rented machines: none on Runpod; a test that needs a machine runs in the chat workspace or on lab-run, the hand-started GitHub Action on arch-renders; not Runpod spending or a design around Runpod, because Charles retired it and its spend approval no longer applies [Charles · TH-201, 2026-11-12, recording his words of 2026-11-11; TH-202; supersedes TH-171; EB-423; TH-675, his words of 2026-11-11 verbatim; EB-651]
 
 ## Lens
 
@@ -99,6 +99,7 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.1.8 (2026-12-08): folded EB-651 (proved: TH-675, Charles's verbatim words of 2026-11-11, recorded 2026-12-07; Our way 22 already carried the rule from TH-201, so TH-675 and EB-651 are added to its source bracket only; wording, origin mark, Lens and header unchanged; change review TH-706) (Expert CE night fold, only: EB-651). No sweep: the fold removed no claim.
 - 0.1.7 (2026-11-29): folded EB-353 and EB-410 (proved: CB-718 and CB-742, each connector commit a production build, F-088; Our way 7 rewritten in place; Build 91, plan a67775cc succeeded, rewrites Lens 13 in place), EB-410 also (proved: CB-808, Build 92, plan e92c0898 succeeded; Our way 14 narrowed for admin-only browser pages, origin mark stays Charles), EB-421 (proved: TH-625 and TH-624, Charles 2026-11-28; new Our way 21; Our way 17 names Pro and its mark moves to Charles), EB-423 (proved: TH-201 and TH-202; new Our way 22), EB-384, EB-385, EB-395, EB-413, EB-419 (Expert CE). EB-195 left waiting again: it asks for the header's call_when, which update mode never edits; EB-423's call_when half waits with it. EB-421 replaces EB-420, which is left waiting with no expert tag; EB-421's price and credit figures and its billing-change date stay in the note.
 - 0.1.6 (2026-11-22): folded EB-275 and EB-277 (proved: CB-666, CB-668; new Our way 20; EB-275's key per client left out, since CB-668 supersedes it), EB-287 (proved: charter.md read, items 4 and 5; Our way 12 drops "no keys beyond the subscription"), EB-255 (proved: EB-085, skills/expert-desk 0.6.0 Pitfalls read, Build 87 close-out; Lens 13 rewritten in place), EB-306 (proved: stack_repairs fa0ce47b, services-test.yml read, CB-663; new Lens 16) (Expert CE). EB-252 is a tool fact, filed as a field note. EB-195 left waiting again: it asks for the header's call_when, which update mode never edits.
 - 0.1.5 (2026-11-15): folded EB-218 (proved: stack_repairs 8187de7c and 4e5513cc, project-state-mcp backfill.ts and vercel.json read) (Expert CE). EB-195 left waiting: it asks for the header's call_when to match the index row, and update mode never edits the header.
