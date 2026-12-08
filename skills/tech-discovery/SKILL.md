@@ -142,7 +142,7 @@ Follows `references/thread-checkin.md` (naming convention and when to check in).
 
 ### Example 1: a discovery that ends at Shelf, test run next
 
-"Tech discovery: https://github.com/pascalorg/editor" → read the shelf, briefs, stack briefing and speed-run brief (nothing on Pascal) → ground facts (free, open source, runs in a browser) → two closed questions → place it (arch-renders steps 2–3, plans to model; beside `cbrain-ui-app`) → what else does this job (2D-to-3D route already handed to Total Harness) → what others are building with it → requirements check (graphics quality: path exists, not proven) → Tech Scout seat → Shelf, trigger "test run" → brief. After approval: `lab/briefs/pascal-editor.md` and `lab/shelf/pascal-editor.md` with `brief: pascal-editor`. A later "Tech review: Pascal Editor" picks up the brief from the shelf row.
+"Tech discovery: https://github.com/pascalorg/editor" → read the shelf, briefs, stack briefing and speed-run brief (nothing on Pascal) → ground facts (free, open source, runs in a browser) → two closed questions → place it (arch-renders steps 2–3, plans to model; beside `cbrain-ui-app`) → what else does this job (2D-to-3D route already handed to Total Harness) → what others are building with it → requirements check (graphics quality: path exists, not proven) → Tech Scout seat → Shelf, trigger "test run" → brief. Filed at once: `lab/briefs/pascal-editor.md` and `lab/shelf/pascal-editor.md` with `brief: pascal-editor`. A later "Tech review: Pascal Editor" picks up the brief from the shelf row.
 
 ### Example 2: a discovery that ends at Never
 
