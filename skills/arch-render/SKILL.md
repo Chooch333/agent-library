@@ -1,6 +1,6 @@
 ---
 name: arch-render
-version: 0.3.2
+version: 0.3.3
 status: active
 triggers: ["Renders:"]
 dependencies: [arch-massing, arch-materials, pascal-editor, arch-renders-run]
@@ -12,7 +12,7 @@ wiring:
   starts: "\"Renders:\" at the start of a message, in any chat, mid-chat included"
   runs_in: claude-chat
   runs_in_note: "also used inside builds: arch-renders-run's render recipe is the cycles-stills part (parts/cycles-stills.md)"
-  reads: [what Charles drops in (DWG, plan-set PDF, Revit FBX, survey, site photos, an existing job's front door), the job's HANDOFF.md, cbrain workflows.conventions (cameras, look), asset kit, Chooch333/arch-renders pipeline/]
+  reads: [what Charles drops in (DWG, plan-set PDF, Revit FBX, survey, site photos, an existing job's front door), the job's HANDOFF.md (FAW jobs: Chooch333/faw-renders jobs/<slug>/), cbrain workflows.conventions (cameras, look), asset kit, Chooch333/arch-renders pipeline/]
   writes: [the job's folder in Chooch333/faw-renders (FAW jobs) or Chooch333/arch-renders jobs/ (personal jobs), arch-renders outputs/ (screen runs), cbrain workflow_assets, cbrain workflow_gate_results]
   stack: [total-harness]
   origin: yours
@@ -78,11 +78,11 @@ Stills. Small fast rounds, full size at the end; Camera View 1 approved first.
 | `cycles-stills` | Every job today: Blender Cycles in the cloud workspace | [parts/cycles-stills.md](parts/cycles-stills.md) |
 
 ### 6 Post-production
-The fixed last slot, used as needed. One tool per job, the same ask every time, one image per render in a fresh chat each, checked against the render before Charles sees it.
+The fixed last slot, used as needed. **Charles does it by hand for now**; the walk ends with the approved renders filed in `options/<n>/renders/` for him. One tool per job, the same ask every time, one image per render; the finished image is filed beside its render. Claude-run automation is noted on the part page, not built.
 
 | Part | Use it when | Page |
 |---|---|---|
-| `finish-chatgpt` | Today's tool (draft until its first real run) | [parts/finish-chatgpt.md](parts/finish-chatgpt.md) |
+| `finish-chatgpt` | Charles's hand finish in ChatGPT or Gemini; automation noted only | [parts/finish-chatgpt.md](parts/finish-chatgpt.md) |
 
 **Swap rule.** Gemini or Claude takes the slot only after a side-by-side on the same approved renders, at least one per Camera View, with the same ask; both results pass the overlay check; Charles picks by eye. The tool then stays fixed for the whole job.
 
@@ -93,7 +93,7 @@ Each reaches Charles in the chat; nothing waits silently.
 - A design flag from an option (slot 3).
 - Camera lock (slot 4).
 - Camera View 1 approval (slot 5).
-- Each finished image, shown beside its render (slot 6).
+- Approved renders filed and handed to Charles for his finish pass (slot 6 is his step).
 - Any paid image route: a money stop, with its monthly cost.
 
 ## Rules
@@ -102,8 +102,8 @@ Each reaches Charles in the chat; nothing waits silently.
 - **One front door per job** (`HANDOFF.md`), read first by every chat on the job; a fix or learning is written there the same turn.
 - **A job's own site rules** (what is shown, removed or never modelled on that site) stay in its front door, never in this skill.
 - **Site photos cleaned by Charles by hand** (for example in ChatGPT) stay his step, outside this workflow. The permission to send FAW work out covers finished renders for slot 6 only (Charles, 2026-12-04).
-- **Post-production route:** Claude uploads and downloads in Chrome on Charles's PC, never through cbrain. Each finished image is labelled "Inferred · finish pass by <tool>".
-- **Overlay check** (slot 6): a fresh checker agent, never the maker. Size and aspect first: a reframed or stretched result fails; never rescale to fit. Then the render's edges (or id pass) over the finished image; count risers, piers, wall tops and openings in both, and confirm signs and lettering are unchanged. It flags; it never passes on its own.
+- **Post-production is Charles's step, by hand, for now** (Charles, 2026-12-08). Claude does not run it; the walk hands him the approved renders, filed. Automating it is noted in `parts/finish-chatgpt.md`, not built, until he chooses to. ChatGPT and Gemini keep their own GitHub access to the job homes, faw-renders included (Charles: not locked out). Never through cbrain. Each finished image is labelled "Inferred · finish pass by <tool>".
+- **Overlay check** (slot 6, when Charles asks for it, and on every Claude-run finish once automated): a fresh checker agent, never the maker. Size and aspect first: a reframed or stretched result fails; never rescale to fit. Then the render's edges (or id pass) over the finished image; count risers, piers, wall tops and openings in both, and confirm signs and lettering are unchanged. It flags; it never passes on its own.
 - **No client names, site names, dimensions or sheets in agent-library** or any public place. Client files stay in the job's home.
 - **Stop rule:** three failed tries at the same check means stop, write down what was tried, and report. Never relax a check to pass.
 
@@ -129,16 +129,16 @@ jobs/<slug>/
 - Screen jobs (the Architectural renderings screen and its runner, `skills/arch-renders-run`) keep their own fixed order and folders (`arch-renders-runs`); they use the `read-plan-set` / `read-revit`, `model-from-drawings` / `revit-model`, `standard-views` and `cycles-stills` parts.
 
 ## Worked example: the first plaza job
-Design options on an existing campus plaza (an FAW job, 2026-11). Its front door today: `Chooch333/arch-renders`, branch `lab/plaza-test-inputs`, `lab/plaza-test-inputs/HANDOFF.md`. Moving it into `faw-renders` is its own daytime brief ("Arch renders: move the plaza job into the FAW home"), which repoints this line.
+Design options on an existing campus plaza (an FAW job, 2026-11). Its front door: `Chooch333/faw-renders`, `main`, `jobs/campus-plaza/HANDOFF.md` (moved from arch-renders with full history on 2026-12-08; old branches are its `campus-plaza/*` branches, old→new map in the front door). Start a chat on it with `Renders: campus plaza`.
 
 | Slot | Part it used |
 |---|---|
 | 1 Brief in | `read-site-photos` (survey + site photos), later `read-dwg` (option DWGs) |
 | 2 Base | `photo-matched-site` with `photo-solved-views`, locked four times |
-| 3 Options | `option-folders` (as one branch per option then; folders from now on) |
+| 3 Options | `option-folders` (one branch per option then, now `campus-plaza/archive/option-*`; folders on `main` since the move) |
 | 4 Lock cameras | `photo-solved-views` for the matched images, then two numbered Camera Views shared across options |
 | 5 Render | `cycles-stills` (the job's own render script) |
-| 6 Post-production | by Charles, by hand in ChatGPT; not yet run by Claude |
+| 6 Post-production | by Charles, by hand in ChatGPT; stays his step (2026-12-08) |
 
 ## Progress tracking
 Follows `references/thread-checkin.md` (naming convention and when to check in).
@@ -149,6 +149,7 @@ Follows `references/thread-checkin.md` (naming convention and when to check in).
 - Closes when: nothing on it waits on Charles (`close_thread`, closed_how "nothing left for you"; Closing out in `references/thread-checkin.md`)
 
 ## Changelog
+- 0.3.3 (2026-12-08) — Plaza move and manual finish (build "Arch renders: move the plaza job into the FAW home"; Charles 2026-12-08, TH-710): the worked example's front door is now `faw-renders` `jobs/campus-plaza/HANDOFF.md`; slot 6 is Charles's step by hand, Claude-run automation noted only; ChatGPT and Gemini keep their GitHub access to faw-renders (0.3.1–0.3.2's "never ask them to read or write faw-renders" withdrawn); the slot 6 stop is now the hand-off of approved renders; the overlay check runs when Charles asks, and on every Claude-run finish once automated.
 - 0.3.2 (2026-12-08) — night seat revision, round two (BB-2026-12-07-render-kit; seats c-stack, arch-visualization): `finish-chatgpt` route B now says never ask ChatGPT or Gemini to read or write faw-renders, since they reach GitHub through the same open GitHub MCP address as the chats; `read-dwg` step 4 runs `cad_frame.py` with `--origin`, `--rot` and `--shift` (or `to_model`) and records all three in HANDOFF.md; "Only Charles redefines a settled (non-draft) view" here (slot 4) and in `standard-views`; AGENT.md's `Renders:` row names this version.
 - 0.3.1 (2026-12-08) — night seat revision (BB-2026-12-07-render-kit; seats c-stack, arch-visualization): `finish-chatgpt` route B is for personal jobs only, FAW jobs use route A and no outside AI's GitHub connection is given faw-renders; the overlay check also confirms signs and lettering are unchanged (here and in `finish-chatgpt`); How the walk works also asks for any input a picked part needs that didn't come; draft Camera Views may be adjusted until slot 4 settles them, logged in `change_log`, and a dropped draft's number is retired (here and in `standard-views`); the fit threshold in `read-dwg` and `building-into-site` is marked assumed with its source; `photo-solved-views` says render_view's stretch FLAG goes in HANDOFF.md.
 - 0.3.0 (2026-12-08) — The workflow's house (BB-2026-12-07-render-kit; Charles, decisions TH-681 and TH-682): `Renders:` trigger, `runs: chat`, `status: active`. This page is the six-slot walk; each part has its own page in `parts/` with the same seven headings and a proof mark. No fixed routes through the slots. Where 0.2.6's sections went: Route (settled), Asset kit, Materials, Geometry detail, Site, Render settings, Checks before Charles sees a still, Known open flaws, Animation, The Pascal GLB route, Fix rules, Gotchas → `parts/cycles-stills.md` (unchanged in substance); Cameras → `parts/cycles-stills.md` and `parts/standard-views.md`; the Pascal GLB route's model source → also `parts/model-from-drawings.md`, the Revit line → also `parts/revit-model.md`; AI finish pass → `parts/finish-chatgpt.md` (the fixed ask and overlay check added); Stop rule → Rules here and in `parts/cycles-stills.md`; Progress tracking → here (opens at the first stop, thread_key by job slug). Rules restored from the brief's first revision: shape vs look, verified vs assumed, one front door, job rules stay in the job, Charles's photo cleanup outside the kit, job layout, homes.

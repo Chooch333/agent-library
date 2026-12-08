@@ -1,37 +1,38 @@
 # Part: finish-chatgpt (slot 6 Post-production)
 
-**Proof:** untested by Claude (draft). Charles did this by hand with ChatGPT and judged it very successful (a plaza model with photo-wrapped buildings; ChatGPT cleaned the whole image to read as a photo). The first Claude-run pass is its own daytime brief (BB-2026-12-07-finish-slot-first-run); after it, the chat that ran it rewrites these steps from what happened and drops "draft".
+**Proof:** proven by hand. Charles did this himself with ChatGPT on the plaza job and judged it very successful (a plaza model with photo-wrapped buildings; ChatGPT cleaned the whole image to read as a photo). **It stays his step, by hand, for now** (Charles, 2026-12-08: "I will do it manually until such time that I try to automate it"). Claude-run automation is noted below, not built; the first-run brief (BB-2026-12-07-finish-slot-first-run) is set aside until he chooses to automate.
 
 Part of `skills/arch-render` (slot 6). Moved here from arch-render 0.2.6's "AI finish pass" section; the fixed ask, the overlay check and the swap rule added.
 
 ## What it's for
-Makes an approved render read as a real photograph without changing the design. The fixed last slot of every job, used as needed. ChatGPT fills the slot today; Claude may take it if its imaging gets good enough, Gemini if it shows promise (Charles, 2026-12-04).
+Makes an approved render read as a real photograph without changing the design. The fixed last slot of every job, used as needed, done by Charles. ChatGPT fills the slot today; Claude may take it if its imaging gets good enough, Gemini if it shows promise (Charles, 2026-12-04).
 
 ## Use it when
 A still has passed its checks (`parts/cycles-stills.md`), Charles has approved it (Camera View 1 first), and he wants it to read as a photo. One tool per job: the same tool for every render of that job.
 
 ## What you need to have
 - The approved render, filed in the job's `options/<n>/renders/` (or `base/`).
-- Charles's PC on and reachable, with Chrome and his ChatGPT sign-in (his subscription). Getting to the page follows `references/browser-use.md` (which browser, which of his two PCs).
+- His ChatGPT or Gemini sign-in (his subscriptions). Both keep their own GitHub access to the job homes, faw-renders included, so they can read the render from the repo and save the result back (Charles, 2026-12-08: not locked out).
 - For FAW jobs: client renders may be sent for this pass ("Yes, Ok to sent images." Charles, 2026-12-04, decision EB-560). The ask-another-model rule against sending client work covers asking for a model's view, not this. Nothing else of a client job leaves its home.
 
 ## Time and cost
-$0 on his subscriptions. A paid image API is a money stop brought to him with its monthly cost. Time per image: not yet measured (*Inferred*: a few minutes of browser work per render).
+$0 on his subscriptions. His time per image: not measured (*Inferred*: a few minutes per render). A paid image API is a money stop brought to him with its monthly cost.
 
-## How to run it
-1. The still has passed its checks and is filed.
-2. Open ChatGPT in a new tab: it fills the slot today. Claude or Gemini may take the slot only after the swap rule below.
-3. Get the render to the model. Two routes, both unproven; the first real run tries A, then B, and this page keeps the one that works:
-   - **A. Claude carries it**: upload the render into the chat page (the upload tool takes 3.8 MB a call; shrink above that), ask for the finish, download the result through Chrome, bring it back over the PC link and file it beside the render. Needs the PC link up on the PC being driven.
-   - **B. The model fetches and saves back** through its own connection to his GitHub (his decision of 2026-11-20 for Gemini). Unproven for image files.
-     Personal jobs only. FAW jobs use route A. Never ask ChatGPT or Gemini to read or write faw-renders: they reach GitHub through the same open GitHub MCP address as the chats, so only this rule keeps them out.
-   Never route the image through cbrain.
-4. **The fixed ask** (draft), word for word, for every render of a job, one image per render, in a fresh chat each:
-   > "Make this architectural render read as a real photograph. Keep the geometry, camera, framing, buildings, stairs, walls, ramps, piers and the layout of materials exactly as they are. Do not add, remove, move or resize anything. Change only what reads as computer-made: surface texture, light, sky, plants and people. Return one image the same size and shape as this one."
-   Charles's own prompt replaces it if he provides it. Signage, which the earlier draft ask named ("keep the geometry, camera, buildings and signage exactly"), counts as part of the buildings: it must come back unchanged.
-5. **Check the result against the render before Charles sees it** (the overlay check, below): same building, same camera, nothing added or removed. A changed design is a fail, not a nicer picture.
-6. File both, the finished image beside its render; label the finished one **"Inferred · finish pass by <tool>"**.
-7. Stop: show Charles each finished image beside its render.
+## How it runs today (Charles, by hand)
+1. Claude's walk ends at slot 5: the approved renders filed in the job's `options/<n>/renders/` (or `base/`), and Charles told they are ready.
+2. Charles takes each render to ChatGPT (or Gemini), one image per render in a fresh chat, with the fixed ask below or his own prompt.
+3. The finished image is filed beside its render and labelled **"Inferred · finish pass by <tool>"**: by Charles, or by the model saving back through its own GitHub access, or by Claude if he hands the file over.
+4. If he asks, Claude runs the overlay check (below) on the pair.
+
+**The fixed ask** (draft), word for word, for every render of a job:
+> "Make this architectural render read as a real photograph. Keep the geometry, camera, framing, buildings, stairs, walls, ramps, piers and the layout of materials exactly as they are. Do not add, remove, move or resize anything. Change only what reads as computer-made: surface texture, light, sky, plants and people. Return one image the same size and shape as this one."
+Charles's own prompt replaces it if he provides it. Signage counts as part of the buildings: it must come back unchanged.
+
+## Automation (noted, not built)
+Charles will say when he wants this automated. Until then nothing here runs. What is known so far:
+- **A. Claude carries it:** in Chrome on his PC (`references/browser-use.md`), upload the render into the chat page (the upload tool takes 3.8 MB a call; shrink above that), send the fixed ask, download the result, bring it back over the PC link and file it beside the render. Unproven.
+- **B. The model fetches and saves back** through its own GitHub access (his decision of 2026-11-20 for Gemini; confirmed for FAW jobs 2026-12-08). Unproven for image files. This is the "automated send to Gemini" he named.
+- Either way: never through cbrain; the overlay check runs on every Claude-run finish before Charles sees it; three failed tries at the same check means stop and report.
 
 **Swap rule.** Gemini or Claude takes the slot only after a side-by-side on the same approved renders, at least one per Camera View, with the same ask; both results pass the overlay check; Charles picks by eye. Not on one impressive image of its own (arch-visualization Our way 2-3; decision TH-656).
 
@@ -49,4 +50,4 @@ What goes wrong:
 - Three failed tries at the same check: stop, write down what was tried, report.
 
 ## What the first plaza job taught
-Not yet run by Claude. *Inferred · untested*: Charles's own hand finish of the plaza renders worked well; the same job showed that AI cleanup of site photos redraws geometry (riser counts, planter heights), which is why the overlay check counts those parts.
+Run by Charles by hand; not run by Claude. *Inferred · untested*: Charles's own hand finish of the plaza renders worked well; the same job showed that AI cleanup of site photos redraws geometry (riser counts, planter heights), which is why the overlay check counts those parts.
