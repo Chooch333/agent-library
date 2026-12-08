@@ -24,6 +24,7 @@ wiring:
   stack: []
   origin: imported
   label: Design to HTML
+  replaced_by: [screen-maker]
 ---
 
 # Design HTML
