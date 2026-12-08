@@ -1,6 +1,6 @@
 ---
 name: arch-render
-version: 0.3.1
+version: 0.3.2
 status: active
 triggers: ["Renders:"]
 dependencies: [arch-massing, arch-materials, pascal-editor, arch-renders-run]
@@ -63,7 +63,7 @@ Optional. Each option starts from the locked base and must match the base render
 | `building-into-site` | *Inferred · untested.* A new building (from drawings or FBX) placed into a surveyed site by CAD fit on fixed points | [parts/building-into-site.md](parts/building-into-site.md) |
 
 ### 4 Lock cameras
-A view gets the next Camera View number when first rendered (marked draft). Until slot 4 settles it, the chat may adjust a draft view and logs it in `change_log`; a dropped draft's number is retired, never reused. The base lock freezes the views its renders used; slot 4 settles the drafts. At least one view is shared across every option so they compare side by side. Only Charles redefines a numbered view. Cameras stay level and frame with lens shift.
+A view gets the next Camera View number when first rendered (marked draft). Until slot 4 settles it, the chat may adjust a draft view and logs it in `change_log`; a dropped draft's number is retired, never reused. The base lock freezes the views its renders used; slot 4 settles the drafts. At least one view is shared across every option so they compare side by side. Only Charles redefines a settled (non-draft) view. Cameras stay level and frame with lens shift.
 
 | Part | Use it when | Page |
 |---|---|---|
@@ -149,6 +149,7 @@ Follows `references/thread-checkin.md` (naming convention and when to check in).
 - Closes when: nothing on it waits on Charles (`close_thread`, closed_how "nothing left for you"; Closing out in `references/thread-checkin.md`)
 
 ## Changelog
+- 0.3.2 (2026-12-08) — night seat revision, round two (BB-2026-12-07-render-kit; seats c-stack, arch-visualization): `finish-chatgpt` route B now says never ask ChatGPT or Gemini to read or write faw-renders, since they reach GitHub through the same open GitHub MCP address as the chats; `read-dwg` step 4 runs `cad_frame.py` with `--origin`, `--rot` and `--shift` (or `to_model`) and records all three in HANDOFF.md; "Only Charles redefines a settled (non-draft) view" here (slot 4) and in `standard-views`; AGENT.md's `Renders:` row names this version.
 - 0.3.1 (2026-12-08) — night seat revision (BB-2026-12-07-render-kit; seats c-stack, arch-visualization): `finish-chatgpt` route B is for personal jobs only, FAW jobs use route A and no outside AI's GitHub connection is given faw-renders; the overlay check also confirms signs and lettering are unchanged (here and in `finish-chatgpt`); How the walk works also asks for any input a picked part needs that didn't come; draft Camera Views may be adjusted until slot 4 settles them, logged in `change_log`, and a dropped draft's number is retired (here and in `standard-views`); the fit threshold in `read-dwg` and `building-into-site` is marked assumed with its source; `photo-solved-views` says render_view's stretch FLAG goes in HANDOFF.md.
 - 0.3.0 (2026-12-08) — The workflow's house (BB-2026-12-07-render-kit; Charles, decisions TH-681 and TH-682): `Renders:` trigger, `runs: chat`, `status: active`. This page is the six-slot walk; each part has its own page in `parts/` with the same seven headings and a proof mark. No fixed routes through the slots. Where 0.2.6's sections went: Route (settled), Asset kit, Materials, Geometry detail, Site, Render settings, Checks before Charles sees a still, Known open flaws, Animation, The Pascal GLB route, Fix rules, Gotchas → `parts/cycles-stills.md` (unchanged in substance); Cameras → `parts/cycles-stills.md` and `parts/standard-views.md`; the Pascal GLB route's model source → also `parts/model-from-drawings.md`, the Revit line → also `parts/revit-model.md`; AI finish pass → `parts/finish-chatgpt.md` (the fixed ask and overlay check added); Stop rule → Rules here and in `parts/cycles-stills.md`; Progress tracking → here (opens at the first stop, thread_key by job slug). Rules restored from the brief's first revision: shape vs look, verified vs assumed, one front door, job rules stay in the job, Charles's photo cleanup outside the kit, job layout, homes.
 - 0.2.6 (2026-12-04) — AI finish pass: FAW client renders may be sent (Charles, decision EB-560).
