@@ -1,7 +1,7 @@
 ---
 name: design-html
-version: 0.1.1
-status: draft
+version: 0.1.2
+status: deprecated
 requires: [references/thread-checkin.md]
 triggers:
   - "generate HTML"
