@@ -37,7 +37,7 @@ Moves for the Operator at `operators/dean/MANDATE.md`, run by `skills/operator-r
 ## 4 Fill a gap
 **For:** a pathway names a visual Explore does not list, or a subject with no expert on `experts/INDEX.md`.
 1. A missing visual: check `ed_explainers` once more by title, then hand him one line: `New explainer: <topic>` (the Explainer Maker), or `New game: <idea>` (the Game Maker) only where the game is the learning. Publishing stays his, in that chat.
-2. A missing expert: hand him one line: "I need an expert in <subject>". He approves each expert.
+2. A missing expert: in a chat that can start helpers, start the Expert Desk's grow for that subject (`skills/expert-desk/SKILL.md`, How — grow): a craft is grown on the spot and Charles is told after; a captain gets his yes, asked now. The write is the desk's and Team Builder's, never this run's. A cadence or Duet run with nobody present, or no helpers: do what the desk's "Where it can't run" guard says (one `grow-ask` note and a Next steps card). (Charles, 2026-12-08: crafts grow on the spot.)
 **Log:** one `move` row; `detail.evidence` = the visual or subject that is missing. No wait: the next run reads Explore and the index again.
 
 ## 5 Tutor playbook
