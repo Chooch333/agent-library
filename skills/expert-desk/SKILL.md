@@ -30,7 +30,8 @@ expert in a desk helper of its own and falls back to its own context only when t
 scheduled session cannot start helpers), never uses the
 paid orchestrator, and never has a helper write anything: experts answer the problem in front of them, the desk files
 their answers as Project State notes, and `skills/team-builder` writes files. The desk
-never calls Team Builder for an expert whose reframe Charles has not confirmed.
+never calls Team Builder for a captain whose reframe Charles has not confirmed; a craft is
+grown on the spot and he is told after (How — grow).
 
 ## When
 **Fire when:** a message starts `Expert desk:` in any chat that can start helpers; any
