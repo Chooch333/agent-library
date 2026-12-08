@@ -56,6 +56,7 @@ Opening a tab in Chrome on a site Charles already uses signs him in on its own: 
 | Sign-in or "confirm it's you" check | First make sure it's the right PC (sweep). Then: one line, his click, wait. |
 | "Are you human" check | Same: his click. Never try to pass it. |
 | Tab didn't appear where he is | Wrong PC: run the three-site sweep (Which PC, step 3). |
+| Sign-in page with only one browser connected (no sweep possible) | Ask one tappable question: "Do you see these tabs?" Yes → sign-in is his click, then carry on. No → Chrome on his PC isn't connected. (2026-12-07: Supabase and Vercel both opened on sign-in pages on the PC he was at, so a sign-in page is not always the wrong PC.) |
 | Chrome not answering | "Chrome on your work PC isn't answering: is it open?" One retry after he answers. |
 | No PC reachable | Say so, put the job on the Next steps list, stop. |
 
