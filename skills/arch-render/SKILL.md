@@ -1,6 +1,6 @@
 ---
 name: arch-render
-version: 0.3.0
+version: 0.3.1
 status: active
 triggers: ["Renders:"]
 dependencies: [arch-massing, arch-materials, pascal-editor, arch-renders-run]
@@ -29,7 +29,7 @@ Makes still images of buildings and sites for Charles: design options on an exis
 ## How the walk works
 1. **Read what came in and the direction.** Charles drops material and gives direction together; more direction can come at any slot. Read every file before asking anything. Never ask for another file format (a DWG is read directly).
 2. **At each slot, pick the part(s).** Say which and why in one line ("Slot 2: photo-matched site, because a survey and twelve site photos came in and the ask is options on the existing plaza"). Parts may be combined across what used to be separate routes (for example photo skins on a model from drawings).
-3. **Ask only what the files can't answer**, in one turn: FAW or personal job; options or not; which views matter. Never ask something a file or the message already answers.
+3. **Ask only what the files can't answer**, in one turn: FAW or personal job; options or not; which views matter; and any input a picked part needs that didn't come (e.g. no survey: ask for one, or place the building by the photo alone, marked assumed). Never ask something a file or the message already answers.
 4. **Close calls go to the expert.** When a slot's choice is close, seat the architectural visualization expert (AGENT.md, experts rule). The expert is the judgment; this skill is the house.
 5. **Write as you go.** Every fix and finding goes into the job's `HANDOFF.md` the same turn. Every number is marked verified (with its source) or assumed.
 
@@ -63,7 +63,7 @@ Optional. Each option starts from the locked base and must match the base render
 | `building-into-site` | *Inferred · untested.* A new building (from drawings or FBX) placed into a surveyed site by CAD fit on fixed points | [parts/building-into-site.md](parts/building-into-site.md) |
 
 ### 4 Lock cameras
-A view gets the next Camera View number when first rendered (marked draft). The base lock freezes the views its renders used; slot 4 settles the drafts. At least one view is shared across every option so they compare side by side. Only Charles redefines a numbered view. Cameras stay level and frame with lens shift.
+A view gets the next Camera View number when first rendered (marked draft). Until slot 4 settles it, the chat may adjust a draft view and logs it in `change_log`; a dropped draft's number is retired, never reused. The base lock freezes the views its renders used; slot 4 settles the drafts. At least one view is shared across every option so they compare side by side. Only Charles redefines a numbered view. Cameras stay level and frame with lens shift.
 
 | Part | Use it when | Page |
 |---|---|---|
@@ -103,7 +103,7 @@ Each reaches Charles in the chat; nothing waits silently.
 - **A job's own site rules** (what is shown, removed or never modelled on that site) stay in its front door, never in this skill.
 - **Site photos cleaned by Charles by hand** (for example in ChatGPT) stay his step, outside this workflow. The permission to send FAW work out covers finished renders for slot 6 only (Charles, 2026-12-04).
 - **Post-production route:** Claude uploads and downloads in Chrome on Charles's PC, never through cbrain. Each finished image is labelled "Inferred · finish pass by <tool>".
-- **Overlay check** (slot 6): a fresh checker agent, never the maker. Size and aspect first: a reframed or stretched result fails; never rescale to fit. Then the render's edges (or id pass) over the finished image; count risers, piers, wall tops and openings. It flags; it never passes on its own.
+- **Overlay check** (slot 6): a fresh checker agent, never the maker. Size and aspect first: a reframed or stretched result fails; never rescale to fit. Then the render's edges (or id pass) over the finished image; count risers, piers, wall tops and openings in both, and confirm signs and lettering are unchanged. It flags; it never passes on its own.
 - **No client names, site names, dimensions or sheets in agent-library** or any public place. Client files stay in the job's home.
 - **Stop rule:** three failed tries at the same check means stop, write down what was tried, and report. Never relax a check to pass.
 
@@ -149,6 +149,7 @@ Follows `references/thread-checkin.md` (naming convention and when to check in).
 - Closes when: nothing on it waits on Charles (`close_thread`, closed_how "nothing left for you"; Closing out in `references/thread-checkin.md`)
 
 ## Changelog
+- 0.3.1 (2026-12-08) — night seat revision (BB-2026-12-07-render-kit; seats c-stack, arch-visualization): `finish-chatgpt` route B is for personal jobs only, FAW jobs use route A and no outside AI's GitHub connection is given faw-renders; the overlay check also confirms signs and lettering are unchanged (here and in `finish-chatgpt`); How the walk works also asks for any input a picked part needs that didn't come; draft Camera Views may be adjusted until slot 4 settles them, logged in `change_log`, and a dropped draft's number is retired (here and in `standard-views`); the fit threshold in `read-dwg` and `building-into-site` is marked assumed with its source; `photo-solved-views` says render_view's stretch FLAG goes in HANDOFF.md.
 - 0.3.0 (2026-12-08) — The workflow's house (BB-2026-12-07-render-kit; Charles, decisions TH-681 and TH-682): `Renders:` trigger, `runs: chat`, `status: active`. This page is the six-slot walk; each part has its own page in `parts/` with the same seven headings and a proof mark. No fixed routes through the slots. Where 0.2.6's sections went: Route (settled), Asset kit, Materials, Geometry detail, Site, Render settings, Checks before Charles sees a still, Known open flaws, Animation, The Pascal GLB route, Fix rules, Gotchas → `parts/cycles-stills.md` (unchanged in substance); Cameras → `parts/cycles-stills.md` and `parts/standard-views.md`; the Pascal GLB route's model source → also `parts/model-from-drawings.md`, the Revit line → also `parts/revit-model.md`; AI finish pass → `parts/finish-chatgpt.md` (the fixed ask and overlay check added); Stop rule → Rules here and in `parts/cycles-stills.md`; Progress tracking → here (opens at the first stop, thread_key by job slug). Rules restored from the brief's first revision: shape vs look, verified vs assumed, one front door, job rules stay in the job, Charles's photo cleanup outside the kit, job layout, homes.
 - 0.2.6 (2026-12-04) — AI finish pass: FAW client renders may be sent (Charles, decision EB-560).
 - 0.2.5 (2026-11-24) — New section "AI finish pass" (draft): the steps moved here from `references/browser-use.md`, which is navigation rules only (Charles, 2026-11-24).
