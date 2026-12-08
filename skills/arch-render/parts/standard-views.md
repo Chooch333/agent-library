@@ -26,7 +26,7 @@ $0. Seconds to place; a check render 45–80 s.
 
 ## Checks and what goes wrong
 - A tilted camera, with building edges leaning.
-- Descriptive camera names, or a chat renumbering or redefining a view: only Charles redefines a numbered view, logged in its `change_log`.
+- Descriptive camera names, or a chat renumbering or redefining a view: only Charles redefines a settled (non-draft) view, logged in its `change_log`.
 - The sun must light the facades the cameras see.
 
 ## What the first plaza job taught
