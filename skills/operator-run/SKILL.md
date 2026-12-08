@@ -10,7 +10,7 @@ triggers:
   - "run the <Operator title>" / "run my Operators" (Duet or any chat, on demand or on Duet's cadence)
 dependencies: [job-update, expert-desk]
 owner: Charles
-updated: 2026-12-01
+updated: 2026-12-08
 requires: [references/charter.md, references/operator-mandate.md]
 wiring:
   runs: with-you
