@@ -30,6 +30,7 @@ $0. Minutes per photo once points are picked (*Inferred*).
 - A camera solved on far walls only misses the near stair and planters: include near-field edges.
 - A camera solved on one part of a site is trusted only there.
 - A fit forced by stretching an image's aspect hides that the image was redrawn: keep the image's own aspect; a stretch needed is a flag.
+- render_view prints FLAG on any stretch; write it in HANDOFF.md.
 
 ## What the first plaza job taught
 A photo never used to build the model still lined up from its solved camera. One image needed a sideways stretch to fit (it had been redrawn by AI cleanup) and one camera chained from another drifted far off where it was never checked; both are recorded in that job's front door.
