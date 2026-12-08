@@ -50,7 +50,7 @@ Moves for the Operator at `operators/harness-pathfinder/MANDATE.md`, run by `ski
 **Log:** one `move` row (`detail.move` `where-next`); `detail.evidence` = the destination's block ids, the in-scope and total waiting counts, and what was checked to call a block not started.
 
 ## 6 Keep house
-**For:** every full run, first; and any Total Harness chat turn that touches the Next steps list (Charles, 2026-12-08, TH-715). This is the one move that writes beyond the log.
+**For:** every full run, first; and any Total Harness chat turn where Charles asks about the list or where things stand (the wake-up's card read is not one) (Charles, 2026-12-08, TH-715). This is the one move that writes beyond the log.
 1. Read the whole Next steps list (`list_open_threads`; save the result and filter it). Act only on game-maker cards, lab cards, and cards of Total Harness chats and efforts; leave Stack Work chats' cards (the Chief Engineer's), the Dean's and the Project Manager's cards and personal-folder cards alone. Fires on a full run or when Charles asks about the list, never on every turn.
 2. Close, `status: done`: every `game-maker` card whose game is built and playable (closed_how "game built; launch is the boys' call in Gaming Lab"); every `tech-discovery` and `tech-review` card (closed_how "lab review off the list; brief or report filed by the lab" or, if its file is not on the lab shelf, "lab review off the list; report not yet filed", and name that one in the report's Lab line).
 3. Close, `status: dropped`: every card a newer record answered, replaced or made moot. Check the newer record before closing (a plan's status, a decision, a later card, the stack map). closed_how names it in words.
