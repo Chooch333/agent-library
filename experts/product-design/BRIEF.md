@@ -86,6 +86,7 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.2.1 (2026-12-08): call_when gains "or the boys"; Lens 10–13 (prose spec, safe-only choices, overused fonts, desktop squeezed onto phone) moved down to interface-design, new craft (EB-668, EB-670, EB-672); Outside this corner names interface-design. No Our way line changed.
 - 0.2.0 (2026-12-03): refreshed to the current brief format (team note EB-536; Charles, "proceed with all three", 2026-12-03). Name, level, call_when, profiles and reads unchanged. New Our way section of seventeen lines from Charles's record on screens, pages and artifacts (charter Communicate cleanly items, brief-artifact-style, and cbrain-ui, Design Board, Stack Flow, Dev tab and Explore decisions). Old Lens lines 2, 3, 4, 5, 6 and 9 restated Our way lines and moved there (now Our way 2, 3, 1, 6, 4 and 5); old Lens 7 re-sourced to CB-189; old Lens 1, 8, 10, 11, 12, 13 and 14 kept; five new Lens lines (duplicates, crowded diagrams, fitted text size, empty states, phone). Procedure now searches Project State; Output gains How I'd do it, Newer than my brief and the risks-only shape; Never gains the ruled-out line. Intro and Outside-this-corner lines added.
 - 0.1.2 (2026-11-30): added to the kids-learning profile as its second captain, beside learning-design, for the Ed app's screens and pages.
 - 0.1.1 (2026-11-05): lens 15 (renamed screen parts vs tests reading the old wording, CB-382 and CB-402) moves to coding Lens 13 (EB-063).
