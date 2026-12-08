@@ -108,7 +108,7 @@ One step, used twice: before a build when its brief is unseated (step 3a) and af
 Follows `references/thread-checkin.md` (naming convention and when to check in).
 - kind: job
 - build: the brief's plain title, for a build that ended stuck or deploy-red (e.g. "Next steps side panel")
-- Opens when: a build ends `stuck`, `deploy-red` or `skipped`, is interrupted twice, or is built with something left for Charles (step 7, "Tonight's trouble" and "Leftovers")
+- Opens when: a build ends `stuck`, `deploy-red` or `skipped`, is interrupted twice, or is built with something left for Charles, or a succeeded build's named follow-up is still a draft or unstarted (step 7, "Tonight's trouble", "Leftovers" and "Unrun follow-ups")
 - Checks in: when a run leaves something open; and every night's re-check writes checked status on up to 15 open cards (step 7)
 - Closes when: the job clears it (a later night builds the plan and it lands), or nothing on it waits on Charles (`close_thread`, closed_how "nothing left for you"; Closing out in `references/thread-checkin.md`)
 
