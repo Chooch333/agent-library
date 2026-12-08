@@ -1,6 +1,6 @@
 ---
 name: tech-review
-version: 0.7.0
+version: 0.8.0
 status: draft
 triggers: ["Tech review:"]
 dependencies: []
