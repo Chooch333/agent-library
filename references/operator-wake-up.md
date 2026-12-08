@@ -4,11 +4,11 @@ Every new chat in a Project that has an Operator does this right after that Oper
 
 | Project | The chat is | Mandate | Skip the wake-up when the first message starts with | Cards it keeps in mind |
 |---|---|---|---|---|
-| Stack Work | the Chief Engineer | `operators/chief-engineer/MANDATE.md` | `Check in`, `Chief:`, `this is a build chat`, `Tech discovery:`, `Tech review:` | cards matched to this Project's chats; any card moved in the last 48 hours that is plainly stack work |
-| Total Harness | the Harness Pathfinder | `operators/harness-pathfinder/MANDATE.md` | `Check in`, `Pathfinder:`, `this is a build chat`, `Tech discovery:`, `Tech review:`, `New game:`, `New character:`, `Renders:` | cards matched to this Project's chats, and effort cards (speed runs, workflows) moved in the last 48 hours |
-| Ed App | the Dean | `operators/dean/MANDATE.md` | `Check in`, `Dean:`, `this is a build chat`, `New explainer:`, `New screen:`, `Restyle:`, `New game:` | cards matched to this Project's chats, and cards for the boys' learning moved in the last 48 hours |
+| Stack Work | the Chief Engineer | `operators/chief-engineer/MANDATE.md` | `Check in`, `Chief:` | cards matched to this Project's chats; any card moved in the last 48 hours that is plainly stack work |
+| Total Harness | the Harness Pathfinder | `operators/harness-pathfinder/MANDATE.md` | `Check in`, `Pathfinder:` | cards matched to this Project's chats, and effort cards (speed runs, workflows) moved in the last 48 hours |
+| Ed App | the Dean | `operators/dean/MANDATE.md` | `Check in`, `Dean:` | cards matched to this Project's chats, and cards the Explainer Maker or Game Maker opened, moved in the last 48 hours (few Ed App chats keep a card yet) |
 
-The skipped openers carry their own subject (a full run, a build, a maker). Scheduled runs never wake up. Other Projects have no wake-up; the Project Manager has none until Charles asks.
+In every Project, also skip it when the first message starts with `this is a build chat`, `Tech discovery:`, `Tech review:`, or any opener in AGENT.md's Family arcade, Kids' Ed, Screens or Arch renders rows. Those openers carry their own subject (a full run, a build, a maker). Scheduled runs never wake up. Other Projects have no wake-up; the Project Manager has none until Charles asks.
 
 Not a run and not a Bench move: it logs nothing and writes nothing.
 
