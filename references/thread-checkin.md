@@ -136,9 +136,9 @@ None. This skill finishes in one run and leaves nothing open.
 |---|---|---|
 | design-assist | design-assist | brief shelved, or Charles parks it |
 | build (interactive) | build-chat | the plan has succeeded |
-| tech-discovery | tech-discovery | Discovery Brief filed |
-| tech-review | tech-review | R&D Report filed (plus handoff on Adopt now) |
-| game-maker | game-maker | Launched |
+| tech-discovery | tech-discovery | Discovery Brief filed; never waits on Charles: the brief is filed labelled Inferred, not held for approval (TH-715) |
+| tech-review | tech-review | R&D Report filed (plus handoff on Adopt now); never waits on Charles: the report is filed labelled Inferred, not held for approval (TH-715) |
+| game-maker | game-maker | the game is built and playable; Launch is the boys' call in Gaming Lab, never a card waiting on Charles (TH-715) |
 | office-hours, autoplan, ceo-reviewer and other plan reviewers | plan-review | doc or review approved |
 | speed run (project instructions, until it has a skill) | speed-run | finish line met or Charles stops it; next_step names the current stage |
 | block chat (project instructions, until it has a skill) | block-chat | block marked done |
