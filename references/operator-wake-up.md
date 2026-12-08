@@ -6,7 +6,7 @@ Every new chat in a Project that has an Operator does this right after that Oper
 |---|---|---|---|---|
 | Stack Work | the Chief Engineer | `operators/chief-engineer/MANDATE.md` | `Check in`, `Chief:` | cards matched to this Project's chats; any card moved in the last 48 hours that is plainly stack work |
 | Total Harness | the Harness Pathfinder | `operators/harness-pathfinder/MANDATE.md` | `Check in`, `Pathfinder:` | cards matched to this Project's chats, and effort cards (speed runs, workflows) moved in the last 48 hours |
-| Ed App | the Dean | `operators/dean/MANDATE.md` | `Check in`, `Dean:` | cards matched to this Project's chats, and cards the Explainer Maker or Game Maker opened, moved in the last 48 hours |
+| Ed App | the Dean | `operators/dean/MANDATE.md` | `Check in`, `Dean:` | cards matched to this Project's chats, its own `ed-app:` cards, and cards the Explainer Maker, Game Maker or Screen Maker opened, moved in the last 48 hours |
 
 In every Project, also skip it when the first message starts with `this is a build chat`, `Tech discovery:`, `Tech review:`, or any opener in AGENT.md's Family arcade, Kids' Ed, Screens or Arch renders rows. Those openers carry their own subject (a full run, a build, a maker). Scheduled runs never wake up. Other Projects have no wake-up; the Project Manager has none until Charles asks.
 
