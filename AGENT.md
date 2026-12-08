@@ -74,7 +74,7 @@ Needs the Agent tool. A chat without it answers itself and says in one line whic
 
 | Trigger phrases | Skill |
 |---|---|
-| `Renders:` (a message that starts with it, in any chat, mid-chat included, with a job's files, a link, or an existing job's name; mentioning renders without it loads nothing) | `skills/arch-render/SKILL.md` (0.3.0) — the six-slot walk; one Workflows card, Architectural renderings |
+| `Renders:` (a message that starts with it, in any chat, mid-chat included, with a job's files, a link, or an existing job's name; mentioning renders without it loads nothing) | `skills/arch-render/SKILL.md` (0.3.2) — the six-slot walk; one Workflows card, Architectural renderings |
 
 ### Plan-mode reviews
 
