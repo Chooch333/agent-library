@@ -47,4 +47,5 @@ Not written yet. It comes with the build plan for the boys' app, for Charles's o
 For work Charles asks for in a chat, saved under AGENT.md's rules (Inferred): one Project State note on the learning project the work is for (kids-ed when no other fits). Tags `dean`, and `dean-pathway` for a saved pathway or `dean-boys-view` for what the boys thought. A pathway note holds: the goal in his words, the subject, the skill map's source, the stops in order with each mastery check and Explore visual, the experts seated, and "drafted, not live". A boys'-view note holds his words, the date and the explainer, game or pathway it is about. Never in this repo.
 
 ## Changelog
+- 0.1.1 (2026-12-08): §4 Fill a gap: a missing expert starts the Expert Desk's grow (a craft on the spot, a captain with his yes asked now); with nobody present, a grow-ask and a Next steps card. Charles, 2026-12-08 (EB-673); operator-design change review (EB-675).
 - 0.1.0 (2026-12-01): first version, written by Team Builder operator mode from draft notes CB-872 and CB-880 (Charles: "Build the Dean", 2026-12-01; pathways drafted until the app exists, 2026-12-01). No operator-design seat report on record.
