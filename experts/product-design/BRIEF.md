@@ -6,7 +6,7 @@ profiles: [harness, kids-learning]
 call_when: "the work has a screen, page, artifact or anything Charles or the boys read or click"
 altitude: [concept, plan]
 reads: ["agent-library:references/charter.md", "agent-library:skills/design-assist/references/brief-artifact-style.md"]
-version: 0.2.0
+version: 0.2.1
 status: active
 ---
 
