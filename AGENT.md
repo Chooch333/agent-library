@@ -92,7 +92,6 @@ Needs the Agent tool. A chat without it answers itself and says in one line whic
 | `design review`, `review the design`, `design plan review`, `rate this design`, `UI review` | `skills/design-reviewer/SKILL.md` |
 | `devex review`, `DX review`, `developer experience review`, `review the dev experience`, `TTHW review` | `skills/devex-reviewer/SKILL.md` |
 | `autoplan`, `run the full plan review`, `review chain`, `CEO design eng review` | `skills/autoplan/SKILL.md` |
-| `design consultation`, `design the design system`, `create a DESIGN.md`, `what should this look like`, `design from scratch`, `design system kickoff` | `skills/design-consultation/SKILL.md` |
 
 ### Implementation + review
 
