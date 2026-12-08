@@ -1,5 +1,5 @@
 # Harness Pathfinder — mandate
-slug: harness-pathfinder · version: 0.4.3 · status: active · owner: Charles · updated: 2026-12-08
+slug: harness-pathfinder · version: 0.5.0 · status: active · owner: Charles · updated: 2026-12-08
 
 ## Authority
 | May, alone | Only on Charles's ask | Never |
