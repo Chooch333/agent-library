@@ -58,7 +58,6 @@ Opening a tab in Chrome on a site Charles already uses signs him in on its own: 
 | Tab didn't appear where he is | Wrong PC: run the three-site sweep (Which PC, step 3). |
 | Chrome not answering | "Chrome on your work PC isn't answering: is it open?" One retry after he answers. |
 | No PC reachable | Say so, put the job on the Next steps list, stop. |
-| A project thread (the newer claude.ai Projects with threads) has no Chrome tools, and its device list says his account's trusted-device setting blocks the project (Kids' Ed thread, 2026-12-08) | Say in one plain line: "This project thread can't reach your Chrome; a regular chat with Chrome connected can." Then give the exact-clicks card from `references/his-only-clicks.md` with direct links. Never suggest turning the protection off. |
 
 Three failed tries at the same step: stop and say what was tried.
 
