@@ -42,7 +42,7 @@ Every build is seen by the stack experts (Seat step, below): before it when no d
 **Site checks.** The cbrain site runs its own checks at the start of every Vercel build (Build 79). A failing check fails the deploy, which step 5 logs as `deploy-red` and step 3 treats as a broken preview. The runner copies no repo.
 
 ## Dry run
-If the run text says "dry run": read the line, report the order, what's ready and what each waits on, which corrections step 6b would sweep and fold, and which open cards step 7 would re-check. Per ready plan, also say whether it is seated (a provenance line `Seated: revision <N>, …` whose N is its `current_revision`) and which seats would sit before and after it (Seat step), and what tonight's brake would allow. Build nothing, seat nothing, write nothing, email nothing (no start marker either).
+If the run text says "dry run": read the line, report the order, what's ready and what each waits on, which corrections step 6b would sweep and fold, and which open cards step 7 would re-check, and which unrun follow-ups it would card. Per ready plan, also say whether it is seated (a provenance line `Seated: revision <N>, …` whose N is its `current_revision`) and which seats would sit before and after it (Seat step), and what tonight's brake would allow. Build nothing, seat nothing, write nothing, email nothing (no start marker either).
 
 ## Loop
 Read `references/charter.md` before the first step.
