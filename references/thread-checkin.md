@@ -161,6 +161,14 @@ must choose."). Close the card, or rewrite it as the closed choice he must make.
 
 ## Changelog
 
+- 0.6.0 (2026-12-08) — Finished games and lab reviews are not what the list is
+  for: a game-maker card closes once the game is built and playable (Launch is
+  the boys' call), and tech-discovery and tech-review cards never wait on
+  Charles (briefs and reports are filed labelled Inferred). The Harness
+  Pathfinder's Keep house closes stragglers and merges one effort's cards into
+  one. Charles, 2026-12-08: "Remove finished games from the list. That should
+  be standard. That is not what that list is for. Lab reviews should also not
+  be on that list." Decision TH-715.
 - 0.5.2 (2026-11-27) — Built means done: a job no longer checks in for a
   follow-up draft (no build writes one for a check), and the interactive
   build-chat row closes when the plan has succeeded. Decision CB-784; Build 93
