@@ -104,7 +104,7 @@ Steps 1 to 7 above apply, with these writes at step 2 and these registrations at
 - **Start phrases:** added to the AGENT.md Operators row; one Disambiguation line when the note says a phrase could fire another row.
 - **Bench pages:** each new move the note names becomes a section of a read-only reference page under the skill that owns the data's door, with that skill's pointer line, patch bump and changelog line. A move that needs a new skill, or one that writes, is not written here: stop and say it needs a Build Brief.
 - **Stack Flow:** one dot for the Operator on cbrain `concepts/stack-map.md`, shaped like the newest Operator dot there, with its lines, the two counts in the note text corrected, and one dated paragraph. Pull or re-read the file afterwards and confirm it still parses and no line points at a missing dot.
-- **Expert:** when the note names an expert that is not on `experts/INDEX.md`, the Bench row names the fallback seat the note gives, and one `grow-ask` note is filed on `expert-bench`.
+- **Expert:** when the note names an expert that is not on `experts/INDEX.md`, the Bench row names the fallback seat the note gives, and the receipt names the missing expert so the calling chat grows it on the spot (`skills/expert-desk/SKILL.md`, How — grow); a calling session that cannot start helpers files one `grow-ask` note on `expert-bench` and opens the Next steps card How — grow names.
 - Nothing is written for the starter skill, the Agent Team view or the log table: they cover every Operator already.
 
 **Mechanical checks, operator mode**
