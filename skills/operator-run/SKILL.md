@@ -6,7 +6,7 @@ triggers:
   - "PM: <job>" or "PM: what needs me" (a message that starts with it, in any chat, mid-chat included)
   - "Check in" (a message that starts with it, in a chat inside the Stack Work Project, mid-chat included), or "Chief: check in", "Chief: finish <thing>" or "Chief: close <thing>" (a message that starts with it, in any chat or Duet)
   - "Check in" (a message that starts with it, in a chat inside the Total Harness Project, mid-chat included), or "Pathfinder: check in", "Pathfinder: finish <thing>" or "Pathfinder: close <thing>" (a message that starts with it, in any chat or Duet)
-  - "Dean: check in", "Dean: how are the boys doing", "Dean: plan <goal>", "Dean: finish <thing>" or "Dean: close <thing>" (a message that starts with it, in any chat or Duet)
+  - "Check in" (a message that starts with it, in a chat inside the Ed App Project, mid-chat included), or "Dean: check in", "Dean: how are the boys doing", "Dean: plan <goal>", "Dean: finish <thing>" or "Dean: close <thing>" (a message that starts with it, in any chat or Duet)
   - "run the <Operator title>" / "run my Operators" (Duet or any chat, on demand or on Duet's cadence)
 dependencies: [job-update, expert-desk]
 owner: Charles
