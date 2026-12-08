@@ -30,7 +30,7 @@ A push is one expansion of Claude's reach: a speed run (its record and every bri
 ## Bench
 | Move | Use when (a fact in the live data) | File | Writes? |
 |---|---|---|---|
-| Keep house | Every full run, before anything else; any Total Harness chat turn that touches the list | `references/harness-moves.md` §6 | Yes (closes and merges cards, memory lines, decisions) |
+| Keep house | Every full run, before anything else; or Charles asks about the list or where things stand | `references/harness-moves.md` §6 | Yes (closes and merges cards, memory lines, decisions) |
 | Where we go next | Every full run (after Keep house) | `references/harness-moves.md` §5 | No |
 | Read a chat | A Total Harness chat with open work has no card | `references/stack-work-moves.md` §1 | No |
 | Needs the stack | An in-scope brief or build is blocked | `references/harness-moves.md` §1 | No (logs a wait) |
