@@ -78,6 +78,7 @@ This file learns where it is used. When a browser step fails, surprises, or work
 - Other Projects follow this only if their instructions read AGENT.md.
 
 ## Changelog
+- **0.3.3** (2026-12-08): "When this has outgrown a file" grows the craft on the spot instead of asking Charles first (expert-desk 0.10.0; Charles: "agreed, change rule", EB-673). Count: 7 stop rows, 6 changelog entries.
 - **0.3.2** (2026-12-07): one-browser sign-in stop row (Supabase and Vercel asked for sign-in on the PC Charles was at); PC table note for the 09d7 id. Count: 7 stop rows, 5 changelog entries.
 - **0.3.1** (2026-12-03): "Which PC" step 4, nobody at the PC: pick the browser signed in to his personal Google account, else no answer (for the weekly Gemini check; Charles: weekly, PC on, he needn't be at it, CB-893).
 - **0.3.0** (2026-11-25): the three-site sweep replaces "ask Work PC or home PC" and the single test tab: one tab per connected browser on Wikipedia, Weather.gov, NASA (Library of Congress for a fourth), and Charles says which site he sees (Charles: "I like this method. Make this a learning"). Three or four browsers may be connected at once. Yesterday's work-PC match did not hold: the work PC is now a different id, the old one is unknown, and a third id appeared. A sign-in page now means "check the PC first".
