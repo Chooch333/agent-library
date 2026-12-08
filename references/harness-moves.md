@@ -1,4 +1,4 @@
-# Harness moves — the Harness Pathfinder's bench page (0.2.0)
+# Harness moves — the Harness Pathfinder's bench page (0.3.0)
 
 Moves for the Operator at `operators/harness-pathfinder/MANDATE.md`, run by `skills/operator-run/SKILL.md`. A run fetches this page only when its Bench picks one of these moves, and reads only that section. No skill owns the Total Harness plans, the R&D handoffs and the lab files together, so this page sits beside `references/stack-work-moves.md`, whose Rules for every move (matching a chat to its card, paging the chats, five pieces per report, plain words, Inferred day marks) apply here too.
 
