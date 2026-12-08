@@ -60,7 +60,7 @@ actually gonna work and has more to do".)
   Chief (every Stack Work chat), which organizes cards into projects itself
   (CB-783). No other chat or job sets them.
 - **thread_key** — this chat's tag if it has one (DA-MMDD-slug); otherwise
-  "<kind>:<build>", lowercase, words joined by hyphens
+  "<kind>:<build>" (an Ed App chat with no skill: "ed-app:<build>"), lowercase, words joined by hyphens
   (e.g. "plan-review:backyard-compost-subscription-vetting"). Same key every
   turn. Jobs: "job:plan-<id>",
   "job:draft-<id>", "job:wake-<id>" or "job:<skill>-<slug>". Same key every
