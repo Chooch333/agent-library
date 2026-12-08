@@ -25,7 +25,7 @@ wiring:
 
 The first look at one tech for the R&D lab: what it is, what it could do for the Total Harness and the parts that run today, what it could become once joined with other pieces, and whether it is worth a test run. It runs two ways:
 
-- **With you.** Charles's first message is "Tech discovery: <name or link>". Claude pulls the harness status, the stack briefing and the lab's past verdicts itself, researches the tech from its sources, and ends with a Discovery Brief and a Shelf or Never verdict. Nothing is filed until Charles approves the brief.
+- **With you.** Charles's first message is "Tech discovery: <name or link>". Claude pulls the harness status, the stack briefing and the lab's past verdicts itself, researches the tech from its sources, and ends with a Discovery Brief and a Shelf or Never verdict. The brief is filed when it is done, never held for his approval: what he has not confirmed is labelled Inferred (TH-715).
 - **Unattended.** The night run's First look step (`skills/night-run`) starts it on one shared post that waits for its first look. No questions, nothing held for approval: what Claude guessed is labelled Inferred and filed. See "Unattended mode" below.
 
 There is no hands-on test here. Testing is Tech Review (`skills/tech-review/SKILL.md`), which picks up this brief, often much later. Many techs never get a test run, and a row that rests on the shelf is finished, not waiting.
