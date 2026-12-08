@@ -78,6 +78,12 @@ Needs the Agent tool. A chat without it answers itself and says in one line whic
 |---|---|
 | `New screen:` (a message that starts with it, e.g. `New screen: kids-ed — Learn's practice screen`; in any chat, mid-chat included), `Restyle:` (a message that starts with it, naming an app or a screen, e.g. `Restyle: Learn`), the design phrases kept from the three skills it replaced when said about an app screen (`design consultation`, `create a DESIGN.md`, `design the design system`, `design system kickoff`, `design shotgun`, `design variants`, `show me different design directions`, `give me design options`, `implement this design`, `code this design`, `design to HTML`), `Publish` or a plain yes said after a Screen Maker kid-facing preview is on screen, and no phrase: a build chat or an Ed App chat whose work is how a screen looks loads it for that part, mid-chat included; fetch once per chat | `skills/screen-maker/SKILL.md` (0.1.0) — makes the app's kit, builds, renders and looks at every state, seats interface-design once; kid-facing screens wait for Charles's yes |
 
+### Apps (any)
+
+| Trigger phrases | Skill |
+|---|---|
+| `Build app:` (a message that starts with it, e.g. `Build app: Ed App`; in any chat, mid-chat included; a new or an existing app), and no phrase: a chat that continues an App Build run (the run's card or the app's PLAN.md is already in the chat); fetch once per chat | `skills/app-build/SKILL.md` (0.1.0) — walks one app from idea to a live release: reads the app's PLAN.md first and picks up at the next open step; the app's domain team says what it is; four stops for Charles; one Workflows card, App Build |
+
 ### Arch renders
 
 | Trigger phrases | Skill |
