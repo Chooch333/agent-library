@@ -6,7 +6,7 @@ profiles: [kids-learning]
 call_when: "the work teaches through a picture, model or animation: what is on screen at each moment, what is hidden or faded, the camera and how a boy moves it, scale cues, colour meaning, labels and cards, motion that shows how a thing works, or an explainer's look drifting from its sibling explainers; building the model in code is three-js's, timing and clips motion-graphics's, page layout product-design's, an app screen's look interface-design's, and whether it is true the subject experts'"
 altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:references/charter.md", "kids-ed:kit/cell/PLAYBOOK.md", "kids-ed:kit/README.md"]
-version: 0.1.2
+version: 0.1.3
 status: active
 ---
 
