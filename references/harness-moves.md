@@ -40,6 +40,16 @@ Moves for the Operator at `operators/harness-pathfinder/MANDATE.md`, run by `ski
 5. Count the rest read. A row named in the last report is counted, not named again, until its file changes.
 **Log:** one `move` row; `detail.evidence` = how many files read, how many candidates, the file names named. The `report` row's `detail.named` carries those file names.
 
+## 5 Where we go next
+**For:** every full run, first (Charles, 2026-12-08: "You're my pathfinder. You need to be telling me where we go next in this journey"; decision TH-711).
+1. Read the harness map (cbrain `concepts/harness-map.md`): its steps, phases and blocks are structure only. Read status from Project State: total-harness tasks and plans joined by `legacy_ref = harness-map#<block id>` and by `block-<n>` tags on plans. A block with no plan, task or tag on it is not started; say so as a fact you checked.
+2. Pick the destination: the earliest phase in the map's order with a block not yet reached, weighed against his Goal's three reaches (multimodal, agentic, embodied): name which reach has the least. One destination, in plain words, with one line on why.
+3. What stands in the way today: the live facts only. Count Next steps cards waiting on him that are in scope (Scope's matching rule), and say separately how many wait on him across the whole list when that is what slows the destination. Name the one or two biggest kinds.
+4. One to three moves toward it, in order, each: what it does · dollars · his hours · the line that starts it. Dollars and hours are Inferred unless read from a price page or a record; say which. A move that needs money is named as a money stop, never started.
+5. Push back where the order matters (e.g. adding reach that only adds cards waiting on him).
+**Log:** one `move` row (`detail.move` `where-next`); `detail.evidence` = the destination's block ids, the in-scope and total waiting counts, and what was checked to call a block not started.
+
 ## Changelog
+- 0.3.0 (2026-12-08): §5 Where we go next (every full run, first): destination from the harness map with status through `legacy_ref` and `block-<n>` tags, in-scope card counts, one to three moves with Inferred dollars and hours. Charles, 2026-12-08, TH-711; change review TH-712 (operator-design).
 - 0.2.0 (2026-12-03): §4 Adopt next (read-only: up to three new shelf rows to take on as new pushes, what each opens one or two steps out from its `could_unlock` line or with tech-scout seated where it is empty, the line that starts each; reads the rows §6 of stack-work-moves reads and leaves test runs and prices to the Chief's moves); §3 adds a look one or two steps ahead once a push is established. Charles, 2026-12-03: the Pathfinder "eager to adopt things", "thinking one or two steps ahead"; decision TH-653. Seat: operator-design (change review).
 - 0.1.0 (2026-11-25): first version, written by Team Builder operator mode from draft note CB-800 (Charles confirmed in the chat, TH-305). Seat: operator-design, reports TH-302 and TH-304.
