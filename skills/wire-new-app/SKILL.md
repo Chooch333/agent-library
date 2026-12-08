@@ -61,6 +61,8 @@ This is a skill, not an agent: Charles starts it, and it stops for his "yes" bef
 `{ "repo": "Chooch333/<name>", "supabase_ref": "<ref>", "vercel_name": "<name>", "rehearsal": "false" }`.
 `rehearsal` defaults to `"true"` (read-only plan); only `"false"` creates anything. If unsure, run a rehearsal first — it creates and changes nothing.
 
+**Existing app, one key only** (added 0.2.0): add input `"secret_only_name": "<ENV_VAR_NAME>"` (the name the app's code reads, e.g. `ED_SUPABASE_SECRET_KEY`; never `NEXT_PUBLIC_…`). The workflow then writes only the Supabase secret key under that name, Sensitive, production + preview, and does nothing else: no project create, no other env vars, no deploy, no health check. The Vercel project must already exist. Skip steps a, b and e; verify with step d's name check and log search only, then deploy the app the way that app deploys. This is the route for any "put a Supabase key into an existing Vercel app" job, instead of a click card (`references/his-only-clicks.md`, Gate).
+
 The workflow, in order: checks `SUPABASE_ACCESS_TOKEN`; fetches the keys and masks every value; checks `VERCEL_TOKEN`; creates the Vercel project linked to the repo if missing; writes `SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` and `SUPABASE_SECRET_KEY` (Sensitive) on production + preview; deploys; calls `/api/health` from inside Actions (CB-286).
 
 **d. Verify — names only.**
