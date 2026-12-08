@@ -362,8 +362,8 @@ Follows `references/thread-checkin.md` (naming convention and when to check in).
   "game-maker:super-sweets-character")
 - Opens when: the first turn, once the game (or the character's viewer) is on screen
 - Checks in: end of every turn
-- Closes when: the game is Launched and its live check passed (`close_thread`, closed_how "launched"); a
-  standalone character when Charles accepts it (closed_how "character accepted"); a standalone Drop in when its
+- Closes when: the game is built and playable (`close_thread`, closed_how "game built"); Launch is the boys'
+  call in Gaming Lab, never a card waiting on Charles (TH-715); a standalone character when Charles accepts it (closed_how "character accepted"); a standalone Drop in when its
   report is sent (closed_how "dropped in"); a standalone Remove when its report is sent (closed_how "removed",
   thread_key "game-maker:remove-<game slug>")
 
