@@ -70,6 +70,12 @@ Needs the Agent tool. A chat without it answers itself and says in one line whic
 |---|---|
 | `New explainer:` (a message that starts with it, e.g. `New explainer: animal cell`; in any chat, mid-chat included), `Hide:` and `Show:` (a message that starts with it, naming an explainer on Explore, e.g. `Hide: Inside a Cell`), and `Publish` said after an Explainer Maker page is on screen | `skills/explainer-maker/SKILL.md` (0.1.1) |
 
+### Arch renders
+
+| Trigger phrases | Skill |
+|---|---|
+| `Renders:` (a message that starts with it, in any chat, mid-chat included, with a job's files, a link, or an existing job's name; mentioning renders without it loads nothing) | `skills/arch-render/SKILL.md` (0.3.0) — the six-slot walk; one Workflows card, Architectural renderings |
+
 ### Plan-mode reviews
 
 | Trigger phrases | Skill |
