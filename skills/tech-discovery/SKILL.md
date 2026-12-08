@@ -96,8 +96,8 @@ Do not publish the brief as a claude.ai page. Show it to me in the chat as a fil
 FIELD NOTE (both modes)
 One field note per discovery (not per finding) on Project State project `expert-bench` (`add_note`): two lines (what others are building with it, or "not searched"; the strongest combination seen) plus the brief's path; tags `field-note`, `expert-tech-scout`, `tech-discovery` (never `expert-ce`). The brief is the record; the note points at it.
 
-FILING, WITH YOU (only after I approve the brief)
-- Write `lab/briefs/<tech>.md`: the whole brief, word for word with the one I approved. Front matter per `lab/README.md`, with `brief_url` left empty.
+FILING, WITH YOU (when the brief is done; never held for my approval, TH-715)
+- Write `lab/briefs/<tech>.md`: the whole brief, word for word with the one shown in the chat. Front matter per `lab/README.md`, with `brief_url` left empty.
 - Write or update one `lab/shelf/<tool>.md` per tool: set `brief` to the brief's file name, the verdict, `come_back_when`, `reviewed`, and the building-block fields (`lab/README.md`) with `inferred` listing the ones Claude filled. A new shelf file's first history line is `- YYYY-MM-DD · <Verdict> · Discovery (<brief>)`. A changed verdict adds a dated line at the top; never edit or remove a history line.
 - Clear `draft` when the brief is approved.
 - When the discovery started from a shared post: set that post entry's `rd` to `"filed"` and `rd_brief` to the brief's file name (yt-relay `posts/<key>.json`, read it back). If Charles drops the post instead, set `rd` to `"dropped"` with `rd_reason`.
