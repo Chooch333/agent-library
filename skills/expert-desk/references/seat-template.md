@@ -1,6 +1,6 @@
 # Seat template
 
-*Version 0.4.0 (2026-12-03).* One prompt per seat. The context block is the same for every seat.
+*Version 0.5.0 (2026-12-08).* One prompt per seat. The context block is the same for every seat.
 
 ## Review seat (modes A, A.1, B)
 
