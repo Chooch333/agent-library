@@ -6,7 +6,7 @@ verdict_note: "method; 10X's own tool is not public, and the start packet largel
 come_back_when: "maybe, when the ontology-guardrails check runs at one point where plans are written (Project State plan writes or the night run's pick): add 10X-style cross-record rules there and read a month of what they flag"
 blocks: [2, 6, 16, 17]
 brief: context-as-code
-report: ""
+report: every-session-briefed-context-as-code
 reviewed: 2026-12-08
 draft: false
 gives: [a session-start context packet, typed plan documents with one skill each, a plan validator, a running work log]
@@ -18,4 +18,5 @@ could_unlock: "A cheap script could flag any plan whose status contradicts its o
 inferred: [verdict, verdict_note, come_back_when, blocks, gives, needs_beside, waits_on, stack_parts, reusable_idea, could_unlock]
 ---
 ## Verdict history
+- 2026-12-08 · Shelf (rules proven on read; not yet run where plans are picked) · Tested: 12 read-only cross-record rules over 335 Project State plans, 7 of 8 follow-up plans named by succeeded builds never ran; open-plans packet 2.4 KB vs ~64 KB start reading; start hook not tried (every-session-briefed-context-as-code report)
 - 2026-12-08 · Shelf · Discovery, unattended (context-as-code)
