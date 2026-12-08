@@ -1,11 +1,11 @@
 ---
 name: tech-review
-version: 0.6.1
+version: 0.7.0
 status: draft
 triggers: ["Tech review:"]
 dependencies: []
 owner: Charles
-updated: 2026-11-30
+updated: 2026-12-08
 source: "Lab rules from the R&D Lab Notebook (read 2026-10-09). Designed in DA chat DA-1009-rd-lab; built in Build 31 (BB-2026-10-09-tech-review-skill). R&D Report format set by Charles 2026-10-14 (Flythrough Renderer - Blender review). Discovery split into tech-discovery by Charles 2026-10-14."
 requires: [references/project-state.md, references/thread-checkin.md]
 wiring:
@@ -23,7 +23,7 @@ wiring:
 
 ## What
 
-The test run of one tech in the R&D lab. Charles's first message is "Tech review: <name or link>". The tech has usually had a discovery run already (`skills/tech-discovery/SKILL.md`), so Claude finds its Discovery Brief itself and builds on it, then tests the tech across its own variants and ends with one verdict per test environment (Adopt now, Shelf or Never) and an R&D Report. Charles does not have to name the brief. Nothing is filed until Charles approves the report. The lab's record lives as plain files in `lab/` in this repo, so the shelf and the speed-run brief can change without editing this skill.
+The test run of one tech in the R&D lab. Charles's first message is "Tech review: <name or link>". The tech has usually had a discovery run already (`skills/tech-discovery/SKILL.md`), so Claude finds its Discovery Brief itself and builds on it, then tests the tech across its own variants and ends with one verdict per test environment (Adopt now, Shelf or Never) and an R&D Report. Charles does not have to name the brief. Nothing is filed until Charles approves the report, except in Unattended mode (below), where the report is filed as a draft for him to read later. The lab's record lives as plain files in `lab/` in this repo, so the shelf and the speed-run brief can change without editing this skill.
 
 ## When
 
@@ -131,6 +131,17 @@ Speed runs are listed in `lab/speed-run.md`, one entry per active speed run, eac
 CHECK IN
 Check in per Progress tracking.
 
+### Unattended mode
+
+Since 2026-12-08 (Charles: "I want everything I sent in from X.com or YouTube or Instagram to go through a review"; "if they've been ingested and they're sitting here with no report yet, then they need to go be gone through and have a review done of them"; decision TH-692) every shelf row from a shared post, video or nomination gets an R&D Report without a chat. The night run (`skills/night-run` step 6d) starts this mode on the shelf rows a first look just filed, or on the oldest rows with no `report`. Nobody is watching.
+
+- **No questions, nothing waits for a yes.** The report is filed with `status: draft`, `draft: true`, `report_url: ""`, and Charles reads it later. A with-you `Tech review:` chat may redo it.
+- **What may be tested.** Only free, safe tests in the run's own cloud workspace: a package installed by its exact name from npm or PyPI in a throwaway folder, the maker's free public data or demo, a script Claude writes, or a check of the practice against this repo's own skills and references, with file references. About 10 minutes a test. Never money, a sign-in or account, an API key, Charles's PC or devices, a download or run of code from a repo nobody vouches for, multi-gigabyte model weights, or a workflow run. Where none fits, the report is a desk review: today's price, licence and status re-checked on the maker's pages, and section 09 says what was not tested and why.
+- **Report.** Sections 01 to 09 as in the template report (`lab/reports/flythrough-renderer-blender.md`), every fact marked Tested, Published or Assumed. Test outputs stay out of this public repo; `clips_home` names where they were kept. Same public-repo rule as Tech discovery's Unattended mode: no steer wording, no client, job or person names.
+- **Shelf row.** Set `report` and `reviewed`, and add one top history line `- YYYY-MM-DD · <Verdict> (<note>) · <Tested: what / Desk review, no hands-on test: why> (<report> report)`. The verdict changes only on a hard fact found today (the lab's verdict rule); never to Adopt now, which stays Charles's call. Fields a hard fact made wrong (a price, a waits_on, a come_back_when already met) are corrected in the same edit. Never edit a brief.
+- **Read back** the report and the row (the R&D tab skips a file that fails its schema), and set the item's `rd_report` in yt-relay where the item has one.
+- **No card, no email.** The night's run note carries the line.
+
 ## Progress tracking
 Follows `references/thread-checkin.md` (naming convention and when to check in).
 - kind: tech-review
@@ -170,6 +181,8 @@ A later review finds EffectCraft stalled, and Charles approves the change. The c
 - **Mismatched versions across environments** (Blender review, 2026-10-14). The PC ran 4.5 and the cloud 5.2, so one effect (the distance haze) rendered in one place only. Put the same version in every environment, or name each version in the title and explain the difference under Experiment parameters.
 
 ## Changelog
+
+- **0.7.0** (2026-12-08) — New Unattended mode: the night run writes an R&D Report for every shelf row its first look files, and for older rows with no report, as a draft with free safe tests only (or a desk review that says what was not tested), and links it from the row. Charles, 2026-12-08 voice call: "I want everything I sent in from X.com or YouTube or Instagram to go through a review" and "if they've been ingested and they're sitting here with no report yet, then they need to go be gone through and have a review done of them" (decision TH-692). Applied as his stated words; no seat.
 
 - **0.6.1** (2026-11-30) — New or unproven is said once: a tech's age, star count or lack of outside testing is one fact in section 01, never repeated as a caveat and never by itself a reason for Never or a weaker verdict; a specific risk that follows from it is said once in section 07 (Charles, 2026-11-30, decision CB-869). Verdicts brought in line with the lab's 2026-11-29 verdict rule (`lab/README.md`; decision CB-842): Never is only a hard fact about the tech itself; "nothing needs it", "duplicates what we have" and price make a Shelf with a when; "too new or untested to lean on" is no longer a Shelf reason. Applied as his stated corrections; no seat.
 

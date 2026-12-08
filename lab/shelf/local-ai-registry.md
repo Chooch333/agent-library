@@ -6,8 +6,8 @@ verdict_note: "no local model server yet; reading is free, adding recipes rents 
 come_back_when: "its free catalog shows a recipe that passes on a graphics card the stack already has (the PC's is 4 GB), or block 11 gets a machine with a bigger card; then a test run"
 blocks: [11]
 brief: sybil-local-ai
-report: ""
-reviewed: 2026-12-01
+report: local-model-server-sybil
+reviewed: 2026-12-08
 draft: false
 gives: [a recommended model and exact launch command for a graphics card, measured speeds with their proof]
 needs_beside: [a machine with a supported graphics card, an engine image that can run there]
@@ -18,4 +18,5 @@ could_unlock: "Afterward you could settle in one free read whether the PC's 4 GB
 inferred: [verdict, verdict_note, come_back_when, blocks, gives, needs_beside, waits_on, stack_parts, reusable_idea, could_unlock]
 ---
 ## Verdict history
+- 2026-12-08 · Shelf (recipes pass on 4 GB cards of the same generation, none on the PC's own card) · Tested: read the free catalog and listed small-card recipes (local-model-server-sybil report)
 - 2026-12-01 · Shelf · Discovery, unattended (sybil-local-ai)

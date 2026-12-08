@@ -6,8 +6,8 @@ verdict_note: "needs the PC's graphics card for overnight render and training"
 come_back_when: "The PC can take an overnight render-and-train job with no one at it (b01) and a test shows its 4 GB graphics card can train the networks, and a page needs one object lit like a film; then a test run"
 blocks: [1, 11]
 brief: neural-prt
-report: ""
-reviewed: 2026-12-01
+report: film-lit-object-neural-prt
+reviewed: 2026-12-08
 draft: false
 gives: [film-quality light on one object in a page, live relighting at the cost of one lamp]
 needs_beside: [Blender Cycles, a graphics card that can train the networks, WebGPU]
@@ -18,4 +18,5 @@ could_unlock: "Afterward you could put a film-lit hero object in a page that the
 inferred: [verdict, verdict_note, come_back_when, blocks, gives, needs_beside, waits_on, stack_parts, reusable_idea, could_unlock]
 ---
 ## Verdict history
+- 2026-12-08 · Shelf (needs a graphics card and WebGPU; no CPU demo or package) · Desk review, no hands-on test (film-lit-object-neural-prt report)
 - 2026-12-01 · Shelf · Discovery, unattended (neural-prt)

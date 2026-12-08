@@ -6,8 +6,8 @@ verdict_note: "no part of the stack runs on a machine it controls below the oper
 come_back_when: "a stack-owned Linux machine on an AMD processor with KVM (b11 or b20) runs a job that must survive crashes with nobody watching; then a test run in QEMU through lab-run"
 blocks: [11, 15, 20]
 brief: ring1-kernel-surgeon
-report: ""
-reviewed: 2026-12-02
+report: crash-recovery-ring1-hypervisor
+reviewed: 2026-12-08
 draft: false
 gives: [a running Linux machine that survives some kernel crashes without a reboot, a logged fix-hand-back-or-stop decision per crash]
 needs_beside: [an x86-64 AMD processor with SVM and nested page tables, KVM with nested virtualisation, Linux 5.15 as the guest, the trained model file]
@@ -18,4 +18,5 @@ could_unlock: "Afterward you could have stack-repairer sort each failure into fi
 inferred: [verdict, verdict_note, come_back_when, blocks, gives, needs_beside, waits_on, stack_parts, reusable_idea, could_unlock]
 ---
 ## Verdict history
+- 2026-12-08 · Shelf (needs an AMD nested-KVM machine and an unpublished model file) · Desk review, no hands-on test (crash-recovery-ring1-hypervisor report)
 - 2026-12-02 · Shelf · Discovery, unattended (ring1-kernel-surgeon)

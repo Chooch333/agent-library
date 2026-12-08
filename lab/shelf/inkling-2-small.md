@@ -6,8 +6,8 @@ verdict_note: "no job needs a non-Claude model today"
 come_back_when: "a job needs a model we can download and run privately or retrain, which Claude cannot be, and Charles says yes to the per-use price"
 blocks: [11]
 brief: inkling-2-small-derisked
-report: ""
-reviewed: 2026-12-02
+report: second-model-inkling-2-small
+reviewed: 2026-12-08
 draft: false
 gives: [text answers from text and images, screen and chart reading, a model we may fine-tune]
 needs_beside: [a hosting service's access key, or 2 to 4 data-center graphics cards to run it ourselves]
@@ -18,5 +18,6 @@ could_unlock: "Afterward you could have a model from a different maker grade the
 inferred: [verdict, verdict_note, come_back_when, blocks, gives, needs_beside, waits_on, stack_parts, reusable_idea, could_unlock]
 ---
 ## Verdict history
+- 2026-12-08 · Shelf (price, licence and hardware unchanged; smallest tested self-run setup is 4 x 96 GB cards) · Tested: read the registry catalog for Inkling recipes (second-model-inkling-2-small report)
 - 2026-12-02 · Shelf · Discovery, unattended (inkling-2-small-derisked)
 - 2026-12-01 · Shelf · Discovery, unattended (inkling-2-small-derisked)

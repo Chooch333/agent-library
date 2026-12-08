@@ -6,8 +6,8 @@ verdict_note: "side by side with Meshy; licence not yet read"
 come_back_when: "test run"
 blocks: [7, 11, 16]
 brief: game-dev-workflow-backbone
-report: ""
-reviewed: 2026-11-20
+report: game-dev-backbone-four-tools
+reviewed: 2026-12-08
 draft: false
 gives: [3D models with surface materials from a picture]
 needs_beside: [a home graphics card or a GPU host]
@@ -18,4 +18,5 @@ could_unlock: ""
 inferred: [gives, needs_beside, waits_on, stack_parts, reusable_idea]
 ---
 ## Verdict history
+- 2026-12-08 · Shelf (licence read: fits family use; full run needs 29 GB graphics memory) · Desk review, no hands-on test: needs an NVIDIA graphics card (game-dev-backbone-four-tools report)
 - 2026-11-20 · Shelf (side by side with Meshy; licence not yet read) · Discovery (game-dev-workflow-backbone)

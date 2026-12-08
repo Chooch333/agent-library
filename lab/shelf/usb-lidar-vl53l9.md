@@ -6,8 +6,8 @@ verdict_note: "new single-maker board; needs the electronics bench and fabricati
 come_back_when: "b10 (Electronics bench) is scoped, or a kids-ed or measuring job wants a small 3D depth sensor; a replay-only test first if someone's recording can be found (none ships in the repository), and a board only once b14 prices it and Charles says yes to that figure"
 blocks: [10, 14]
 brief: usb-c-lidar-vl53l9
-report: ""
-reviewed: 2026-12-01
+report: depth-sensor-usb-lidar-vl53l9
+reviewed: 2026-12-08
 draft: false
 gives: [a live 3D point cloud in the browser, depth frames as documented numbers, recorded sessions that replay with no board, board tilt from a motion sensor]
 needs_beside: [the board made from the open files, an ST-Link programmer to flash it, a computer with desktop Chrome or Edge, indoor light]
@@ -18,4 +18,5 @@ could_unlock: "Afterward you could have a kids-ed explainer show a child their o
 inferred: [verdict, verdict_note, come_back_when, blocks, gives, needs_beside, waits_on, stack_parts, reusable_idea, could_unlock]
 ---
 ## Verdict history
+- 2026-12-08 · Shelf (no board, no recording, not priced) · Tested: a decoder written from the published packet format read a made-up stream correctly and rejected damaged packets; real distances need ST's library (depth-sensor-usb-lidar-vl53l9 report)
 - 2026-12-01 · Shelf · Discovery, unattended (usb-c-lidar-vl53l9)

@@ -6,8 +6,8 @@ verdict_note: "no local model server yet"
 come_back_when: "a local model server (block 11) runs on a machine with a graphics card and a job needs it faster"
 blocks: [11]
 brief: sybil-local-ai
-report: ""
-reviewed: 2026-12-01
+report: local-model-server-sybil
+reviewed: 2026-12-08
 draft: false
 gives: [a tuned model-server launch, a log of every setting tried and why it was kept or dropped, the hardware's speed ceiling]
 needs_beside: [a machine with a graphics card serving an open model, shell access for the agent]
@@ -18,4 +18,5 @@ could_unlock: "Afterward you could hand routine first-pass reading in the night'
 inferred: [verdict, verdict_note, come_back_when, blocks, gives, needs_beside, waits_on, stack_parts, reusable_idea, could_unlock]
 ---
 ## Verdict history
+- 2026-12-08 · Shelf (no local model server yet; a 4 GB recipe runs at about 19% of its ceiling) · Tested: the skill's ceiling arithmetic on catalog recipes (local-model-server-sybil report)
 - 2026-12-01 · Shelf · Discovery, unattended (sybil-local-ai)

@@ -1,10 +1,10 @@
 ---
 name: post-reader
-version: 0.3.0
+version: 0.4.0
 status: draft
 triggers: ["Post Reader run"]
 owner: Charles
-updated: 2026-11-30
+updated: 2026-12-08
 source: BB-2026-10-28-social-post-share (Build 60)
 requires: [references/charter.md, references/project-state.md]
 wiring:
@@ -105,12 +105,12 @@ Read `references/charter.md` before the first step.
          as an article as above; it never gets a first look. The phrase
          switches off the automatic first look only, not the separate
          hands-on Tech review.
-      2. Then an R&D ask: guidance asking for R&D work (tech discovery,
-         "what tech would this need", "R&D", evaluate a tool for the
-         harness) sets rd "waiting".
-      3. Then the subject: subject not null sets rd "waiting".
-      Otherwise no rd field. The night run's First look step
-      (skills/night-run) takes waiting posts from there.
+      2. Otherwise rd "waiting", every shared post, whatever the
+         subject (null included: the first look finds the tech in the
+         article, or drops it with rd_reason "no tech in it"). Charles,
+         2026-12-08, "I want everything I sent in from X.com or YouTube or Instagram to go through a review" (TH-692).
+      The night run's First look step (skills/night-run) takes waiting
+      posts from there.
    g. Flip the post entry to status "done" with article_id, title,
       media, done_at. Commit, read back.
 3. If the run is short on time, stop after the post in hand.
@@ -168,6 +168,7 @@ State connectors.
 Plain English in the note and the pre-read. Charles is not technical.
 
 ## Changelog
+- 0.4.0 (2026-12-08) — Every shared post without an opt-out steer gets `rd: "waiting"`, not only posts with a `subject` or an R&D ask; the first look drops one with no tech in it (`rd_reason: "no tech in it"`). Charles, 2026-12-08 voice call: "I want everything I sent in from X.com or YouTube or Instagram to go through a review" (decision TH-692). Applied as his stated words; no seat.
 - 0.3.0 (2026-11-30) — `pre_read` on every shared post, with a new `subject` (the one tool, product or technique the post shows off, or null). `rd: "waiting"` when the steer asks for R&D or `subject` is not null; an opt-out steer ("no tech review", "not tech", "skip R&D" or the like, unclear counts as opt-out) sets `rd: "dropped"`, `rd_reason: "your note"` first, whatever else it says. Old step 4 (the R&D inbox card) deleted: the night run's First look takes waiting posts by itself. The run note counts "N shared posts, M switched off by your note". Header, wiring and Setup now say what runs: step 1 of the once-a-day 9 am "World Graph Reader" task, not a twice-daily "Post Reader" task. Build 94 (BB-2026-11-29-first-look-runs-itself; CB-842).
 - 0.2.2 (2026-11-20) — Every run reads `references/charter.md` before the first step (CB-613). Build 87 (BB-2026-11-19-stop-false-asks).
 - 0.2.1 (2026-11-04) — Step 3c: reads feed items held in data/feed_holds.json with fetch_content, because OpenAI's pages answer the nightly Action with HTTP 403. Per BB-2026-11-03-feed-channel-fix (Build 66).

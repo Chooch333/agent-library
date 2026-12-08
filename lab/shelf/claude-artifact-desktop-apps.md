@@ -6,8 +6,8 @@ verdict_note: "one week old; install and permissions are the person's clicks"
 come_back_when: "test run: one small installed tray status app on the PC that reads Project State and notifies when a stop waits"
 blocks: [1, 4]
 brief: claude-artifact-desktop-apps
-report: ""
-reviewed: 2026-12-01
+report: desktop-status-app-claude-artifacts
+reviewed: 2026-12-08
 draft: false
 gives: [a desktop app with its own window and icon, desktop notifications, a menu bar or tray item, local file and command access]
 needs_beside: [the Claude desktop app signed in, a published artifact, the person's install click and permission answers, connectors for any outside data]
@@ -18,4 +18,5 @@ could_unlock: "Afterward you could have one installed app on the PC that lists e
 inferred: [verdict, verdict_note, come_back_when, blocks, gives, needs_beside, waits_on, stack_parts, reusable_idea, could_unlock]
 ---
 ## Verdict history
+- 2026-12-08 · Shelf (install and permissions are the person's clicks) · Desk review, no hands-on test; platform definition re-read at contract 0.2.107 (desktop-status-app-claude-artifacts report)
 - 2026-12-01 · Shelf · Discovery, unattended (claude-artifact-desktop-apps)

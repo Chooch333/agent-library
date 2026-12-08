@@ -6,8 +6,8 @@ verdict_note: "duplicates the Block 1 cloud-to-PC route for now"
 come_back_when: "test run: one Remote Control session on the PC started and driven from the phone, beside the Block 1 cloud route"
 blocks: [1]
 brief: claude-code-remote-control
-report: ""
-reviewed: 2026-12-01
+report: phone-to-pc-claude-code-remote-control
+reviewed: 2026-12-08
 draft: false
 gives: [a phone or browser window into a session on the PC, approvals from the phone, files and photos sent from the phone into the PC session]
 needs_beside: [the PC on and awake, Claude Code signed in on a paid plan, a server-mode process to start new sessions from the phone]
@@ -18,4 +18,5 @@ could_unlock: "Afterward you could start, from the phone, a Claude Code session 
 inferred: [verdict, verdict_note, come_back_when, blocks, gives, needs_beside, waits_on, stack_parts, reusable_idea, could_unlock]
 ---
 ## Verdict history
+- 2026-12-08 · Shelf (duplicates the Block 1 route for now) · Tested: remote-control command help on Claude Code 2.1.339; phone and PC run not possible here (phone-to-pc-claude-code-remote-control report)
 - 2026-12-01 · Shelf · Discovery, unattended (claude-code-remote-control)

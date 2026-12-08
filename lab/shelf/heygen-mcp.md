@@ -6,8 +6,8 @@ verdict_note: "paid plan needed; keeping a building's true shape is untested"
 come_back_when: "Charles says yes to $29/month (Creator) for one test run on a white-box camera move; if a free account turns out to reach heygen-video-1, a free watermarked try comes first"
 blocks: [16, 17]
 brief: heygen-mcp
-report: ""
-reviewed: 2026-12-01
+report: finished-camera-move-heygen
+reviewed: 2026-12-08
 draft: false
 gives: [a finished-looking video clip from a rough 3D render, a camera move kept from a reference video, text and image to video]
 needs_beside: [a HeyGen paid plan, a rough render from Blender, a style image or prompt, a rubric to check the shape held]
@@ -18,4 +18,5 @@ could_unlock: "Afterward you could turn a white-box camera move from blender-wor
 inferred: [verdict, verdict_note, come_back_when, blocks, gives, needs_beside, waits_on, stack_parts, reusable_idea, could_unlock]
 ---
 ## Verdict history
+- 2026-12-08 · Shelf (Creator still $29/month; free plan does not list HeyGen Video 1; MCP clips now 5-30 s) · Desk review, no hands-on test (finished-camera-move-heygen report)
 - 2026-12-01 · Shelf · Discovery, unattended (heygen-mcp)

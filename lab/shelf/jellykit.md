@@ -6,8 +6,8 @@ verdict_note: "duplicates what Claude does in code; a hand tool with no API"
 come_back_when: "A file must be cleaned on a person's own device before it reaches a chat or the watched inbox (redact, strip location data, shrink); then a network-watched test run showing nothing leaves the tab. Same wait as the PdfCraft and PhotoCraft rows: a file job Claude's code cannot or should not do"
 blocks: [8]
 brief: jellykit
-report: ""
-reviewed: 2026-12-05
+report: private-file-chores-jellykit
+reviewed: 2026-12-08
 draft: false
 gives: [redacted PDFs, photos with location data removed, converted and compressed images and PDFs, trimmed audio and video clips, a machine-readable list of tool pages]
 needs_beside: [a modern browser, a person to drop the file and click]
@@ -18,4 +18,5 @@ could_unlock: "Afterward a person could clean a file on the device it lives on b
 inferred: [verdict, verdict_note, come_back_when, blocks, gives, needs_beside, waits_on, stack_parts, reusable_idea, could_unlock]
 ---
 ## Verdict history
+- 2026-12-08 · Shelf (duplicates what Claude does in code; a hand tool with no API) · Tested: site unreachable from the cloud; baseline redaction and location strip in Claude's own code, offline (private-file-chores-jellykit report)
 - 2026-12-05 · Shelf · Discovery, unattended (jellykit)

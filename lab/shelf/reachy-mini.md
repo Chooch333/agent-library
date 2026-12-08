@@ -6,8 +6,8 @@ verdict_note: "Wireless kit $499 plus shipping and duties; simulator test first"
 come_back_when: "Charles's yes to $499 for the Wireless kit plus shipping and duties at checkout; the simulator test run needs no money and can go first"
 blocks: [1, 9, 10, 13, 14, 16]
 brief: reachy-mini
-report: ""
-reviewed: 2026-12-02
+report: desk-robot-reachy-mini
+reviewed: 2026-12-08
 draft: false
 gives: [a desk robot Claude can move and see through, a robot simulator, browser apps that drive a robot, an MCP server for Claude from the community, agent skills for writing its apps, an open replica of its boards and parts]
 needs_beside: [the kit, home Wi-Fi, the PC from b01 to run the MCP server, the family to assemble it]
@@ -18,5 +18,6 @@ could_unlock: "Afterward you could have Claude, from a chat on the home PC, look
 inferred: [verdict, verdict_note, come_back_when, blocks, gives, needs_beside, waits_on, stack_parts, reusable_idea, could_unlock]
 ---
 ## Verdict history
+- 2026-12-08 · Shelf (Wireless kit $499 plus duties; simulator works) · Tested: SDK and MuJoCo simulator installed and ran headless; look, nod, antennas and body turn in 5.6 s, also by web call (desk-robot-reachy-mini report)
 - 2026-12-02 · Shelf · Discovery, unattended (reachy-mini)
 - 2026-12-01 · Shelf · Discovery, unattended (reachy-mini)

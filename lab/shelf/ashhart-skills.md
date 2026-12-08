@@ -6,8 +6,8 @@ verdict_note: "idea worth borrowing; repo shows no licence"
 come_back_when: "test run: the receipt idea written in our own words into one build's checker report; copying files waits for the repo to add a licence"
 blocks: [6, 16, 17]
 brief: ashhart-skills
-report: ""
-reviewed: 2026-12-01
+report: evidence-receipt-ashhart-skills
+reviewed: 2026-12-08
 draft: false
 gives: [a three-line evidence receipt for work reports, a reply check that flags unsupported done claims, a repo phone-home scan]
 needs_beside: [a build report format to carry the receipt, a checker step that reads it]
@@ -18,4 +18,5 @@ could_unlock: "Afterward you could have the night builds' checker send back any 
 inferred: [verdict, verdict_note, come_back_when, blocks, gives, needs_beside, waits_on, stack_parts, reusable_idea, could_unlock]
 ---
 ## Verdict history
+- 2026-12-08 · Shelf (idea worth borrowing; repo still shows no licence) · Tested: own receipt check on one night build's done receipt, 3 of 4 passes had no shown failure (evidence-receipt-ashhart-skills report)
 - 2026-12-01 · Shelf · Discovery, unattended (ashhart-skills)

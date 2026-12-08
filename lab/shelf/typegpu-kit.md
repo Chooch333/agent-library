@@ -6,8 +6,8 @@ verdict_note: "WebGPU only, no WebGL fallback"
 come_back_when: "The arcade's second game kit on the newest Three.js with WebGPU is being built; then a test run of one Kit effect beside three.js"
 blocks: [16]
 brief: typegpu-kit
-report: ""
-reviewed: 2026-12-01
+report: gpu-effects-typegpu-kit
+reviewed: 2026-12-08
 draft: false
 gives: [graphics-card effects in a web page, GPU crowds and simulations, sharp 3D text labels]
 needs_beside: [a WebGPU browser, an npm and Vite build, three.js's WebGPU renderer or its own frame loop]
@@ -18,4 +18,5 @@ could_unlock: "Afterward you could have family-arcade games measure their own gr
 inferred: [verdict, verdict_note, come_back_when, blocks, gives, needs_beside, waits_on, stack_parts, reusable_idea, could_unlock]
 ---
 ## Verdict history
+- 2026-12-08 · Shelf (WebGPU only, no WebGL fallback) · Tested: install, a particles frame on the no-GPU recording device, a 354 KB zipped page beside three.js WebGPU; no WebGPU device in the cloud (gpu-effects-typegpu-kit report)
 - 2026-12-01 · Shelf · Discovery, unattended (typegpu-kit)

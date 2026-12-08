@@ -6,8 +6,8 @@ verdict_note: "no electronics kit in the stack yet; the page side is ready"
 come_back_when: "Block 10 (Electronics bench) is scoped with a board and light strip on the desk, or a kids-ed or arcade page wants a real sensor; then a test run"
 blocks: [10]
 brief: web-serial
-report: ""
-reviewed: 2026-12-01
+report: board-to-browser-web-serial
+reviewed: 2026-12-08
 draft: false
 gives: [live data from a board into a web page, commands from a web page to a board, board firmware installed from a browser]
 needs_beside: [a USB board such as an ESP32, desktop Chrome Edge or Firefox, one click to allow the port, a program on the board]
@@ -18,4 +18,5 @@ could_unlock: "Afterward you could plug a cheap USB board into a laptop and have
 inferred: [verdict, verdict_note, come_back_when, blocks, gives, needs_beside, waits_on, stack_parts, reusable_idea, could_unlock]
 ---
 ## Verdict history
+- 2026-12-08 · Shelf (no board on a desk yet) · Desk review, no hands-on test: starter page written and syntax-checked, no headless browser here; Chrome for Android now supports it (board-to-browser-web-serial report)
 - 2026-12-01 · Shelf · Discovery, unattended (web-serial)

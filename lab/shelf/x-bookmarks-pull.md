@@ -6,8 +6,8 @@ verdict_note: "duplicates the share-sheet intake; small API cost"
 come_back_when: "the share step becomes the bottleneck (saving on X easier than sharing to the relay) or shared posts get sorted into piles, and Charles says yes to about $1 a month of X API credits"
 blocks: [1, 5]
 brief: x-bookmarks-pull
-report: ""
-reviewed: 2026-12-01
+report: saved-posts-x-bookmarks
+reviewed: 2026-12-08
 draft: false
 gives: [a list of newly bookmarked posts, bookmark folders]
 needs_beside: [an X developer account and app, a user sign-in token, prepaid X API credits with a spending cap, the existing post pipeline]
@@ -18,4 +18,5 @@ could_unlock: "Afterward you could save a post on X into one of a few bookmark f
 inferred: [verdict, verdict_note, come_back_when, blocks, gives, needs_beside, waits_on, stack_parts, reusable_idea, could_unlock]
 ---
 ## Verdict history
+- 2026-12-08 · Shelf (price unchanged, $0.001 per bookmark read, no minimum) · Desk review, no hands-on test (saved-posts-x-bookmarks report)
 - 2026-12-01 · Shelf · Discovery, unattended (x-bookmarks-pull)

@@ -6,8 +6,8 @@ verdict_note: "build route known: print at home, buy the motors and boards; abou
 come_back_when: "A one-link pilot build is wanted: about $230 in bought parts, shells printed on b09, soldering at b10, and the firmware first moved to a Wi-Fi board still sold (the original Photon is deprecated); six links with the published controller wait on b01 (a PC Claude can reach on the home Wi-Fi) and Charles's yes to about $1,300. The free simulation test run can happen any time"
 blocks: [1, 9, 10, 13, 14]
 brief: truss-links
-report: ""
-reviewed: 2026-12-02
+report: robot-modules-truss-links
+reviewed: 2026-12-08
 draft: false
 gives: [a physics simulation of self-assembling robot modules, printable robot module parts, a build guide and parts list, robot module firmware, a keyboard and script controller over Wi-Fi]
 needs_beside: [a desktop 3D printer or a print service, two Actuonix L12-I linear servos per link, a current Wi-Fi board, batteries, a soldering bench, a Linux PC on the same Wi-Fi, an overhead camera for marker tracking]
@@ -18,5 +18,6 @@ could_unlock: "Afterward you could have a working link built mostly from files: 
 inferred: [verdict, verdict_note, come_back_when, blocks, gives, needs_beside, waits_on, stack_parts, reusable_idea, could_unlock]
 ---
 ## Verdict history
+- 2026-12-08 · Shelf (build route known; about $230 a link) · Tested: PyBullet installed and ran headless, six stand-in links about 30 times faster than real time; the lab's own scripts read, not run (robot-modules-truss-links report)
 - 2026-12-02 · Shelf · Discovery, unattended (truss-links)
 - 2026-12-01 · Shelf · Discovery, unattended (truss-links)

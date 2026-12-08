@@ -6,8 +6,8 @@ verdict_note: "alpha desktop app; duplicates the stack's own orchestration"
 come_back_when: "block 1 gives a computer that stays on for a desktop app, or the stack's own orchestration stops keeping up with parallel builds; its terminal core, firstmate, needs no PC and can be tried first in a cloud session as a test run"
 blocks: [1, 4, 6]
 brief: infinitary
-report: ""
-reviewed: 2026-12-01
+report: crew-of-agents-infinitary
+reviewed: 2026-12-08
 draft: false
 gives: [several builds run at once in separate project copies, results and decisions as cards with evidence, merge only on your yes]
 needs_beside: [a computer that stays on, an installed Claude Code signed in, GitHub access]
@@ -18,4 +18,5 @@ could_unlock: "Afterward you could ask for three shelf builds from your phone an
 inferred: [verdict, verdict_note, come_back_when, blocks, gives, needs_beside, waits_on, stack_parts, reusable_idea, could_unlock]
 ---
 ## Verdict history
+- 2026-12-08 · Shelf (alpha desktop app; duplicates the stack's own orchestration) · Tested: worktree isolation and wake-on-change watcher with own scripts; app and firstmate not run (crew-of-agents-infinitary report)
 - 2026-12-01 · Shelf · Discovery, unattended (infinitary)

@@ -20,7 +20,7 @@ Written by `Tech discovery:` chats (`skills/tech-discovery/SKILL.md`, the first 
 | `come_back_when` | The trigger for a shelf or never verdict: one event, or a second piece arriving, or something else changing (e.g. "a newer Three.js ships and a world tool's export plugs into it"). Empty for adopt-now. |
 | `blocks` | Total Harness block numbers it touches, such as `[16, 17, 19]`. May be empty. |
 | `brief` | File name in `briefs/` without `.md`. May be empty (tools reviewed before 2026-10-14 have none). A test run finds the brief through this field. |
-| `report` | File name in `reports/` without `.md`. Empty until the tool has a test run. (Was `card` before 2026-10-14.) |
+| `report` | File name in `reports/` without `.md`. Empty until the tool has a test run or, since 2026-12-08, the night's unattended review (`skills/tech-review` Unattended mode), which every row gets. (Was `card` before 2026-10-14.) |
 | `reviewed` | Date of the latest review, `YYYY-MM-DD`. |
 | `draft` | One meaning only: a with-you discovery Charles has not approved yet (`true`). Remove it or set `false` on approval. An unattended row (the night's automatic first look) is `draft: false` with `inferred` filled. |
 
@@ -60,7 +60,7 @@ Since 2026-10-14. Front matter: `title`, `type: discovery-brief`, `discovered` (
 
 ## R&D Report file (in `reports/`)
 
-Since 2026-10-14 each test run files an R&D Report, not a tech card. Template: `templates/rd-report.html`. First report: `reports/flythrough-renderer-blender.md`.
+Since 2026-10-14 each test run files an R&D Report, not a tech card. Since 2026-12-08 the night run also files one, as `status: draft`, for every row a first look files (Charles: "I want everything I sent in from X.com or YouTube or Instagram to go through a review"; decision TH-692); a with-you review may replace it. Template: `templates/rd-report.html`. First report: `reports/flythrough-renderer-blender.md`.
 
 Front matter: `title`, `type: rd-report`, `brief` (the Discovery Brief's file name, when there is one), `reviewed`, `test_date`, `test_completed`, `status`, `tools` (shelf file names the report covers), `report_url` (the published page), `clips` (one `env` + `file` per test environment, `""` when none), `clips_home`, `draft`. The body follows the section order in the lab rules (`R&D REPORT`). The results table gives the verdict per environment on the review date; the shelf file holds the current one.
 

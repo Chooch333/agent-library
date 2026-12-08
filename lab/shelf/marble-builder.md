@@ -6,8 +6,8 @@ verdict_note: "overlaps explainer-maker"
 come_back_when: "maybe, when a dean pathway names a step no kids-ed kit fits; then a test run beside explainer-maker"
 blocks: [16]
 brief: marble-skill-taxonomy
-report: ""
-reviewed: 2026-12-07
+report: learning-pathway-marble
+reviewed: 2026-12-08
 draft: false
 gives: [standalone HTML learning experiences, an adult note with topic ids and mastery evidence]
 needs_beside: [marble-skill-taxonomy, a browser to render and check, Claude Code]
@@ -18,4 +18,5 @@ could_unlock: "Afterward you could fill a pathway step that no kids-ed kit fits,
 inferred: [verdict, verdict_note, come_back_when, blocks, gives, needs_beside, waits_on, stack_parts, reusable_idea, could_unlock]
 ---
 ## Verdict history
+- 2026-12-08 · Shelf (overlaps explainer-maker) · Desk review, no hands-on test: skill file read, not run (learning-pathway-marble report)
 - 2026-12-07 · Shelf · Discovery, unattended (marble-skill-taxonomy)
