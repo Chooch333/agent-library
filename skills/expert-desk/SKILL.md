@@ -39,6 +39,8 @@ chat seats experts on its own, mode B, when Charles asks for judgment that match
 call_when on the index (AGENT.md, "Every chat, every message — experts"); a Design
 Assist chat also does at its steps 5–6 (design space and traps); or `I need an expert in <x>` in any chat
 that can start helpers, since the need for an expert shows up where the work is;
+or Charles calls work in a field weak, wrong or missing and no expert covers it, or a
+seat names a missing craft (How — grow, on the spot);
 or `I need a team of experts for <x>` (or `a group of experts`) in any chat that can
 start helpers, usually a few turns in, after Charles has talked through which experts
 the work needs. Names are optional: with them, the roster-builder starts from his list;
