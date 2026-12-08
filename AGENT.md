@@ -158,7 +158,7 @@ The skills compose. Common flows:
 
 - **Vetting a business idea:** `business concept` (office-hours → Vetting Report) → if PURSUE, `business plan` (ceo-reviewer → Business & Tech Plan) → if GO, `eng review` on the tech plan
 - **From idea to plan:** `office-hours` → `ceo-reviewer` → `eng-reviewer` (+ `design-reviewer` if UI, + `devex-reviewer` if developer-facing) — or `autoplan` to chain all four
-- **From plan to design:** `design-consultation` (if no design system) → `design-shotgun` (if exploring) → `design-html` (when ready to implement)
+- **From plan to screen:** `design review` (design-reviewer) on a plan, when the plan needs one → `New screen:` (screen-maker: the app's kit, built directions, the screen, rendered and checked, the interface-design seat)
 - **From code to ship:** `pr-reviewer` → `ship` → `land-and-deploy` → `document-release`
 - **Something broken:** `investigate`
 
