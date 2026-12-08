@@ -70,6 +70,12 @@ Needs the Agent tool. A chat without it answers itself and says in one line whic
 |---|---|
 | `New explainer:` (a message that starts with it, e.g. `New explainer: animal cell`; in any chat, mid-chat included), `Hide:` and `Show:` (a message that starts with it, naming an explainer on Explore, e.g. `Hide: Inside a Cell`), and `Publish` said after an Explainer Maker page is on screen | `skills/explainer-maker/SKILL.md` (0.1.1) |
 
+### Screens (any app)
+
+| Trigger phrases | Skill |
+|---|---|
+| `New screen:` (a message that starts with it, e.g. `New screen: kids-ed — Learn's practice screen`; in any chat, mid-chat included), `Restyle:` (a message that starts with it, naming an app or a screen, e.g. `Restyle: Learn`), the design phrases kept from the three skills it replaced when said about an app screen (`design consultation`, `create a DESIGN.md`, `design the design system`, `design system kickoff`, `design shotgun`, `design variants`, `show me different design directions`, `give me design options`, `implement this design`, `code this design`, `design to HTML`), `Publish` or a plain yes said after a Screen Maker kid-facing preview is on screen, and no phrase: a build chat or an Ed App chat whose work is how a screen looks loads it for that part, mid-chat included; fetch once per chat | `skills/screen-maker/SKILL.md` (0.1.0) — makes the app's kit, builds, renders and looks at every state, seats interface-design once; kid-facing screens wait for Charles's yes |
+
 ### Arch renders
 
 | Trigger phrases | Skill |
