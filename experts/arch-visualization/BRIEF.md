@@ -8,7 +8,7 @@ altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:references/charter.md", "agent-library:skills/arch-render/SKILL.md", "agent-library:skills/arch-massing/SKILL.md", "agent-library:skills/arch-renders-run/SKILL.md", "agent-library:skills/pascal-editor/SKILL.md", "agent-library:lab/speed-run.md (arch-renders: standing requirements)", "agent-library:skills/arch-render/parts/ (one page per part of the six-slot walk; the existing-site method now lives in photo-matched-site, photo-solved-views and read-dwg)", "arch-renders:lab/plaza-test-inputs/HANDOFF.md (branch lab/plaza-test-inputs; the first plaza job's front door, the worked example the parts were learned from, until the plaza move brief repoints it to faw-renders)", "arch-renders:lab/plaza-test-inputs/options/README.md (branch lab/plaza-test-inputs)", "arch-renders:README.md (branch plaza/cameras, the shared camera views)"]
 references: ["agent-library:experts/arch-visualization/references/vocabulary.md", "agent-library:experts/architecture/BRIEF.md", "agent-library:experts/design-build-delivery/BRIEF.md"]
 sources: ["https://www.midsussex.gov.uk/media/psmlorzu/cd_173-landscape-institute-technical-guidance-note-06_19-visual-representation-of-development-proposals.pdf"]
-version: 0.1.0
+version: 0.1.1
 status: active
 ---
 
