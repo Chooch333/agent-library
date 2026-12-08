@@ -2,6 +2,8 @@
 
 History of routing changes to `AGENT.md`, newest first. Moved out of AGENT.md on 2026-10-15 (Build 39). Older lines keep their original wording.
 
+- **2026-12-08** — Screen Maker registered (`skills/screen-maker` 0.1.0, decision EB-672): new "Screens (any app)" row; the design-consultation, design-shotgun and design-html rows removed (their design phrases moved to Screen Maker; "generate HTML", "write the HTML", "what should this look like" and "design from scratch" dropped); natural sequence and the design and Dean disambiguation lines updated.
+
 - **2026-12-08** — No routing change. Grow on the spot (expert-desk 0.10.0; Charles, 2026-12-08: "agreed, change rule", EB-673). "Every chat, every message — experts": when Charles calls work in a field weak, wrong or missing and no active expert covers it, the chat grows the expert on the spot and seats it (a craft with no stop, a captain with his one yes asked now). "Charles's corrections and decisions": with no captain's field covering a rule, the chat grows the expert instead of filing a `grow-ask`; only a chat without helpers files one, with a Next steps card.
 
 - **2026-12-03** — Every chat, every message — experts gains "Changes to experts and Operators": a chat that changes an existing expert or an Operator's mandate drafts the change, then runs the Expert Desk's change review (expert-desk 0.9.0) so its designer reviews it; advisory, the change lands either way. Charles, 2026-12-03 voice call (decision EB-553).
