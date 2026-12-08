@@ -1,20 +1,20 @@
 ---
 name: screen-maker
-description: 'Makes or restyles an app screen and looks at it in a real browser before Charles sees it. Use when a message starts "New screen:" or "Restyle:" (any chat, mid-chat included), or when a build chat or Ed App chat reaches work on how a screen looks. Writes the app''s DESIGN.md and tokens, builds real directions and picks one, builds the screen computer-size first, renders every state at computer, tablet and phone size, fixes what the screenshots show, seats interface-design once, then shows one page of screenshots. Not for explainer pages or games.'
-version: 0.1.0
+description: 'Makes or restyles an app screen and looks at it in a real browser before Charles sees it. Use when a message starts "New screen:" or "Restyle:" (any chat, mid-chat included), when a build chat or Ed App chat reaches work on how a screen looks, or when App Build reaches its prototype, look or build step. Reads the app''s PLAN.md first and refuses a screen the plan does not name. Builds a release''s grey-box clickable prototype, brings look and layout suggestions to a talk with Charles, writes the app''s DESIGN.md and tokens, builds the screen computer-size first, renders every state at computer, tablet and phone size, fixes what the screenshots show, seats interface-design once, shows one page of screenshots and turns Charles''s pins into fixes or plan changes. Not for explainer pages or games.'
+version: 0.2.0
 status: active
-triggers: ["New screen: <app> — <screen or ask> (a message that starts with it, any chat, mid-chat included)", "Restyle: <app or screen> (a message that starts with it, any chat, mid-chat included)", "design consultation / create a DESIGN.md / design the design system / design system kickoff / design shotgun / design variants / show me different design directions / give me design options / implement this design / code this design / design to HTML (kept from the three skills this one replaced)", "no phrase: a build chat or an Ed App chat whose work is how a screen looks loads it for that part", "Publish, or a plain yes, said after a Screen Maker kid-facing preview is on screen"]
+triggers: ["New screen: <app> — <screen or ask> (a message that starts with it, any chat, mid-chat included)", "Restyle: <app or screen> (a message that starts with it, any chat, mid-chat included)", "design consultation / create a DESIGN.md / design the design system / design system kickoff / design shotgun / design variants / show me different design directions / give me design options / implement this design / code this design / design to HTML (kept from the three skills this one replaced)", "no phrase: a build chat or an Ed App chat whose work is how a screen looks loads it for that part", "Publish, or a plain yes, said after a Screen Maker kid-facing preview is on screen", "no phrase: loaded by App Build at its prototype, look and build steps"]
 dependencies: [expert-desk]
 owner: Charles
 updated: 2026-12-08
 requires: [references/thread-checkin.md]
-source: Stack Work chat "Grow experts on the spot", 2026-12-08 (decision EB-672; seats EB-669 ai-system-design, EB-670 product-design; KE-040; EB-657). Merges skills/design-consultation, design-shotgun and design-html (now deprecated); design-reviewer stays the plan review.
+source: Stack Work chat "Grow experts on the spot", 2026-12-08 (decision EB-672; seats EB-669 ai-system-design, EB-670 product-design; KE-040; EB-657). Merges skills/design-consultation, design-shotgun and design-html (now deprecated); design-reviewer stays the plan review. 0.2.0 fits it to the App Build workflow (decisions EB-680, EB-683, EB-692; seats EB-685 product-design, EB-686 ai-system-design).
 wiring:
   runs: with-you
-  starts: "\"New screen:\" or \"Restyle:\" at the start of a message, in any chat; or loaded by a build chat or an Ed App chat when a screen's look is the work"
+  starts: "\"New screen:\" or \"Restyle:\" at the start of a message, in any chat; loaded by a build chat or an Ed App chat when a screen's look is the work; loaded by App Build at its prototype, look and build steps"
   runs_in: claude-chat
-  reads: [the app's repo, agent-library experts, project-state]
-  writes: ["the app's repo: DESIGN.md, design tokens, self-hosted fonts, the screen's files (branch, then main)", "Vercel preview and production through the push", "an artifact page of screenshots", "project-state: one lessons note, the Next steps card"]
+  reads: [the app's repo (PLAN.md first), agent-library experts, project-state, Vercel Toolbar comments, artifact page comments]
+  writes: ["the app's repo: DESIGN.md, design tokens, self-hosted fonts, the screen's files (branch, then main)", "the app's repo: a release's grey-box sketch pages (a sketch branch, never merged)", "the app's PLAN.md: a line per pin, patch fixed or plan change", "Vercel preview and production through the push", "an artifact page of screenshots", "replies on Charles's pin threads", "project-state: one lessons note, the Next steps card"]
   stack: []
   origin: yours
   label: Screen Maker
@@ -30,7 +30,10 @@ the app's repo), builds real directions instead of describing them, builds the c
 the screenshots, fixes what they show and shows one page. It decides and shows: no questions at each phase.
 It exists because screens were being built with no skill behind their look ("the Dean in the Ed App is
 creating UX for the App, but it is NOT good", Charles, 2026-12-08) and the three design skills it replaces had
-lost their eyes on import (none rendered what it made).
+lost their eyes on import (none rendered what it made). Since 0.2.0 it is also App Build's screen maker: it
+reads the app's plan before anything else, builds a release's whole grey-box prototype so Charles can click
+through it, brings its own look and layout suggestions to a talk with him, and builds each planned screen,
+because an app is planned and sketched whole before screens are built one by one (EB-680, EB-683).
 
 **Rules (always; these hold on every turn of the work):**
 1. **Done means screenshots looked at.** Code alone, a type-check or a green script line is never done. No way
@@ -41,13 +44,21 @@ lost their eyes on import (none rendered what it made).
 3. **Read the app's look before drawing anything.** A new screen joins its family; sibling screens must look
    like one app. The kids-ed family's look is Explore's. [EB-670; EB-668]
 4. **Decide and show.** Pick the direction yourself and say why in one line; Charles can switch at any time.
-   One question only when no app can be named from the message or the chat. [EB-669 item 4; charter 1, 2, 15]
-5. **Kid-facing screens wait for Charles's yes before a boy sees them.** Nothing else waits on him. Never hand
-   him a "what to check" list; he judges by using it. [EB-657; EB-672; charter 3; lanes Our way 10]
-6. **The interface-design expert sees the final screenshots once**, before Show. [EB-669 item 3; EB-672]
+   One question only when no app can be named from the message or the chat. The one exception is App Build's
+   look step: there the suggestions go to a talk with him (Look mode). [EB-669 item 4; charter 1, 2, 15; EB-692]
+5. **Kid-facing screens wait for Charles's yes before a boy sees them.** Run on its own: a yes per screen.
+   Inside App Build: one yes per release, at App Build's ship stop; Screen Maker shows and stops. A sketch never
+   reaches a boy. Nothing else waits on him. Never hand him a "what to check" list; he judges by using it.
+   [EB-657; EB-672; charter 3; lanes Our way 10; App Build spec, stop 4]
+6. **The interface-design expert sees the final screenshots once**, before Show. Sketch mode has no seat:
+   App Build's prototype review seats the desk. [EB-669 item 3; EB-672]
 7. **The render script is throwaway.** Never commit a browser test, a smoke script or a CI workflow; the
    retired browser gate stays retired. [CB-441]
 8. What Charles reads has no ids or codes; name the app and the screen. [charter 16]
+9. **The plan comes first.** Every mode starts by reading the app's `PLAN.md` (and `DESIGN.md`). A screen the
+   plan doesn't name is refused in one plain line pointing to App Build. The one exception: an app with no
+   `PLAN.md` and a narrow `Restyle:` (one existing screen or part, its look only: no new screen, state, flow,
+   data or purpose). [EB-680; EB-683; App Build spec, "Screen Maker refuses a screen the plan doesn't name"]
 
 ## When
 
@@ -57,6 +68,8 @@ lost their eyes on import (none rendered what it made).
 - A build chat or an Ed App chat reaches a step whose work is how a screen looks (its layout, type, colour,
   parts, feedback, sizes). It loads this skill for that part; the host chat keeps its own plan, card and
   publish step (How, step 8).
+- App Build reaches its prototype step (Sketch mode), its look step (Look mode) or its build step (Build mode,
+  one planned screen at a time). App Build keeps its own plan page, card, stops and ship.
 - One of the design phrases kept from the replaced skills (`design consultation`, `create a DESIGN.md`,
   `design shotgun`, `design variants`, `implement this design` and the rest in AGENT.md) is said about an
   app screen.
@@ -70,25 +83,84 @@ lost their eyes on import (none rendered what it made).
   experts rule).
 - A message starts `Dean:`: that is the Dean, even if later words say "new screen" (AGENT.md, Dean vs the
   kids' workflows).
+- A message starts `Build app:`: that is App Build, which loads this skill at its own steps.
 - A one-off chat artifact that is not part of an app (a report page, a whiteboard): no repo, no kit.
 
 ## How
+
+| Mode | Started by | Steps |
+|---|---|---|
+| **Screen** | `New screen:`, `Restyle:`, a build chat or Ed App chat | 1 to 10 |
+| **Build** | App Build's build step, one screen from its release plan | 1, 2 (read the kit; add a missing part only), 4 to 8; step 3 skipped (the look was settled at App Build's look stop); step 8 stops at the preview; step 10's lines go to App Build's run note |
+| **Sketch** | App Build's prototype step | 1, then Sketch mode S1 to S4 |
+| **Look** | App Build's look step | 1, then Look mode L1 to L4 |
+
+Charles's comments on anything shown, in any mode, are read and handled under Pins.
 
 Steps run in order in one chat's code workspace. Programs in the workspace stop soon after a reply, so the
 dev server, the render and the look happen in the same turn [lanes Our way 17; CB-870].
 
 | Step | Precondition | Action | Evidence | Recovery |
 |---|---|---|---|---|
-| 1 Read | app named, or plain from the chat | Clone the app's repo in the workspace (`gh repo clone Chooch333/<repo>`; reading only: Custom GitHub `get_file_contents`). Read its `DESIGN.md` and token file if they exist, its global styles and root layout (fonts, colours, shapes), the screen's own code (a restyle) and two sibling screens. List the screen's states from its code: every branch that renders something different (loading, empty, not set up, load error, each step, right, wrong, hint, finish, locked, done). Kids-ed family: Explore's look (`components/Explore.tsx`, `app/globals.css`): Bricolage Grotesque headings, Atkinson Hyperlegible text, white cards, 2px ink border, hard 4px offset shadow, pink #ff4d8d, yellow #ffd23f [EB-670]; the code wins where the two differ. | Repo cloned; look summary in five lines; states list | Repo won't clone: read with `get_file_contents` and say the build needs the workspace. No app can be named: one question, then stop. |
-| 2 Kit | step 1 done | Write or update the app's kit in its repo. **Tokens** are the one source: the app's existing `:root` or Tailwind `@theme` block, else a new `app/tokens.css` imported by the root layout (colour, type scale, spacing scale, borders, radius, shadows, motion timings). **`DESIGN.md`** at the repo root explains them for the next chat: the one thing to remember about the look; type (display, text, numbers) with the font files; colour tokens with hex; spacing; shape; motion; the parts and their states (button, card, input, feedback, progress); sizes, computer first; which screens share the kit; this app's never-list. **Fonts are self-hosted** in the repo (npm `@fontsource/<font>`, or `next/font/local` with the files) so every render shows the real type. Moving existing values into tokens changes nothing visible: render a sibling before and after (step 5) to prove it. | Kit files in the diff; sibling before/after shots match | A kit change that moves a sibling's look: undo it unless the ask was a `Restyle:` of the whole app. |
-| 3 Directions | kit ready; a new screen, or a restyle with a real choice of look | Build two or three directions as real screens with the same data on a scratch page in the branch (Next.js: `app/looks/<screen>/page.tsx`, one variant per `?d=a/b/c`). Inside a family they differ in layout, emphasis and composition, never in the kit; a new app's directions differ in type, colour and layout (two that could swap headlines unnoticed are one direction). Render them at computer size, main state (step 5's script), onto one page. Pick one, with one line on why. | Directions page; the pick and why | Skip when Charles named the look, or the restyle is narrow ("make the hint bigger"); say so in a line. |
+| 1 Read | app named, or plain from the chat | Clone the app's repo in the workspace (`gh repo clone Chooch333/<repo>`; reading only: Custom GitHub `get_file_contents`). **Read `PLAN.md` first**, then `DESIGN.md`. Find the screen's entry in the plan (purpose, states, where it sits, the flows through it, its acceptance check ids); it drives the build: its states are the states list, its flows are the clicks the render walks, and every state an acceptance check names gets rendered. A branch in the code that renders something the entry doesn't list is named in the summary and goes to App Build's change control (Pins, tiers). Then read the token file, global styles and root layout (fonts, colours, shapes), the screen's own code (a restyle) and two sibling screens. With no plan entry (the narrow-restyle exception), list the states from the code: every branch that renders something different (loading, empty, not set up, load error, each step, right, wrong, hint, finish, locked, done). Kids-ed family: Explore's look (`components/Explore.tsx`, `app/globals.css`): Bricolage Grotesque headings, Atkinson Hyperlegible text, white cards, 2px ink border, hard 4px offset shadow, pink #ff4d8d, yellow #ffd23f [EB-670]; the code wins where the two differ. | Plan entry quoted (or "no plan: narrow restyle"); look summary in five lines; states list | Screen not in `PLAN.md`, or no `PLAN.md` and not a narrow restyle: one line, "<screen> isn't in <app>'s plan, so I won't build it on its own. Say `Build app: <app>` and it goes into the plan first.", then stop (Rule 9). Repo won't clone: read with `get_file_contents` and say the build needs the workspace. No app can be named: one question, then stop. |
+| 2 Kit | step 1 done | Write or update the app's kit in its repo. **Tokens** are the one source: the app's existing `:root` or Tailwind `@theme` block, else a new `app/tokens.css` imported by the root layout (colour, type scale, spacing scale, borders, radius, shadows, motion timings). **`DESIGN.md`** at the repo root explains them for the next chat: the one thing to remember about the look; type (display, text, numbers) with the font files; colour tokens with hex; spacing; shape; motion; the parts and their states (button, card, input, feedback, progress); sizes, computer first; which screens share the kit; this app's never-list. **Fonts are self-hosted** in the repo (npm `@fontsource/<font>`, or `next/font/local` with the files) so every render shows the real type. Moving existing values into tokens changes nothing visible: render a sibling before and after (step 5) to prove it. Build mode: the kit exists; a part the screen needs that the kit lacks is added to it and noted in `PLAN.md` as a patch. | Kit files in the diff; sibling before/after shots match | A kit change that moves a sibling's look: undo it unless the ask was a `Restyle:` of the whole app. |
+| 3 Directions | kit ready; a new screen, or a restyle with a real choice of look | Build two or three directions as real screens with the same data on a scratch page in the branch (Next.js: `app/looks/<screen>/page.tsx`, one variant per `?d=a/b/c`). Inside a family they differ in layout, emphasis and composition, never in the kit; a new app's directions differ in type, colour and layout (two that could swap headlines unnoticed are one direction). Render them at computer size, main state (step 5's script), onto one page. Pick one, with one line on why. | Directions page; the pick and why | Skip when Charles named the look, when the restyle is narrow ("make the hint bigger"), or when `DESIGN.md` says the look was settled at App Build's look stop; say so in a line. |
 | 4 Build | pick made | Build the screen on a branch `screen/<screen-slug>` from the kit's tokens only (no one-off colours or sizes): computer layout first, then tablet, then phone, each an intended layout, not the computer one squeezed. Every state from step 1 is designed, empty and error included, in words a boy (or Charles) would use. Delete the scratch directions page. Run the repo's own build, type-check and tests. | Branch diff touches only the screen, the kit and fonts; build passes | Build fails: fix it before rendering. The diff touches data, API behaviour or an explainer or arcade kit engine: take that out; it is not this skill's. |
 | 5 Render | build passes | Pick the route (Render routes below). Workspace: `npm run dev`, with dummy values in `.env.local` for any setting the page needs to render its ready path (never a real key). Write `states.json` (each state: path, the app's own API calls answered with fixture data, the clicks or keys that reach it) and run the render script below. | `SHOOT-RESULT N shots` line; `report.json`; one PNG per size and state | `no-browser`, or the server won't start: next route. No route works: Rule 1, stop. A state can't be reached: list it in the step 6 summary as not rendered; never call the screen done while one is missing. |
 | 6 Look and fix | shots taken | Read the measured checks in `SHOOT-RESULT`. Then **open every screenshot** (the Read tool shows the image) and judge, per state and size: the Look checks below. Fix in the code, re-render, look again. | Every shot opened; every check passes, or a fail is named | Three rounds failing the same check: stop and tell Charles in plain words what fails, what was tried and what you think is wrong. |
 | 7 Seat | checks pass; the Agent tool is in this session | Run the Expert Desk (`skills/expert-desk/SKILL.md`), mode B, seat interface-design, once, on the final contact sheet and the states list. Apply every *blocks the goal* finding, re-render (step 5) and look (step 6). Apply *improves* findings that are cheap; log the rest as one judgment call on the app's project. No second seat round. | Desk report note; fixes in the diff | No Agent tool: say in one line that the expert couldn't be seated, and go on. |
-| 8 Show | step 7 done | Push the branch (Vercel builds a preview). Put the contact sheet (`sheet.html`, images inside) on one artifact page (claude-artifacts `publish_files`). Reply: one line on what was made and the pick, the page link, the preview link. **Not kid-facing:** merge to `main` with `[deploy]`, wait for Vercel READY, and give the live link in place of the preview. **Kid-facing** (anything a boy opens): stay on the preview and say exactly **"Say yes and I'll put it where the boys see it."** **Loaded by another chat:** stop here; the host chat's own publish step ships it. | Artifact link; preview or live link; Vercel READY when merged | Vercel build fails: read its log, fix, push again. |
-| 9 Publish | kid-facing; Charles says yes or `Publish` | Merge to `main` with `[deploy]`, wait for Vercel READY (Vercel MCP `get_deployment`), link it where the boys reach it if the ask said where. Report one line: what is live and where. | READY deployment | Not READY after a fix and one retry: tell him what the build log says. |
-| 10 Lessons | shown (non-kid) or published | One Project State note on the app's project (kids-ed for kids-ed; cbrain for cbrain-ui; none fits: total-harness), `add_note`, tags `screen-maker` and the app: the screen, rounds, what the measured checks and the look caught, what the seat said, what Charles said, any kit rule that should change. | Note id | Project State down: say so in one line. |
+| 8 Show | step 7 done | Push the branch (Vercel builds a preview). Put the contact sheet (`sheet.html`, images inside) on one artifact page (claude-artifacts `publish_files`). Reply: one line on what was made and the pick, the page link, the preview link. **Not kid-facing:** merge to `main` with `[deploy]`, wait for Vercel READY, and give the live link in place of the preview. **Kid-facing** (anything a boy opens): stay on the preview and say exactly **"Say yes and I'll put it where the boys see it."** **Loaded by another chat or by App Build:** stop here, kid-facing or not; the host's own publish step ships it (App Build: with the release, after its ship stop). | Artifact link; preview or live link; Vercel READY when merged | Vercel build fails: read its log, fix, push again. |
+| 9 Publish | kid-facing, run on its own; Charles says yes or `Publish` | Merge to `main` with `[deploy]`, wait for Vercel READY (Vercel MCP `get_deployment`), link it where the boys reach it if the ask said where. Report one line: what is live and where. | READY deployment | Not READY after a fix and one retry: tell him what the build log says. |
+| 10 Lessons | shown (non-kid) or published | One Project State note on the app's project (kids-ed for kids-ed; cbrain for cbrain-ui; none fits: total-harness), `add_note`, tags `screen-maker` and the app: the screen, rounds, what the measured checks and the look caught, what the seat said, what Charles said, any kit rule that should change. Loaded by App Build: no note of its own; the same lines go to App Build's one run note. | Note id | Project State down: say so in one line. |
+
+### Sketch mode (App Build's prototype step)
+
+Every release 1 screen and state as grey boxes, laid out but with no look, clickable along the plan's flows,
+so Charles can click through the whole release before anything is styled. Pages after release 1 stay boxes on
+the site map and are never built. Never merged; never seen by a boy. [EB-680; App Build spec, steps 10 and 11]
+
+| Step | Precondition | Action | Evidence | Recovery |
+|---|---|---|---|---|
+| S1 Plan in | step 1 done; `PLAN.md` has release 1's target scope, the site map and the flows | List every release 1 screen and its states (plan entries; an existing screen's code too), each flow as a click path from its first screen to its end, and the later-release pages. | The list, every flow traced end to end | Site map or flows missing from the plan: hand back to App Build naming the missing step; never invent a screen or a flow. |
+| S2 Boxes | S1 done | Branch `sketch/release-<n>` from `main`. All pages under `app/sketch/` (Next.js; another stack: its own route folder, same pattern), with their own `app/sketch/layout.tsx` setting plain styles over the app's so its look doesn't leak in. `app/sketch/page.tsx` is the site map as boxes: release 1 screens as links, later pages as plain boxes marked "Later release" that link nowhere. One page per release 1 screen (`app/sketch/<screen>/page.tsx`), each state reached by `?s=<state>` and by a small state strip at the top. Every page carries a fixed **"Layout only"** label. Grey boxes: white page, mid-grey blocks, dark ink words, one plain font, no colour, pictures or icons; each box says what goes there ("problem", "answer pad", "hint") and headings and buttons carry the plan's real words. Computer layout first, then tablet and phone, each laid out for its size. Flows click: each button or link in a flow goes to the next screen and state the flow names, with fixture data inside the page (no API calls, no sign-in, nothing stored); a link to a later page says "Later release". Run the repo's build. | Build passes; diff only under `app/sketch/` | Anything outside `app/sketch/` changed: take it out. A release 1 screen can't be laid out from its plan entry: name it in the hand-back as a plan question. |
+| S3 Render | S2 builds | `states.json`: every screen and state (`/sketch/<screen>?s=<state>`), plus one state per flow reached only by its clicks (`steps`) to prove the flow clicks through; `"fonts": []`. Run the same render script at the three sizes, computer first (step 5's routes and recovery). | `SHOOT-RESULT`; every flow's end reached by clicks | A flow stops short: fix the link and re-render. |
+| S4 Look and hand back | shots taken | Open every shot and judge the measured checks and the sketch checks (Look checks). Push the branch (Vercel preview). Put `sheet.html` on one artifact page (`publish_files`). Hand back to App Build: the preview link to the sketch's site map page, the contact-sheet link, any state not rendered. No interface-design seat: App Build's prototype review seats the desk. | Preview READY; artifact link | Vercel build fails: read its log, fix, push again. |
+
+### Look mode (App Build's look step)
+
+interface-design leads; Claude brings its **own** suggestions for look and layout, each with why, to a talk
+with Charles: keep, change or combine, not pick one from a list. Each app gets its own look. [EB-692]
+
+| Step | Precondition | Action | Evidence | Recovery |
+|---|---|---|---|---|
+| L1 Suggest | release 1's cut line locked at the prototype review; key screens named by App Build (else release 1's first screen, the screen where the main job happens and one empty or finish state) | Two or three suggestions for look and layout, built as real screens on a scratch page (`app/looks/<key-screen>/page.tsx`, `?d=a/b/c`, each suggestion's values scoped to its own page), the same data on every key screen, with layout options where the layout is a real choice. Each differs in type, colour and layout, has its one deliberate choice, and a one-line why (what it is for, what it trades). Each shows its parts (button, card, input, feedback, progress) at rest, hovered, focused, pressed and disabled. An app with a live look (the Ed App: Explore): one suggestion keeps it, and any other says which live screens it would change. Render at computer size; look and fix (step 6). | Suggestions sheet; each why; Claude's lead in one line | A suggestion that could swap headlines with another unnoticed is the same suggestion: replace it. |
+| L2 Seat | L1 shots pass | Expert Desk mode B, interface-design, once (Rule 6), on the suggestions sheet. Apply its *blocks the goal* findings before the talk; its view goes beside each suggestion in a line. | Desk report note | No Agent tool: say so in one line, go on. |
+| L3 Talk | L2 done | Put the sheet on one artifact page. At App Build's look stop, bring each suggestion with its why and Claude's lead; talk it through with Charles: keep, change, combine. | His settled look, in his words | He wants something none shows: another L1 round on what he said. |
+| L4 Kit | look settled | Write the settled look into the kit (step 2: tokens, `DESIGN.md` with "Look settled at App Build's look stop, <date>", self-hosted fonts, every part in every state). Render the parts sheet and the key screens in it (steps 5 and 6). Delete the scratch page. Hand back to App Build with the sheet's artifact link. | Kit in the diff; parts sheet looked at | A later change he asks for is a patch: fix the kit and note it in `PLAN.md`. |
+
+### Pins (Charles's comments on the prototype or a screen)
+
+Read them at the start of any turn in a run whose sketch or screen has been shown, and whenever he says he left
+comments. Routes, in order:
+1. **Vercel Toolbar comments on the branch preview.** `list_toolbar_threads` (team, project, `branch` = the
+   sketch or screen branch, unresolved), then `get_toolbar_thread` for each (page, selected text, element,
+   device). Reply once per thread with `reply_to_toolbar_thread` (each call posts a new message). ~ untested
+   [App Build spec, speed run: pins need testing].
+2. **Comments on the contact-sheet artifact page.** `read_comments` (the page's slug; a thread id reads it in
+   full). Reply with `reply_comment` on threads he sent to Claude; the rest are answered in chat.
+3. **He says it in chat.**
+
+Each pin becomes one of two things, under App Build's change control; Claude picks the tier and names it:
+- **Patch** (words, styling, a bug fix, a box moved on one screen): fixed on the branch, re-rendered, looked at
+  (steps 5 and 6), and one line in `PLAN.md`; no rewind.
+- **Structural** (a requirement, a flow, data or privacy, scope: a screen or state added or cut, a step in a
+  flow): not built here. Written as a plan change in `PLAN.md`, marked structural, and handed to App Build,
+  which goes back to the earliest step it touches. In doubt: structural. A pin that would widen release 1 after
+  its cut line is locked goes to a later release in the plan, never into release 1.
+- Run on its own with no plan (the narrow restyle): pins on the look are fixed; one that asks for a new screen,
+  state or flow gets Rule 9's line.
+
+The reply on each pin is one line in plain words: what changed, or what goes back into the plan and why.
 
 ### Render routes (in order)
 
@@ -111,8 +183,8 @@ Tested 2026-12-08 on a throwaway page: it caught small text, low contrast, a mis
 targets, and answered POST calls by their `action` field (how kids-ed's `/api/learn` works).
 `states.json`: `{ "title", "base": "http://localhost:3000", "fonts": ["<every family the kit names>"],
 "states": [{ "name", "path", "routes": [{ "match": "**/api/x", "action"?, "status"?, "json" | "seq" }],
-"steps": [{ "click" } | { "fill": [sel, text] } | { "press" }] }] }`, optionally `"sizes"` (directions use the
-computer size only).
+"steps": [{ "click" } | { "fill": [sel, text] } | { "press" }] }] }`, optionally `"sizes"` (directions and look
+suggestions use the computer size only).
 
 ```js
 // shoot.mjs <states.json> <outdir>: each state at each size, computer first. Screenshots, measured checks, report.json, sheet.html.
@@ -207,6 +279,12 @@ universal rules, folded in here]
 - **Safe is not the goal:** each direction, and the pick, has one deliberate choice that makes this app its
   own; a look that could be any app fails. [design-consultation, SAFE/RISK; EB-670 "safe forgettable look"]
 
+**Sketch checks (Sketch mode, in place of the by-eye list):** one focal point; the computer layout uses the
+computer; every release 1 state present and laid out at each size, the phone laid out for the phone and not
+squeezed; the plan's real words on headings and buttons, no system words; "Layout only" visible on every page;
+every flow reaches its end by clicks. Sibling match, kid-facing feedback styling, the AI-generic list and "safe
+is not the goal" are the look's, not the sketch's. The measured checks still run (no fonts named).
+
 ## Progress tracking
 
 Follows `references/thread-checkin.md` (naming convention and when to check in).
@@ -216,35 +294,64 @@ Follows `references/thread-checkin.md` (naming convention and when to check in).
 - Checks in: end of every turn
 - Closes when: a screen that isn't kid-facing is live and shown (`close_thread`, closed_how "published"); a
   kid-facing screen is published on Charles's yes (closed_how "published"); until then its card waits on him
-  with the next step "Say yes to put <screen> where the boys see it". Loaded by another chat: none; the host
-  chat's card covers it.
+  with the next step "Say yes to put <screen> where the boys see it". Loaded by another chat or by App Build
+  (any mode): none; the host's card covers it, and pins are read while the host's run is open.
 
 ## Examples
 
-No live run yet (0.1.0). These are the expected paths; the first real runs replace them.
+No live run yet (0.2.0). These are the expected paths; the first real runs replace them.
 
-### Example 1: a kid-facing screen (the case that started this skill)
+### Example 1: the Ed App's prototype (App Build's prototype step)
 
-**Input:** `New screen: kids-ed — Learn's practice screen`, in an Ed App chat.
+**Input:** App Build, running `Build app: Ed App`, reaches its prototype step.
 
-**Output:** Reads Explore's look and Learn's code; lists the states (who's learning, the path, intro, practice,
-right, wrong, hint, worked example, check, finish, mastered, locked, not set up, can't reach the record).
-Moves Explore's values into kids-ed's tokens with no visible change (Explore shot before and after), writes
-`DESIGN.md`, self-hosts the two fonts. Builds three practice-screen directions at computer size on one page
-and picks the one where the problem fills the middle and the answer pad sits beside it. Builds it on
-`screen/learn-practice`, renders every state at the three sizes, fixes what the checks and the pictures show,
-seats interface-design, applies its blocks, re-renders. Shows the page and the preview link, then:
-"Say yes and I'll put it where the boys see it."
+**Output:** Reads kids-ed's `PLAN.md`: release 1's screens, their states and flows; the site map's later pages.
+Builds every release 1 screen and state as grey boxes under `app/sketch/` on `sketch/release-1`, computer
+first, each page labelled "Layout only", the flows clickable from the sketch's site map page, later pages plain
+boxes marked "Later release". Renders every state at the three sizes and each flow by its clicks, opens every
+shot, fixes a floating column on the computer size, pushes for a preview and puts the contact sheet on one page.
+Hands back to App Build with both links. Charles pins "hint should sit beside the problem" on the preview: a
+patch, moved, re-rendered, one line in the plan, one reply on his comment. He pins "add a parents' page":
+structural, written into the plan for a later release, since release 1's cut line only shrinks.
 
-### Example 2: a screen for Charles
+### Example 2: the Ed App's look (App Build's look step)
+
+**Input:** App Build reaches its look step after the prototype review locked release 1.
+
+**Output:** Three suggestions on the key screens: one keeps Explore's white cards and hard shadows and widens
+the layout for the computer; one moves the problem onto a large centre stage with the pad docked right; one
+changes type and colour and says which live Explore pages would change. Each with its why and its parts in
+their states. interface-design seated once; its block applied. At the look stop Claude leads with one and talks
+it through with Charles; he keeps one with another's docked pad. The settled look goes into the kit and
+`DESIGN.md`; parts and key screens re-rendered; back to App Build.
+
+### Example 3: a kid-facing screen in App Build's build step
+
+**Input:** App Build's release plan hands Screen Maker one planned screen.
+
+**Output:** Reads the screen's plan entry (purpose, its states, the flows through it, its acceptance checks)
+and the settled kit; no directions. Builds it on `screen/<slug>`, renders every planned state at the three
+sizes, fixes what the checks and the pictures show, seats interface-design, applies its blocks, re-renders,
+pushes and shows the contact sheet and the preview. Stops there: no per-screen yes; the release waits for
+Charles's ship at App Build's last stop.
+
+### Example 4: a screen for Charles (narrow restyle, no plan)
 
 **Input:** `Restyle: cbrain-ui Dev tab`.
 
-**Output:** No directions (the tab's family already has its kit; the ask is a restyle within it). Builds,
-renders the tab's states at the three sizes, fixes, seats interface-design once, merges with `[deploy]`, waits
-for READY and shows the page with the live link. The card closes.
+**Output:** cbrain-ui has no `PLAN.md`, and this restyles one existing tab's look only, so it goes on. No
+directions (the tab's family already has its kit). Builds, renders the tab's states at the three sizes, fixes,
+seats interface-design once, merges with `[deploy]`, waits for READY and shows the page with the live link. The
+card closes.
 
-### Example 3: no way to render
+### Example 5: a screen the plan doesn't name
+
+**Input:** `New screen: kids-ed — a leaderboard`, and kids-ed's plan has no leaderboard.
+
+**Output:** One line: "A leaderboard isn't in the Ed App's plan, so I won't build it on its own. Say
+`Build app: Ed App` and it goes into the plan first." Nothing is built.
+
+### Example 6: no way to render
 
 **Input:** `New screen: …` in a chat with no code workspace and no PC browser connected.
 
@@ -276,9 +383,23 @@ next step. Nothing is pushed as done.
   yes: the screenshots would have shown a fallback font. [skill-authoring seat test, 2026-12-08]
 - ~ `npx playwright install` was refused from a cloud session, and the Playwright installed looked for a browser
   build the machine didn't have; a Chrome already installed worked. [skill-authoring seat test, 2026-12-08]
+- Screens taken one at a time with no plan or whole-app sketch behind them: "Its not just taking down little
+  chunks at a time right? I want to be walked through a process." (Charles on 0.1.0's way of working). [EB-680]
+- A look stop that offered only keep-or-switch between directions; Charles wanted "a moment to discuss look
+  and layout with Claude making its own suggestions". [EB-692]
 
 ## Changelog
 
+- **0.2.0** (2026-12-08) — Fitted to the App Build workflow. Every mode reads the app's `PLAN.md` (and
+  `DESIGN.md`) first; the screen's plan entry drives the build and a screen the plan doesn't name is refused
+  (one exception: no plan and a narrow restyle). New Sketch mode: a release's every screen and state as grey
+  "layout only" boxes on a sketch branch, flows clickable, the same render script, one contact sheet, later
+  pages never built. New Look mode: Claude's own look and layout suggestions, each with why, talked through
+  with Charles; directions skipped once his look stop settled the look. Inside App Build the kid-facing yes
+  is per release at its ship stop. New Pins: Vercel Toolbar comments on the preview (untested), then comments
+  on the contact-sheet page, then chat; each a patch fix or a structural plan change. Every 0.1.0 rule, the
+  render script and the Look checks kept. Decisions EB-680, EB-683, EB-692 (Charles, 2026-12-08, "1) yes" to
+  the App Build workflow); seats EB-685, EB-686.
 - **0.1.0** (2026-12-08) — First version. Merges design-consultation (the kit), design-shotgun (directions, now
   built screens) and design-html (the build), and adds render, look, fix and one interface-design seat before
   Charles sees anything; design-reviewer stays the plan review. Computer first (KE-040); kid-facing screens
