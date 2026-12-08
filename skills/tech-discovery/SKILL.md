@@ -136,7 +136,7 @@ Follows `references/thread-checkin.md` (naming convention and when to check in).
 - build: the use it could serve + the tech + "discovery", e.g. "Pascal Editor discovery" (thread_key "tech-discovery:<tech slug>")
 - Opens when: the first turn, once the tech is named (with-you mode; unattended mode opens no card)
 - Checks in: end of every turn
-- Closes when: the Discovery Brief is filed (`close_thread`, closed_how "Discovery Brief filed")
+- Closes when: the Discovery Brief is filed (labelled Inferred where I have not confirmed it, never held for my approval) (`close_thread`, closed_how "Discovery Brief filed"). The card never waits on Charles (TH-715).
 
 ## Examples
 
