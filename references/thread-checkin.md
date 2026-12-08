@@ -86,7 +86,10 @@ itself clears it.
 
 - chats (Stack Work, Total Harness and Ed App Project chats): pass one `chats` entry for your own link
   whose label is the first line of Charles's first message in the chat, word
-  for word (up to 80 characters). The past-chat tools list a chat under a
+  for word (up to 80 characters). In an Ed App chat, leave the label out when
+  that line names a boy or reads as a boy's words; matching then falls to the
+  day-and-name rule. A maker's card opened from an Ed App chat passes the label
+  under the same rule. The past-chat tools list a chat under a
   different link than the one it checks in with, so this label is how the
   Chief Engineer and the Harness Pathfinder match a chat to its card.
 
