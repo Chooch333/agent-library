@@ -27,7 +27,7 @@ $0. Install about a minute; a site DWG reads in seconds (*Inferred*, not timed).
 
 ## Checks and what goes wrong
 - **A refused install** (the session's safety check blocks `npm install`) is a stop: retry once, then one line asking Charles to approve it in that chat. It went through once he approved it before (2026-12-04). Never fall back to the preview image (±0.9 ft).
-- Fit rms over ~0.1 ft on fixed points: re-pick the points before using any dimension.
+- Fit rms over ~0.1 ft (≈30 mm; *assumed*, set from the first plaza job's fit of 0.075 ft on four piers) on fixed points: re-pick the points before using any dimension.
 - Layer names differ between offices and jobs: read the layer list each time; never assume a layer's meaning from another job.
 
 ## What the first plaza job taught
