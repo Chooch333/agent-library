@@ -14,7 +14,7 @@ draft: true
 ---
 # Unattended Builds Without Slop
 
-## 12 Factor Factories (anti-slop practices) · talk of late Nov 2026, checked against agent-library and 13 code repos as of 2026-12-08
+## Anti-slop factory practices (12 Factor Factories) · talk of late Nov 2026, checked against agent-library and 13 code repos as of 2026-12-08
 
 **Test problem:** Check which of the talk's twelve rules the harness's build machine already follows, by reading its own skill files, and measure the one rule that can be counted for free: how many of the code repos carry the typecheck, test and lint checks that push agent output toward good before anyone looks.
 
