@@ -162,6 +162,11 @@ must choose."). Close the card, or rewrite it as the closed choice he must make.
 
 ## Changelog
 
+- 0.7.0 (2026-12-08) — A chat in the Ed App Project with no skill checks in
+  as kind `chat` once work can be left open, with its `chats` label, the same
+  as Stack Work and Total Harness, so the Dean's wake-up and runs can match
+  its chats to cards. Charles, 2026-12-08: "yes" to Ed App chats keeping
+  their own card (decision CB-919).
 - 0.6.0 (2026-12-08) — Finished games and lab reviews are not what the list is
   for: a game-maker card closes once the game is built and playable (Launch is
   the boys' call), and tech-discovery and tech-review cards never wait on
