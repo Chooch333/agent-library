@@ -25,7 +25,7 @@ $0. Not measured.
 4. Render from the site's Camera Views so light and image scale match the base.
 
 ## Checks and what goes wrong
-- Fit rms over ~0.1 ft: re-pick points.
+- Fit rms over ~0.1 ft (≈30 mm; *assumed*, set from the first plaza job's fit of 0.075 ft on four piers): re-pick points.
 - Library materials on the building beside photo skins on the site may read as two worlds; flag it for Charles rather than repainting.
 - Grades where the building meets the site: survey wins; anything assumed is marked.
 
