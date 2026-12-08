@@ -99,7 +99,7 @@ One field note per discovery (not per finding) on Project State project `expert-
 FILING, WITH YOU (when the brief is done; never held for my approval, TH-715)
 - Write `lab/briefs/<tech>.md`: the whole brief, word for word with the one shown in the chat. Front matter per `lab/README.md`, with `brief_url` left empty.
 - Write or update one `lab/shelf/<tool>.md` per tool: set `brief` to the brief's file name, the verdict, `come_back_when`, `reviewed`, and the building-block fields (`lab/README.md`) with `inferred` listing the ones Claude filled. A new shelf file's first history line is `- YYYY-MM-DD · <Verdict> · Discovery (<brief>)`. A changed verdict adds a dated line at the top; never edit or remove a history line.
-- Clear `draft` when the brief is approved.
+- File with `draft: false`.
 - When the discovery started from a shared post: set that post entry's `rd` to `"filed"` and `rd_brief` to the brief's file name (yt-relay `posts/<key>.json`, read it back). If Charles drops the post instead, set `rd` to `"dropped"` with `rd_reason`.
 - Then the field note.
 - Discovery files no handoff to Total Harness and no Project State entries beyond the check-ins and the field note. Do not create a Project State project for the lab.
