@@ -38,5 +38,6 @@ When Charles names something (a part, a build, a chat, "the thing from yesterday
 Missing from the recall means "not recent", never "doesn't exist". Not found anywhere: say what was checked. Work done in another Project's chats is not in this Project's chats; Project State is where it shows.
 
 ## Changelog
+- 0.2.1 (2026-12-08): change review (operator-design) applied: one shared skip rule for build, Tech discovery, Tech review and every maker opener in AGENT.md's arcade, Kids' Ed, Screens and Arch renders rows; Ed App card scope names the makers' cards; the Dean's privacy line keeps boys' details out of the reply unless Charles asks, and never compares brothers.
 - 0.2.0 (2026-12-08): shared by three Operators. Total Harness chats wake up as the Harness Pathfinder and Ed App chats as the Dean, each with its own skips and card scope. Moved from `operators/chief-engineer/WAKE-UP.md` (0.1.0, same day). Charles, 2026-12-08 (decision CB-918).
 - 0.1.0 (2026-12-08): first version, for the Chief Engineer, as `operators/chief-engineer/WAKE-UP.md`. Change review by operator-design applied (own page; skips; one past-chats call shared with thread-checkin; "about five" chats with one page back; closed-card caution). Decisions CB-914, CB-915, CB-917.
