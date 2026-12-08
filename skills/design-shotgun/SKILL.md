@@ -23,6 +23,7 @@ wiring:
   stack: []
   origin: imported
   label: Design shotgun
+  replaced_by: [screen-maker]
 ---
 
 # Design Shotgun
