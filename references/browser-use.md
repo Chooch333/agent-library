@@ -4,7 +4,7 @@
 
 This file is only the rules for getting around in the browser: which browser, which PC, what to do when a page stops. What a job does once the page is open lives with that job ("this was just about rules around navigating through the browser use specifically", Charles, 2026-11-24):
 - Pages only Charles can click (keys, tokens, permissions): `references/his-only-clicks.md`
-- Photo-real finish on a render: `skills/arch-render/SKILL.md`, "AI finish pass"
+- Photo-real finish on a render: `skills/arch-render/parts/finish-chatgpt.md` (slot 6, post-production)
 - Asking ChatGPT or Gemini for their view: `references/ask-another-model.md`
 
 ## Never
