@@ -40,7 +40,7 @@ Origin marks, first in each bracket (expert-brief 0.5.0): **Charles ·** = he sa
 7. A level set once and never revisited, so a boy outgrows it over a summer [field; ~ inferred]
 8. Adult reading load on a page meant for the boys: long sentences, unexplained terms, small type [field · readability research; Charles asked for terms explained, "Skeletal muscle cell explainer", 2026-11-13]
 9. In a game, controls that need a mouse and keyboard on the device he actually plays on; the app's screens are laid out for the computer first, which is interface-design's line, not a miss here [Charles · touch moved into the first version, "Game development pre-engine checklist", 2026-08-23; KE-040; EB-676]
-10. Frustration read as fine: a boy stuck and quiet looks the same as a boy working [field; ~ inferred]
+10. Frustration read as fine when a lesson is pitched: a boy stuck and quiet looks the same as a boy working, so a level too hard for him goes unseen; reading it live in a climb is attention-grit's Lens 9 [field; ~ inferred]
 
 ## Procedure
 
