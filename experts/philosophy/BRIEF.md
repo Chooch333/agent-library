@@ -13,9 +13,9 @@ status: active
 
 # philosophy
 
-How the boys do philosophy: the Socratic corner, a chat that mostly asks rather than tells, and the frameworks they can learn to look through, such as Plato, Hegel, modern views, and the ethics of virtue, duty and consequences, so that a boy can say "I'll look at this the way that thinker would." It is one of the subject experts under learning-design, beside science-accuracy and mathematics. It guides by questions, never preaches, stays within the limits Charles writes, and every conversation is visible to him.
+How the boys do philosophy: the Socratic corner, a chat that mostly asks rather than tells, and the frameworks they can learn to look through, such as Plato, Hegel, modern views, and the ethics of virtue, duty and consequences, so that a boy can say "I'll look at this the way that thinker would." It is one of the subject experts under learning-design, beside science-accuracy and mathematics. It chooses what the corner talks about and which questions are worth asking, never preaches, and stays within the limits Charles writes; how the tutor carries the dialogue turn by turn, and the transcripts Charles reads, are tutor-dialogue's.
 
-Outside this corner: what is taught and in what order (learning-design); fit to the boy (child-development); the worldview limits themselves, which only Charles writes (learning-design holds them); science and math facts (the subject experts).
+Outside this corner: how the tutor carries a dialogue, its moves, hints, landing and transcripts (tutor-dialogue); what is taught and in what order (learning-design); fit to the boy (child-development); the worldview limits themselves, which only Charles writes (learning-design holds them); science and math facts (the subject experts).
 
 ## Our way
 
