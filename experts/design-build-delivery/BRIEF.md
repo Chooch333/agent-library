@@ -53,6 +53,7 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.1.8 (2026-12-09): three-js joins as a general craft under this captain and c-stack, learning-design, product-design and maker (EB-710, EB-711; maker lab team EB-720); call_when hands real-time 3D in the browser to it. No Lens line moves. Team fit EB-727, built by Team Builder team mode.
 - 0.1.7 (2026-12-09): motion-graphics joins as a craft under this captain and c-stack, learning-design and product-design (EB-710, EB-711; Charles confirmed 2026-12-09); call_when hands clips to it. No Lens line moves. The three-js half (real-time 3D in the browser goes to three-js) left out: three-js stopped at Team Builder's mechanical checks (team fit EB-718).
 - 0.1.6 (2026-12-06): folded EB-065, EB-066 (Expert CE): new Lens 17 and 18, both Inferred from outside pages. EB-066's Charles statement of 2026-11-05 has no record of its own beyond the note, so it is cited as the note records it and no Our way line is added (change review EB-643 suggested one).
 - 0.1.5 (2026-12-04): the new craft arch-visualization joins under this captain and c-stack (EB-563, EB-564; Charles confirmed 2026-12-04); call_when hands image-making to it. No lens line moves.
