@@ -3,7 +3,7 @@ name: motivation
 level: craft
 under: learning-design
 profiles: [kids-learning]
-call_when: "the work has to keep a boy wanting to come back for the learning itself: what hooks him, how a subject is opened so he is curious first, what choice he gets, how wandering sits beside the subjects, what counts as his progress, completion and achievements, how a game or reward sits next to the learning, what a loss or a fail costs him, or how his own ideas get into the work; whether he learned it is mastery-assessment's, how a game plays is game design's, a curiosity reset inside a learning moment visual-weaving's (what), a widget or build he makes maker-learning's, how the tutor talks tutor-dialogue's, how progress looks on a screen interface-design's"
+call_when: "the work has to keep a boy wanting to come back for the learning itself: what hooks him, how a subject is opened so he is curious first, what choice he gets, how wandering sits beside the subjects, what counts as his progress, completion and achievements, how a game or reward sits next to the learning, what a loss or a fail costs him, or how his own ideas get into the work; whether he learned it is mastery-assessment's, how a game plays is game design's, a curiosity reset inside a learning moment attention-grit's (when) and visual-weaving's (what), a widget or build he makes maker-learning's, how the tutor talks tutor-dialogue's, how progress looks on a screen interface-design's"
 altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:references/charter.md"]
 version: 0.2.1
