@@ -15,7 +15,7 @@ status: active
 
 How Charles's code is written and kept so a later change is safe and cheap, in every repo whatever it is for: harness services and MCP servers, cbrain-ui, the family apps and the arcade games, the real-estate analyzer, and work pipelines. It covers how code is split into files and modules, its types and the contracts it reads, its tests, its libraries and their versions, renames and reshuffles across files, and which checks and coding tools Claude uses in each place it writes code, and why.
 
-Outside this corner: hosting, deploy settings and keys (services); how a commit or edit lands through GitHub, and commit order (github-integrations); where a job runs (lanes); dots and checks on running parts (oversight); where data lives (data-homes); what a graph means and how agent steps are laid out (graph-engineering); SKILL.md files (skill-authoring); what a screen looks like (product-design); 3D scene and model craft (the three-js stub).
+Outside this corner: hosting, deploy settings and keys (services); how a commit or edit lands through GitHub, and commit order (github-integrations); where a job runs (lanes); dots and checks on running parts (oversight); where data lives (data-homes); what a graph means and how agent steps are laid out (graph-engineering); SKILL.md files (skill-authoring); what a screen looks like (product-design); 3D scene and model craft, and which Three.js version a kit pins and why (three-js; the general version rule stays this brief's Our way 4); what a maker build's board program does with its pins and timing and how it is loaded (electronics); the shape and fits of a printed part drawn in code (fabrication).
 
 ## Our way
 
