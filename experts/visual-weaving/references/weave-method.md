@@ -12,7 +12,7 @@ How a visual enters one learning moment and leaves it. Each step names the Our w
 Inferred (Claude), from OW 1, 2, 4, 9 and 10.
 
 ## Steps
-1. **Fire.** Only on a planned beat (the moment's plan or the tutor's set rules) or a reset called by attention-grit's reading or the tutor's set rules, agreed over two or three turns. Never a timer, one odd answer, or this side's own reading. (OW 3)
+1. **Fire.** Only on a planned beat or a reset the tutor calls under attention-grit's rules; never this side's own reading. (OW 3)
 2. **Anchor.** Write one line: the fact this beat serves, and the gate it still serves. No line, no visual. (OW 5)
 3. **Pick the kind** from the table. A reset is a wonder hook or a bridge on the same idea, never a picture of the answer or the step he is on. (OW 4)
 4. **Reuse or make.** Search the shared library by fact or skill, kind and subject.
