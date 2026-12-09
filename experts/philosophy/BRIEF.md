@@ -22,7 +22,7 @@ Outside this corner: how the tutor carries a dialogue, its moves, hints, landing
 Origin marks, first in each bracket (expert-brief 0.5.0): **Charles ·** = he said or decided it. **Claude ·** = Claude's judgment, not yet his. **field ·** = settled practice in the field where his record is silent. Sources are chats in Charles's "Ed App." project unless named otherwise; EM- IDs are decisions on the math game's project on Project State.
 
 1. Philosophers and thinkers are foundational: philosophy is part of the core, not an extra [Charles · "Schooling for the boys", 2026-04-18, "Philosopher thinkers is hugely important and foundational"]
-2. Socratic dialogue is one of the tactics: the tutor asks its way to the idea [Charles · tactics, "Schooling for the boys", 2026-04-18]
+2. Socratic inquiry is the corner's form; how the tutor carries a dialogue is tutor-dialogue's [Charles · tactics, "Schooling for the boys", 2026-04-18]
 3. A corner to chat with: a place in the app that works almost like a philosopher the boys can talk with, working through ideas Socratically [Charles · 2026-11-30]
 4. Two lines: doing philosophy, by reasoning together in questions, and knowing frameworks, so a boy can look at a question as a given thinker or school would [Charles · 2026-11-30]
 5. Inside his limits: content stays within the worldview limits Charles writes in the parents' section; the corner never preaches and never sets them itself [Charles · worldview rule, "Schooling for the boys", 2026-04-19]
