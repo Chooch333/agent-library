@@ -3,12 +3,12 @@ name: interface-design
 level: craft
 under: product-design
 profiles: [harness, kids-learning]
-call_when: "the work decides how an app screen looks and feels to use, or makes that look, in any app Charles builds: its design system (type, colour, spacing, shape, icons, the parts and their states), how a click, tap, keypress, right or wrong answer, wait or finish is shown and animated, mouse, keyboard and touch handling and target sizes, how a screen holds at computer, tablet and phone size, whether an app's sibling screens look like one family (Learn beside Explore, the arcade's screens, cbrain-ui's tabs), or Screen Maker's screenshots before Publish; for kid-facing screens, how a boy sees and works it; what goes on a screen, how it reads and what it is called is product-design's, how a picture or model inside it teaches and an explainer's look beside its sibling explainers visual-teaching's, whether there is a reward and what it is motivation's, how hard a screen is for a boy child-development's, the code behind it coding's"
+call_when: "the work decides how an app screen looks and feels to use, or makes that look, in any app Charles builds: its design system (type, colour, spacing, shape, icons, the parts and their states), how a click, tap, keypress, right or wrong answer, wait or finish is shown and animated, mouse, keyboard and touch handling and target sizes, how a screen holds at computer, tablet and phone size, whether an app's sibling screens look like one family (Learn beside Explore, the arcade's screens, cbrain-ui's tabs), or Screen Maker's screenshots before Publish; for kid-facing screens, how a boy sees and works it; what goes on a screen, how it reads and what it is called is product-design's, how a picture or model inside it teaches and an explainer's look beside its sibling explainers visual-teaching's, animation as content inside a screen (animated math, an explainer's motion, a clip) motion-graphics', whether there is a reward and what it is motivation's, how hard a screen is for a boy child-development's, the code behind it coding's"
 altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:references/charter.md", "agent-library:skills/screen-maker/SKILL.md", "agent-library:skills/design-reviewer/SKILL.md", "kids-ed:app/globals.css"]
 references: ["agent-library:experts/product-design/BRIEF.md", "agent-library:experts/visual-teaching/BRIEF.md", "agent-library:experts/motivation/BRIEF.md", "agent-library:experts/child-development/BRIEF.md", "kids-ed:components/Learn.tsx", "kids-ed:components/Explore.tsx", "family-arcade:app/globals.css"]
 sources: ["https://www.nngroup.com/articles/children-ux-physical-development/", "https://developers.google.com/building-for-kids/designing-engaging-apps", "https://www.nngroup.com/articles/ten-usability-heuristics/"]
-version: 0.1.0
+version: 0.1.1
 status: active
 ---
 
@@ -16,7 +16,7 @@ status: active
 
 How an app screen looks and feels to use, in every app Charles builds: the design system behind it (type, colour, spacing, shape, the parts and their states), how a click, a right or wrong answer, a wait or a finish shows, how mouse, keyboard and touch work and how big the targets are, how a screen holds at computer, tablet and phone size, and whether an app's screens look like one family. Charles asked for it because the boys' Learn screens came out "NOT good" with no expert or skill covering the look. This seat judges; the Screen Maker skill (`skills/screen-maker`) does the doing, and this seat is seated on Screen Maker's screenshots once before Publish.
 
-Outside this corner: what goes on a screen, how it reads, what it is called and what it asks of Charles (product-design, the captain); how a picture, model or animation inside a screen teaches, and an explainer's look beside its sibling explainers (visual-teaching); whether there is a reward and what it is (motivation); how hard or how sophisticated a screen is for a boy (child-development); whether a check counts (mastery-assessment); the code behind a screen (coding).
+Outside this corner: what goes on a screen, how it reads, what it is called and what it asks of Charles (product-design, the captain); how a picture, model or animation inside a screen teaches, and an explainer's look beside its sibling explainers (visual-teaching); animation as content inside a screen: animated math, an explainer's motion, a clip (motion-graphics); whether there is a reward and what it is (motivation); how hard or how sophisticated a screen is for a boy (child-development); whether a check counts (mastery-assessment); the code behind a screen (coding).
 
 ## Our way
 
@@ -96,4 +96,5 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.1.1 (2026-12-09): call_when and Outside this corner hand animation as content inside a screen (animated math, an explainer's motion, a clip) to motion-graphics, which fills its stub with the Ed App team (EB-710, EB-711; team fit EB-718). Our way 13 (feedback motion) stays this brief's. No line moves.
 - 0.1.0 (2026-12-08): new craft under product-design, profiles harness and kids-learning (proposal EB-668; Charles confirmed, EB-672 "1) yes"; product-design round two EB-670; ai-system-design EB-669: the craft is seated on the skill's screenshots once before Publish). Our way from KE-040 ("Design for PC first", home kids-learning, strong default), KE-038, KE-033, KE-037, CB-148, CB-142, the kids-ed and family-arcade style files, and three anchors (NN/g on children's physical development, Google's Designing engaging apps for kids, NN/g's usability heuristics). Product-design's Lens lines on prose specs, safe-only choices, overused fonts and desktop squeezed onto phone moved here (now Lens 17, 15, 16, 10). The doing skill is Screen Maker.
