@@ -3,7 +3,7 @@ name: mastery-assessment
 level: craft
 under: learning-design
 profiles: [kids-learning]
-call_when: "the work has to show whether a lesson stuck: a check, quiz or in-game question, a hint ladder or worked solution, which tries count toward the gate, when to move a boy up or down a level, retrieval and spaced review, a close-out where he explains what he learned, the mastery bar he must clear before moving on, or what Charles sees about the boys' progress; scoring Claude's own work is scoring-and-testing's, how a hint is worded and timed in the talk tutor-dialogue's; a widget's explain-back and a build's debrief as the making's own closing step maker-learning's"
+call_when: "the work has to show whether a lesson stuck: a check, quiz or in-game question, a hint ladder or worked solution, which tries count toward the gate, when to move a boy up or down a level, retrieval and spaced review, a close-out where he explains what he learned, the mastery bar he must clear before moving on, or what Charles sees about the boys' progress; scoring Claude's own work is scoring-and-testing's, how a hint is worded and timed in the talk tutor-dialogue's, a climb's attention grade attention-grit's; a widget's explain-back and a build's debrief as the making's own closing step maker-learning's"
 altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:references/charter.md"]
 references: ["agent-library:experts/mastery-assessment/references/mastery-model.md"]
