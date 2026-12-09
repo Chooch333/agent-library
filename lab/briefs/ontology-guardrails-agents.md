@@ -68,7 +68,7 @@ Not Never: free, open standards with free tools (Pydantic, pySHACL, rdflib), not
 | Runs with no screen | Yes: libraries and scripts | Published / Assumed |
 | Ontology Explorer | A claude.ai page linked from codesupreme.ai/ontologies; what it returns is not described on the page | Published |
 | Newness | An old field (expert systems, the semantic web) revived for agents in 2026 | Published |
-| Tech Scout | Not seated in this catch-up run; `could_unlock` left empty, `scout: pending` | — |
+| Tech Scout | Seated 2026-12-09 night (scout-pending catch-up, run in the night session itself): `could_unlock` and the Later line are from the seat, Inferred | — |
 
 ## What else does this job
 
