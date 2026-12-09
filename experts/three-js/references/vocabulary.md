@@ -1,0 +1,25 @@
+# three-js vocabulary
+- **Three.js release (rNNN / 0.NNN.0)**: the library's version; r128 and 0.128.0 name the same release. Read the current one from the npm registry the day it matters.
+- **Pin**: the exact version a kit loads, with its reason written beside it.
+- **Kit**: a family of pages sharing one engine, template, rulebook and check (Explore's cell kit; the arcade kit).
+- **Shared engine**: kids-ed `kit/explainer-kit.js`, pasted unchanged into every explainer page between its markers.
+- **Engine re-proof**: `tools/prove-split.mjs`, which shows the frozen cell still draws with zero changed pixels after an engine change.
+- **Robot check**: the kit's scripted browser check (`tools/check-explainer.mjs`; the arcade's `check-game` and live check).
+- **Contact sheet**: one image of every stop from three angles, looked at once for what the robot cannot judge.
+- **Import map / modules vs classic script**: how a page names where `three` loads from; newer releases ship as modules, r128 as one classic script tag.
+- **jsDelivr / cdnjs**: the two public library hosts; cloud sessions can reach jsDelivr and npm, not cdnjs.
+- **Renderer**: what draws the scene. WebGLRenderer (WebGL 2) or WebGPURenderer (WebGPU, with an automatic WebGL 2 fallback).
+- **TSL / node materials**: the shader language and materials WebGPURenderer uses in place of ShaderMaterial and onBeforeCompile.
+- **Colour management (r152)**: from r152, colours set in hex are converted from sRGB to linear and the renderer outputs sRGB by default; palettes shift when a kit moves across it.
+- **Draw call / triangles**: one instruction to the graphics card / the scene's size; both read from the page's test hook.
+- **Instancing / merging**: drawing many copies of one shape in one call / joining static shapes that share a material.
+- **Dispose**: freeing a removed scene's geometry, materials and textures; three.js does not do it on its own.
+- **Quality ladder**: the steps an automatic light mode sheds on a weak card (soft shadowing, glow resolution, shadows), never resolution or edge smoothing.
+- **Software renderer (SwiftShader)**: the cloud's no-graphics-card browser; fine for finding faults, not for frame rates.
+- **ed_speed**: Explore's frame-rate table, one row per page, device type and day, no names.
+- **Zero-size start**: a page opened in a frame with no size yet; without a guard its scene stays black.
+- **Design record (the plan's build pack)**: the one folder per maker build that holds its idea card, parts list, shapes, wiring, program and steps; the guide and the explainer are drawn from it (a plan, not yet a file).
+- **Part shapes**: the pack's 3D models of made parts, and stand-ins for bought parts; fabrication's files, which a scene reads and never redraws.
+- **Build guide**: a maker build's step-by-step guide, an artifact installed as an app on the PC, not an Explore page.
+- **Step scene**: the 3D view inside one guide step: this step's part highlighted, an exploded view, or wiring shown in place.
+- **Gadget explainer**: the optional how-it-works explainer for a finished build; an Explore explainer of a new kind, with its own kit.
