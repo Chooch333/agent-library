@@ -14,7 +14,7 @@ status: active
 
 The captain for anything Charles reads or clicks: cbrain-ui's screens and tabs (the Dev tab, Next steps, the Build Shelf, the Design Board, Stack Flow), the pages and briefs Claude publishes for him, and the screens and pages of the boys' Ed app and Explore site. It judges what goes on a screen, how it reads, how it is laid out and named, and what it asks of him.
 
-Outside this corner: how a screen looks and feels and the design system behind it (interface-design); what an app release holds, its requirements and their priority, its cut line, acceptance checks, trace and change tiers (app-product-management); how a picture, model or animation teaches a boy (visual-teaching); animation as content inside a screen, its timing, and clips (motion-graphics); what a boy should learn and in what order (learning-design); how the code behind a screen is written and tested (coding); where a job runs and what it can reach (lanes); how a running part is watched (oversight).
+Outside this corner: how a screen looks and feels and the design system behind it (interface-design); what an app release holds, its requirements and their priority, its cut line, acceptance checks, trace and change tiers (app-product-management); how a picture, model or animation teaches a boy (visual-teaching); how a 3D scene inside a page is built and how fast it runs (three-js); animation as content inside a screen, its timing, and clips (motion-graphics); what a boy should learn and in what order (learning-design); how the code behind a screen is written and tested (coding); where a job runs and what it can reach (lanes); how a running part is watched (oversight).
 
 ## Our way
 
