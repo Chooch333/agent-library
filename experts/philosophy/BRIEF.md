@@ -3,10 +3,11 @@ name: philosophy
 level: craft
 under: learning-design
 profiles: [kids-learning]
-call_when: "the work involves the boys thinking philosophically: the Socratic corner they chat with, a question about what is true, good, fair or real, how a dialogue should ask rather than tell, how a philosophical framework or a thinker's way of seeing is introduced, or whether any of it stays within the limits Charles sets; what the boys should learn overall is learning-design's"
+call_when: "the work involves the boys thinking philosophically: what the Socratic corner talks about, a question about what is true, good, fair or real, which questions are worth asking, how a philosophical framework or a thinker's way of seeing is introduced, or whether any of it stays within the limits Charles sets; how the tutor carries the dialogue (its moves, hints, landing and transcripts) is tutor-dialogue's, what the boys should learn overall learning-design's"
 altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:references/charter.md"]
-version: 0.1.1
+references: ["agent-library:experts/tutor-dialogue/BRIEF.md"]
+version: 0.2.0
 status: active
 ---
 
