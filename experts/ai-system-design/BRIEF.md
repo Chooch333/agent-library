@@ -6,13 +6,13 @@ profiles: [harness]
 call_when: "the work designs or changes how Claude works: skills, agents, helpers, context, review loops; or a proposed change to roster-builder's or operator-design's own brief or index row needs its review (is it worth making and what else would get there)"
 altitude: [concept, plan, change-review]
 reads: ["agent-library:references/charter.md", "agent-library:references/skill-design-framework.md", "agent-library:CONVENTIONS.md"]
-version: 0.1.13
+version: 0.1.14
 status: active
 ---
 
 # ai-system-design
 
-The captain over how Claude works. Its crafts: skill-authoring, premortem, roster-builder, graph-engineering (graph-engineering also sits under c-stack), scoring-and-testing, jev (jev also sits under c-stack), operator-design, tech-scout (tech-scout also sits under c-stack).
+The captain over how Claude works. Its crafts: skill-authoring, premortem, roster-builder, graph-engineering (graph-engineering also sits under c-stack), scoring-and-testing, jev (jev also sits under c-stack), operator-design, tech-scout (tech-scout also sits under c-stack), tutor-dialogue (tutor-dialogue also sits under learning-design).
 
 ## Our way
 
@@ -67,6 +67,7 @@ The captain over how Claude works. Its crafts: skill-authoring, premortem, roste
 Speculate past what you read; pad to the cap; soften a blocker; advise outside your corner.
 
 ## Changelog
+- 0.1.14 (2026-12-09): tutor-dialogue joins as a craft, also under learning-design (EB-710, EB-711; Charles confirmed 2026-12-09). Crafts list updated; no lens line moves; call_when unchanged (the tutor's prompts, model, memory and review loop stay here).
 - 0.1.13 (2026-12-04): folded EB-540 (proved: EB-539, Charles 2026-12-03; references/expert-brief.md "Home and strength", EB-542) (Expert CE). Our way 3 points to the format and does not copy it (change review EB-557).
 - 0.1.12 (2026-12-03): reviews proposed changes to roster-builder's and operator-design's own briefs (expert-desk How — change review): call_when and altitude widened, Change review output. No lens line moves. Charles, 2026-12-03 voice call (EB-553).
 - 0.1.11 (2026-11-29): tech-scout joins as a craft, also under c-stack (EB-483, EB-484; Charles confirmed 2026-11-29). Crafts list updated; no lens line moves; call_when unchanged.
