@@ -49,7 +49,10 @@ Not Never: free, open standards with free tools (Pydantic, pySHACL, rdflib), not
 - A shape check on the lab's shelf rows and briefs before the R&D tab reads them.
 - Domain and range for the knowledge pages' link words (for example, a "member of" link must run from a person to an organization), checked when pages sync.
 
-**Later:** a check after each agent write in the night builds and the email watcher, so a page with an unknown link word, a missing source or a wrong kind of target is sent back before it lands (Inferred).
+**Later** (Inferred, from the Tech Scout seat):
+- Every unattended write into the harness's records passes one cheap shape script before it lands: the email watcher and archivist filing into the knowledge pages, the night's first-look shelf rows and briefs, and plan writes in Project State. A record with an unknown word, a wrong kind of link target or a missing source is sent back, and the Inspector's weekly walk reads what was refused.
+- The same script is the run point the context-as-code row waits on, so its cross-record plan rules ("done but not really done") ride along instead of needing a second checker.
+- Its refusals mark which failures are a check doing its job, the evaluator the adaptive-mcp row needs before learned failure rates can steer retries or approvals.
 
 **Cannot:**
 - Make the model itself factual: the checks catch what breaks a rule, not a wrong fact that fits every rule. *Assumed.*
