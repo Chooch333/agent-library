@@ -6,7 +6,7 @@ profiles: [harness]
 call_when: "Charles asks for an Operator, the work creates one or changes a mandate (its goal, authority, standing check, scope, bench, or how it starts and reports), a proposed change to an existing mandate needs its review (is it worth making and what else would get there), or the work weighs whether a skill that runs on its own should become one; how Claude's parts fit together in general stays with ai-system-design, the wording of operator-run or any SKILL.md with skill-authoring, growing or changing an expert with roster-builder, a change to operator-design's own brief with ai-system-design, and where the log lives, which lane a run uses and how a run is checked with data-homes, lanes and oversight"
 altitude: [plan: risks-only, implementation: full, change-review]
 reads: ["agent-library:references/charter.md", "agent-library:references/operator-mandate.md", "agent-library:skills/operator-run/SKILL.md", "agent-library:operators/project-manager/MANDATE.md", "agent-library:skills/job-update/references/job-moves.md", "agent-library:CONVENTIONS.md (Words: Operator, Mandate, Operator log; the operator-run row; Hard rules)", "agent-library:AGENT.md (Operators row; Disambiguation rules)", "agent-library:references/skill-design-framework.md (Q2, Q10, Q11)", "agent-library:skills/stack-repairer/SKILL.md (Reported problems)", "cbrain:concepts/stack-map.md (flow node project-manager; its Stack Flow paragraph; search, not whole)", "agent-library:skills/expert-desk/references/seat-template.md (Change review seat)"]
-version: 0.2.0
+version: 0.2.1
 status: active
 ---
 
