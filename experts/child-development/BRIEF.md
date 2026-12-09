@@ -78,6 +78,7 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.1.4 (2026-12-09): attention-grit lands (Ed App team rerun): call_when hands how his attention is read live and grown to attention-grit. Lens 10 is narrowed to the pitching side and points to attention-grit Lens 9 for the live read, instead of moving there as team fit EB-718 proposed, because moving it would leave this brief at nine Lens lines (fit amendment EB-737). Built by Team Builder team mode.
 - 0.1.3 (2026-12-09): maker-learning lands (maker lab team EB-720; team fit EB-727): call_when hands which steps of a build he does himself, and how the help fades across repeats, to it. No Our way or Lens line changed. Built by Team Builder team mode.
 - 0.1.2 (2026-12-09): folded EB-676 (proved: KE-040, Charles 2026-12-08, "Design for PC first" for the boys' app): Our way 8 and Lens 9 narrowed to games, with a pointer for the app's screens to interface-design, which already holds KE-040; no PC-first line is added here, so the line keeps one owner (change review EB-700) (Expert CE, night fold, only:). Our way 8 labelled {kids-learning · strong default} from the note. Sweep: the claim removed (touch first for every screen he uses) stands in no other active brief (searched: iPad, KE-040); interface-design and skills/screen-maker already cite KE-040.
 - 0.1.1 (2026-11-30): the math game's Project State slug, which carries a son's first name, replaced by "math game" (public repo; operator-design seat on the Dean draft).
