@@ -39,7 +39,7 @@ Origin marks, first in each bracket (expert-brief 0.5.0): **Charles ·** = he sa
 6. A loss that wipes earned progress, so a hard problem becomes something to avoid [Charles · restart without coin loss, EM-009]
 7. The answer given before he has a question, so curiosity never forms [field · Loewenstein, information-gap theory of curiosity]
 8. No real choice anywhere: every step set for him, so the work feels assigned [field · Ryan and Deci, self-determination theory, autonomy]
-9. Interest read from time on screen, when he was stuck or idle, not engaged [~ inferred]
+9. Interest in a topic read from time on screen, when he was stuck or idle, not engaged; reading attention within a climb is attention-grit's [~ inferred]
 10. Rewards with real money behind them, such as paid credits, approved by a boy; only Charles can okay them [Charles · "Sky Islands Math browser game", 2026-11-21]
 11. Novelty mistaken for lasting interest: a new feature lifts use for a week and fades [field · novelty effect in educational technology]
 
