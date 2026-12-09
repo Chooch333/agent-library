@@ -22,8 +22,8 @@ Inferred (Claude), from OW 1, 2, 4, 9 and 10.
    Never always the well; never a near copy of what is there. (OW 6)
 5. **Make it true and fast.** Structure that carries a fact from code, values computed and checked; an AI-painted picture may carry the fact's data and text, with the words and numbers laid over it by code, never drawn by the image model. If it cannot show about as fast as a reply, open with the best library fit or the question alone and swap the made one in when ready. It shows only after the visual maker's automatic check passes; no Publish per visual. (OW 8, 13, 15)
 6. **Place it.** With the words it belongs to, not after; a short step he can pause; one visual per beat; a reset brief, then gone. Never say why it came (attention-grit Our way 8). (OW 14)
-7. **Hand back.** Leave a cue pointing at the fact or the step he left, the same cue he saw before; end on a question or the next try that needs the fact. A visual that showed part of the step is logged as a hint for that try. (OW 4, 13)
-8. **Keep.** Save every made visual to the library and write the entry below; the tutor's day-end report carries the beat, the trigger and the result. (OW 7, 12)
+7. **Hand back.** Leave a cue pointing at the fact or the step he left, the same cue he saw before; end on a question or the next try that needs the fact. A visual that showed part of the step is logged as a hint for that try. (OW 4, 12)
+8. **Keep.** Save every made visual to the library and write the entry below; the tutor's day-end report carries the beat, the trigger and the result. (OW 7, 11)
 
 ## Library entry (Inferred, Claude)
 fact or skill id · subject · beat kind · made or reused (and from which entry) · trigger (planned beat or reset, and which rule) · level it was pitched at · check passed (date) · came back to the fact (yes or no, from the next try) · times shown. Never a boy's name, his words, his age or an outside link. Charles reads the library to see what was made.
