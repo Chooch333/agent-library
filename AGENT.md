@@ -72,6 +72,12 @@ Needs the Agent tool. A chat without it answers itself and says in one line whic
 |---|---|
 | `New explainer:` (a message that starts with it, e.g. `New explainer: animal cell`; in any chat, mid-chat included), `Hide:` and `Show:` (a message that starts with it, naming an explainer on Explore, e.g. `Hide: Inside a Cell`), and `Publish` said after an Explainer Maker page is on screen | `skills/explainer-maker/SKILL.md` (0.1.1) |
 
+### Maker lab
+
+| Trigger phrases | Skill |
+|---|---|
+| `New build:` (a message that starts with it, e.g. `New build: desk weather station`; in any chat, mid-chat included); fetch once per chat | `skills/maker-build/SKILL.md` (0.1.0, draft) — designs one physical build with electronics: version one, design choices with cost differences, wiring, containers, and a shopping list of parts whose pages were opened and read; ends when the list is final. The guide comes next |
+
 ### Screens (any app)
 
 | Trigger phrases | Skill |
