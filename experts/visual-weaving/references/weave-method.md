@@ -1,4 +1,4 @@
-# The weave method (visual-weaving 0.1.0)
+# The weave method (visual-weaving 0.2.0)
 
 How a visual enters one learning moment and leaves it. Each step names the Our way line it carries out (OW n). Who does what is at the end.
 
