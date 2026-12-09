@@ -62,8 +62,8 @@ Origin marks, first in each bracket (expert-brief 0.5.0): **Charles ·** = he sa
 14. A misconception he says aloud walked past [Claude · "Schooling for the boys" turn 33, transcript checklist; field · LearnLM critic behaviours, "identify and address misconceptions"]
 15. The tutor grading against its own wrong solution, so a right answer is marked wrong [field · MathDial, "factually incorrect feedback"; Kestin et al. 2025, solutions not left to the model]
 16. Untested where it is weakest: the technique was tested once, on a question the tutor could herd toward a thesis; the proposed test on a question with no clean answer has no record of running [Claude · "Schooling for the boys" turn 37, "What I'd do next"; ~ no record found]
-18. A transcript Charles cannot see, or a conversation not saved [Charles · philosophy Our way 6 (2026-11-30); kids-learning card, blocks the goal]
-19. Evidence oversold: AI-tutor gains taken as proven for this app; the strongest trial was one university physics course with expert-written prompts and pre-written answers, and the classic contingent-tutoring result failed a direct replication with young children [field · Kestin et al. 2025, limitations; Smit et al. 2025 replication of Wood et al. 1978; ~ neither in this age group]
+17. A transcript Charles cannot see, or a conversation not saved [Charles · every transcript visible, 2026-11-30 (moved from philosophy Lens 9); kids-learning card, blocks the goal]
+18. Evidence oversold: AI-tutor gains taken as proven for this app; the strongest trial was one university physics course with expert-written prompts and pre-written answers, and the classic contingent-tutoring result failed a direct replication with young children [field · Kestin et al. 2025, limitations; Smit et al. 2025 replication of Wood et al. 1978; ~ neither in this age group]
 
 ## Procedure
 
