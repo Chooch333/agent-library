@@ -14,7 +14,7 @@ status: active
 
 Whether what the boys are shown about science is true: the facts, the parts in a model and how they move, the honest limits of a simplification, the sources behind it, and the safety of anything done at home. It is one of the subject experts under learning-design; mathematics and philosophy sit beside it, each owning the truth of its own subject, and more join only as Charles approves each.
 
-Outside this corner: how it is pictured, framed and animated (visual-teaching); what is taught and in what order (learning-design); math content (mathematics); fit to the boy (child-development).
+Outside this corner: how it is pictured, framed and animated (visual-teaching); what is taught and in what order (learning-design); math content (mathematics); fit to the boy (child-development); how a maker build's circuit or made part works is electronics' and fabrication's (what a boy is told about why stays here), and a maker build's bench limits are Charles's own shop rules, which maker applies.
 
 ## Our way
 
