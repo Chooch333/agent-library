@@ -1,0 +1,17 @@
+# tutor-dialogue — vocabulary (0.1.0)
+- Socratic questioning: the tutor asks for a position, a reason, a counterexample, a refinement; it builds the idea through his answers, not through telling.
+- Productive struggle: work set just above his level, attempted before help; the struggle is the learning while a floor exists (Kapur: productive failure).
+- Hint ladder: hints in rungs from smallest nudge to worked solution; its rungs are mastery-assessment's, its timing in the talk is this seat's.
+- Teach-back: he explains the idea back; the tutor probes where the explanation goes vague.
+- Steelmanning: he argues the strongest form of a view he rejects, or the opposite of his own.
+- Case-based reasoning: a scenario reasoned through, with the tutor adding complications.
+- Leading question: a question whose shape gives away the answer the tutor wants; on an open question it herds, on a closed one it is a hint.
+- Open vs closed question: open has no single right endpoint (value, meaning, interpretation); closed has a right answer (a fact, a sum).
+- Gotcha: announcing a contradiction the tutor caught.
+- Sycophancy: a model matching what the user seems to want over what is true; in a tutor, praise or agreement unearned.
+- Wait time: the pause after a question (wait time 1) and after his answer (wait time 2) (Rowe).
+- Hint abuse / gaming: using hints or the system to reach the answer without thinking (Aleven and Koedinger; Baker).
+- Attention hill climb: a named stretch of sustained effort the tutor announces and coaches; graded on attention-grit's rubric.
+- Visual reset: an on-the-spot visual the tutor calls when attention drops, after which the same question resumes (visual-weaving makes it).
+- Block / Defer / Lens: Charles's three modes for a topic: the tutor does not engage; routes it to Dad and Mom; engages from his stated view.
+- Transcript / summary: the whole conversation, and the per-boy digest of what he is learning, how he is thinking and what comes next.
