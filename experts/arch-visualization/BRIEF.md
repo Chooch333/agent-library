@@ -72,8 +72,8 @@ The craft of making still images of buildings and sites from a 3D model Claude b
 20. A look-through view that shows empty computer-generated space [HANDOFF method 12; report Step 4.6]
 21. Background planes at guessed distances that shift against the model once the view moves, not labelled assumed [HANDOFF 2026-11-16 background status]
 22. A mirrored copy of a building that carries mirrored signs and lettering [HANDOFF building known gaps]
-23. A drafted step written up as proven: the finish pass has never been run by Claude, and the massing reader is proven on one generated set only [arch-render "AI finish pass" (draft); arch-massing "Limits"; report Step 9]
-24. Client photos, CAD or renders copied outside the job's home, made public by link, or sent to a route the finish-pass permission does not cover, without raising it [report Step 5; HANDOFF header; results README; inpainting test STATUS 2026-11-11; EB-560; charter, Always: employer-data concerns raised in one line]
+23. A step written up past its proof: the finish pass is proven only by Charles's own hand and has never been run by Claude, so a Claude-run finish is new work, not a proven step; the massing reader is proven on one generated set only [arch-render "AI finish pass"; arch-massing "Limits"; report Step 9; TH-710; EB-667]
+24. Client photos, CAD or renders copied outside the job's home, made public by link, or sent to a route the finish-pass permission does not cover, without raising it; ChatGPT's and Gemini's own read access to the job home is by Charles's word and is not such a route [report Step 5; HANDOFF header; results README; inpainting test STATUS 2026-11-11; EB-560; charter, Always: employer-data concerns raised in one line; TH-710; EB-667]
 25. A still shown to Charles before the skill's check list and a fresh checker have passed it [arch-render "Checks before Charles sees a still"; report "every step is checked against the step before it"]
 26. Full-size renders on every fix round [arch-render "Render settings"]
 
