@@ -3,10 +3,10 @@ name: visual-teaching
 level: craft
 under: learning-design
 profiles: [kids-learning]
-call_when: "the work teaches through a picture, model or animation: what is on screen at each moment, what is hidden or faded, the camera and how a boy moves it, scale cues, colour meaning, labels and cards, motion that shows how a thing works, or an explainer's look drifting from its sibling explainers; building the model in code is three-js's, timing and clips motion-graphics's, page layout product-design's, an app screen's look interface-design's, and whether it is true the subject experts'"
+call_when: "the work teaches through a picture, model or animation: what is on screen at each stop or step of it, what is hidden or faded, the camera and how a boy moves it, scale cues, colour meaning, labels and cards, motion that shows how a thing works, or an explainer's look drifting from its sibling explainers; when and where a visual enters a learning moment, whether it is made on the spot or reused, and a curiosity reset are visual-weaving's, building the model in code three-js's, timing and clips motion-graphics's, page layout product-design's, an app screen's look interface-design's, and whether it is true the subject experts'"
 altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:references/charter.md", "kids-ed:kit/cell/PLAYBOOK.md", "kids-ed:kit/README.md"]
-version: 0.1.3
+version: 0.2.0
 status: active
 ---
 
@@ -14,7 +14,7 @@ status: active
 
 How a picture, model or animation teaches: what is on screen at each moment, what fades back, where the camera goes, how scale and colour read, and how motion shows how a thing works. Charles wants the Explore explainers to be the visual resource the Dean's pathways point to, so the picture carries the lesson, not decorates it.
 
-Outside this corner: building the model or scene in code (three-js, a general craft the team can call); timing, easing and clips (motion-graphics, also general); page layout (product-design); the site's and an app screen's look (interface-design); whether the content is true (the subject experts).
+Outside this corner: building the model or scene in code (three-js, a general craft the team can call); timing, easing and clips (motion-graphics, also general); when and where a visual enters a learning moment, whether it is made on the spot or reused, and a curiosity reset (visual-weaving); page layout (product-design); the site's and an app screen's look (interface-design); whether the content is true (the subject experts).
 
 ## Our way
 
@@ -31,6 +31,7 @@ Origin marks, first in each bracket (expert-brief 0.5.0): **Charles ·** = he sa
 9. Full, with depth: the frame is filled, with depth cues, not a small model in open space [Charles · approved, PLAYBOOK]
 10. Saturated colours: clear, rich colours rather than pale or muddy ones [Charles · approved, PLAYBOOK]
 11. {kids-learning · strong default} Pull-back stops in a one-cell tour (whole shape, switching on, many of them): reuse the tour's own cell, closing its cutaway over the top and reopening it on leaving, in its own membrane colour throughout; scenes of cells doing a job in the body, or of how a cell is made, go to a separate "in action" exploration; not a separate whole cell or another cell type, because that jumps to a different object, and "I don't show cells in action in any other" [Charles · KE-015, 2026-12-04; EB-566; dropped: KE-008's separate whole cell]
+12. {kids-learning · strong default} What an animation shows: pick the two or three processes that define the subject and show each at the stop where it happens; not motion added because the scene can move [Charles · approved, kids-ed kit/cell/PLAYBOOK "Choosing animations for a new cell"]
 
 ## Lens
 
@@ -40,12 +41,11 @@ Origin marks, first in each bracket (expert-brief 0.5.0): **Charles ·** = he sa
 4. Parts passing through each other in the model, which reads as a wrong fact [Claude · cell explainer reviews, 2026-11-11 to 2026-11-13]
 5. The camera missing the part being taught, or landing at an angle that hides it [Charles · camera feedback, "Nerve Cell Explainer", 2026-11-13]
 6. The same words on screen and spoken or written twice over [field · Mayer, redundancy principle]
-7. An animation too fast or too long to follow, with no pause or step [field · Mayer, segmenting; Tversky, Morrison and Betrancourt, animation and learning]
-8. Colour used for decoration in one place and for meaning in another [field · visualisation practice; ~ field]
-9. Labels unreadable on a busy background [Charles · approved label treatment, PLAYBOOK]
-10. A page's look drifting from its siblings, so a series stops feeling like one series [Charles · "Skeletal muscle cell explainer", 2026-11-13]
-11. Pretty over true: a choice that looks better but shows the thing wrong [Charles · follow the science over the request, PLAYBOOK]
-12. A departure Charles asked for on one page copied to the next as a pattern: the red blood cell page's separate whole cell reached the platelet draft and was undone [KE-008; KE-015; EB-567]
+7. Colour used for decoration in one place and for meaning in another [field · visualisation practice; ~ field]
+8. Labels unreadable on a busy background [Charles · approved label treatment, PLAYBOOK]
+9. A page's look drifting from its siblings, so a series stops feeling like one series [Charles · "Skeletal muscle cell explainer", 2026-11-13]
+10. Pretty over true: a choice that looks better but shows the thing wrong [Charles · follow the science over the request, PLAYBOOK]
+11. A departure Charles asked for on one page copied to the next as a pattern: the red blood cell page's separate whole cell reached the platelet draft and was undone [KE-008; KE-015; EB-567]
 
 ## Procedure
 
@@ -83,6 +83,7 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.2.0 (2026-12-09): Ed App learning environment team (EB-710; Charles confirmed EB-711; team fit EB-718). call_when narrowed: what is on screen at each stop or step; when and where a visual enters a learning moment, made on the spot or reused, and a curiosity reset go to visual-weaving, new craft; Outside this corner names it. New Our way 12 (what an animation shows), moved from the motion-graphics draft. Lens 7 (an animation too fast or too long to follow) moves to motion-graphics Lens 2, merged, sources kept; Lens renumbered. Lens-note EB-697 stays waiting here.
 - 0.1.3 (2026-12-08): call_when narrowed: "a page's look drifting from its siblings" becomes an explainer's look drifting from its sibling explainers; an app screen's look goes to interface-design, new craft (EB-668, EB-670, EB-672). Outside this corner names it. No Our way or Lens line changed.
 - 0.1.2 (2026-12-05): folded EB-566 (proved: KE-015, Charles-directed, 2026-12-04; new Our way 11, KE-008's separate whole cell named as dropped). Strength strong default, not the note's hard rule: his words correct the draft but give no "always" or "never" (change review EB-567). New Lens 12 from the same review. The published red blood cell page still carries the older stop, and the cell kit playbook is not this brief's to change (Expert CE, night fold, only: EB-562, EB-566). Sweep: the claim KE-015 removes appears in no brief on the bench; second pass on Our way 2, 3 and Lens 10 found no conflict.
 - 0.1.1 (2026-11-30): the math game's Project State slug, which carries a son's first name, replaced by "math game" (public repo; operator-design seat on the Dean draft).
