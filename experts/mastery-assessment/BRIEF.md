@@ -7,7 +7,7 @@ call_when: "the work has to show whether a lesson stuck: a check, quiz or in-gam
 altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:references/charter.md"]
 references: ["agent-library:experts/mastery-assessment/references/mastery-model.md"]
-version: 0.3.0
+version: 0.3.1
 status: active
 ---
 
