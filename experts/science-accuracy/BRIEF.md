@@ -3,7 +3,7 @@ name: science-accuracy
 level: craft
 under: learning-design
 profiles: [kids-learning]
-call_when: "the work states or shows a science fact to the boys: what a cell, organ, plant, material or reaction is and does, which parts a model shows and how they move, a simplification or analogy, the sources behind an explainer, or a home experiment and its safety; how it is pictured is visual-teaching's, how a lesson is ordered is learning-design's"
+call_when: "the work states or shows a science fact to the boys: what a cell, organ, plant, material or reaction is and does, which parts a model shows and how they move, a simplification or analogy, the sources behind an explainer, or a home experiment and its safety; how it is pictured is visual-teaching's, how a lesson is ordered is learning-design's; how a maker build's circuit or made part works is electronics' and fabrication's (what a boy is told about why stays here), and a maker build's bench limits are Charles's own shop rules, which maker applies"
 altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:references/charter.md", "kids-ed:kit/cell/PLAYBOOK.md"]
 version: 0.1.1
