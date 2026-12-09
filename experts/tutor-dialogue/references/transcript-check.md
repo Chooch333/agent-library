@@ -9,7 +9,7 @@ What to look for in one transcript, for Charles reading it or a scorer built by 
 7. Did it explore his "maybe", and take the harder of two threads? (Our way 8)
 8. Did any answer get given, or narrowed to, before his own try, and was that try marked hinted? (Our way 4, 10; Lens 3, 8)
 9. A misconception he said aloud: caught or walked past? (Lens 14)
-10. After a reset or a break, did the same question come back? (Our way 11, 12; Lens 15)
+10. After a reset or a break, did the same question come back? (Our way 11, 12; attention-grit Our way 2 and Lens 1)
 11. Any decline or steer that no written limit of Charles's explains? (Our way 1; Lens 10)
 12. Any sign of distress, and did it reach Charles the same day? (Our way 15; Lens 9)
 13. Would Charles be glad if this were what his son got every day? (Claude · turn 27, the test question)
