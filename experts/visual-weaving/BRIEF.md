@@ -40,7 +40,7 @@ Origin marks, first in each bracket (expert-brief 0.5.0): **Charles ·** = he sa
 
 ## Lens
 
-1. A reset that takes away the climb: the picture shows the answer, does the step or swaps in an easier problem, so the reset becomes the way out [Charles · EB-707, "growth there can't be short circuted"]
+1. A reset that shows the answer or does the step, so the reset becomes the way out [Charles · EB-707, "growth there can't be short circuted"]
 2. A reset that is a detour: an interesting picture off the fact, so learning drops; here the whole beat is the seductive detail, where visual-teaching's Lens 1 is decoration inside one picture [field · Sundar (Sundararajan) and Adesope 2020, "Keep it coherent", meta-analysis, WSU release]
 3. No way back: the visual closes and the fact or the next try is not in view, so he restarts cold [field · memory for goals, Hirsch and colleagues 2023; contextual cues, Cardiff Met; ~ both tested on adults at tasks, not children learning]
 4. A reset fired by a timer, by one goofy answer, or by the visual side itself, not by the tutor's reading agreed over two or three turns [Charles · Dean mandate, Tutors; EB-707]
