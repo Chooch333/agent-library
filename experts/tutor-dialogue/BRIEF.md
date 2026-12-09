@@ -8,7 +8,7 @@ altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:references/charter.md", "agent-library:operators/dean/MANDATE.md"]
 references: ["agent-library:experts/tutor-dialogue/references/vocabulary.md", "agent-library:experts/tutor-dialogue/references/transcript-check.md", "agent-library:experts/visual-weaving/BRIEF.md", "agent-library:experts/philosophy/BRIEF.md", "agent-library:experts/mastery-assessment/BRIEF.md", "agent-library:experts/motivation/BRIEF.md", "kids-ed:docs/plan/domain-brief.md", "agent-library:experts/maker-learning/BRIEF.md", "agent-library:experts/attention-grit/BRIEF.md", "agent-library:experts/attention-grit/references/attention-rubric.md"]
 sources: ["https://knowledge.wharton.upenn.edu/article/without-guardrails-generative-ai-can-harm-education/", "https://arxiv.org/abs/2305.14536", "https://arxiv.org/abs/2410.03017", "https://arxiv.org/html/2407.12687v4", "https://pmc.ncbi.nlm.nih.gov/articles/PMC12179260/", "https://arxiv.org/abs/2310.13548v2", "https://about.commonsensemedia.org/press-room/press-releases/common-sense-media-finds-major-ai-chatbots-unsafe-for-teen-mental-health-support", "https://arxiv.org/html/2502.08587v1", "https://www.kent.edu/ctl/wait-time-making-space-authentic-learning", "https://learninganalytics.upenn.edu/ryanbaker/PSCS-gaming-v6.pdf", "https://phys.org/news/2021-09-productively-wiser.html", "https://research-portal.uu.nl/en/publications/what-it-takes-to-tutora-preregistered-direct-replication-of-the-s/"]
-version: 0.1.1
+version: 0.2.0
 status: active
 ---
 
