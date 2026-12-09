@@ -3,11 +3,11 @@ name: mastery-assessment
 level: craft
 under: learning-design
 profiles: [kids-learning]
-call_when: "the work has to show whether a lesson stuck: a check, quiz or in-game question, a hint ladder or worked solution, when to move a boy up or down a level, retrieval and spaced review, a close-out where he explains what he learned, the mastery bar he must clear before moving on, or what Charles sees about the boys' progress; scoring Claude's own work is scoring-and-testing's"
+call_when: "the work has to show whether a lesson stuck: a check, quiz or in-game question, a hint ladder or worked solution, which tries count toward the gate, when to move a boy up or down a level, retrieval and spaced review, a close-out where he explains what he learned, the mastery bar he must clear before moving on, or what Charles sees about the boys' progress; scoring Claude's own work is scoring-and-testing's, how a hint is worded and timed in the talk tutor-dialogue's"
 altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:references/charter.md"]
 references: ["agent-library:experts/mastery-assessment/references/mastery-model.md"]
-version: 0.2.1
+version: 0.3.0
 status: active
 ---
 
@@ -34,6 +34,7 @@ Origin marks, first in each bracket (expert-brief 0.5.0): **Charles ·** = he sa
 11. The practice bar: Alpha School says it requires ninety percent before new material unlocks and tunes lessons so a student gets most answers right; a parent's independent review saw an eighty percent bar in practice; our bar is ninety percent until Charles sets another [field · Alpha School FAQ and blog, its own claims, read 2026-11-30; Astral Codex Ten reader review; Claude · the figure here is a proposal]
 12. Short of the bar: corrective help and a fresh check on the same skill, never moving on with the gap and never the same lesson repeated as it was [field · Bloom, Learning for Mastery]
 13. Time flexes, mastery holds: a boy takes as long as he needs on a skill and moves quickly through what he already has; a pace target never outranks the gate or the boy [field · Bloom, mastery learning; Charles · motivation lines, a failed check costs time only]
+14. {kids-learning · strong default} Tries inside the weave: every try he makes in a woven moment (with the tutor, after a visual, while making) is stored raw as a right try, a wrong try or no try, with any hint it had; only tries without a hint count toward the gate, and a question that narrowed him to the answer, or a visual that showed part of the step, counts as a hint [Charles · Dean mandate, Tutors, "only tries without a hint count toward the bar" (2026-11-30); Claude: stored raw, EB-706, confirmed with the team EB-711; tutor-dialogue Lens 8 and visual-weaving Lens 18 are the failures of each act]
 
 ## Lens
 
@@ -89,6 +90,7 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.3.0 (2026-12-09): Ed App learning environment team (EB-710; Charles confirmed EB-711; team fit EB-718). New Our way 14: every woven try stored raw, only tries without a hint count, and a narrowing question or a visual that showed part of the step counts as a hint (hint counting has one owner here; tutor-dialogue and visual-weaving point to it). call_when names which tries count and hands a hint's wording and timing in the talk to tutor-dialogue. Lens 6 and Our way 7 stay. Left out because attention-grit stopped at Team Builder's mechanical checks: new Our way 15 (an attention grade never counts toward a skill's gate) and the call_when clause "a climb's attention grade attention-grit's". Lens-note EB-655 stays waiting.
 - 0.2.1 (2026-12-03): header only: `reads:` split per expert-brief 0.7.0: 1 to references (opened when the work touches them). No Our way or Lens line changed. Charles, 2026-12-03: "Yes, go ahead. Proceed."
 - 0.2.0 (2026-11-30): mastery made a core tenet (Charles, 2026-11-30, naming Alpha School): Our way lines nine to thirteen carry the mastery model with the gate, a proposed ninety percent practice bar, corrective help and flexible time; Lens lines twelve to fifteen carry what is disputed about Alpha School's results and methods. Alpha School's claims are marked as its own. call_when names the mastery bar. Sources with links in references/mastery-model.md.
 - 0.1.1 (2026-11-30): the math game's Project State slug, which carries a son's first name, replaced by "math game" (public repo; operator-design seat on the Dean draft).
