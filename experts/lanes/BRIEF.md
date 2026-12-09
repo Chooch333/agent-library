@@ -67,6 +67,7 @@ Where a job runs, and what that place can reach, approve or remember. GitHub Act
 27. ~ Which browser, which PC and the return path for a file assumed without a check: connected Chrome browsers list under numbered names with only a device id to tell them apart, and a download lands on the driven PC while staging rides a PC link bound to one device [list_connected_browsers result, Stack Work chat 2026-11-24; total-harness decision tagged browser-use; EB-369]
 28. ~ A design that has Claude carry files to and from another model (Gemini) in place of the shared GitHub door Charles chose for it, with neither return leg tested; whether an image file can be written back through that door is unproven, since a text-only connector could not upload binaries [CB-666; TH-098; EB-370]
 29. ~ A deterministic step whose timer was turned off quietly uses a Claude scheduled run as its timer (a repairer re-running it each time its dot goes late), which breaks the two-engine rule without anyone choosing it; the step gets its own Vercel cron timer [stack_repairs be10be76; EB-444]
+30. ~ The past-chat list read as complete: it may leave out a chat updated in the last few minutes, the calling chat included, so where chats run in parallel a chat's Next steps card is fresher than the list (a chat that had just logged a decision was missing, 2026-12-08); the shared wake-up page already says so [CB-914; references/operator-wake-up.md 0.2.1, Using it; EB-688]
 
 ## Procedure
 
