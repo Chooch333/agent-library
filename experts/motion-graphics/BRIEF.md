@@ -8,7 +8,7 @@ altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:references/charter.md", "kids-ed:kit/README.md", "kids-ed:kit/cell/PLAYBOOK.md (Animations and the close-up; Checks before calling it done; Lessons)", "kids-ed:kit/explainer-kit.js (the frame loop: camera glide, reduce, Play tour, fx hook)"]
 references: ["agent-library:experts/motion-graphics/references/vocabulary.md", "agent-library:experts/visual-teaching/BRIEF.md", "agent-library:experts/visual-weaving/BRIEF.md", "agent-library:experts/interface-design/BRIEF.md", "agent-library:experts/arch-visualization/BRIEF.md", "agent-library:experts/learning-design/BRIEF.md"]
 sources: ["https://hci.stanford.edu/courses/cs448b/papers/Tversky_AnimationFacilitate_IJHCS02.pdf", "https://www.unh.edu/teaching-learning-resource-hub/sites/default/files/media/2023-06/itow-research-based-principles-for-designing-multimedia-instruction-mayer.pdf", "https://w3c.github.io/wcag/understanding/animation-from-interactions.html", "https://ies.ed.gov/ncee/wwc/PracticeGuide/15", "https://blogs.sd38.bc.ca/sd38mathandscience/wp-content/uploads/sites/14/2020/06/VMMetaAnalysisPaper.MoyerPackenhamWestenskow.pdf", "https://m1.material.io/motion/duration-easing.html", "https://raw.githubusercontent.com/ManimCommunity/manim/main/README.md"]
-version: 0.1.0
+version: 0.1.1
 status: active
 ---
 
