@@ -6,7 +6,6 @@ tools: [ontology-guardrails]
 brief_url: ""
 draft: false
 mode: unattended
-scout: pending
 ---
 
 # Checked Agent Records - Ontology Guardrails for Agents
