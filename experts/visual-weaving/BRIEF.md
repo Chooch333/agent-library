@@ -8,7 +8,7 @@ altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:references/charter.md", "agent-library:operators/dean/MANDATE.md", "kids-ed:kit/README.md"]
 references: ["agent-library:experts/visual-weaving/references/weave-method.md", "agent-library:experts/visual-teaching/BRIEF.md", "agent-library:experts/learning-design/BRIEF.md", "agent-library:experts/tutor-dialogue/BRIEF.md", "agent-library:experts/motion-graphics/BRIEF.md", "agent-library:experts/mastery-assessment/BRIEF.md", "kids-ed:docs/plan/domain-brief.md", "agent-library:experts/three-js/BRIEF.md", "agent-library:experts/attention-grit/BRIEF.md"]
 sources: ["https://www.unh.edu/teaching-learning-resource-hub/sites/default/files/media/2023-06/itow-research-based-principles-for-designing-multimedia-instruction-mayer.pdf", "https://news.wsu.edu/press-release/2020/03/19/seductive-details-inhibit-learning", "https://news.illinois.edu/brief-diversions-vastly-improve-focus-researchers-find/", "https://pmc.ncbi.nlm.nih.gov/articles/PMC4252494", "https://pmc.ncbi.nlm.nih.gov/articles/PMC10896823", "https://pure.cardiffmet.ac.uk/en/publications/contextual-cues-aid-recovery-from-interruption-the-role-of-associ/", "https://course.oeru.org/ds4oer/learning-pathways/orientation/the-reusability-paradox/", "https://arxiv.org/pdf/2604.09691", "https://arxiv.org/html/2412.02368v1", "https://www.theregister.com/2025/07/27/biomedviz_ai_wrong_problems/", "https://www.nngroup.com/articles/response-times-3-important-limits/", "https://openlab.citytech.cuny.edu/fywpd/files/2020/01/transferoflearning.pdf", "https://pubmed.ncbi.nlm.nih.gov/21443379/"]
-version: 0.1.1
+version: 0.2.0
 status: active
 ---
 
