@@ -8,7 +8,7 @@ altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:references/charter.md", "kids-ed:kit/README.md", "kids-ed:kit/cell/PLAYBOOK.md (The look, Shapes, Layout, Checks, Open decision: library version)", "kids-ed:tools/package.json", "kids-ed:docs/lab/prism-room/HANDOFF.md (Things the Explore build needs to know)", "family-arcade:kit/README.md", "agent-library:skills/explainer-maker/SKILL.md", "agent-library:skills/game-maker/SKILL.md (sections 2 and 9.2)"]
 references: ["agent-library:experts/three-js/references/vocabulary.md", "agent-library:experts/coding/BRIEF.md", "agent-library:experts/visual-teaching/BRIEF.md", "agent-library:experts/visual-weaving/BRIEF.md", "agent-library:experts/motion-graphics/BRIEF.md", "agent-library:experts/arch-visualization/BRIEF.md", "family-arcade:docs/design/BB-2026-11-10-three-webgpu-kit.md", "kids-ed:PLAN.md", "agent-library:experts/maker/BRIEF.md", "agent-library:experts/fabrication/BRIEF.md", "agent-library:experts/electronics/BRIEF.md"]
 sources: ["https://threejs.org/manual/pages/webgpurenderer.html", "https://threejs.org/manual/en/color-management.html", "https://discourse.threejs.org/t/updates-to-color-management-in-three-js-r152/50791", "https://threejs.org/manual/en/how-to-dispose-of-objects.html", "https://developer.chrome.com/docs/modern-web-guidance/guides/performance/large-scene-rendering"]
-version: 0.1.0
+version: 0.1.1
 status: active
 ---
 
