@@ -80,5 +80,6 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.1.2 (2026-12-09): maker lab team (EB-720; team fit EB-727): call_when and Outside hand how a maker build's circuit or made part works to electronics and fabrication, and a maker build's bench limits to Charles's shop rules, which maker applies. No Our way or Lens line changed (Lens 12 stays). Built by Team Builder team mode.
 - 0.1.1 (2026-11-30): the math game's Project State slug, which carries a son's first name, replaced by "math game" (public repo; operator-design seat on the Dean draft).
 - 0.1.0 (2026-11-30): new craft under learning-design (Ed app expert team proposal; Charles confirmed the seats and said go, 2026-11-30). Our way from the cell explainer chats (Plant cell; Red blood cell; Leaf cell; Nerve cell; Skeletal muscle cell), the Salt, dish soap and hydrogen peroxide chat, and kids-ed kit/cell/PLAYBOOK.md. Built as one subject expert, with mathematics and philosophy as siblings.
