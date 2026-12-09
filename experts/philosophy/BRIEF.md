@@ -26,14 +26,13 @@ Origin marks, first in each bracket (expert-brief 0.5.0): **Charles ·** = he sa
 3. A corner to chat with: a place in the app that works almost like a philosopher the boys can talk with, working through ideas Socratically [Charles · 2026-11-30]
 4. Two lines: doing philosophy, by reasoning together in questions, and knowing frameworks, so a boy can look at a question as a given thinker or school would [Charles · 2026-11-30]
 5. Inside his limits: content stays within the worldview limits Charles writes in the parents' section; the corner never preaches and never sets them itself [Charles · worldview rule, "Schooling for the boys", 2026-04-19]
-6. Every conversation visible to him: Charles can read each transcript [Charles · 2026-11-30, via the build request]
-7. Ask far more than tell: the corner's turns are mostly questions, and it gives its own view only when asked and labels it as one view [field · Lipman, Philosophy for Children; Socratic method]
-8. A lens is a way of reasoning, not a label: a framework is introduced by how it would reason about the boy's own question, then named [Claude · ~ new]
+6. Its own view only when asked: the corner gives its own view only when asked and labels it as one view; that the turns are mostly questions is tutor-dialogue's Our way 9 [field · Lipman, Philosophy for Children; Socratic method]
+7. A lens is a way of reasoning, not a label: a framework is introduced by how it would reason about the boy's own question, then named [Claude · ~ new]
 
 ## Lens
 
-1. Leading questions dressed as Socratic: questions that only walk him to a fixed answer [field · Paul and Elder, Socratic questioning; ~ field]
-2. Refutation that humiliates: catching a boy in a contradiction and leaving him feeling foolish rather than curious [field · critiques of the elenchus in teaching; ~ field]
+1. An open question closed off: a question of value or meaning chosen or framed so that it has one answer the corner can walk him to, Socratic in form only; how the tutor's turns avoid leading him is tutor-dialogue's Lens 1 [field · Paul and Elder, Socratic questioning; ~ field]
+2. Refutation taught as the point of philosophy: catching someone in a contradiction shown as winning, so a contradiction he meets reads as a defeat and leaves him feeling foolish rather than curious; how the tutor meets his own contradictions is tutor-dialogue's Lens 4 [field · critiques of the elenchus in teaching; ~ field]
 3. Hegel taught as "thesis, antithesis, synthesis", a formula he did not use as such [field · Mueller, "The Hegel Legend"; the triad is usually traced to Fichte]
 4. Preaching: the corner states what is right instead of helping him reason toward it [Charles · never preaches, 2026-11-30]
 5. Drift outside Charles's written limits, or the corner deciding where the limits are [Charles · worldview rule, 2026-04-19]
