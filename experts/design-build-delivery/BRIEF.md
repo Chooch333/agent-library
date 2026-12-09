@@ -3,12 +3,12 @@ name: design-build-delivery
 level: captain
 under:
 profiles: [construction]
-call_when: "the work procures, contracts, prices, staffs or runs a construction project delivered design-build or progressive design-build, or shapes how FAW pursues or performs one: owner readiness, selection, DB contract forms and risk, the A/E subcontract, design management and drawing delivery, early work, Phase 1 cost to GMP, off-ramps; standing up or growing an in-house design group as a firm capability goes to ae-practice; judging the architecture itself (program completeness and depth, whether a set meets the program, the code and life-safety basis, design quality) goes to architecture; making still images of a design option, a pursuit visual or an existing site goes to arch-visualization"
+call_when: "the work procures, contracts, prices, staffs or runs a construction project delivered design-build or progressive design-build, or shapes how FAW pursues or performs one: owner readiness, selection, DB contract forms and risk, the A/E subcontract, design management and drawing delivery, early work, Phase 1 cost to GMP, off-ramps; standing up or growing an in-house design group as a firm capability goes to ae-practice; judging the architecture itself (program completeness and depth, whether a set meets the program, the code and life-safety basis, design quality) goes to architecture; making still images of a design option, a pursuit visual or an existing site goes to arch-visualization; a clip of a design option, a flythrough or a phased construction clip goes to motion-graphics"
 altitude: [concept, plan]
 reads: []
 references: ["agent-library:experts/design-build-delivery/references/vocabulary.md"]
 sources: ["https://www.KeyBridgeRebuild.com/images/resources/Design-Build-Best-Practices-Primer-2023-Updated-s6gcp2.pdf", "https://store.dbia.org/product/dbia-position-statement-prescriptive-design-use-of-bridging-documents/", "https://www.hainesalaska.gov/media/99066", "https://dbia.org/blog/new-pdb-best-practices-now-available-free-in-the-dbia-bookstore/", "https://www.consensusdocs.org/progressive-design-build-a-hot-contracting-topic-thats-gaining-attention/", "https://www.consensusdocs.org/news/consensusdocs-to-add-progressive-design-build-agre/", "https://www.agc.org/sites/default/files/Design-Build%20Consensusdocs%20vs%20aia%20chart%202017%20%28002%29.pdf", "https://www.fhwa.dot.gov/resourcecenter/teams/construction/PDBMarketingFlyer.pdf", "https://ctb.virginia.gov/media/ctb/agendas-and-meeting-minutes/2022/sept/pres/2_pdb_overview_for_ctb_workshop_final_-_09-20-2022.pdf", "https://trid.trb.org/View/482309", "https://pure.psu.edu/en/publications/impact-of-team-integration-and-group-cohesion-on-project-delivery/", "https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_journals_2414753927/Details", "https://ascelibrary.com/doi/10.1061/%28ASCE%290733-9364%282009%29135%3A7%28588%29"]
-version: 0.1.6
+version: 0.1.7
 status: active
 ---
 
@@ -53,6 +53,7 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.1.7 (2026-12-09): motion-graphics joins as a craft under this captain and c-stack, learning-design and product-design (EB-710, EB-711; Charles confirmed 2026-12-09); call_when hands clips to it. No Lens line moves. The three-js half (real-time 3D in the browser goes to three-js) left out: three-js stopped at Team Builder's mechanical checks (team fit EB-718).
 - 0.1.6 (2026-12-06): folded EB-065, EB-066 (Expert CE): new Lens 17 and 18, both Inferred from outside pages. EB-066's Charles statement of 2026-11-05 has no record of its own beyond the note, so it is cited as the note records it and no Our way line is added (change review EB-643 suggested one).
 - 0.1.5 (2026-12-04): the new craft arch-visualization joins under this captain and c-stack (EB-563, EB-564; Charles confirmed 2026-12-04); call_when hands image-making to it. No lens line moves.
 - 0.1.4 (2026-12-03): header only: `reads:` split per expert-brief 0.7.0: 1 to references (opened when the work touches them) and 13 outside pages to sources (already distilled into Our way and Lens; not fetched on a review seat). No Our way or Lens line changed. Charles, 2026-12-03: "Yes, go ahead. Proceed."
