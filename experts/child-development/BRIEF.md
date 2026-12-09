@@ -3,7 +3,7 @@ name: child-development
 level: craft
 under: learning-design
 profiles: [kids-learning]
-call_when: "the work has to fit a particular boy: his age and level, where he is ahead of or behind his class, how hard or how sophisticated a lesson, page or game should be for him, his on-ramp into a subject, how he is walked through a real tool, or how two brothers at different levels share one task; what he should learn is learning-design's, whether he learned it mastery-assessment's"
+call_when: "the work has to fit a particular boy: his age and level, where he is ahead of or behind his class, how hard or how sophisticated a lesson, page or game should be for him, his on-ramp into a subject, how he is walked through a real tool, or how two brothers at different levels share one task; what he should learn is learning-design's, whether he learned it mastery-assessment's; which steps of a build he does himself and how the help fades across repeats maker-learning's"
 altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:references/charter.md"]
 version: 0.1.2
