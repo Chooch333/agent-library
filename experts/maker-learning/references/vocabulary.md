@@ -1,0 +1,33 @@
+# maker-learning vocabulary
+- Constructionism: learning by making something you care about and can show; Papert's term, built on Piaget's constructivism.
+- Object to think with: a made thing that holds an idea so the maker can poke at it (Papert).
+- Low floor, high ceiling, wide walls: easy to start, room to go far, many kinds of project (Resnick).
+- Creative learning spiral: imagine, create, play, share, reflect, imagine again (Resnick).
+- Four Ps: projects, passion, peers, play (Resnick; Scratch adds purpose).
+- Directing instead of doing: the boy says what to build and judges it; the AI writes the code.
+- Load-bearing idea: the subject idea the widget actually runs on, so getting it wrong breaks the widget.
+- Predict, then run: he says what will happen before a change, then checks.
+- Teach-back: he explains his widget in his own words.
+- Learning by design: children designing software or games to teach a topic to others (Harel; Kafai).
+- Protégé effect: people work harder learning something they must teach to another (Chase et al. 2009).
+- Cognitive offloading: handing the thinking to a tool, so it is never learned.
+- Illusion of competence: feeling you understand because the work came out right.
+- AI fluency: skill at directing, checking and correcting an AI.
+- Tinkerability: how easily a made thing can be changed and tried again.
+- Authentic audience: real people who will see the work.
+- Portfolio: the boy's collection of finished things, showing growth.
+- Bench: where a physical build is made, by Charles and the boys together.
+- Build guide: the step-by-step app on the computer by the bench that a build is walked from.
+- Claude line: the place in the guide where a boy can ask Claude about the step on screen.
+- Doer: who does a step: the boy, Dad, ready-made, or the AI.
+- Fading: full help on the first of a repeated piece of work, less on each repeat (Renkl and Atkinson).
+- Predict, observe, explain: say what will happen and why, watch, then account for the difference (White and Gunstone).
+- Test as you wire: each piece is checked when it is connected, not all at the end.
+- Fault hunt: the boy looks for what is wrong before anyone tells him.
+- Planted fault: a fault left in on purpose for him to find.
+- Debrief: the talk that closes a build: what it does, what went wrong, what he would change.
+- Idea card: the one shape every build idea arrives in, a boy's included.
+- Recipe build: a build done step by step as told, with nothing to decide or explain.
+- Keychain syndrome: quick, admired products crowding out harder work (Blikstein).
+- Shop rules: Charles's own page of limits for the lab; applied, never written here.
+- Add-on: a part of a build left out of the first version and switched on by Charles (connectivity, the explainer).
