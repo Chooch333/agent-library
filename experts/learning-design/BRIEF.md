@@ -6,7 +6,7 @@ profiles: [kids-learning, maker]
 call_when: "the work decides what one of the boys should learn and how: a learning pathway, its goals and order, the weave of a learning moment (what it threads and in what order), the app's learning shape (its ways in: dive into a subject, meander, wander), the teaching tactic, a crossover project, where an Explore explainer or other visual fits in a pathway, or a limit on subject or worldview; who it suits is child-development's, whether it stuck mastery-assessment's, what draws him in motivation's, how the tutor talks with him tutor-dialogue's, a boy making something of his own, on screen or on the bench, maker-learning's, whether a physical build is a good build maker's, how a picture teaches visual-teaching's, how a visual is woven into one learning moment visual-weaving's, how a 3D scene is built and runs three-js's, how an animation is timed motion-graphics', whether a fact is right, or how a subject is taught, the subject experts' (science-accuracy, mathematics, philosophy, history-geography, storytelling-writing, money-entrepreneurship, art-music)"
 altitude: [concept, plan]
 reads: ["agent-library:references/charter.md", "kids-ed:README.md", "kids-ed:kit/README.md", "kids-ed:docs/design/BB-2026-11-11-ed-explainer-home.md"]
-version: 0.4.0
+version: 0.5.0
 status: active
 ---
 
