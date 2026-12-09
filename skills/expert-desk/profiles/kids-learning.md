@@ -16,7 +16,9 @@ limits Charles wrote; Charles can see what each boy did.
 **Severity**
 - *blocks the goal*: ~ a wrong fact or wrong answer shown to a boy; content outside
   Charles's written limits; a transcript or progress he cannot see; real money spent
-  without his own okay.
+  without his own okay; a reset, hint or release valve that removes the hard part of a
+  skill (Charles, 2026-12-09: "growth there can't be short circuted"; EB-707, team note
+  EB-710, confirmed EB-711).
 - *improves the plan*: ~ ties the work closer to the class or the boy's level; removes
   a step Charles has to do by hand.
 - *noted*: everything else.
