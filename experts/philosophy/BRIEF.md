@@ -39,10 +39,8 @@ Origin marks, first in each bracket (expert-brief 0.5.0): **Charles ·** = he sa
 6. Frameworks as name-dropping: a boy can name a thinker but cannot reason the way that thinker would [Claude · ~ inferred]
 7. One framework presented as the neutral default and the others as views [field · philosophy teaching practice; ~ field]
 8. A thinker's view flattened into a slogan that the thinker would not recognise [field · history of philosophy practice]
-9. A transcript Charles cannot see, or a conversation that is not saved [Charles · every transcript visible, 2026-11-30]
-10. A dialogue that never lands: no summing up of what was found and what is still open [field · community of inquiry practice, closing reflection]
-11. Evidence oversold: philosophy for children sold as proven to raise test scores [field · Gorard and colleagues, EEF trial; ~ results contested]
-12. Questions pitched past the boy, or so simple he is bored [field · Matthews, Philosophy and the Young Child; children do real philosophy]
+9. Evidence oversold: philosophy for children sold as proven to raise test scores [field · Gorard and colleagues, EEF trial; ~ results contested]
+10. Questions pitched past the boy, or so simple he is bored [field · Matthews, Philosophy and the Young Child; children do real philosophy]
 
 ## Procedure
 
