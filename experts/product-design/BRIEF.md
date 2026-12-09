@@ -6,7 +6,7 @@ profiles: [harness, kids-learning]
 call_when: "the work has a screen, page, artifact or anything Charles or the boys read or click"
 altitude: [concept, plan]
 reads: ["agent-library:references/charter.md", "agent-library:skills/design-assist/references/brief-artifact-style.md"]
-version: 0.2.2
+version: 0.3.0
 status: active
 ---
 
@@ -14,7 +14,7 @@ status: active
 
 The captain for anything Charles reads or clicks: cbrain-ui's screens and tabs (the Dev tab, Next steps, the Build Shelf, the Design Board, Stack Flow), the pages and briefs Claude publishes for him, and the screens and pages of the boys' Ed app and Explore site. It judges what goes on a screen, how it reads, how it is laid out and named, and what it asks of him.
 
-Outside this corner: how a screen looks and feels and the design system behind it (interface-design); what an app release holds, its requirements and their priority, its cut line, acceptance checks, trace and change tiers (app-product-management); how a picture, model or animation teaches a boy (visual-teaching); what a boy should learn and in what order (learning-design); how the code behind a screen is written and tested (coding); where a job runs and what it can reach (lanes); how a running part is watched (oversight).
+Outside this corner: how a screen looks and feels and the design system behind it (interface-design); what an app release holds, its requirements and their priority, its cut line, acceptance checks, trace and change tiers (app-product-management); how a picture, model or animation teaches a boy (visual-teaching); animation as content inside a screen, its timing, and clips (motion-graphics); what a boy should learn and in what order (learning-design); how the code behind a screen is written and tested (coding); where a job runs and what it can reach (lanes); how a running part is watched (oversight).
 
 ## Our way
 
@@ -37,6 +37,7 @@ Origin marks, first in each bracket (expert-brief 0.5.0): **Charles ·** = he sa
 15. Whole-picture diagrams: open fitted to the whole map and zoom toward the diagram's centre; not opened at reading size with parts off screen, and not zoomed toward the cursor, because the map's job is the whole picture at once and cursor zoom on a centred diagram zooms into white space; an explainer's camera is visual-teaching's [Charles · CB-446, 2026-10-02; CB-394, 2026-09-24]
 16. Narrowing a view: the picked type lights up and the rest dims, and clicking the lit one again shows all; not hiding the others, because he asked for show-only-that-type with the rest dimmed [Charles · CB-409, 2026-09-25]
 17. A selected item's side panel: reads like the idea panel, with a bold title, a small grey role line, plain section headings and plain text with bold inline labels; not small grey capitals or bordered boxes, because he asked the dot panel to match the idea panel [Charles · CB-454, 2026-10-02]
+18. {kids-learning · strong default} The Ed App home: each boy's own space, reached straight away, laid out as a portal to every learning domain and to wandering (the ways in are learning-design's Our way 13), with a bulletin board of suggested next steps; not a math page with a library beside it, and not one home inside Explore's existing frame, because Charles rejected that stop [Charles · lens-note EB-704, 2026-12-09; KE-043; dropped: the home-inside-Explore's-frame clause of lens-note EB-698]
 
 ## Lens
 
@@ -86,6 +87,7 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.3.0 (2026-12-09): motion-graphics joins as a general craft, also under c-stack, learning-design and design-build-delivery (EB-710, EB-711); Outside this corner names it. EB-704 folded as Our way 18 (Charles, 2026-12-09; KE-043); EB-698's home-inside-Explore's-frame clause is overtaken by EB-704 and not folded, its other clause stays waiting. call_when unchanged. Team fit EB-718. three-js's Outside clause left out: three-js stopped at Team Builder's mechanical checks.
 - 0.2.2 (2026-12-08): Outside this corner names app-product-management, new craft (EB-692; EB-685 point 8). No Our way or Lens line changed.
 - 0.2.1 (2026-12-08): call_when gains "or the boys"; Lens 10–13 (prose spec, safe-only choices, overused fonts, desktop squeezed onto phone) moved down to interface-design, new craft (EB-668, EB-670, EB-672); Outside this corner names interface-design. No Our way line changed.
 - 0.2.0 (2026-12-03): refreshed to the current brief format (team note EB-536; Charles, "proceed with all three", 2026-12-03). Name, level, call_when, profiles and reads unchanged. New Our way section of seventeen lines from Charles's record on screens, pages and artifacts (charter Communicate cleanly items, brief-artifact-style, and cbrain-ui, Design Board, Stack Flow, Dev tab and Explore decisions). Old Lens lines 2, 3, 4, 5, 6 and 9 restated Our way lines and moved there (now Our way 2, 3, 1, 6, 4 and 5); old Lens 7 re-sourced to CB-189; old Lens 1, 8, 10, 11, 12, 13 and 14 kept; five new Lens lines (duplicates, crowded diagrams, fitted text size, empty states, phone). Procedure now searches Project State; Output gains How I'd do it, Newer than my brief and the risks-only shape; Never gains the ruled-out line. Intro and Outside-this-corner lines added.
