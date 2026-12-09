@@ -11,7 +11,7 @@
 - Sycophancy: a model matching what the user seems to want over what is true; in a tutor, praise or agreement unearned.
 - Wait time: the pause after a question (wait time 1) and after his answer (wait time 2) (Rowe).
 - Hint abuse / gaming: using hints or the system to reach the answer without thinking (Aleven and Koedinger; Baker).
-- Attention hill climb: a named stretch of sustained effort the tutor announces and coaches; graded on attention-grit's rubric.
+- Attention hill climb: a named stretch of sustained effort, named and coached on attention-grit's rules and graded on its rubric.
 - Visual reset: an on-the-spot visual the tutor calls when attention drops, after which the same question resumes (visual-weaving makes it).
 - Block / Defer / Lens: Charles's three modes for a topic: the tutor does not engage; routes it to Dad and Mom; engages from his stated view.
 - Transcript / summary: the whole conversation, and the per-boy digest of what he is learning, how he is thinking and what comes next.
