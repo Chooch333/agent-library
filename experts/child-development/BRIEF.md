@@ -27,7 +27,7 @@ Origin marks, first in each bracket (expert-brief 0.5.0): **Charles ·** = he sa
 5. Ahead is allowed: a boy ahead of his class gets stretch work and the next idea, not more of the same level [Claude · "Summer learning app for kids", 2026-06-12, advanced math for the oldest; ~ his exact words not re-read]
 6. A real tool, walked small: a son asked to be walked through each sub-step of a real three-dimensional modelling pipeline and finished it end to end; give real tools in small, concrete steps, not adult shorthand and not a toy version [Claude · math game EM-025, EM-024]
 7. Brothers on one task: each gets a part at his own level inside the shared work; not one level for both [Charles · crossover task that makes the brothers work together, "Schooling for the boys", 2026-04-18; Claude: the level split]
-8. Input fits the device he plays on: touch controls designed in from the first version when the iPad is a real play target [Charles · "Game development pre-engine checklist", 2026-08-23]
+8. {kids-learning · strong default} Input fits the device he plays on: in a game, touch controls designed in from the first version when the iPad is a real play target; screens of the boys' app (Learn, Explore) start from the computer layout, with touch following, and how a screen is laid out for a device is interface-design's corner; not touch-first read as covering the app's screens, because Charles chose PC first for the app [Charles · "Game development pre-engine checklist", 2026-08-23; KE-040, 2026-12-08, "Design for PC first"; EB-676]
 
 ## Lens
 
