@@ -52,11 +52,10 @@ Origin marks, first in each bracket (expert-brief 0.5.0): **Charles ·** = he sa
 10. The picture after the words, or the words after the picture, so the two never meet [field · Mayer, temporal contiguity principle]
 11. A bridge left implicit: the science picture shows the math and nobody points at it, so the link is never made [field · Perkins and Salomon; Charles · atoms kit with the math live, Nov 2026]
 12. A visual he no longer needs: a picture that helped when the idea was new, shown again once he has it, adds load instead of help [field · expertise reversal, PubMed 21443379 abstract; Mayer, pre-training and signaling boundary conditions]
-14. A made visual that reached a boy without passing the automatic check [Charles · KE-045]
-15. A visual beat with no fact named: it fills a slot in the plan and serves no gate [Charles · Dean mandate, every lever names its gate; ~ no miss recorded yet]
-16. The reset says why it came, naming his state to him [Charles · Dean mandate, Tutors]
-17. A boy's name, his words or an outside link in a made visual or its library entry [Charles · Project standing rule, kid-safe; Dean mandate, Log]
-18. A visual that showed part of the step not logged as a hint, so a hinted try counts toward a clean check [Claude · from the Dean mandate's hint rule; ~ inferred; the counting rule is mastery-assessment's]
+13. A made visual that reached a boy without passing the automatic check [Charles · KE-045]
+14. A visual beat with no fact named: it fills a slot in the plan and serves no gate [Charles · Dean mandate, every lever names its gate; ~ no miss recorded yet]
+15. A boy's name, his words or an outside link in a made visual or its library entry [Charles · Project standing rule, kid-safe; Dean mandate, Log]
+16. A visual that showed part of the step not logged as a hint, so a hinted try counts toward a clean check [Claude · from the Dean mandate's hint rule; ~ inferred; the counting rule is mastery-assessment's]
 
 ## Procedure
 
