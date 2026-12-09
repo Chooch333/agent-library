@@ -3,10 +3,10 @@ name: motivation
 level: craft
 under: learning-design
 profiles: [kids-learning]
-call_when: "the work has to keep a boy wanting to come back for the learning itself: what hooks him, how a subject is opened so he is curious first, what choice he gets, how a game or reward sits next to the learning, what a loss or a fail costs him, or how his own ideas get into the work; whether he learned it is mastery-assessment's, how a game plays is game design's"
+call_when: "the work has to keep a boy wanting to come back for the learning itself: what hooks him, how a subject is opened so he is curious first, what choice he gets, how wandering sits beside the subjects, what counts as his progress, completion and achievements, how a game or reward sits next to the learning, what a loss or a fail costs him, or how his own ideas get into the work; whether he learned it is mastery-assessment's, how a game plays is game design's, a curiosity reset inside a learning moment visual-weaving's (what), how the tutor talks tutor-dialogue's, how progress looks on a screen interface-design's"
 altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:references/charter.md"]
-version: 0.1.1
+version: 0.2.0
 status: active
 ---
 
@@ -20,13 +20,14 @@ Outside this corner: what he should learn (learning-design); whether it stuck (m
 
 Origin marks, first in each bracket (expert-brief 0.5.0): **Charles ·** = he said or decided it. **Claude ·** = Claude's judgment, not yet his. **field ·** = settled practice in the field where his record is silent. Sources are chats in Charles's "Ed App." project unless named otherwise; EM- IDs are decisions on the math game's project on Project State.
 
-1. Note what he leans into: watch which topics and moves a boy is drawn to and feed that back into his path [Charles · "Summer learning app for kids", 2026-06-12]
-2. Walk with him: the tutor goes alongside him through the work, not ahead of him handing out answers [Charles · "Summer learning app for kids", 2026-06-12]
-3. One prompt, many paths: a single open prompt he can run with, not a checklist of tasks [Charles · "Schooling for the boys", 2026-04-18]
-4. Rewards are second: list reward options for Charles to choose from, never forced into a pathway, and never above the learning [Charles · "Schooling for the boys", 2026-04-18 and 2026-04-19]
-5. Learning is the power: in a game, the math is the weapon, and a harder problem hits harder; not math as a toll gate before the fun [Charles · math game EM-005]
-6. His ideas in: the boys' own designs, characters and questions go into the work, and they see them there [Claude · math game EM-025; ~ his words not quoted]
-7. Building is motivating: a son learning the real stack is part of the goal, not a side effect [Charles · "Game development pre-engine checklist", 2026-08-23]
+1. Note what he leans into: watch which topics and moves a boy is drawn to and feed that back into his path, recorded as his actions only (which explainers he opens, which choices he picks), tied to the player he picked, never his words; his words live only in the gated transcript (tutor-dialogue Our way 16) [Charles · "Summer learning app for kids", 2026-06-12; Claude · lens-note EB-696, actions only; Dean mandate, Log]
+2. One prompt, many paths: a single open prompt he can run with, not a checklist of tasks [Charles · "Schooling for the boys", 2026-04-18]
+3. Rewards are second: list reward options for Charles to choose from, never forced into a pathway, and never above the learning [Charles · "Schooling for the boys", 2026-04-18 and 2026-04-19]
+4. Learning is the power: in a game, the math is the weapon, and a harder problem hits harder; not math as a toll gate before the fun [Charles · math game EM-005]
+5. His ideas in: the boys' own designs, characters and questions go into the work, and they see them there [Claude · math game EM-025; ~ his words not quoted]
+6. Building is motivating: a son learning the real stack is part of the goal, not a side effect [Charles · "Game development pre-engine checklist", 2026-08-23]
+7. {kids-learning · strong default} Wandering: open, non-subject exploring is one of the ways in beside the subjects, never a reward unlocked by finishing work; the bulletin board suggests next steps from what he leans into (Our way 1), and the Discovery Log keeps what he explored, as actions [Charles · KE-043 and lens-note EB-704, 2026-12-09: "They may want to randomly explore random things. Maybe there would be a bulletin board with suggested next steps"; "Summer learning app for kids", Discovery Log, per kids-ed note "Ed App vision from earlier chats"; Claude: "a door, not a reward", EB-706; the bulletin board is the Dean's job, its screen product-design's]
+8. {kids-learning · strong default} Progress and achievements: a boy sees his progress, what he has completed and his achievements; an achievement marks a mastered skill or a finished real piece of work; beside the standing rules (no streaks, no points for showing up, no comparing brothers, no pay for learning, the check never pays arcade coins), not replaced by "the reward is the work itself" alone; how it looks is interface-design's (its Our way 8) [Charles · lens-note EB-705, 2026-12-09: "there should be something that denotes progress, and completion/achievements"; standing rules, KE-044; Claude: what an achievement marks, EB-706]
 
 ## Lens
 
@@ -78,5 +79,6 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.2.0 (2026-12-09): Ed App learning environment team (EB-710; Charles confirmed EB-711; team fit EB-718). Our way 1 folds lens-note EB-696 (what he leans into is recorded as actions only; his words live only in the gated transcript); Our way 2 (walk with him) moves to tutor-dialogue Our way 4 with its source; new lines on wandering (from EB-704 and KE-043) and on progress, completion and achievements (folds EB-705); Our way renumbered. call_when names wandering, progress and achievements, and hands a reset's visual to visual-weaving and the tutor's talk to tutor-dialogue. Left out because their crafts stopped at Team Builder's mechanical checks: the maker-learning pointers on Our way 6 and 7 (now 5 and 6), Lens 9's attention-grit narrowing, and the call_when clauses "attention-grit's (when) and" and "a widget he makes maker-learning's".
 - 0.1.1 (2026-11-30): the math game's Project State slug, which carries a son's first name, replaced by "math game" (public repo; operator-design seat on the Dean draft).
 - 0.1.0 (2026-11-30): new craft under learning-design (Ed app expert team proposal; Charles confirmed the seats and said go, 2026-11-30). Our way from "Schooling for the boys", "Summer learning app for kids", "Game development pre-engine checklist", the Sky Islands brief and math game EM-005, EM-009, EM-025. Narrowed to curiosity over rewards, per Charles on 2026-11-30.
