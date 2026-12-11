@@ -43,7 +43,7 @@ Not Never: MIT licence, runs locally, nothing unsafe. *Published.* The packages 
 **Now** (Inferred):
 - Fold the run history the harness already keeps (Actions runs, night-run outcomes) into per-step failure and time figures, as the talk does for tool calls.
 
-**Later:** the night run picks a retry, a lighter model or a stop-and-ask per step from that history, and approvals move from single steps to the plan for steps with a clean record (Inferred).
+**Later:** the Stack Repairer picks retry, fix or hand-back for a red dot from that workflow's own history. It re-runs known passing faults (the outside-service asset jobs, runner hiccups, cold deploys) under a cap on how often it asks, and saves repair sessions for failures new to that step. The evaluator's rules come from lessons Project State already holds, plus the list of which workflows are checks. Once the night run writes one event per step (the agent-event-ledger row), the same fold covers night-run steps. A step with a long clean record could then be tried on a lighter model, with its usage measured (the agent-usage-habits row). Approvals already sit at the plan, not the single call (R&D Report), so nothing here loosens a gate; the most it does is suggest a stop-and-ask for a step whose record has turned bad (Inferred).
 
 **Cannot:**
 - Change how claude.ai or Claude Code pick models or temperature per tool call; those are set by the product, not by us. *Assumed.*
