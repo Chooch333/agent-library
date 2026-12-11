@@ -59,7 +59,7 @@ The harness mostly fixes the system. Of 22 correction-shaped decisions on total-
 
 ## 03 Experiment parameters
 
-We pulled every decision added on total-harness in 30 days, picked the ones that are corrections or standing rules, and searched Charles's repos for each decision's ID.
+We pulled every decision added on total-harness in 30 days, picked the ones that are corrections or standing rules, and searched the harness's repos for each decision's ID.
 
 **Test input:** Project State `get_activity`, project total-harness, decisions added 2026-11-11 to 2026-12-11 (83 rows, read-only); GitHub code search `"<ID>" user:Chooch333` for each picked decision (Tested).
 
