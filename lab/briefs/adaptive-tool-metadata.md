@@ -6,7 +6,6 @@ tools: [adaptive-mcp]
 brief_url: ""
 draft: false
 mode: unattended
-scout: pending
 ---
 
 # Self-Tuning Tool Use - Adaptive MCP (learned tool metadata)
