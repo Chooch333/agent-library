@@ -137,6 +137,6 @@ arch-renders, game-dev, family-arcade, maker-build, revit-model-states: not this
 - Slide notes: https://ai.engineer/talks/zCJtYuqwm7E-coding-agents-dont-scale-themselves-neither-do
 - Tessl pricing: https://tessl.io/pricing (as read by the brief, 2026-12-11; not re-read).
 - Project State, total-harness decisions added 2026-11-11 to 2026-12-11 (read 2026-12-11).
-- GitHub code search across Charles's repos for the 22 decision IDs (read 2026-12-11).
+- GitHub code search across the harness's repos for the 22 decision IDs (read 2026-12-11).
 - agent-library `skills/tech-review/SKILL.md` changelog 0.6.0 (TH-195).
 - Not tested hands-on beyond the records: touches per build, replay, Tessl (reasons in section 03).
