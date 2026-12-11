@@ -63,7 +63,7 @@ We pulled every decision added on total-harness in 30 days, picked the ones that
 
 **Test input:** Project State `get_activity`, project total-harness, decisions added 2026-11-11 to 2026-12-11 (83 rows, read-only); GitHub code search `"<ID>" user:Chooch333` for each picked decision (Tested).
 
-**The test:** sort the 83 decisions into build choices (left out) and correction-shaped decisions (22): 7 whose source names a correction, the step-in scorer's backstop or a "Held" rule, and 15 standing rules Charles set in a chat. For each of the 22, a hit in a skill, reference, expert or operator file counts as "landed in the system".
+**The test:** sort the 83 decisions into build choices (left out) and correction-shaped decisions (22): 7 whose source names a correction, the step-in scorer's backstop or a "Held" rule, and 15 standing rules the owner set in a chat. For each of the 22, a hit in a skill, reference, expert or operator file counts as "landed in the system".
 
 **Capabilities tested:** practice 1 (fix the system) against the harness's records; the repeat-correction case.
 
