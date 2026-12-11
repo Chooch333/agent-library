@@ -91,7 +91,7 @@ We pulled every decision added on total-harness in 30 days, picked the ones that
 - **Cost:** \$0
 - **Quality:** 16 of 22 landed in a shared file. Explicit corrections: 2 of 7 (TH-675 in `experts/services`, TH-236 in `experts/product-design`); not found: TH-674, TH-676, TH-717, TH-719, TH-268. Standing rules: 14 of 15 (TH-715, TH-711, TH-692, TH-653, TH-645, TH-624, TH-625, TH-295, TH-288, TH-256, TH-250, TH-230, TH-229, TH-198 found in skills such as `night-run`, `tech-review`, `tech-discovery`, `game-maker`, `workflow`, `references/harness-moves.md`, `operators/harness-pathfinder/MANDATE.md` and several expert briefs); not found: TH-691. TH-674 and TH-676 repeat TH-195, already in `skills/tech-review` 0.6.0 (Tested).
 - **Verdict:** Shelf
-- **Verdict note:** Practice; mostly followed for rules Charles sets, weakly for corrections caught after the fact. Come back when correction decisions name the file they changed and the Inspector flags repeats.
+- **Verdict note:** Practice; mostly followed for rules the owner sets, weakly for corrections caught after the fact. Come back when correction decisions name the file they changed and the Inspector flags repeats.
 
 ## 05 Use cases
 
