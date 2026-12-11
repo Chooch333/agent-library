@@ -48,7 +48,7 @@ The harness mostly fixes the system. Of 22 correction-shaped decisions on total-
 
 ### Inputs the workflow must supply
 
-- Corrections recorded as decisions with their source naming them (done today for step-in scorer and "Charles's correction" records).
+- Corrections recorded as decisions with their source naming them (done today for step-in scorer and owner-correction records).
 - The rule or file each correction changed, named on the decision (missing today).
 
 ### Harness the Total Harness project needs to build
