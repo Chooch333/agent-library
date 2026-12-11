@@ -18,4 +18,5 @@ could_unlock: "Afterward you could ship each skill or rule fix with evidence tha
 inferred: [verdict, verdict_note, come_back_when, blocks, gives, needs_beside, waits_on, stack_parts, reusable_idea, could_unlock]
 ---
 ## Verdict history
+- 2026-12-11 · Shelf (practice; 16 of 22 corrections and rules landed in a shared file) · Tested: 30 days of total-harness decisions read and each correction-shaped one searched for in the shared skills (14 of 15 standing rules landed, 2 of 7 after-the-fact corrections, two repeats of an existing rule) (fixing-the-system-agent-enablement report)
 - 2026-12-11 · Shelf · Discovery, unattended (agent-enablement)
