@@ -6,7 +6,7 @@ verdict_note: "practice; only the agent-level parts apply to a one-person harnes
 come_back_when: "maybe, when the harness has a with-and-without check for a skill change (b17), or a second person or team starts sharing the harness's skills so the team and platform levels apply"
 blocks: [6, 16, 17]
 brief: agent-enablement
-report: ""
+report: fixing-the-system-agent-enablement
 reviewed: 2026-12-11
 draft: false
 gives: [a human-touches-per-build count, a fix-the-system habit for corrections, a retro on the system after each cycle, a rule for routing well-scoped work to agents]
