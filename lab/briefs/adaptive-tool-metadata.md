@@ -58,7 +58,7 @@ Not Never: MIT licence, runs locally, nothing unsafe. *Published.* The packages 
 | Project | github.com/kemalelmizan/adaptive-mcp, site adaptivemcp.dev; TypeScript; 180 commits on main, 6 stars, 0 forks, 1 open issue; status "experimental… the API may shift before 1.0" | Published |
 | Licence and price | MIT, free | Published |
 | Runs with no screen | Yes: local libraries; a quickstart feeds calls through the loop and prints the derived YAML. Needs Node 22+ and pnpm 11+, built from source | Published |
-| Tech Scout | Not seated in this catch-up run; `could_unlock` left empty, `scout: pending` | — |
+| Tech Scout | Seated in a later night's catch-up (Tech Scout, full, 2026-12-11); `could_unlock` filled on the shelf row | — |
 
 ## What else does this job
 
