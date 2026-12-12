@@ -73,7 +73,7 @@ Not Never: free, nothing to install. *Assumed.*
 | Talk | "Build the Workshop Before the Software Factory", AI Engineer Code 2026, reported 2026-11-26 | Published |
 | Licence and price | A practice: free. Pi: open source on GitHub (badlogic/pi-mono) | Published |
 | Runs with no screen | Yes: habits and scripts | Assumed |
-| Tech Scout | Not seated in this catch-up run; `could_unlock` left empty, `scout: pending` | — |
+| Tech Scout | Seated 2026-12-12 (night catch-up, full mode): could_unlock and the Later line filled, all Inferred | — |
 
 ## What else does this job
 
