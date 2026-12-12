@@ -6,7 +6,6 @@ tools: [workshop-before-factory]
 brief_url: ""
 draft: false
 mode: unattended
-scout: pending
 ---
 
 # Attention-Paced Building - Workshop Before the Software Factory
