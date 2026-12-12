@@ -56,7 +56,10 @@ Not Never: free, nothing to install. *Assumed.*
 - Count, for the harness's own skills and repos, how many were started and how many are kept up, as he did for his repositories.
 - A short "what I did" page from long builds before they verify, so the person can judge without reading code.
 
-**Later:** night runs that suspend and resume a long task instead of restarting it the next night; a script-driven step that sorts many items cheaply (Inferred).
+**Later** (Inferred; Tech Scout):
+- A long job that waits on something slow (a full-size render, a reply, later a print) parks at that step and picks up there when the wait ends, instead of a later night re-running it from the top. Joins the durable-run pattern with overnight-runner and night-builds, the wake lines night-run step 6c reads from project-state (an event-only line waits today; nothing fires events yet), agent-event-ledger (one event per step as the resume point), b03 and s10. First: something fires events for event-only wake lines, and the night run writes one event per step. *Inferred.*
+- Each month the Inspector's walk names which skills are kept up, which sit untouched and which keep drawing corrections, and the idle ones are kept, merged or retired, so each session loads fewer skills and the night's usage stretches further. Joins this row's started-vs-kept-up count with agent-enablement's human-touches count, inspector, agent-library, project-state (correction decisions) and agent-usage-habits (load only the skills a job needs). First: the count runs in the Inspector's walk (this row's when). *Inferred.*
+- Left out: code mode with cheap classifiers sorting many items in one script. It waits on a night session that can start a lighter-model helper (agent-usage-habits' measured week), and a classifier on a paid model is a new meter for c-stack. *Inferred.*
 
 **Cannot:**
 - Make the models pace themselves: the pacing is the person's and the harness's job. *Assumed.*
