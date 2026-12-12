@@ -1,11 +1,11 @@
 ---
 name: maker-build
-version: 0.2.0
+version: 0.3.0
 status: draft
 triggers: ["New build:" at the start of a message, in any chat, mid-chat included]
 dependencies: [expert-desk, tech-discovery, tech-review]
 owner: Charles
-updated: 2026-12-09
+updated: 2026-12-12
 source: The maker lab speed run (infrastructure: Claude Doc "Maker Lab: infrastructure plan", Project State plan b38ca5f6 on total-harness), walked on its first build, the Automated Herb Garden. Charles, 2026-12-09: "Create a skill to run this maker design workflow in the future." and "the speed run was the effort in making the infrastructure decision that allow Maker-Build's design workflows to happen. That workflow ends with a guide."
 requires: [references/project-state.md, references/thread-checkin.md]
 wiring:
@@ -48,9 +48,9 @@ The first reply, before anything is written:
 | 3 | Design choices | For each real design fork: how each option works in two plain sentences, what fails, the cost difference worked from priced parts, growth to more units | He picks; the loser is kept in the doc as the alternate | Picks |
 | 4 | Wiring and parts together | The pin plan and the parts, settled as one thing; the Electronics expert reviews it (Expert Desk, mode B) | The review is back and applied | — |
 | 5 | Containers and layout | Buy or print per item, a pick, why, what is still unknown; footprint in inches; growth; the Fabrication expert reviews it | Footprint checked against the space he has | Confirms the space |
-| 6 | Shopping list | One table: for / product (linked) / store / each / qty / line / how the page was read. Totals per store. Bench tools he lacks. Doubts, each closed or named | Every line opened and read; arithmetic re-added | Orders |
+| 6 | Shopping list | One table: for / product (linked) / store / each / qty / line / how the page was read, with a second store wherever one sells the same part. Totals per store. Doubts, each closed or named. Ordinary bench tools are assumed owned (below) | Every line opened and read; arithmetic re-added | Orders |
 | 7 | Tools to prove | Each tool the guide will need: new tech gets an R&D setup with its opening line; ordinary tech Claude tests itself | Each tool has an owner and a fallback | Runs the R&D chats when it suits |
-| 8 | Program and print files | The board's program, written to be read; each printed part drawn in code, with STL and STEP files sent to him | Program compiled, or marked plainly "not compiled"; each part valid and inside the printer's bed | Prints |
+| 8 | Program and print files | The board's program, written to be read, and built into a ready-to-load file for the guide's Upload to board button; each printed part drawn in code, with STL and 3MF files | Program compiled and the ready-to-load file built, or marked plainly "not compiled"; each part valid (watertight) and inside the printer's bed | Prints |
 | 9 | The guide | An artifact page that installs on the PC as an app: one step per screen, a check after each step, an "it's not working" branch, the program inside it, a Claude line that knows the step on screen | Published; every wiring line in it matches the reviewed pin plan; anything untested is labelled in the guide | Installs it |
 | 10 | Hand-off | The build record in the kids' repo; the decision logged; the card updated | Below | — |
 
@@ -83,11 +83,24 @@ Stages 8 and 9 start the moment the list is final. Parts ship while they are mad
 - Claude does not order anything. He orders.
 
 ## The guide
-- One self-contained HTML page, published as an artifact, with the `desktop` capability (so it installs as an app from the Claude desktop app) and the `sample` capability (the Claude line). Its own install button, its own icon.
+**Every guide opens with two pages, in this order** (Charles, 2026-12-12: "two new pages a cover page that has a picture of the final build that's just like a simple graphic that Claude creates ... And then the second page ... all of the hardware that needs to get purchased with a link on where to purchase them. Multiple links if possible ... a list of the tools that are needed ... assume that I have those tools. That's typical. From now on. And then lastly, anything that needs to get 3D printed ... describe what it is and then provide a 3D print file as an option."):
+1. **Cover.** A simple picture of the finished build that Claude draws (SVG in the page), the build's name and one line on what it does.
+2. **What you need**, in three parts:
+   - *Parts to buy*: every part with its product, how many, and buy links, two or more stores wherever the part is sold in more than one; the price and the date the links were checked; a sold-out first store is said, with the in-stock link named. Containers too. A total.
+   - *Tools*: ordinary bench tools (screwdrivers, pliers, wire stripper, cutters, multimeter, drill, safety glasses, the 3D printer, a PC with Chrome or Edge) are assumed owned. List them plainly, with no buy links. A tool that is not ordinary bench kit goes under Parts to buy instead.
+   - *Parts to 3D print*: each part described in a sentence with its size, how to print it (material, orientation, supports), and its files on the page: an **Open in Bambu Studio** button and a **Download STL** button. Parts planned but not drawn are listed as "later" with the stopgap.
+
+**Open in Bambu Studio** (Charles, 2026-12-12: "the guide and the Maker app ... can also kind of hot link, quick link to the Bamboo Studio app to commence printing"). The button sends the part's 3MF to Bambu Studio on the PC, ready to slice. Bambu Studio opens a link only to a file at a public web address, and only 3MF: `bambustudio://open?file=<url, encoded>` on Windows, `bambustudioopen://<url, encoded>` on Mac (read from third-party integrations, Dec 12; not yet tried on his PC). Until a build's files have a public address, the button saves the 3MF, which opens in Bambu Studio by double-click. Putting files at a public address is his yes.
+
+**Upload to board** (Charles, 2026-12-12: "let's assume that it's possible, and that we design the guide in that way"). The programming step is a button in the guide, not the Arduino IDE: ESP Web Tools (Web Serial, Chrome or Edge) loads the ready-to-load program the build ships with, in the fewest clicks. A Connect button then shows the board's messages in a box on the page, and every letter command in later steps is a button that sends it. The button shows only when the ready-to-load file is in the guide. The Arduino IDE way, with a Copy the program button, stays in the step as the fallback, and the step says plainly whether the upload has been tried on a real board.
+
+**One folder per build.** Everything a guide needs sits with it, self-contained (page, pictures, program file, print files), so one Maker app can later read every build's guide from GitHub.
+
+- One self-contained HTML page, published as an artifact, with the `desktop` capability (so it installs as an app from the Claude desktop app), the `sample` capability (the Claude line), and `downloads` and `assets` for the print files. Its own install button, its own icon.
 - Every step is in the page's HTML, so it reads whole with scripts off; the script shows one step at a time and remembers the step and the ticks on that PC.
 - Help fades: full help on the first unit, a comparison table on the second, a few lines on the third.
 - The Claude line sends the step on screen, the pin plan and the question, and is told to answer for a parent and children at a bench.
-- No outside links in the guide. Name a site in words when a step needs one.
+- No outside links in the steps. Name a site in words when a step needs one. The What you need page is the exception: its buy links are the point of it.
 - A guide nobody has built from says so at the top.
 - Installing it on the PC is the release step for a maker guide. It replaces "Publish" for maker guides only.
 
@@ -106,7 +119,7 @@ The build is done when:
 - the shopping list is final and he has it;
 - the alternate design, if any, is written up;
 - each tool has a verdict or an R&D setup;
-- the program and the print files exist and he has them;
+- the program and the print files (STL and 3MF) exist and he has them;
 - the guide is published and he has the link;
 - one decision on `kids-ed` records the design he chose, tagged `charles-directed` and `maker-lab`.
 
@@ -119,5 +132,6 @@ Follows `references/thread-checkin.md`.
 - Closes when: the guide is published and handed over (closed_how "guide published"), or he parks the build (closed_how "parked")
 
 ## Changelog
+- 0.3.0 (2026-12-12) — Charles's decisions on the herb garden guide: every guide opens with a Claude-drawn cover and a What you need page (parts with buy links from several stores, tools assumed owned with no buy links, 3D prints described with their files); the programming step is an in-guide Upload to board button with the Arduino IDE as fallback; each print gets an Open in Bambu Studio button (3MF), download as fallback; one self-contained folder per build for a future Maker app. Stage 6 no longer lists bench tools to buy; stage 8 adds the ready-to-load program and 3MF files.
 - 0.2.0 (2026-12-09) — Charles's correction (kids-ed decision "Maker lab: the speed run is the infrastructure; a maker build is its own thing and ends with a guide"): the workflow ends with the guide, not the shopping list. Added stages 8 (program and print files) and 9 (the guide), the guide's shape, where a build is saved, the two-scopes rule, and "never call a build finished without the guide". Not yet reviewed by an expert or run cold on a second build.
 - 0.1.0 (2026-12-09) — First version, written from the Automated Herb Garden run at Charles's ask.
