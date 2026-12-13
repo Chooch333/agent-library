@@ -18,4 +18,5 @@ could_unlock: "Afterward you could have an event in an outside app (a reply, a n
 inferred: [verdict, verdict_note, come_back_when, blocks, gives, needs_beside, waits_on, stack_parts, reusable_idea, could_unlock]
 ---
 ## Verdict history
+- 2026-12-13 · Shelf (the stack's own timers and MCP doors already do the job) · Tested: the Next Gen Zap code shape run locally with Zapier's MIT durable library (steps once, retry, approval stop, mid-run fix) and the SDK CLI installed with no sign-in; hosted Zap not run, needs a sign-in (scheduled-jobs-zapier-next-gen-zaps report)
 - 2026-12-13 · Shelf · Discovery, unattended (zapier-next-gen-zaps)
