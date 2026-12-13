@@ -18,4 +18,5 @@ could_unlock: "Afterward you could catch a correction that keeps coming back but
 inferred: [verdict, verdict_note, come_back_when, blocks, gives, needs_beside, waits_on, stack_parts, reusable_idea, could_unlock]
 ---
 ## Verdict history
+- 2026-12-13 · Shelf (pattern works by hand; hosted API reads only Managed Agents sessions) · Tested: a hand-built pass over the 57 public skill files found 16 candidate cross-skill repeats, 9 true on a hand read, and one Project State caveat copied 10 times in 6 skills but missing from the shared reference, at $0; plus the SDK's dream and memory methods inspected with no key (memory-curation-dreaming report)
 - 2026-12-12 · Shelf · Discovery, unattended (agent-memory-dreaming)
