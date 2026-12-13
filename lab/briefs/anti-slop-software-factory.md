@@ -78,7 +78,7 @@ Not Never: free, nothing to install, nothing unsafe. *Assumed.* Not more than Sh
 | Licence and price | Ideas are free. Anti Slop rules: MIT, copied into the repo (no npm package); its README now recommends Cloudflare's oxlint config instead | Published |
 | Runs with no screen | Yes: everything is files, scripts and checks | Assumed |
 | Newness | Practice from late 2026; the manifesto and benchmark data were released the week of the talk | Published |
-| Tech Scout | Not seated in this catch-up run; `could_unlock` left empty, `scout: pending` | — |
+| Tech Scout | Seated 2026-12-13 (night catch-up, full mode): could_unlock and the Later line filled, all Inferred | — |
 
 ## What else does this job
 
