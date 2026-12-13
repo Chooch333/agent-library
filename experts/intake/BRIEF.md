@@ -6,7 +6,7 @@ profiles: [harness]
 call_when: "the work brings outside content in (feeds, videos, email, shared posts, web pages or paid members sites) or changes how it is fetched, who reads it on which bill, or its size and cost limits"
 altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:references/charter.md", "cbrain:concepts/stack-map.md (flow_nodes: rss-feeds, youtube, yt-relay, shared-posts, post-reader, nightly-loader, collector, video-reader, email-watcher, subscriptions)", "agent-library:skills/post-reader/SKILL.md"]
-version: 0.1.11
+version: 0.1.12
 status: active
 ---
 
@@ -44,7 +44,7 @@ The path from an outside source to a read item: how it is fetched, who reads it 
 3. A feed link with an anchor (#) fetched as a page: the whole cumulative page comes back instead of the one entry [WG-105; WG-101]
 4. A collector's label believed over the text: the item was stamped "truncated" when its text was never cut [WG-104; WG-101]
 5. A selection loop that stops at the first item over a cap: one oversized item holds every older item behind it, night after night [WG-108]
-6. Collection outpacing reading: the to-do list grows faster than the reader's per-run cap drains it [WG-101; ~ no standing rule sets the two rates against each other]
+6. Collection outpacing reading: the to-do list grows faster than the reader's per-run cap drains it; and a queue is not draining just because the night filed something: the proof is the waiting count and the oldest date both moving [WG-101; lesson CB-926; ~ no standing rule sets the two rates against each other; EB-796]
 7. A to-do step switched off by hand: items are saved with no to-do entry, so they are never read while the reader logs quiet runs [CB-562; WG-154; WG-176]
 8. A sign-in wall, a "post unavailable" page or bare site chrome taken as the item's content [post-reader 2b]
 9. A video post counted as read when only its caption was [post-reader 2d-2e; WG-189]
@@ -97,6 +97,7 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.1.12 (2026-12-13): folded EB-796 (proved: lesson CB-926; Lens 6 widened in place with its first half only: draining shows only when the waiting count and the oldest date both move; the merged-queue age-alarm half is oversight's, its Lens 5) (Expert CE). EB-797 left waiting: it repeats graph-engineering's Lens 6, folded there this run from EB-809, and is to be routed as a duplicate, not folded here. EB-392 left waiting: it carries two expert tags (change review EB-858). Sweep: the fold removes no claim; the second pass found no line that cannot be followed with it.
 - 0.1.11 (2026-11-30): folded EB-487 (proved: CB-842 and CB-848, Charles 2026-11-29, a shared post's first look needs no chat and a note can switch it off, into Our way 11, origin mark moves to Charles; CB-846 and the scheduled task list read 2026-11-30, the Post Reader is the first step of the once-a-day World Graph Reader task, into Our way 1; CB-725 and CB-807, fetch is free only on one TinyFish rate and the wallet holds money, into Our way 3). The note's stale post-reader step 4, "R&D inbox" wording and stack-map post-reader dot are not brief lines and are not written here (Expert CE).
 - 0.1.10 (2026-11-29): folded EB-365 (proved: CB-738 and CB-739, Charles 2026-11-23; Our way 1 takes email reading onto the plan, Our way 12 cites his forward-only words, Our way 20 names the per-source fetch step and the shared steps after it, Our way 8 makes a failure recoverable by its cause; Our way 13's handful of sites was already met by CB-785, and the X saved-posts pull is undecided, so no line), EB-363 (proved: CB-725, the failed OpenAI items re-read, and CB-739; Lens 10 rewritten in place; its origin-mark point for Our way 12 is overtaken by CB-738; its free-per-page point is c-stack's Lens 21; its preview and status-lag points land as ~ Lens 19 and 20), EB-456 (Expert CE). EB-392 left waiting: it carries two expert tags.
 - 0.1.9 (2026-11-27): Our way 2 narrowed: paid subscriptions and investing sources stay in the subscription-content store and never go on the Collector's list (INV-001; Build 92, CB-811). `reads` names the new Subscriptions dot, which replaced the Members-site worker under github-mcp. Edit by Build 92 (BB-2026-11-25-subscription-fetchers, step 11).
