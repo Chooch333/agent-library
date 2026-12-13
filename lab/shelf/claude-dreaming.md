@@ -6,8 +6,8 @@ verdict_note: "technique worth copying by hand; hosted Dreams API is a research 
 come_back_when: "test run: a hand-built pass over a batch of the stack's own records (correction decisions, lessons, night notes) against one memory target, proposals only; the hosted Dreams API only once the sessions it would read run on Managed Agents, access is granted and there is a yes to its token cost"
 blocks: [2, 6, 15, 16]
 brief: agent-memory-dreaming
-report: ""
-reviewed: 2026-12-12
+report: memory-curation-dreaming
+reviewed: 2026-12-13
 draft: false
 gives: [a cleaned copy of a memory store, patterns seen across many sessions, proposed memory changes with example sessions and counts, a version history of every memory change]
 needs_beside: [a batch of session records or transcripts, a memory store kept as plain files, a review step before a new store is used]
