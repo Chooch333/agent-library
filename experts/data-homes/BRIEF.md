@@ -6,7 +6,7 @@ profiles: [harness]
 call_when: "the work decides where a kind of data lives or is read from — cbrain pages, the Supabase index, Project State, the world-graph and its mirror, repo files, Storage — or keeps, rebuilds or removes a copy of it"
 altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:AGENT.md (Disambiguation rules)", "cbrain:concepts/stack-map.md (flow_nodes cbrain-pages, cbrain-index, project-state, world-graph, graph-mirror)", "cbrain:contracts/SCHEMA.md"]
-version: 0.1.8
+version: 0.1.9
 status: active
 ---
 
@@ -47,7 +47,7 @@ Which store holds each kind of data, where readers read it from, and how copies 
 10. A write designed before its read path is read end to end: a table nothing reads is a shelf, and a status filter turns a status change into a disappearance [CB-189]
 11. A fact removed from its home but left in its copies: the index, the mirror, embeddings, run logs and git history [CB-505]
 12. A naming scheme (group id, slug, separator) never run end to end, so it ships a value the store rejects [WG-052]
-13. ~ A copy's delete step that treats "could not find the source" as "the source is gone" (a check that failed to load, a lookup on the wrong path, a missing marker) deletes live data, and a recheck that uses the same lookup agrees with it; an unknown answer should keep the row [gbrain v0.60.511.0; gbrain v0.60.497.0; ~ cbrain rebuild.ts orphan sweep has this shape, no miss seen yet; EB-117]
+13. ~ A copy's delete step that treats "could not find the source" as "the source is gone" (a check that failed to load, a lookup on the wrong path, a missing marker, a slug missing from one read or a narrower one-off read) deletes live data, and a recheck that uses the same lookup agrees with it: cbrain's search rebuild hid a page that was never in the repo, and now hides only pages it once synced from a file. A delete acts only on positive evidence that the source removed the item (a commit that deleted the file), an unknown answer keeps the row, a run that would remove more than a set share of the copy writes nothing and says why, and the delete re-checks the condition its read used, or a write landing between the read and the delete is hidden until its next sync [gbrain v0.60.511.0; gbrain v0.60.497.0; lesson CB-925; plan 9c121175, succeeded; CB-940; gbrain v0.60.768.0, v0.60.751.0 and v0.60.786.0, https://github.com/garrytan/gbrain/releases/tag/v0.60.768.0; ~ the evidence rule and the share brake are gbrain's, untried in cbrain; EB-117; EB-791; EB-743]
 14. ~ A write that reaches its home through a queue or outbox counted as saved when its status stops at sent or pushed; it is done only when the home marks it applied, since the consumer may be gone or the commit stranded; and the opposite case: a write that runs again after it already landed (a retried job, or a request re-sent after its job row was pruned) must be refused by a key saved in the same transaction as the write, or it writes the old body over newer edits; whether world-graph refuses an already-applied package was not checked [gbrain v0.60.524.0 release notes; CB-543; EB-222; gbrain v0.60.613.0 and v0.60.610.0, https://github.com/garrytan/gbrain/releases/tag/v0.60.613.0; EB-221; EB-601]
 15. ~ A dormant second database, holding tables made from emails months ago with no Project State record behind it, taken as a home for a new source; it is a stale copy nothing updates, not a home [EB-396, read 2026-11-25]
 16. ~ A swap that retires the old copy and publishes the new one goes through even when the new copy does not cover the whole source, so a cleanup that races the write leaves readers nothing rather than something stale; the swap itself refuses a partial copy [gbrain v0.60.562.0, https://github.com/garrytan/gbrain/releases/tag/v0.60.562.0; EB-451]
@@ -91,6 +91,7 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.1.9 (2026-12-13): folded EB-791 (Lens 13 rewritten in place: positive evidence before a delete and a brake on a large share; its "no miss seen yet" goes, since lesson CB-925 is a real miss, fixed by plan 9c121175), EB-743 (the delete that does not re-check its read's condition, as a clause of Lens 13, no counts) (Expert CE). EB-743's ask to confirm the revision from this corner is an action, not a brief line (change review EB-858). Sweep: "no miss seen yet" stands in no other active brief; the second pass found no line that cannot be followed with Lens 13.
 - 0.1.8 (2026-12-06): folded EB-601 (Lens 14 gains the replayed-write case in place), EB-491 (new Lens 19) (Expert CE). EB-491's open question on the Stack Advisor's shown-marker is a judgment nobody has made yet, not a brief line (change review EB-643).
 - 0.1.7 (2026-11-29): folded EB-451, EB-452, EB-453 (Expert CE).
 - 0.1.6 (2026-11-26): folded EB-396 (proved: INV-001 and CB-785, Charles; CB-790 and CB-791, the subscriptions design; new Our way 16, none replaced). Its finding of a dormant second database lands as ~ Lens 15, without the names or the project ref (Expert CE).
