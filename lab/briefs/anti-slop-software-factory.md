@@ -60,7 +60,10 @@ Not Never: free, nothing to install, nothing unsafe. *Assumed.* Not more than Sh
 - A checklist for the build machine's own skills: which of the twelve the night builds and checker already follow, and which they skip.
 - A rule set aimed at agent habits (not style) for the TypeScript repos the night builds touch.
 
-**Later:** a measured "codebase health over time" number for the repos the night builds change most, so slow decay shows before it hurts (Inferred).
+**Later** (Inferred; Tech Scout):
+- A night build on any Vercel-hosted code repo is stopped by its own typed checks before anyone uses it, and a failing check comes back the same night as a revision instead of a broken app. Joins this practice's back pressure (typecheck in each repo's `prebuild`, the pattern cbrain-ui-app already runs since Build 79, plus an agent-habit rule set as warnings) with night-builds and overnight-runner (step 5 logs a red deploy; step 5a revises and never leaves it red), checker, family-arcade, kids-ed and project-state-mcp, s07 and b06. First: those repos get typecheck scripts, and the night run's deploy check names more Vercel projects than cbrain-ui. *Inferred.*
+- Slow decay in the code shows on the stack map before it hurts: each night build records the rule set's warning count for the repo it changed, and a dot turns amber when a repo's count keeps climbing. Joins the rule set with night-builds, stack-inspector, cbrain-ui-app (the stack map), agent-event-ledger (one record per build step), s10 and b15. First: one repo carries the rule set, and the count is written where stack-inspector reads. *Inferred.*
+- Left out: a review share by stakes (a sample of night-build diffs shown to Charles); decision CB-792 and the charter keep checking by use, so it waits until decay shows. *Inferred.*
 
 **Cannot:**
 - Buy it. The talk's own point is that verification is yours to define. *Published.*
