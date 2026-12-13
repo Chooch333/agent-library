@@ -6,7 +6,7 @@ verdict_note: "the stack's own timers and MCP doors already do the job"
 come_back_when: "a chat or night job needs an app the stack has no door for, or keeping the stack's own timed jobs and their repairs becomes the bottleneck; then a free-plan test run built from a chat, and Charles's yes to $19.99/month only if adopted"
 blocks: [5, 15, 19]
 brief: zapier-next-gen-zaps
-report: ""
+report: scheduled-jobs-zapier-next-gen-zaps
 reviewed: 2026-12-13
 draft: false
 gives: [hosted scheduled and event-driven jobs, one MCP door to 10000+ apps, step-level run history with retries, proposed fixes when a step fails]
