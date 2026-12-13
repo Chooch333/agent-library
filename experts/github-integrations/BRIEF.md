@@ -7,7 +7,7 @@ call_when: "the work runs, changes, dispatches or chains a GitHub Actions workfl
 altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:references/gotchas.md", "cbrain:concepts/stack-map.md (lanes: github-action; world-graph and github-mcp dots)", "agent-library:skills/checkpoint-deploy/SKILL.md", "agent-library:skills/wire-new-app/SKILL.md"]
 sources: ["https://docs.github.com/en/actions/writing-workflows/choosing-what-your-workflow-does/control-the-concurrency-of-workflows-and-jobs", "https://docs.github.com/en/actions/writing-workflows/choosing-when-your-workflow-runs/events-that-trigger-workflows", "https://docs.github.com/en/actions/managing-workflow-runs-and-deployments/managing-workflow-runs/skipping-workflow-runs"]
-version: 0.2.6
+version: 0.2.7
 status: active
 ---
 
@@ -54,6 +54,7 @@ GitHub used as a worker and as a store: workflows, dispatch, concurrency, branch
 15. ~ A self-hosted runner on Windows installed as a service when its job needs a desktop window or the graphics card; the setup in use is one repo, a login-start shortcut and Idle on the repo's Runners page as the sign of life, and the service limit is assumed, not tested here [GitHub docs, adding self-hosted runners, read 2026-11-09; TH-154; EB-170]
 16. Self-hosted runner minutes assumed to be billed or to draw down the included minutes: GitHub's billing page lists them as free and outside included usage, a per-minute fee was announced and then postponed, so the page is re-read before a design leans on it [GitHub Actions billing docs and changelog of 2025-12-16, read 2026-11-09; EB-171]
 17. ~ A graph writer that commits a growing SQLite or other binary file reaches GitHub's hard per-file size limit: the push is refused and the whole run's output is stranded, a re-run fails the same way, and a vacuum won't help when the rows are real; look for tables appended every run and put a size guard before the push [CB-598; plan 9d921c44, succeeded; EB-587]
+18. ~ A lock or release marked with a git tag from a cloud chat session: the session's git proxy refuses the tag, so a lock that rests on it was never made; the locked state is kept as a frozen branch with its commit recorded in the job's index [arch-renders commit 34bfd46, 2026-11-16; arch-render parts/option-folders.md, locks as base branches, read 2026-12-13; ~ one job's report; EB-652]
 
 ## Procedure
 
@@ -91,6 +92,7 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.2.7 (2026-12-13): folded EB-652 (new Lens 18, the job's name left out since the repo is public) (Expert CE). Sweep: the fold removes no claim; the second pass found no line that cannot be followed with it.
 - 0.2.6 (2026-12-06): folded EB-587 (proved: plan 9d921c44 succeeded, lesson CB-598; new Lens 17), EB-588 (Lens 1 widened in place to a green run whose step swallowed an error) (Expert CE). Sweep: the fold removes no claim; the second pass found no line that cannot be followed with Lens 17.
 - 0.2.5 (2026-12-03): header only: `reads:` split per expert-brief 0.7.0: 3 outside pages to sources (already distilled into Our way and Lens; not fetched on a review seat). No Our way or Lens line changed. Charles, 2026-12-03: "Yes, go ahead. Proceed."
 - 0.2.4 (2026-11-15): folded EB-210 (proved: world-graph nightly.yml read, WG-233, Build 72), EB-157 (proved: yt-relay workflows and vercel.json read, Build 72), EB-197 (proved: TH-219), EB-191 (proved: github-mcp-server route.ts read; C-J-261) (Expert CE). Our way 2 now agrees with intake Our way 9, which never said the video step waits for a hand run.
