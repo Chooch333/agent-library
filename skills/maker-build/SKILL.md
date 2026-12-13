@@ -24,7 +24,7 @@ wiring:
 ## What
 Takes one build from Charles's maker list (cbrain `projects/gemini-builds.md`) or a new idea and carries it to the end: what version one is, how it works, the wiring, the containers, a shopping list of real parts he can order, the board's program, the printed-part files, and **the guide**. The guide is the product. A build is not done until the guide is published and he can install it on the PC.
 
-The builds are for Charles and his sons, built together. All have electronics.
+The builds are for Charles and his sons, built together. Most have electronics. A build can also be software only (Charles, 2026-12-12: "I want just the software ... packaged in the make build container"; kids-ed decision "Family Cookbook: the recipe software is its own maker build"): it keeps the cover, a What you need page written as "Nothing to buy, nothing to print", one folder per build and a `build.json` with `kind: "software"`, `parts: []`, `prints: []`; stages 4-8, Upload to board, Bambu and the shop rules don't apply; a hardware build that serves it is marked `addon_of`. Example: `docs/maker/builds/family-cookbook/`.
 
 **Two scopes, never mixed** (Charles, 2026-12-09). The *speed run* was the one-time work that set up the maker lab: the experts, this skill, the shop rules, the tools to prove, where things are saved. A *maker build* is one run of this skill on one project. A build's doc is titled "Maker build: <name>", never "Speed run". A build that finds a gap in the lab (a tool that fails, a missing rule) fixes it here or in the lab's records, not in the build's doc.
 
