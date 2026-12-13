@@ -7,7 +7,7 @@ call_when: "the work writes, restructures or reviews code in any of Charles's re
 altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:references/charter.md", "agent-library:skills/build/SKILL.md (Build execution — tool-first)", "agent-library:skills/orchestrate-build/SKILL.md (step 6; Standing rules: No browser tests)", "agent-library:skills/execute-build-task/SKILL.md (Worker rules)", "agent-library:skills/game-maker/SKILL.md (sections 1–2, 9.1–9.2)", "cbrain:services/package.json", "cbrain:services/tsconfig.json", "cbrain:.github/workflows/services-test.yml", "cbrain-ui:package.json (ref review)", "family-arcade:package.json", "family-arcade:kit/README.md", "world-graph:requirements.txt"]
 sources: ["https://code.claude.com/docs/en/plugins/code-intelligence"]
-version: 0.1.11
+version: 0.1.12
 status: active
 ---
 
@@ -62,6 +62,7 @@ Outside this corner: hosting, deploy settings and keys (services); how a commit 
 20. ~ A fix whose live check meets no case it would act on proves only that nothing happened; the proof is a pair of unit tests, one case that must trigger and one look-alike that must not, the look-alike taken from a real near-miss in the data [stack_repairs c21db76e, e84a1fb5; plan 68308a57 Directive 2; world-graph pipeline/test_feed_pull.py; EB-470]
 21. ~ A connector commit to a deployed TypeScript file that does not compile on its own (a use landed before its import, or one file's edit split across commits) breaks the running service until the next commit lands, and a cron can keep running on an earlier deploy that finished building later, so each commit must work alone; commit order itself is github-integrations' Our way 11 [plan 35fe302d; CB-877; CB-878; CB-879; CB-822; WG-241; F-088; ~ which skill should hold the rule is skill-authoring's call; EB-501]
 22. ~ A build in a session that cannot clone proves its change on a scratch copy with signature-only stubs and a skipped test, and that proof stands while the repo's own typecheck and tests at the head never run; the chat-workspace route of Our way 15 is where they get run [plan e3e4e463; CB-870; ~ whether a later session has run them was not checked; EB-524]
+23. A strict parser on a value a model wrote (a date, a verdict word) refuses a near-form the model keeps producing, and where the load is all-or-nothing the whole item is dropped while the job stays green; the reading side accepts the near-forms it can map (a bare year or a year and month to its first day, an unparseable date to no date) and its test uses the real value it refused; the loader case is graph-engineering's Lens 6 [lesson CB-942; CB-570; world-graph ca7ef12; EB-814]
 
 ## Procedure
 
@@ -99,6 +100,7 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.1.12 (2026-12-13): folded EB-814 (proved: lesson CB-942 and its fix, world-graph ca7ef12; new Lens 23, worded for any value a model writes, with no literal value, pointing to graph-engineering's Lens 6 for the loader case) (Expert CE). Sweep: the fold removes no claim; the second pass found no line that cannot be followed with it.
 - 0.1.11 (2026-12-09): three-js lands as a craft and the maker lab team joins (EB-720; team fit EB-727, which carries the three edits team fit EB-718 left waiting). Outside names three-js for 3D scene craft and which Three.js version a kit pins, and hands a maker build's board program to electronics and a code-drawn part's shape to fabrication; call_when gains the same out-clauses; Our way 4 drops the arcade kit's fixed Three.js version sentence (three-js's Our way 11 holds it). Built by Team Builder team mode.
 - 0.1.10 (2026-12-06): folded EB-534 (proved: CB-794 and CB-792, Charles 2026-11-25; Our way 5 drops "Charles tests what he sees from a What to check list", which lanes' Our way 10 already holds), EB-481 (proved: CB-870, Charles 2026-11-30, and skills/build 1.6.0 tool-first 5; Our way 15 rewritten in place: clone, install, check, then push; its "no copy of the repo" reason goes), EB-501, EB-524 (new Lens 21 and 22) (Expert CE). Our way 5 and 15 take {general · best practice · Inferred} and keep their Charles mark. EB-524's to-do (run cbrain's typecheck and tests at the head from a workspace) and EB-501's question of which skill holds the commit rule are not brief lines (change review EB-643). Sweep: "What to check list" and "no copy of the repo" stand in no other active brief (lanes Our way 10 and product-design Our way 5 already agree); the second pass on coding Our way 16, github-integrations Our way 10, 11 and 17 and lanes Our way 16 found no line that cannot be followed with Our way 5 and 15.
 - 0.1.9 (2026-12-03): header only: `reads:` split per expert-brief 0.7.0: 1 outside pages to sources (already distilled into Our way and Lens; not fetched on a review seat). No Our way or Lens line changed. Charles, 2026-12-03: "Yes, go ahead. Proceed."
