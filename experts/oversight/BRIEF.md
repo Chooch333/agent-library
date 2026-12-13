@@ -6,7 +6,7 @@ profiles: [harness]
 call_when: "the work adds, removes or re-routes a running part (where or how often it runs), or decides how one is checked, how its failure or a wait on Charles reaches him, or what each run leaves behind to show it ran"
 altitude: [plan: risks-only, implementation: full]
 reads: ["cbrain:concepts/stack-map.md (## Stack Flow; flow_nodes stack-inspector, stack-repairer, email-approval-gate; each dot's ops.check)", "agent-library:skills/stack-repairer/SKILL.md", "agent-library:references/thread-checkin.md"]
-version: 0.1.11
+version: 0.1.12
 status: active
 ---
 
@@ -67,6 +67,7 @@ How a running part is watched and how Charles hears about it: its Stack Flow dot
 29. ~ A grade that can only be green or still red, so a fix whose real effect has not been seen yet is graded green, and the caveat sits in evidence text the recap and the size-up never read [stack_repairs c21db76e, 66dd6fd5; skills/stack-repairer step 7, "(back to green)"; EB-460]
 30. ~ A check that searches a fixed number of recent commits for an old event flips on its own as the repo grows: the Archivist dot went red with nothing new failing on a busy map-edit day; the search starts from the oldest end of the window or from a dated bound [lesson CB-882; plan e3e4e463, succeeded; EB-608]
 31. ~ A build that changes a part leaves the stack map's lines about it on other dots stale (another dot's version note, a starts line), because its revision rounds and their instructions cover only the part's own entry, and the leftover reaches no seat [plan d75ab1a3; CB-856; CB-857; both lines still stale on cbrain concepts/stack-map.md, read 2026-12-06; EB-490]
+32. A re-run taken as the harmless bottom rung of the fix ladder (Our way 7) can itself hide data: the Stack Repairer's prescribed search rebuild for an unsearchable page soft-deleted a page that had no repo file, taking it off the Projects tab; the grade reads what the re-run removed (the rebuild's orphan count), not only the dot turning green; the rebuild has since been fixed to hide only pages it once synced from a file [lesson CB-925; plan 9c121175, succeeded; CB-938; CB-940; EB-803]
 
 ## Procedure
 
@@ -104,6 +105,7 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.1.12 (2026-12-13): folded EB-803 (proved: lesson CB-925 and plan 9c121175, succeeded; new Lens 32, saying the orphan delete has since been fixed) (Expert CE). Not a brief line: its precondition that a re-run first checks the page has a repo file belongs in the Stack Repairer skill (change review EB-858). EB-741 left waiting: its fix is an edit to the Stack Repairer skill, and Lens 31 already holds the risk. Sweep: the fold removes no claim; the second pass found no line that cannot be followed with it.
 - 0.1.11 (2026-12-06): folded EB-609 (proved: plan 2ae8a937 succeeded and skills/design-assist 0.9.2, the start note filed before the helper; lesson CB-705; Our way 14 gains the start marker in place, {harness · best practice · Inferred} from the note), EB-608 (proved: plan e3e4e463 succeeded, lesson CB-882; new Lens 30), EB-490 (new Lens 31) (Expert CE). EB-490's two stale stack-map lines are a map fix, not a brief line (change review EB-643). Sweep: these folds remove no claim; the second pass found no line that cannot be followed with Our way 14.
 - 0.1.10 (2026-11-29): folded EB-388 (proved: plan 5ef27f57 succeeded, with the map check in scope; Lens 24 rewritten in place), EB-350 and EB-403 (into Lens 24, whose sources are not Charles's), EB-367, EB-405, EB-412, EB-416, EB-460 (Expert CE). EB-416's first point is c-stack's line (its Lens 26); EB-403's map-row and recap-count points are stack-map items, not brief lines. EB-411 routed to Charles: it would add an Our way line with no record behind it.
 - 0.1.9 (2026-11-26): folded EB-390 (proved: CB-784, Charles 2026-11-25; CB-792 for not-checked with a reason and no follow-up brief; new Our way 17, none replaced) (Expert CE).
