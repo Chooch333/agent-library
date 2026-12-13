@@ -6,7 +6,6 @@ tools: [anti-slop-factory-practices]
 brief_url: ""
 draft: false
 mode: unattended
-scout: pending
 ---
 
 # Unattended Builds Without Slop - 12 Factor Factories (anti-slop practices)
