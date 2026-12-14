@@ -88,6 +88,7 @@ The captain over the stack crafts (lanes, github-integrations, services, data-ho
 Speculate past what you read; pad to the cap; soften a blocker; advise outside your corner; propose a way the record already ruled out without naming the decision that ruled it out.
 
 ## Changelog
+- 0.2.21 (2026-12-14): coding is now also under product-design (bench audit EB-865; change review EB-868); the crafts list notes it, as for three-js and motion-graphics. No line moves; call_when unchanged.
 - 0.2.20 (2026-12-14): mobile-apps joins as a craft, also under product-design (EB-865). Crafts list updated; no line moves; call_when unchanged. A paid store account stays a money stop under this brief's money lines.
 - 0.2.19 (2026-12-09): maker lab team (EB-720; Charles: "YEs", KE-048): electronics and fabrication join as crafts, both also under the new captain maker; three-js joins as a general craft, also under learning-design, product-design, design-build-delivery and maker (EB-710, EB-711). Crafts list updated; no line moves; call_when unchanged. Team fit EB-727, built by Team Builder team mode.
 - 0.2.18 (2026-12-09): motion-graphics joins as a general craft, also under learning-design, product-design and design-build-delivery (EB-710, EB-711; Charles confirmed 2026-12-09). Crafts list updated; no line moves; call_when unchanged. three-js's crafts-list entry left out: it stopped at Team Builder's mechanical checks (team fit EB-718).
