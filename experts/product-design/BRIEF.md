@@ -6,7 +6,7 @@ profiles: [harness, kids-learning, maker, apps]
 call_when: "the work has a screen, page, artifact or anything Charles or the boys read or click"
 altitude: [concept, plan]
 reads: ["agent-library:references/charter.md", "agent-library:skills/design-assist/references/brief-artifact-style.md"]
-version: 0.3.3
+version: 0.3.4
 status: active
 ---
 
@@ -14,7 +14,7 @@ status: active
 
 The captain for anything Charles reads or clicks: cbrain-ui's screens and tabs (the Dev tab, Next steps, the Build Shelf, the Design Board, Stack Flow), the pages and briefs Claude publishes for him, and the screens and pages of the boys' Ed app and Explore site. It judges what goes on a screen, how it reads, how it is laid out and named, and what it asks of him.
 
-Outside this corner: how a screen looks and feels and the design system behind it (interface-design); what an app release holds, its requirements and their priority, its cut line, acceptance checks, trace and change tiers (app-product-management); how a picture, model or animation teaches a boy (visual-teaching); how a 3D scene inside a page is built and how fast it runs (three-js); animation as content inside a screen, its timing, and clips (motion-graphics); what a boy should learn and in what order (learning-design); how the code behind a screen is written and tested (coding); where a job runs and what it can reach (lanes); how a running part is watched (oversight); whether a maker lab build is worth making, its parts and order of work (maker); how an app installs on a phone or computer and what the phone lets it do: sharing into it, notifications, its health and motion data, working with no signal, store accounts and test distribution (mobile-apps).
+Outside this corner: how a screen looks and feels and the design system behind it (interface-design); what an app release holds, its requirements and their priority, its cut line, acceptance checks, trace and change tiers (app-product-management); how a picture, model or animation teaches a boy (visual-teaching); how a 3D scene inside a page is built and how fast it runs (three-js); animation as content inside a screen, its timing, and clips (motion-graphics); what a boy should learn and in what order (learning-design); how the code behind a screen is written and tested (coding); where a job runs and what it can reach (lanes); how a running part is watched (oversight); whether a maker lab build is worth making, its parts and order of work (maker); how an app installs on a phone or computer and what the phone lets it do: sharing into it, notifications, its health and motion data, working with no signal, store accounts and test distribution (mobile-apps); what an exercise is, whether it leans to strength or to mobility, whether it repeats one already in a collection, and how a short workout is built from it (workout-curation).
 
 ## Our way
 
@@ -87,6 +87,7 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.3.4 (2026-12-14): Outside this corner names workout-curation, a new craft grown on the spot, homed under this captain until a health and fitness captain exists (EB-866). No Our way or Lens line changed; call_when unchanged.
 - 0.3.3 (2026-12-14): profiles adds apps, the new card for the app-building division (websites, web apps and phone apps Charles builds), with this brief in its captains_default beside c-stack (EB-865; Team Builder step 4). No line moves; call_when unchanged.
 - 0.3.2 (2026-12-14): Outside this corner names mobile-apps, a new craft grown on the spot, also under c-stack (EB-865). No Our way or Lens line changed; call_when unchanged.
 - 0.3.1 (2026-12-09): maker lab team (EB-720; KE-048). Outside this corner names three-js (now landed as a general craft, also under this captain) and the new captain maker; `profiles` gains maker (a default captain on the new maker card). call_when unchanged; no line moves. Team fit EB-727, built by Team Builder team mode.
