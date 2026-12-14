@@ -97,6 +97,12 @@ Read `references/charter.md` before the first step.
       From the fetched text only. Hashtag-only names, passing
       ingredients and things already in the stack stay in `tech`, never
       `subject`. Then set `rd`, testing in this order:
+      0. Vet steer (v0.5.0). A steer whose first word is "Vet" (any
+         case, with or without a colon or period after it, e.g. "Vet",
+         "vet: where did this number come from?") sends the post to fact
+         checking: set `vet` "waiting", `rd` "dropped" with rd_reason
+         "sent to vetting". Its review is the vetting in step 2h, not a
+         tech first look. Charles, 2026-12-14 (RR-004).
       1. Opt-out first. A steer that says he wants no tech review ("no
          tech review", "not tech", "skip R&D", or words to that effect)
          sets rd "dropped" with rd_reason "your note", whatever the
