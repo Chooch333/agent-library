@@ -87,6 +87,7 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.3.2 (2026-12-14): Outside this corner names mobile-apps, a new craft grown on the spot, also under c-stack (EB-865). No Our way or Lens line changed; call_when unchanged.
 - 0.3.1 (2026-12-09): maker lab team (EB-720; KE-048). Outside this corner names three-js (now landed as a general craft, also under this captain) and the new captain maker; `profiles` gains maker (a default captain on the new maker card). call_when unchanged; no line moves. Team fit EB-727, built by Team Builder team mode.
 - 0.3.0 (2026-12-09): motion-graphics joins as a general craft, also under c-stack, learning-design and design-build-delivery (EB-710, EB-711); Outside this corner names it. EB-704 folded as Our way 18 (Charles, 2026-12-09; KE-043); EB-698's home-inside-Explore's-frame clause is overtaken by EB-704 and not folded, its other clause stays waiting. call_when unchanged. Team fit EB-718. three-js's Outside clause left out: three-js stopped at Team Builder's mechanical checks.
 - 0.2.2 (2026-12-08): Outside this corner names app-product-management, new craft (EB-692; EB-685 point 8). No Our way or Lens line changed.
