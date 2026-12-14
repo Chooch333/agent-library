@@ -8,7 +8,7 @@ altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:references/charter.md", "agent-library:skills/screen-maker/SKILL.md", "agent-library:skills/design-reviewer/SKILL.md", "kids-ed:app/globals.css"]
 references: ["agent-library:experts/product-design/BRIEF.md", "agent-library:experts/visual-teaching/BRIEF.md", "agent-library:experts/motivation/BRIEF.md", "agent-library:experts/child-development/BRIEF.md", "kids-ed:components/Learn.tsx", "kids-ed:components/Explore.tsx", "family-arcade:app/globals.css"]
 sources: ["https://www.nngroup.com/articles/children-ux-physical-development/", "https://developers.google.com/building-for-kids/designing-engaging-apps", "https://www.nngroup.com/articles/ten-usability-heuristics/"]
-version: 0.1.3
+version: 0.1.4
 status: active
 ---
 
