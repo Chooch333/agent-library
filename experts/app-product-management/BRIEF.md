@@ -97,4 +97,5 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.1.1 (2026-12-14): profiles adds apps, the new card for the app-building division (EB-865). No line moves; call_when unchanged.
 - 0.1.0 (2026-12-08): grown on the spot (expert-desk 0.10.0, How — grow) for the App Build workflow's product team: Charles approved the workflow (EB-692), and product-design's seat report asked for this craft rather than a stretch of its own brief (EB-685 point 8). Our way from EB-692 (two-tier change control; Stop 1 target scope, Stop 2 locked cut line, trim only), EB-683, EB-685, EB-686, CB-784, CB-792, CB-794, KE-038, TH-085, the charter, skills/checker and the project-folder template, and EB-694 (what an app measures is its domain team's to set; Our way 2); anchors are the Agile Business Consortium's MoSCoW page, Wake's INVEST, Patton's story-map backlog and NN/g's user story mapping. No product-design line moves (none was in this corner). The doing skill is App Build.
