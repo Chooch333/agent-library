@@ -119,6 +119,13 @@ Read `references/charter.md` before the first step.
       posts from there.
    g. Flip the post entry to status "done" with article_id, title,
       media, done_at. Commit, read back.
+   h. Vetting (v0.5.0). After all posts in this run, fetch
+      skills/claim-vetter/SKILL.md from this repo and follow it for
+      posts with `vet` "waiting" (this run's and any left from earlier
+      runs, oldest first, up to its limit). It writes to the cbrain
+      Supabase project (lpeswznkxzeeyiqaewma) with the Supabase
+      connector. If the skill or the Supabase connector is missing,
+      leave `vet` "waiting" and say so in the run note.
 3. If the run is short on time, stop after the post in hand.
 3b. Sites the nightly Action could not read (v0.2.0). Read world-graph
    data/feed_pages.json. For each entry with needs_tinyfish true:
