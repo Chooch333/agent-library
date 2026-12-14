@@ -2,7 +2,7 @@
 name: app-product-management
 level: craft
 under: product-design
-profiles: [harness, kids-learning]
+profiles: [harness, kids-learning, apps]
 call_when: "the work decides what an app release holds and how it is held to it, in any app Charles builds: its requirements and their priority (must, should, could, won't this time), the first release's target scope and locked cut line, how a release is sliced from the site map and flows, the acceptance checks for each release item and the requirement each traces to (the app repo's rubric.md rows and features.json features), the trace from requirement to flow, screen, build item and check, or whether a change mid-run is a patch or structural and which step it goes back to; what goes on a screen and how it reads is product-design's, its look interface-design's, how Claude's work is scored scoring-and-testing's, grading one feature the checker skill's job, shaping one build Design Assist's, what the app is for and what it measures the domain team's"
 altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:references/charter.md", "agent-library:skills/checker/SKILL.md", "agent-library:skills/project-folder/SKILL.md", "agent-library:templates/project-folder/rubric.md", "agent-library:templates/project-folder/features.json"]
