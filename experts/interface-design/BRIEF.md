@@ -97,6 +97,7 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.1.4 (2026-12-14): profiles adds apps, the new card for the app-building division (EB-865). No line moves; call_when unchanged.
 - 0.1.3 (2026-12-14): new Our way 14, which size comes first in an app other than the boys': set per app in its DESIGN.md, phone first where the main job happens on the phone; Our way 3 stays the boys' app's, Charles's KE-040 (bench audit EB-865; change review EB-868: appended rather than set beside Our way 3, its reason no longer rests on EB-692, which is about the look). Screen Maker rule 2 and App Build step 5 and step 10 still write computer first for every app; a per-app switch there is a skill edit, not a brief line. No Lens line changed; call_when unchanged.
 - 0.1.2 (2026-12-13): folded EB-693 (proved: EB-692, Charles 2026-12-08; Our way 6 becomes his call, {general · strong default}, and says later apps do not take the Ed App's look) (Expert CE). Its second half, a look-and-layout discussion with Claude bringing its own suggestions, is a step of the App Build workflow, not this seat's line (change review EB-858). Sweep: the fold removes no claim; the second pass found no line that cannot be followed with Our way 6.
 - 0.1.1 (2026-12-09): call_when and Outside this corner hand animation as content inside a screen (animated math, an explainer's motion, a clip) to motion-graphics, which fills its stub with the Ed App team (EB-710, EB-711; team fit EB-718). Our way 13 (feedback motion) stays this brief's. No line moves.
