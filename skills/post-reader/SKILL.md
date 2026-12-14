@@ -158,8 +158,9 @@ Read `references/charter.md` before the first step.
 5. One Project State note on world-graph (add_note, tag post-reader).
    First line plain English, e.g. "Read 3 shared posts, 1 switched off
    by your note (2 waiting for a first look); 0 failed." — always
-   "N shared posts, M switched off by your note". Then counts and the
-   paths written.
+   "N shared posts, M switched off by your note", and when any post
+   was vetted, "K vetted (V verified, M misleading, F false, U
+   unsupported or unverifiable)". Then counts and the paths written.
 
 ## Progress tracking
 None. This skill finishes in one run and opens no card.
