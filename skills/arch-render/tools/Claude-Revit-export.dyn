@@ -1,0 +1,78 @@
+{
+  "Uuid": "3abdb9b4-f8e4-4d18-9f12-0da7b4f578cb",
+  "IsCustomNode": false,
+  "Description": "Claude Revit export (version 0.3): reads every element's Phase Created and Phase Demolished (host and loaded linked models), every perspective view's camera, and exports one FBX of the whole model. Output in Documents\\claude-export.",
+  "Name": "Claude Revit export",
+  "ElementResolver": {
+    "ResolutionMap": {}
+  },
+  "Inputs": [],
+  "Outputs": [],
+  "Nodes": [
+    {
+      "ConcreteType": "PythonNodeModels.PythonNode, PythonNodeModels",
+      "Code": "# Claude Revit export (Dynamo Player, Revit 2025) - test version 0.3\n# One run writes everything Claude needs for phasing renders, read straight from the model:\n#   elements.csv  - every model element, host and loaded linked models: source, id, category, family, type,\n#                   level, Phase Created, Phase Demolished, design option, material names\n#   phases.json   - the host model's phases in order\n#   links.json    - each loaded linked model and its own phase names\n#   cameras.json  - every perspective 3D view: eye, forward, up, crop box, view phase\n#   geometry.fbx  - the whole model once: phase filter None shows every element of every phase with real\n#                   materials; which phase shows what comes from elements.csv\n#   camera_<view>.fbx - only for a perspective view whose crop region is off (its camera then follows the screen)\n#   log.txt       - what each step did\n# The script adds one temporary 3D view, exports, then deletes it. Nothing else in the model is changed.\n# Output folder: Documents\\claude-export\\<model title>_<date-time>\n# Packaged as a one-node Dynamo graph (CPython3) by build_dyn.py.\n# 0.2: name reads safe under CPython3; view template cleared and phase read back on the export view.\n# 0.3: one geometry export (test 2 showed phase filter None exports every element whatever the view's phase);\n#      linked models' elements and phase names added to the table.\n\nimport clr, os, json, csv, datetime, traceback, re\nclr.AddReference('RevitAPI')\nfrom Autodesk.Revit.DB import *\nclr.AddReference('RevitServices')\nfrom RevitServices.Persistence import DocumentManager\nfrom RevitServices.Transactions import TransactionManager\n\ndoc = DocumentManager.Instance.CurrentDBDocument\nlog = []\n\ndef say(msg):\n    log.append(msg)\n\ndef eid(x):\n    i = x if isinstance(x, ElementId) else x.Id\n    return int(i.Value) if hasattr(i, 'Value') else int(i.IntegerValue)\n\ndef nm(e):\n    if e is None:\n        return ''\n    try:\n        return e.Name\n    except Exception:\n        pass\n    try:\n        return Element.Name.__get__(e)\n    except Exception:\n        pass\n    for bip in (BuiltInParameter.ALL_MODEL_TYPE_NAME, BuiltInParameter.SYMBOL_NAME_PARAM, BuiltInParameter.ELEM_TYPE_PARAM):\n        try:\n            prm = e.get_Parameter(bip)\n            if prm is not None and prm.HasValue:\n                return prm.AsString() or prm.AsValueString() or ''\n        except Exception:\n            pass\n    return ''\n\ndef name_of(id_, d=None):\n    if id_ is None or id_ == ElementId.InvalidElementId:\n        return ''\n    return nm((d or doc).GetElement(id_))\n\ndef safe(s):\n    return re.sub(r'[^A-Za-z0-9 _.-]+', '_', s or '').strip() or 'model'\n\nstamp = datetime.datetime.now().strftime('%Y%m%d-%H%M')\nbase = os.path.join(os.environ.get('USERPROFILE', os.path.expanduser('~')), 'Documents', 'claude-export')\nout_dir = os.path.join(base, safe(doc.Title) + '_' + stamp)\nos.makedirs(out_dir, exist_ok=True)\nsay('Model: ' + doc.Title)\nsay('Revit: ' + doc.Application.VersionNumber + ' build ' + doc.Application.VersionBuild)\n\n# 1. Phases, in project order\nphases = [p for p in doc.Phases]\njson.dump([{'order': i, 'id': eid(p), 'name': nm(p)} for i, p in enumerate(phases)],\n          open(os.path.join(out_dir, 'phases.json'), 'w'), indent=1)\nsay('Phases: ' + ', '.join(nm(p) for p in phases))\n\n# 2. Element table, read straight from the model (host, then each loaded linked model)\ncounts = {'rows': 0, 'bad': 0}\ntally = {}\nfirst_err = []\n\ndef write_elements(w, d, source, link_id):\n    for e in FilteredElementCollector(d).WhereElementIsNotElementType().ToElements():\n        try:\n            cat = e.Category\n            if cat is None or cat.CategoryType != CategoryType.Model or e.ViewSpecific:\n                continue\n            if not e.HasPhases():\n                continue\n            t = d.GetElement(e.GetTypeId())\n            try:\n                fam = t.FamilyName if t is not None else ''\n            except Exception:\n                fam = ''\n            opt = e.DesignOption\n            try:\n                mats = ';'.join(sorted(set(name_of(m, d) for m in e.GetMaterialIds(False))))\n            except Exception:\n                mats = ''\n            pc, pd = name_of(e.CreatedPhaseId, d), name_of(e.DemolishedPhaseId, d)\n            w.writerow([source, link_id, eid(e), e.UniqueId, cat.Name, fam, nm(t), name_of(e.LevelId, d),\n                        pc, pd, nm(opt), opt.IsPrimary if opt is not None else '', mats])\n            counts['rows'] += 1\n            k = (source, pc, pd or '-')\n            tally[k] = tally.get(k, 0) + 1\n        except Exception:\n            counts['bad'] += 1\n            if not first_err:\n                first_err.append(traceback.format_exc())\n\ntry:\n    with open(os.path.join(out_dir, 'elements.csv'), 'w', newline='', encoding='utf-8') as f:\n        w = csv.writer(f)\n        w.writerow(['source', 'link_instance_id', 'element_id', 'unique_id', 'category', 'family', 'type', 'level',\n                    'phase_created', 'phase_demolished', 'design_option', 'design_option_is_primary', 'materials'])\n        write_elements(w, doc, 'host', '')\n        links = []\n        for li in FilteredElementCollector(doc).OfClass(RevitLinkInstance).ToElements():\n            lname = nm(li)\n            try:\n                ld = li.GetLinkDocument()\n            except Exception:\n                ld = None\n            if ld is None:\n                say('Linked model not loaded, skipped: ' + lname)\n                continue\n            links.append({'instance_id': eid(li), 'instance_name': lname, 'title': ld.Title,\n                          'phases': [nm(p) for p in ld.Phases]})\n            write_elements(w, ld, ld.Title, eid(li))\n    json.dump(links, open(os.path.join(out_dir, 'links.json'), 'w'), indent=1)\n    say('Linked models read: %d' % len(links))\n    for l in links:\n        say('  %s: its phases %s' % (l['title'], ', '.join(l['phases'])))\n    if first_err:\n        say('First unreadable element:\\n' + first_err[0])\n    say('Elements written: %d (could not read: %d)' % (counts['rows'], counts['bad']))\n    for (src, pc, pd), n in sorted(tally.items()):\n        say('  %s: created %s / demolished %s: %d' % (src, pc, pd, n))\nexcept Exception:\n    say('Element table FAILED:\\n' + traceback.format_exc())\n\n# 3. Cameras from every perspective 3D view (not templates)\ncams = []\npersp = []\ntry:\n    for v in FilteredElementCollector(doc).OfClass(View3D).ToElements():\n        if v.IsTemplate or not v.IsPerspective:\n            continue\n        o = v.GetOrientation()\n        cb = v.CropBox\n        tf = cb.Transform\n        pt = lambda p: [p.X, p.Y, p.Z]\n        cams.append({'view_id': eid(v), 'name': nm(v), 'units': 'feet (Revit internal)',\n                     'eye': pt(o.EyePosition), 'forward': pt(o.ForwardDirection), 'up': pt(o.UpDirection),\n                     'crop_active': v.CropBoxActive,\n                     'crop_min': pt(cb.Min), 'crop_max': pt(cb.Max),\n                     'crop_origin': pt(tf.Origin), 'crop_basis_x': pt(tf.BasisX),\n                     'crop_basis_y': pt(tf.BasisY), 'crop_basis_z': pt(tf.BasisZ),\n                     'view_phase': name_of(v.get_Parameter(BuiltInParameter.VIEW_PHASE).AsElementId()),\n                     'view_phase_filter': name_of(v.get_Parameter(BuiltInParameter.VIEW_PHASE_FILTER).AsElementId())})\n        if not v.CropBoxActive:\n            persp.append(v)\n            say('  %s: crop region is off, so its camera follows the screen; exporting its FBX too' % nm(v))\n    json.dump(cams, open(os.path.join(out_dir, 'cameras.json'), 'w'), indent=1)\n    say('Perspective views (cameras): %d' % len(cams))\nexcept Exception:\n    say('Cameras FAILED:\\n' + traceback.format_exc())\n\n# 4. One temporary 3D view: last phase, phase filter None (every element of every phase, real materials)\ntemp = []\ntry:\n    vft = next(t for t in FilteredElementCollector(doc).OfClass(ViewFamilyType).ToElements()\n               if t.ViewFamily == ViewFamily.ThreeDimensional)\n    TransactionManager.Instance.EnsureInTransaction(doc)\n    v = View3D.CreateIsometric(doc, vft.Id)\n    try:\n        v.Name = 'claude-export ' + stamp\n    except Exception:\n        pass\n    had_template = name_of(v.ViewTemplateId)\n    v.ViewTemplateId = ElementId.InvalidElementId\n    ok_phase = v.get_Parameter(BuiltInParameter.VIEW_PHASE).Set(phases[-1].Id)\n    ok_filter = v.get_Parameter(BuiltInParameter.VIEW_PHASE_FILTER).Set(ElementId.InvalidElementId)\n    v.DetailLevel = ViewDetailLevel.Fine\n    doc.Regenerate()\n    say('Export view: template cleared (was \"%s\"), phase \"%s\" (%s), filter \"%s\" (%s)'\n        % (had_template or 'none', name_of(v.get_Parameter(BuiltInParameter.VIEW_PHASE).AsElementId()), ok_phase,\n           name_of(v.get_Parameter(BuiltInParameter.VIEW_PHASE_FILTER).AsElementId()) or 'None', ok_filter))\n    temp.append(v)\n    TransactionManager.Instance.TransactionTaskDone()\n    TransactionManager.Instance.ForceCloseTransaction()\nexcept Exception:\n    say('Export view FAILED:\\n' + traceback.format_exc())\n\n# 5. Export: the geometry once, then any crop-off perspective view as Revit exports it\ndef export(view, fname):\n    try:\n        vs = ViewSet()\n        vs.Insert(view)\n        ok = doc.Export(out_dir, fname, vs, FBXExportOptions())\n        fp = os.path.join(out_dir, fname + '.fbx')\n        size = os.path.getsize(fp) if os.path.exists(fp) else 0\n        say('Export %s: %s, %d bytes' % (fname, ok, size))\n    except Exception:\n        say('Export %s FAILED:\\n%s' % (fname, traceback.format_exc()))\n\nfor v in temp:\n    export(v, 'geometry')\nfor v in persp:\n    export(v, 'camera_' + safe(nm(v)))\n\n# 6. Remove the temporary view\ntry:\n    if temp:\n        TransactionManager.Instance.EnsureInTransaction(doc)\n        for v in temp:\n            doc.Delete(v.Id)\n        TransactionManager.Instance.TransactionTaskDone()\n        TransactionManager.Instance.ForceCloseTransaction()\n        say('Temporary view removed')\nexcept Exception:\n    say('Removing the temporary view FAILED (delete the view named claude-export by hand):\\n' + traceback.format_exc())\n\nopen(os.path.join(out_dir, 'log.txt'), 'w').write('\\n'.join(log))\nOUT = 'Done. Send this folder to Claude: ' + out_dir + '\\n\\n' + '\\n'.join(log)\n",
+      "Engine": "CPython3",
+      "EngineName": "CPython3",
+      "VariableInputPorts": true,
+      "Id": "dd81cbb6b92a4fc6833595fda8313829",
+      "NodeType": "PythonScriptNode",
+      "Inputs": [],
+      "Outputs": [
+        {
+          "Id": "25044fd4bfca43158e2dfe4fdad22bed",
+          "Name": "OUT",
+          "Description": "Result of the python script",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Disabled",
+      "Description": "Runs an embedded Python script."
+    }
+  ],
+  "Connectors": [],
+  "Dependencies": [],
+  "NodeLibraryDependencies": [],
+  "Bindings": [],
+  "View": {
+    "Dynamo": {
+      "ScaleFactor": 1.0,
+      "HasRunWithoutCrash": false,
+      "IsVisibleInDynamoLibrary": true,
+      "Version": "3.0.0.0",
+      "RunType": "Manual",
+      "RunPeriod": "1000"
+    },
+    "Camera": {
+      "Name": "Background Preview",
+      "EyeX": -17.0,
+      "EyeY": 24.0,
+      "EyeZ": 50.0,
+      "LookX": 12.0,
+      "LookY": -13.0,
+      "LookZ": -58.0,
+      "UpX": 0.0,
+      "UpY": 1.0,
+      "UpZ": 0.0
+    },
+    "NodeViews": [
+      {
+        "Id": "dd81cbb6b92a4fc6833595fda8313829",
+        "Name": "Claude Revit export",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": true,
+        "Excluded": false,
+        "ShowGeometry": true,
+        "X": 0.0,
+        "Y": 0.0
+      }
+    ],
+    "Annotations": [],
+    "X": 0.0,
+    "Y": 0.0,
+    "Zoom": 1.0
+  }
+}
