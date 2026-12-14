@@ -91,6 +91,7 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.1.10 (2026-12-14): profiles adds apps, the new card for the app-building division (EB-865). No line moves; call_when unchanged.
 - 0.1.9 (2026-12-13): folded EB-791 (Lens 13 rewritten in place: positive evidence before a delete and a brake on a large share; its "no miss seen yet" goes, since lesson CB-925 is a real miss, fixed by plan 9c121175), EB-743 (the delete that does not re-check its read's condition, as a clause of Lens 13, no counts) (Expert CE). EB-743's ask to confirm the revision from this corner is an action, not a brief line (change review EB-858). Sweep: "no miss seen yet" stands in no other active brief; the second pass found no line that cannot be followed with Lens 13.
 - 0.1.8 (2026-12-06): folded EB-601 (Lens 14 gains the replayed-write case in place), EB-491 (new Lens 19) (Expert CE). EB-491's open question on the Stack Advisor's shown-marker is a judgment nobody has made yet, not a brief line (change review EB-643).
 - 0.1.7 (2026-11-29): folded EB-451, EB-452, EB-453 (Expert CE).
