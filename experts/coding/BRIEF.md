@@ -1,7 +1,7 @@
 ---
 name: coding
 level: craft
-under: c-stack
+under: c-stack, product-design
 profiles: [harness, construction]
 call_when: "the work writes, restructures or reviews code in any of Charles's repos, whatever it is for (harness services and MCP servers, cbrain-ui, family apps and games, real-estate and work tools; TypeScript, Python or a one-file HTML game): how the code is split into files, its types and the contracts it reads, its tests, its libraries and their versions, a rename or reshuffle across files, how fast a web page loads, or which checks and coding tools (typecheck, tests, style checker, language server) are used where Claude writes it, and why; which Three.js version a kit pins and why, and how a 3D scene runs, are three-js's; what a maker build's board program does with its pins and timing and how it is loaded are electronics', and the shape and fits of a printed part drawn in code fabrication's"
 altitude: [plan: risks-only, implementation: full]
