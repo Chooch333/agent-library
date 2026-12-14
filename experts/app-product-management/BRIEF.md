@@ -8,7 +8,7 @@ altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:references/charter.md", "agent-library:skills/checker/SKILL.md", "agent-library:skills/project-folder/SKILL.md", "agent-library:templates/project-folder/rubric.md", "agent-library:templates/project-folder/features.json"]
 references: ["agent-library:experts/product-design/BRIEF.md", "agent-library:experts/interface-design/BRIEF.md", "agent-library:experts/scoring-and-testing/BRIEF.md"]
 sources: ["https://www.agilebusiness.org/resource/what-is-moscow-prioritization/", "https://xp123.com/invest-in-good-stories-and-smart-tasks/", "https://www.jpattonassociates.com/the-new-backlog/", "https://www.nngroup.com/articles/user-story-mapping/"]
-version: 0.1.0
+version: 0.1.1
 status: active
 ---
 
