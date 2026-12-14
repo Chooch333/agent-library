@@ -1,10 +1,10 @@
 ---
 name: post-reader
-version: 0.4.0
+version: 0.5.0
 status: draft
 triggers: ["Post Reader run"]
 owner: Charles
-updated: 2026-12-08
+updated: 2026-12-14
 source: BB-2026-10-28-social-post-share (Build 60)
 requires: [references/charter.md, references/project-state.md]
 wiring:
