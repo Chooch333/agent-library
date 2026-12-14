@@ -89,4 +89,5 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.1.1 (2026-12-14): profiles adds apps, the new card for the app-building division, as the research notes asked once the card landed (EB-865, EB-867). No line moves; call_when unchanged.
 - 0.1.0 (2026-12-14): new craft, grown on the spot (expert-desk How — grow), under product-design and c-stack, profiles harness, kids-learning and maker (proposal EB-865; the app-building division's first app is a health and fitness web app and phone app with a phone share intake). Our way from CB-842, CB-848, RR-004 and CB-757 (sharing from the phone through one shortcut and receiver, routed by the note's first word), KE-070 (the installable Maker app and its own install file), KE-069, KE-068, KE-064 and KE-078 (offline copies, the offline queue, steps named not checked), and the charter's money and his-only-clicks gates. Field lines come from WebKit, MDN, web.dev, Capacitor, and Apple and Google developer help, opened 2026-12-14. No captain Lens line moves down; product-design's Outside this corner and c-stack's crafts list name it.
