@@ -2,7 +2,7 @@
 name: interface-design
 level: craft
 under: product-design
-profiles: [harness, kids-learning]
+profiles: [harness, kids-learning, apps]
 call_when: "the work decides how an app screen looks and feels to use, or makes that look, in any app Charles builds: its design system (type, colour, spacing, shape, icons, the parts and their states), how a click, tap, keypress, right or wrong answer, wait or finish is shown and animated, mouse, keyboard and touch handling and target sizes, how a screen holds at computer, tablet and phone size, whether an app's sibling screens look like one family (Learn beside Explore, the arcade's screens, cbrain-ui's tabs), or Screen Maker's screenshots before Publish; for kid-facing screens, how a boy sees and works it; what goes on a screen, how it reads and what it is called is product-design's, how a picture or model inside it teaches and an explainer's look beside its sibling explainers visual-teaching's, animation as content inside a screen (animated math, an explainer's motion, a clip) motion-graphics', whether there is a reward and what it is motivation's, how hard a screen is for a boy child-development's, the code behind it coding's"
 altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:references/charter.md", "agent-library:skills/screen-maker/SKILL.md", "agent-library:skills/design-reviewer/SKILL.md", "kids-ed:app/globals.css"]
