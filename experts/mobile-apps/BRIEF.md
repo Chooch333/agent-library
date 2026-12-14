@@ -2,7 +2,7 @@
 name: mobile-apps
 level: craft
 under: product-design, c-stack
-profiles: [harness, kids-learning, maker]
+profiles: [harness, kids-learning, maker, apps]
 call_when: "the work decides how an app reaches and lives on a device beyond a browser tab, in any app Charles builds: an installable web app, a store wrapper or a native app; its install file, icon and scope; what the phone lets it do (share into it, notifications, camera, the phone's own health and motion data, background work); working with no signal and what it keeps on the device; store accounts, review and test distribution; and which phone-only steps a release can and cannot check; how a screen looks at phone size is interface-design's, the share shortcut's receiver and what it does with a post intake's, hosting and keys services', where the record lives data-homes', the code coding's, a paid store account's cost c-stack's, a maker guide's form maker's"
 altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:references/charter.md", "agent-library:skills/app-build/SKILL.md"]
