@@ -167,6 +167,11 @@ must choose."). Close the card, or rewrite it as the closed choice he must make.
 
 ## Changelog
 
+- 0.7.4 (2026-12-15) — A chat in the App Dev Project with no skill checks in
+  as kind `chat` once work can be left open, thread_key `app-dev:<build>`, with
+  its `chats` label, so the Studio Director's wake-up and runs can match its
+  chats to cards. Charles, 2026-12-15: "each chat in that project knows to wake
+  up with the Studio Director Persona" (AB-004).
 - 0.7.3 (2026-12-14) — A chat in the new Maker Project with no skill checks in
   as kind `chat` once work can be left open, thread_key `maker:<build>`, by one
   line in that Project's instructions. Inferred, not Charles's own words: Maker
