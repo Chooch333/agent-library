@@ -66,7 +66,8 @@ Stages 8 and 9 start the moment the list is final. Parts ship while they are mad
 - The list is real parts and a total. No budget cap.
 
 **Design**
-- Buy what is easy to come by. Print only where a custom design adds value or a simple model does the job. A simple box drawn in code is fine to print. Nothing that holds water is printed.
+- Buy what is easy to come by. Print only where a custom design adds value or a simple model does the job.
+- **Print sites first.** Whenever a build has any printed part, search MakerWorld, Printables and Thingiverse before drawing it: for the whole build as a print project, and for each part (a mount, case, bracket, enclosure). Use a model many people have printed when it fits; link its page on the What you need page and use its files only where its licence allows (never a MakerWorld Exclusive). Draw in code only what no good model covers, and say in the doc which sites were searched. (Charles, 2026-12-15: "if there's going to be any kind of 3D print component ... it looks through 3D print places on the web.") A simple box drawn in code is fine to print. Nothing that holds water is printed.
 - Show design forks with the cost difference and how each works. He decides; do not push the option Claude prefers after he has heard it once.
 - Keep the design not chosen in the doc under "Alternate design", with its part research, so it is not redone.
 - Think about growth (more pots, more units) at stages 3 and 5, and say what changes.
