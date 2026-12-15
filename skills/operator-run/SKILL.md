@@ -17,9 +17,9 @@ wiring:
   runs: with-you
   starts: "Duet, on demand or on its cadence; or an Operator's start phrase in a chat (\"PM: <job>\", \"Check in\")"
   runs_in: claude-chat
-  reads: [operator mandates, cbrain-supabase, operator-log, "project-state and this Project's past chats (Chief Engineer, Harness Pathfinder)", "agent-library lab files (Harness Pathfinder, Chief Engineer)", "yt-relay shared posts waiting for R&D (Chief Engineer)", "Ed App chats, learning projects and cbrain ed_explainers (Dean)"]
+  reads: [operator mandates, cbrain-supabase, operator-log, "project-state and this Project's past chats (Chief Engineer, Harness Pathfinder)", "agent-library lab files (Harness Pathfinder, Chief Engineer)", "yt-relay shared posts waiting for R&D (Chief Engineer)", "Ed App chats, learning projects and cbrain ed_explainers (Dean)", "App Dev chats, app-builds and each app's Project State project, PLAN.md and deployment (Studio Director)"]
   writes: [operator-log]
-  stack: [project-manager, chief-engineer, harness-pathfinder, dean]
+  stack: [project-manager, chief-engineer, harness-pathfinder, dean, studio-director]
   origin: yours
   label: Operator run
 ---
