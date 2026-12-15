@@ -43,7 +43,7 @@ App Build is the workflow for building any of Charles's web apps start to finish
 - **Touch budget:** four stops for a first release; two for later ones (prototype with its scope, ship). Each stop is a plan-page section plus one closed choice.
 - **Money:** $0 on the subscription; anything paid is a money stop.
 - **Kind:** chat workflow; any chat picks the run up from PLAN.md. A screen job page comes only if chat runs don't hold.
-- **Who owns the app:** the domain's Operator if one exists (Ed App: the Dean), else the domain captain. App Build never creates an Operator.
+- **Who owns the app:** the domain's Operator if one exists (Ed App: the Dean), else the domain captain. App Build never creates an Operator. The Studio Director (the App Dev Project's Operator, `operators/studio-director/MANDATE.md`) tracks every run on Charles's App Dev list and hands him opening lines, but never owns an app, signs off or ships; its bench page is `references/studio-moves.md`.
 
 Ed App (one app, two components: math and Explore) is the first job and the rehearsal that canonizes this workflow; each later app (travel, project management) gets its own look. [EB-683; EB-692]
 
