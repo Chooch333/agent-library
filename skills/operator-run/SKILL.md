@@ -43,6 +43,7 @@ The one routine every Operator follows each time it is started. An Operator is, 
 | Chief Engineer | `Check in` (in a Stack Work chat), `Chief: check in`, `Chief: finish <thing>`, `Chief: close <thing>`, "run the Chief Engineer" | `operators/chief-engineer/MANDATE.md` |
 | Harness Pathfinder | `Check in` (in a Total Harness chat), `Pathfinder: check in`, `Pathfinder: finish <thing>`, `Pathfinder: close <thing>`, "run the Harness Pathfinder" | `operators/harness-pathfinder/MANDATE.md` |
 | The Dean | `Check in` (in an Ed App chat), `Dean: check in`, `Dean: how are the boys doing`, `Dean: plan <goal>`, `Dean: finish <thing>`, `Dean: close <thing>`, "run the Dean" | `operators/dean/MANDATE.md` |
+| The Studio Director | `Check in` (in an App Dev chat), `Studio: check in`, `Studio: finish <thing>`, `Studio: close <thing>`, `Studio: start <idea>`, "run the Studio Director" | `operators/studio-director/MANDATE.md` |
 
 ## When
 **Fire when:** a message starts with an Operator's start phrase, in any chat; Duet is asked to run an Operator or its cadence comes due ("run my Operators" with no name = every Operator in the table, one after another).
