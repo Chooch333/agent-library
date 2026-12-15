@@ -136,7 +136,7 @@ Seat through the Expert Desk, mode B, unasked: `electronics` on the wiring and p
 - Design: the Working Doc, "Maker build: <name>".
 - Guide: its artifact.
 - Program, the code that draws the printed parts, and a README that links all of it: `Chooch333/kids-ed docs/maker/builds/<slug>/`.
-- Decisions: Project State, project `kids-ed`, tagged `maker-lab` and the build's slug.
+- Decisions, lessons and next moves: Project State, project `maker`, tagged `maker-lab` and the build's slug, from whatever chat the build runs in. Maker records made before 2026-12-14 are on `kids-ed`; read both, write only to `maker`.
 - His list: cbrain `projects/gemini-builds.md`. A change there goes through a brief he approves (`references/chat-capture.md`); the chat never writes to cbrain.
 
 ## Hand-off
