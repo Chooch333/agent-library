@@ -1,6 +1,6 @@
-# Stack work moves — bench page for the Chief Engineer and the Harness Pathfinder (0.7.1)
+# Stack work moves — bench page for the Chief Engineer and the Harness Pathfinder (0.7.2)
 
-Moves for the Operators at `operators/chief-engineer/MANDATE.md` and `operators/harness-pathfinder/MANDATE.md` (the Dean, `operators/dean/MANDATE.md`, also runs moves 1 and 4 on its Ed App chats), run by `skills/operator-run/SKILL.md`. A run fetches this page only when its Bench picks one of these moves, and reads only that section. No skill owns the Next steps list, the shelf and the board together, so this page sits beside `references/thread-checkin.md` (operator-design seat, 2026-11-24).
+Moves for the Operators at `operators/chief-engineer/MANDATE.md` and `operators/harness-pathfinder/MANDATE.md` (the Dean, `operators/dean/MANDATE.md`, also runs moves 1 and 4 on its Ed App chats; the Studio Director, `operators/studio-director/MANDATE.md`, runs moves 1 and 4 on its App Dev chats, and its own moves are in `skills/app-build/references/studio-moves.md`), run by `skills/operator-run/SKILL.md`. A run fetches this page only when its Bench picks one of these moves, and reads only that section. No skill owns the Next steps list, the shelf and the board together, so this page sits beside `references/thread-checkin.md` (operator-design seat, 2026-11-24).
 
 ## Rules for every move
 - Writes nothing but the run's own log rows. No card is opened, reworded, closed or reopened here; no brief is shelved.
