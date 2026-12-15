@@ -69,7 +69,7 @@ Not Never: the standard is free and open, its tools are open source, and Claude 
 | Runs with no screen | Files and a command-line validator | Published |
 | Clients | Codex, VS Code, Cursor and Kiro at launch, more since; the talk does not name Claude among the first four | Published |
 | Site access | The standard's website was blocked from this workspace; its rules were read through a page fetch | Published |
-| Tech Scout | Not seated in this catch-up run: `could_unlock` and the Later line wait for the next night with a helper | — |
+| Tech Scout | Seated 2026-12-15 by the night session (Expert Desk, mode B); `could_unlock` filled; Later written | Inferred |
 
 ## What else does this job
 
