@@ -127,6 +127,7 @@ Before the design choices, and again as a review of any build already designed, 
 - No outside links in the steps. Name a site in words when a step needs one. The What you need page is the exception: its buy links are the point of it.
 - A guide nobody has built from says so at the top.
 - Installing it on the PC is the release step for a maker guide. It replaces "Publish" for maker guides only.
+- **Read before you write over a live guide.** Before changing a guide that is already published or on the shelf, read the live page as it is now and today's Project State notes and decisions on that build (`maker`, and `kids-ed` for records before 2026-12-14), then build on what is there. If another chat changed it today, add to its version; never publish an older copy over it. (Two chats rebuilt the herb garden guide side by side on 2026-12-10 and one overwrote the other's wiring; Charles, 2026-12-14: "Yes", to adding this step.)
 
 ## Experts
 Seat through the Expert Desk, mode B, unasked: `electronics` on the wiring and parts (stage 4) and on the program, `fabrication` on containers, layout and anything printed (stages 5 and 8), `maker` and `maker-learning` on the guide (stage 9). The maker review card is `skills/expert-desk/profiles/maker.md`.
