@@ -10,7 +10,7 @@ source: The maker lab speed run (infrastructure: Claude Doc "Maker Lab: infrastr
 requires: [references/project-state.md, references/thread-checkin.md]
 wiring:
   runs: with-you
-  starts: "New build: <name>, usually in an Ed App chat"
+  starts: "New build: <name>, usually in a Maker Project chat"
   runs_in: claude-chat
   reads: [project-state, cbrain, repos, claude-docs, web]
   writes: [claude-docs, artifacts, repos, decisions, rd-handoffs]
