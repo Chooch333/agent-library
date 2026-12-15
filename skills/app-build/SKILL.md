@@ -52,10 +52,10 @@ Ed App (one app, two components: math and Explore) is the first job and the rehe
 **Fire when:**
 - A message starts `Build app: <app>`, in any chat, mid-chat included: a new app or an existing one, a first release or a later one.
 - A chat continues a run (its card or PLAN.md is already in the chat), or Charles answers a stop's closed choice in a chat.
-- In an Ed App chat, `Build app:` fires this skill and the Dean's wake-up is skipped, as for a maker's opener.
+- In an Ed App chat, `Build app:` fires this skill and the Dean's wake-up is skipped, as for a maker's opener. In an App Dev chat the same holds for the Studio Director's wake-up.
 
 **Do NOT fire when:**
-- A message starts `Dean:` (the Dean, even if later words say "build app"), or `Check in` in an Operator's Project.
+- A message starts `Dean:` or `Studio:` (that Operator, even if later words say "build app"), or `Check in` in an Operator's Project.
 - The ask is one screen with no run behind it (`New screen:` / `Restyle:` → Screen Maker). Mid-run, `New screen:` loads Screen Maker for that one screen inside the run, and the screen must be one PLAN.md names (else it is a change, rule 5).
 - The question is whether to build the app at all (`office hours`, `business concept`), or shaping one build of an existing system (`Design Assist`).
 - An explainer page or a game (`New explainer:`, `New game:`): their makers own them; App Build may plan where they sit in the app.
