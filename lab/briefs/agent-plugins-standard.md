@@ -6,7 +6,6 @@ tools: [agent-plugins-standard]
 brief_url: ""
 draft: false
 mode: unattended
-scout: pending
 ---
 
 # Skills That Load in Any Agent Client - Agent Plugins Standard
