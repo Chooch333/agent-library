@@ -82,6 +82,30 @@ Stages 8 and 9 start the moment the list is final. Parts ship while they are mad
 - Never put a boy's name, age, grade or school in the doc, the guide, the log or the repo.
 - Claude does not order anything. He orders.
 
+## Comparable builds
+(Charles, 2026-12-14, after the card scanner was checked against an open card sorter: "There should be a lot of learnings here not just about this build but about hardware design broadly and even more how to gain knowledge about there builds by search comparable builds for trouble shooting/lessons learned. It's hugely important to capture all this for future maker builds.")
+
+Before the design choices, and again as a review of any build already designed, find the builds that already do this job and learn from the people who built them. Other builders have hit the problems first.
+
+**Find.** Two to four builds that do the same job, favouring ones many people have actually built (print and download counts, makes, forks, comments, issues). Look on MakerWorld, Printables, Thingiverse, GitHub, Instructables, Hackaday, the Adafruit and SparkFun learning guides, and the build's own Discord or forum. Search by what the build does, not by our design's parts ("card sorter", "card scanner", "page turner"), and search the whole class, as with parts.
+
+**Read all of it, not the summary.** For each build open:
+- its build guide, parts list, wiring and setup or calibration steps, read live (a page that loads by script gets a real browser fetch, not a summary of a stored copy);
+- every option it offers: each print profile, each setup choice, each optional part. Options hide in a profile's title or a toggle on a guide page (the card sorter's document-scanner feeder was only a print-profile title and a setup toggle);
+- where builders get stuck: troubleshooting and FAQ pages, GitHub issues, model comments, forum threads, build videos. The complaints are worth more than the instructions;
+- the licence of its files.
+
+**Pull out, for each build:** what it chose and why (power, motion and feeding, sensing, mounting, the camera or display); what goes wrong for its builders and the fix; setup and tuning steps we lack; parts it warns against; options we did not have.
+
+**Use it.** Each lesson taken lands in a named place: a design choice, a part, a wiring line, a guide step, or the guide's "it's not working" branch. A lesson rejected says why in a line. A finding from their pages is marked as theirs, not as tested by us.
+
+**Record it.**
+- The Working Doc and the build's README get a Comparable builds table: build and link / how many built / what it does differently / lessons taken and where they landed / licence.
+- A lesson about this build only: a Project State lesson on `kids-ed`, tagged `maker-lab`, the build's slug and `comparable-builds`.
+- A lesson that holds for hardware in general (power, grounds, cameras, feeders, fits): a lens-note on `expert-bench` for the expert whose corner it is (electronics, fabrication or maker), labelled Inferred with the page cited.
+
+**Licence.** Ideas and lessons are free to use. A file is copied into the kids' repo only when its licence allows; a MakerWorld Exclusive model's files never are.
+
 ## The guide
 **Every guide opens with two pages, in this order** (Charles, 2026-12-12: "two new pages a cover page that has a picture of the final build that's just like a simple graphic that Claude creates ... And then the second page ... all of the hardware that needs to get purchased with a link on where to purchase them. Multiple links if possible ... a list of the tools that are needed ... assume that I have those tools. That's typical. From now on. And then lastly, anything that needs to get 3D printed ... describe what it is and then provide a 3D print file as an option."):
 1. **Cover.** A simple picture of the finished build that Claude draws (SVG in the page), the build's name and one line on what it does.
