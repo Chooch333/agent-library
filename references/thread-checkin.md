@@ -84,7 +84,7 @@ itself clears it.
   matches, try again next turn; never guess. Claude Code sessions use the
   `Claude-Session:` url from their own commit trailer.
 
-- chats (Stack Work, Total Harness and Ed App Project chats): pass one `chats` entry for your own link
+- chats (Stack Work, Total Harness, Ed App and App Dev Project chats): pass one `chats` entry for your own link
   whose label is the first line of Charles's first message in the chat, word
   for word (up to 80 characters). In an Ed App chat, leave the label out when
   that line names a boy or reads as a boy's words; matching then falls to the
