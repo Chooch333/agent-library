@@ -50,7 +50,9 @@ Not Never: the standard is free and open, its tools are open source, and Claude 
 - Check the library's skill files against the open skills format, to see how far they are from loading as native skills.
 - Move the library's own extra fields (status, version, owner, wiring, triggers…) under `metadata`, the place the format keeps for them.
 
-**Later:** not judged yet (Tech Scout not seated).
+**Later** (Inferred; Tech Scout):
+- A second checker from a different maker, working to the same rules. Package only the checker skill and the github-mcp door, not the whole library, and load it in a second agent client such as Codex. It re-runs a finished build's rubric on the real files and returns its own verdict beside checker's (build-chats, checker, github-mcp; s07, b06, b17). It differs from the `inkling-2-small` row, where a hosted model grades screens at a per-token price: this is an agent that can open files and run checks. First: convert that one skill, prove the client loads it and cannot write through the door, and run it on builds with known faults. Keep client work out, and treat its answer as a second read that nothing waits on.
+- Two steps on, if that works: each tool pack ships as one package, its skill and its tool server's settings together, so a new machine or client gets the pack in one install instead of being set up by hand (b16, s05, b20). Sign-ins and pre-approved command lists (b19) would still be set up in each client, because version 1.0 carries only skills and tool-server settings.
 
 **Cannot:**
 - Hooks: not in version 1.0. *Published.*
