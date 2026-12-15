@@ -213,4 +213,5 @@ No live run yet (0.1.0). These are the expected paths; the Ed App's first run re
 
 ## Changelog
 
+- **0.1.1** (2026-12-15) — The Studio Director, the App Dev Project's Operator, is named beside "Who owns the app": it tracks runs and never owns an app; its bench page `references/studio-moves.md` lands here. An App Dev chat's `Build app:` skips the Studio Director's wake-up; a `Studio:` opener never fires this skill. Charles, 2026-12-15: "each chat in that project knows to wake up with the Studio Director Persona" (AB-004).
 - **0.1.0** (2026-12-08) — First version, from the approved spec "App Build workflow — draft 3" (Charles, 2026-12-08: "1) yes"; decisions EB-683, EB-680, EB-692; seat reports EB-685, EB-686). Sixteen steps, four stops, the resume rule, the PLAN.md template, two-tier change control, the speed-run slots with today's fallbacks. The app's scope and the measures that judge a release are set by its domain team in the domain brief and carried into the measurement plan; app-product-management writes them down, never chooses them (EB-694). Prototype and look steps use Screen Maker 0.2.0's Sketch and Look modes. Written by the skill-authoring seat.
