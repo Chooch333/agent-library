@@ -6,7 +6,7 @@ status: active
 triggers: ["Build app: <app> (a message that starts with it, any chat, mid-chat included; new or existing app, e.g. Build app: Ed App)", "no phrase: a chat that continues an App Build run (the run's card or PLAN.md is already in the chat) keeps going under this skill"]
 dependencies: [screen-maker, expert-desk, checker]
 owner: Charles
-updated: 2026-12-08
+updated: 2026-12-15
 requires: [references/thread-checkin.md, references/project-state.md]
 source: 'Stack Work chat "Grow experts on the spot", 2026-12-08. Approved spec "App Build workflow — draft 3" (Charles, 2026-12-08: "1) yes"; decisions EB-683, EB-680, EB-692, EB-694; seat reports EB-685 product-design, EB-686 ai-system-design). Written by the skill-authoring seat.'
 wiring:
