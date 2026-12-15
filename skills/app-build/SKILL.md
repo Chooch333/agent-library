@@ -1,7 +1,7 @@
 ---
 name: app-build
 description: 'Walks one of Charles''s web apps from idea to a live release, start to finish, with four stops for him. Use when a message starts "Build app:" (any chat, mid-chat included), or when a chat continues an App Build run. Reads the app''s PLAN.md first and picks up at the next open step. The app''s domain team (its captain and content experts, its Operator''s record read) says what the app is and proposes its shape; product and engineering experts decide layout, look and build; Screen Maker makes the prototype and screens; the checker grades acceptance checks. Not for one screen (New screen:), whether to build at all (office hours), or shaping one build (Design Assist).'
-version: 0.1.0
+version: 0.1.1
 status: active
 triggers: ["Build app: <app> (a message that starts with it, any chat, mid-chat included; new or existing app, e.g. Build app: Ed App)", "no phrase: a chat that continues an App Build run (the run's card or PLAN.md is already in the chat) keeps going under this skill"]
 dependencies: [screen-maker, expert-desk, checker]
