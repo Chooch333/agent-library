@@ -166,6 +166,13 @@ must choose."). Close the card, or rewrite it as the closed choice he must make.
 
 ## Changelog
 
+- 0.7.3 (2026-12-14) — A chat in the new Maker Project with no skill checks in
+  as kind `chat` once work can be left open, thread_key `maker:<build>`, by one
+  line in that Project's instructions. Inferred, not Charles's own words: Maker
+  has no Operator yet (his call, 2026-12-14), so the Next steps list is the only
+  place a stalled build shows; he can drop the line from the Project's
+  instructions and this row with it. Maker decision "Maker is its own division
+  with its own Project and record book".
 - 0.7.2 (2026-12-08) — Closing out bin 3: an App Build chat may shelve a brief too (skills/app-build step 13 writes its own build briefs from Design Assist's template; EB-692).
 - 0.7.1 (2026-12-08) — Change review (operator-design): Ed App chat cards use
   thread_key `ed-app:<build>` so Keep house and the Dean tell them apart; a
