@@ -147,7 +147,7 @@ The build is done when:
 - each tool has a verdict or an R&D setup;
 - the program and the print files (STL and 3MF) exist and he has them;
 - the guide is published and he has the link;
-- one decision on `kids-ed` records the design he chose, tagged `charles-directed` and `maker-lab`.
+- one decision on `maker` records the design he chose, tagged `charles-directed` and `maker-lab`.
 
 ## Progress tracking
 Follows `references/thread-checkin.md`.
