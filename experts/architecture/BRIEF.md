@@ -3,12 +3,12 @@ name: architecture
 level: craft
 under: design-build-delivery, ae-practice
 profiles: [construction]
-call_when: "the work judges the architecture itself on a building project: whether an owner's program or predesign plan is complete and at the depth the design phase needs (ranked values and goals, facts, performance and design requirements, space list with net-to-gross, adjacencies, space sheets, owner design ideas kept as ideas), whether an architect's concept, schematic or design development set meets that program, the code and life-safety basis (occupancy, construction type, area and height, egress, accessibility, adopted edition), or design quality; budget, cost, schedule and contract readiness go to design-build-delivery; licensure, sealing and architecture creeping in through predesign services go to ae-practice; engineering disciplines' own design, rendering or model tooling (arch-visualization), and software or system architecture (eng-reviewer, ai-system-design) are out"
+call_when: "the work judges the architecture itself on a building project: whether an owner's program or predesign plan is complete and at the depth the design phase needs (ranked values and goals, facts, performance and design requirements, space list with net-to-gross, adjacencies, space sheets, owner design ideas kept as ideas), whether an architect's concept, schematic or design development set meets that program, the code and life-safety basis (occupancy, construction type, area and height, egress, accessibility, adopted edition), or design quality; budget, cost, schedule and contract readiness go to design-build-delivery; licensure, sealing and architecture creeping in through predesign services go to ae-practice; MEP and critical-systems criteria for a life-science facility (redundancy, standby power, freezer heat, liquid nitrogen, monitoring, GMP/GTP environmental control, commissioning and qualification scope) go to life-science-mep; engineering disciplines' own design, rendering or model tooling (arch-visualization), and software or system architecture (eng-reviewer, ai-system-design) are out"
 altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:references/charter.md"]
 references: ["agent-library:experts/architecture/references/vocabulary.md", "agent-library:experts/design-build-delivery/BRIEF.md", "agent-library:experts/ae-practice/BRIEF.md"]
 sources: ["https://iga.in.gov/ic/2026/Title_22/Article_15.pdf", "https://www.in.gov/dhs/files/Regulatory%20Analysis%20-%20Building%20Code%202026.pdf", "https://secure.in.gov/dhs/files/Building-Code-LSA-Document-6.1.2026.pdf", "https://boma.org/boma-standards/"]
-version: 0.1.3
+version: 0.1.4
 status: active
 ---
 
@@ -91,6 +91,7 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.1.4 (2026-12-15): call_when's out-clause names life-science-mep for the MEP and critical-systems criteria of life-science facilities (new craft, grown on the spot, EB-883). No Our way or Lens line changed.
 - 0.1.3 (2026-12-04): call_when's out-clause names arch-visualization for rendering and model tooling (new craft, EB-564, EB-565; Charles confirmed 2026-12-04). No Our way or Lens line changed.
 - 0.1.2 (2026-12-03): header only: `reads:` split per expert-brief 0.7.0: 3 to references (opened when the work touches them) and 4 outside pages to sources (already distilled into Our way and Lens; not fetched on a review seat). No Our way or Lens line changed. Charles, 2026-12-03: "Yes, go ahead. Proceed."
 - 0.1.1 (2026-11-10): origin mark on every Our way line (9 Charles, 1 Claude), from each line's existing sources; `~ field default` becomes `field ·`. Build 77, BB-2026-11-09-expert-fold-rule (expert-brief 0.5.0).
