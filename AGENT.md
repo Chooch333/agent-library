@@ -76,7 +76,7 @@ Needs the Agent tool. A chat without it answers itself and says in one line whic
 
 | Trigger phrases | Skill |
 |---|---|
-| `New build:` (a message that starts with it, e.g. `New build: desk weather station`; in any chat, mid-chat included); fetch once per chat | `skills/maker-build/SKILL.md` (0.2.0, draft) — carries one physical build with electronics from idea to a guide installed on the PC: version one, design choices with cost differences, wiring, containers, a shopping list of parts whose pages were opened and read, the board's program, printed-part files, and the guide (an artifact app with a Claude line). Done only when the guide is published |
+| `New build:` (a message that starts with it, e.g. `New build: desk weather station`; in any chat, mid-chat included); fetch once per chat | `skills/maker-build/SKILL.md` (0.4.0, draft) — carries one physical build with electronics from idea to a guide installed on the PC: version one, comparable builds read for what their builders hit, design choices with cost differences, wiring, containers, a shopping list of parts whose pages were opened and read, the board's program, printed-part files, and the guide (an artifact app with a Claude line). Done only when the guide is published |
 
 ### Screens (any app)
 
