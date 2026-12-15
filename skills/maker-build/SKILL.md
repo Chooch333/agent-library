@@ -5,7 +5,7 @@ status: draft
 triggers: ["New build:" at the start of a message, in any chat, mid-chat included]
 dependencies: [expert-desk, tech-discovery, tech-review]
 owner: Charles
-updated: 2026-12-12
+updated: 2026-12-14
 source: The maker lab speed run (infrastructure: Claude Doc "Maker Lab: infrastructure plan", Project State plan b38ca5f6 on total-harness), walked on its first build, the Automated Herb Garden. Charles, 2026-12-09: "Create a skill to run this maker design workflow in the future." and "the speed run was the effort in making the infrastructure decision that allow Maker-Build's design workflows to happen. That workflow ends with a guide."
 requires: [references/project-state.md, references/thread-checkin.md]
 wiring:
