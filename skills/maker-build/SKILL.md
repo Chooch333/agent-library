@@ -88,7 +88,7 @@ Stages 8 and 9 start the moment the list is final. Parts ship while they are mad
 
 Before the design choices, and again as a review of any build already designed, find the builds that already do this job and learn from the people who built them. Other builders have hit the problems first.
 
-**Find.** Two to four builds that do the same job, favouring ones many people have actually built (print and download counts, makes, forks, comments, issues). Look on MakerWorld, Printables, Thingiverse, GitHub, Instructables, Hackaday, the Adafruit and SparkFun learning guides, and the build's own Discord or forum. Search by what the build does, not by our design's parts ("card sorter", "card scanner", "page turner"), and search the whole class, as with parts.
+**Find.** Two to four builds that do the same job, favouring ones many people have actually built (print and download counts, makes, forks, comments, issues). Look on MakerWorld, Printables, Thingiverse, GitHub, Instructables, Hackaday, the Adafruit and SparkFun learning guides, and the build's own Discord or forum. Search by what the build does, not by our design's parts ("card sorter", "card scanner", "page turner"), and search the whole class, as with parts. This one search on the print sites serves two ends: the lessons below, and (Print sites first) a note of any whole-build model whose files could be reused, with its licence. Don't search the print sites for the whole build a second time.
 
 **Read all of it, not the summary.** For each build open:
 - its build guide, parts list, wiring and setup or calibration steps, read live (a page that loads by script gets a real browser fetch, not a summary of a stored copy);
