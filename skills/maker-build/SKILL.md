@@ -142,6 +142,7 @@ Seat through the Expert Desk, mode B, unasked: `electronics` on the wiring and p
 The build is done when:
 - the shopping list is final and he has it;
 - the alternate design, if any, is written up;
+- the Comparable builds table is in the Working Doc and the README, and its lessons are filed;
 - each tool has a verdict or an R&D setup;
 - the program and the print files (STL and 3MF) exist and he has them;
 - the guide is published and he has the link;
