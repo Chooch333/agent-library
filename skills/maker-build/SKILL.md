@@ -101,7 +101,7 @@ Before the design choices, and again as a review of any build already designed, 
 
 **Record it.**
 - The Working Doc and the build's README get a Comparable builds table: build and link / how many built / what it does differently / lessons taken and where they landed / licence.
-- A lesson about this build only: a Project State lesson on `kids-ed`, tagged `maker-lab`, the build's slug and `comparable-builds`.
+- A lesson about this build only: a Project State lesson on `maker`, tagged `maker-lab`, the build's slug and `comparable-builds`.
 - A lesson that holds for hardware in general (power, grounds, cameras, feeders, fits): a lens-note on `expert-bench` for the expert whose corner it is (electronics, fabrication or maker), labelled Inferred with the page cited.
 
 **Licence.** Ideas and lessons are free to use. A file is copied into the kids' repo only when its licence allows; a MakerWorld Exclusive model's files never are.
