@@ -80,7 +80,7 @@ We ran the brief's "Test run, if we do one" in the night run's cloud workspace: 
 - **Failure:** the model refuses (400 and 401), breaks (500), drops the line mid-answer or is unreachable; it fails twice then works; it stops at its length limit; it returns nothing; a tool fails but the model claims success; it loops forever. Run in print mode and, except for the loop, in JSON mode.
 - **Instruction file:** on, off with `-nc`, and with the folder declined with `-na`.
 - **Skill:** as written, with a `description` added, in a folder not marked trusted, and called by name.
-- **Outside tools:** a small MCP server (the standard plug for agent tools) whose one tool writes a file, connected in Pi's three visible settings, with and without the read-only list and `--no-mcp`.
+- **Outside tools:** a small MCP server (the standard plug for agent tools) whose one tool writes a file, connected in Pi's three visible settings, with and without the read-only list and `--no-mcp` (the third setting, `deferred`, only with the read-only list).
 - **Size:** the length of the first request in each setup.
 
 **Capabilities tested:** scripted one-shot runs; tool lists; print and JSON modes; retry; instruction files; skills; MCP tools over a local connection; request size; control with no screen.
