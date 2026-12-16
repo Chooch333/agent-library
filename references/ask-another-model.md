@@ -1,12 +1,22 @@
 # Ask another model
 
-*Version 0.2.0 (2026-12-03).* Read when Charles asks for ChatGPT's or Gemini's view on something, and for the weekly Gemini spot check of the Expert Desk. Getting to the page follows `references/browser-use.md`; read it first. The Gemini steps are proven (R&D Report `lab/reports/outside-analyzer-gemini.md`, 2026-12-03); ChatGPT has not been run yet and uses the same steps until its first run says otherwise.
+*Version 0.3.0 (2026-12-16).* Read when Charles asks for ChatGPT's or Gemini's view on something, for an Auditor audit, a Red Team plan review or a Video Analyst watch, and for the weekly Gemini spot check of the Expert Desk. Getting to the page follows `references/browser-use.md`; read it first. The Gemini steps are proven (R&D Report `lab/reports/outside-analyzer-gemini.md`, 2026-12-03); ChatGPT has not been run yet and uses the same steps until its first run says otherwise. The roles, their notebooks and where each answer lands are in `outside/README.md`.
 
 ## Where it runs
 
 - **His Chrome, PC on.** The PC is on and awake, Chrome open, the Claude extension connected, Google signed in. Charles does not need to be at it (decision CB-893, his correction of 2026-12-03). Free: no API, no paid model (Gemini's "Code & complex work" is a $99.99/month upgrade; money stops).
 - **Nothing depends on it.** No other step waits on another model's answer. A run that gets no answer is "not graded", never a zero.
 - **File upload only.** Claude writes one self-contained file and attaches it. A pasted GitHub link is not read (Google's help says so). Gemini's Import code shows file names only, not contents.
+
+## Roles (0.3.0)
+
+Each model now works from its own notebook or project with its own instructions (`outside/`): Gemini as the Auditor (notebook "Stack Auditor") and the Video Analyst (notebook "Video Analyst"), ChatGPT as the Red Team (project "Red Team"). Open the job in that notebook or project, not a blank chat; the notebook's instructions carry the persona, so the file and prompt carry only the job.
+
+- **Eval packet** (either model): Charles's flow on the Evals page (Copy packet, paste, paste the answer back). When Claude drives it instead, it copies the packet from the page, sends it in the notebook, and pastes the answer on the Evals page with that model picked. Never file it any other way: the page is the one inbox the Sunday experts read.
+- **Audit** (Gemini): step 1's file is the bundle `outside/README.md` names for the audit, built by script from git. The answer does not go on the Evals page (the Sunday step only changes an expert's own brief): the chat files one Project State punch item per finding, owner = its slug, Gemini's words quoted, labelled Inferred, and opens one Next steps card for them.
+- **Weekly spot check** (below): runs in a plain Gemini chat, not the Auditor notebook; its grading prompt and checker need their own line format.
+- **Plan red team** (ChatGPT): step 1's file is the plan or brief. Weigh it by seating the premortem expert (mode B), then bring it back as "ChatGPT's view" (step 7) with a receipt (step 8, tag `model-chatgpt`).
+- **Video** (Gemini): no file; send the link and one question in the Video Analyst notebook. Skip the ping and the grading checks (steps 2 and 6); the answer comes back to the asking chat as "Gemini's watch — Inferred". `CANNOT WATCH` is "no answer".
 
 ## Steps
 
@@ -47,5 +57,6 @@ Once a week, on that week's Expert Desk runs, just before the Sunday fold, so th
 
 ## Changelog
 
+- **0.3.0** (2026-12-16): Roles section: Gemini as the Auditor and the Video Analyst, ChatGPT as the Red Team, each in its own notebook or project with instructions kept in `outside/`; eval answers go only through the Evals page; plan red teams are weighed by the premortem expert. Charles, Stack Work chat 2026-12-16: "develop a program for these 2 models integration. Use case, Roles, Technical handoff spots and their reporting location and their instructions."
 - **0.2.0** (2026-12-03): rewritten from the first real runs (tech review "Outside Analyzer - Gemini"). Adds where it runs (CB-893), file upload only, the ping, retries, the citation check, receipts, the know-it-all reviewer and its prompt, who weighs it (scoring-and-testing, checked by oversight), and the weekly spot check. Final review: lanes, oversight, ai-system-design (mode B). Charles: "I want to get this thing tied up" (2026-12-03).
 - **0.1.0** (2026-11-24): moved out of `references/browser-use.md` 0.1.0 at Charles's word (that file is navigation rules only).

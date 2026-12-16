@@ -1,6 +1,6 @@
 # Watching a video in a post
 
-Read when a message carries an X or Instagram link whose post has a video and the chat needs what the video shows. Claude cannot take a video file, but it can open the post in a browser on Charles's PC, jump through the video and read stills. Never tell Charles a video can't be seen, and never ask him to describe it, before these steps. YouTube links: `references/youtube-transcript.md` first (the words); use this only when the picture matters (not yet tested on YouTube).
+Read when a message carries an X or Instagram link whose post has a video and the chat needs what the video shows. Claude cannot take a video file, but it can open the post in a browser on Charles's PC, jump through the video and read stills. Never tell Charles a video can't be seen, and never ask him to describe it, before these steps. YouTube links: `references/youtube-transcript.md` first (the words); when the picture matters, the Gemini Video Analyst (`outside/gemini-video.md`, steps in `references/ask-another-model.md`), and this file only if that gives no answer.
 
 **Needs:** the built-in browser on a linked PC (the `Claude_Browser` tools). No browser in the chat: say so in one line and stop there. Both sites played signed out; never sign in, and stop at a sign-in wall.
 
