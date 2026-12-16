@@ -150,6 +150,7 @@ An expert learns from seven places (Build 68; expert-desk 0.11.0):
 | The stack fix log, stack experts only (`c-stack` and its crafts): `stack_repairs` rows and `stack-incident` lessons | the weekly CE run | the CE run |
 | `CE <expert>: <link or topic>` in any chat that can start helpers | at once | the desk |
 | Web search (TinyFish `search` only while its wallet shows $0) | the weekly CE run | the CE run |
+| The brief's `sources:` pages, two a week through TinyFish `fetch_content`, and one hop past them while the CE job's follow step is on | the weekly CE run | the CE run |
 
 Each lands as a Project State note on `expert-bench` tagged `expert-<slug>`:
 - a **lens-note** (`lens-note`): a change to a line of the brief, one line, in
