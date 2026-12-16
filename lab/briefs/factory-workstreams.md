@@ -49,10 +49,17 @@ Not Never: it runs from a command line and an app Claude could drive, and nothin
 **Now** (Inferred):
 - Compare the harness's own build lead, shared project folder and wake lines with the talk's orchestrator, shared folder and automations, and list what is missing.
 
-**Later:** not judged yet (Tech Scout not seated).
+**Later** (Inferred; Tech Scout):
+- **One chore, every repo, at the same time.** Afterward you could hand over a job that touches every code repo as one goal. Each repo gets its own agent in the cloud and comes back as one pull request. If a check fails, it goes back to the agent that wrote the change. Today night builds take one brief at a time, and a build that breaks its preview stops there.
+  - **Joins:** `anti-slop-factory-practices` (the checks that catch bad work), shelf, github-mcp, checker, s04, s07, s10, b06.
+  - **A fair first job:** the missing typed checks. Our count on 2026-12-08 found them in only 2 of 10 package repos.
+  - **What has to change first:** checks that run on each repo's pull requests, then a yes to the sign-up, the repo access and a price.
+- **The same thing without Factory.** Let night builds run side by side when they touch different repos. `infinitary`'s terminal core is another route to this. Both need a test first, and this is the one to try before paying for anything.
+- **What could go wrong:** more pull requests than one person can read, a second set of rules to keep up, and a new bill for model and cloud use. Set a limit on open pull requests from day one.
+- **Left out:** outside events waking a parked job. `zapier-next-gen-zaps`, `vercel-eve` and `dbos` already cover that and sit closer to what runs today.
 
 **Cannot:**
-- Try it without an account: Factory's free plan needs sign-up, and Workstreams is not listed by plan on the docs pages read today. *Published.*
+- Try it without an account: Workstreams is on every Factory plan, the free one included, but it needs a sign-up. *Published (re-checked 2026-12-16).*
 - Replace Claude Code: Workstreams is Factory's own harness around its own agent. *Published.*
 
 ## What we checked
