@@ -69,10 +69,10 @@ Not Never: it runs from a command line and an app Claude could drive, and nothin
 | Maker | Factory (factory.ai), coding agents for companies; agent named Droid | Published |
 | Speakers | Ross Cefalu, technical staff; Dex Horthy, formerly HumanLayer, now at Factory | Published |
 | Age | Missions launched January 2026; Workstreams new in late 2026 | Published |
-| Price | Plans: Free (bring your own model access), Pro, Plus and Max (Factory's model access); figures not on the docs page read today | Published |
+| Price | Plans: Free (bring your own model access: a ChatGPT, GitHub Copilot, OpenRouter or Vercel AI Gateway sign-in, or your own keys; a Claude subscription is not listed), Pro, Plus and Max (Factory's model access); cloud machines use paid credits; figures not on the docs page | Published |
 | Automations | Schedules (UTC cron), Slack, GitHub events and webhooks; Droid can create them; up to 10 per managed computer; paused after 5 failures in a row | Published |
-| Runs with no screen | A command-line agent and cloud runs; the Workstreams view is an app | Published |
-| Tech Scout | Not seated in this catch-up run: `could_unlock` and the Later line wait for the next night with a helper | — |
+| Runs with no screen | A command-line agent and cloud runs exist, but the docs say workstreams are started and steered in the app. Whether Claude could drive one itself is our guess | Published / Assumed |
+| Tech Scout | Seated by a later night session (2026-12-16, Expert Desk, mode B); `could_unlock` filled; Later written; plan availability corrected from Factory's docs | Inferred |
 
 ## What else does this job
 
