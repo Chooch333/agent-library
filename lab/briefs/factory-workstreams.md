@@ -6,7 +6,6 @@ tools: [factory-workstreams]
 brief_url: ""
 draft: false
 mode: unattended
-scout: pending
 ---
 
 # Hand Over a Goal, Not a Prompt - Factory Workstreams
