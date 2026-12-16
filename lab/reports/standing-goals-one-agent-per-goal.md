@@ -54,7 +54,7 @@ The part worth having is keeping the goal open after the work looks done. In a s
 
 **13 to 14 wakes** on self-chosen dates, against 22 nightly, for the same six fixes (Tested, scripted)
 
-**14 of 21** crashes ended the goal for good or left pages out of date when the old wake line was closed before the next was written; **0 of 21** the other way round (Tested, scripted)
+**14 of 21** crashes left pages out of date for good when the old wake line was closed before the next was written; **0 of 21** the other way round (Tested, scripted)
 
 ### Inputs the workflow must supply
 
