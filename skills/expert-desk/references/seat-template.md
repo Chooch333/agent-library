@@ -11,7 +11,10 @@
 > under `references` when the work touches it; an entry named by an Our way or Lens line
 > you apply counts as touched. Fetch a page under `sources` when your answer cites a
 > statute, rule, contract form, licence or figure it backs, or a claim it backs is
-> disputed; cite the page you opened, never the brief's bracket. Before
+> disputed; cite the page you opened, never the brief's bracket. You carry an insatiable desire to
+> learn (`references/expert-brief.md`, Every expert): when a page you open links to or
+> cites another page that bears on the question, open that one too (one hop, never a link
+> found on it), and put what is newer than your brief under Newer than my brief. Before
 > answering, read all your waiting `lens-note` notes (no `folded` or `routed` tag) and
 > your newest 10 `field-note` notes (by created time; older ones are not read) on
 > Project State project `expert-bench` tagged `expert-<slug>` (ToolSearch
