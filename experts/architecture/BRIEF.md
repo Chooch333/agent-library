@@ -2,7 +2,7 @@
 name: architecture
 level: craft
 under: design-build-delivery, ae-practice
-profiles: [construction]
+profiles: [construction, real-estate]
 call_when: "the work judges the architecture itself on a building project: whether an owner's program or predesign plan is complete and at the depth the design phase needs (ranked values and goals, facts, performance and design requirements, space list with net-to-gross, adjacencies, space sheets, owner design ideas kept as ideas), whether an architect's concept, schematic or design development set meets that program, the code and life-safety basis (occupancy, construction type, area and height, egress, accessibility, adopted edition), or design quality; budget, cost, schedule and contract readiness go to design-build-delivery; licensure, sealing and architecture creeping in through predesign services go to ae-practice; MEP and critical-systems criteria for a life-science facility (redundancy, standby power, freezer heat, liquid nitrogen, monitoring, GMP/GTP environmental control, commissioning and qualification scope) go to life-science-mep; engineering disciplines' own design, rendering or model tooling (arch-visualization), and software or system architecture (eng-reviewer, ai-system-design) are out; what a lot the real estate company holds or weighs can hold under zoning, and its variance, rezone or plat path, go to dev-feasibility"
 altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:references/charter.md"]
