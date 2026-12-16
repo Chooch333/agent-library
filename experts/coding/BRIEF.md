@@ -104,6 +104,7 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.1.15 (2026-12-16): profiles adds real-estate, the new card for the real estate company's team, which offers this seat for the Property Analyzer (EB-898). No line moves; call_when unchanged.
 - 0.1.14 (2026-12-14): profiles adds apps, the new card for the app-building division (EB-865). No line moves; call_when unchanged.
 - 0.1.13 (2026-12-14): bench audit EB-865, change review EB-868. `under` adds product-design (c-stack's crafts list notes it; product-design's Outside this corner already names coding); call_when and the intro add how fast a web page loads. New Our way 19, a web app's front end on Next.js App Router with TypeScript, carving out the family games of Our way 11. New Lens 24 and 25 (KE-069: a list read that stops at the row limit; a refused save jamming the queue, which points to mobile-apps' Our way 5 for how the queue behaves) and Lens 26 (~ a release with no page-speed number). CB-110 checked: it records cbrain-ui rebuilt on Next.js App Router with TypeScript.
 - 0.1.12 (2026-12-13): folded EB-814 (proved: lesson CB-942 and its fix, world-graph ca7ef12; new Lens 23, worded for any value a model writes, with no literal value, pointing to graph-engineering's Lens 6 for the loader case) (Expert CE). Sweep: the fold removes no claim; the second pass found no line that cannot be followed with it.
