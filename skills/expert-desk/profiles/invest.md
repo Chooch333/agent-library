@@ -13,7 +13,8 @@ Seated when the work judges or plans Charles's own investing in public markets: 
 a fund's 13F filing, a single name or pair, sleeve rules and allocation, entries, adds,
 trims and exits against his book, the Sleeve 6 watchlist, or Investment Review outputs.
 His book lives only in Invest Project memory; a seat outside the Invest Project marks book
-context Gated. Real-estate deal math joins when dev-underwriting is grown from its stub.
+context Gated. How household money splits between his book and the real estate company stays here;
+real estate itself has its own card, real-estate.
 
 **Done means:** ~ every Act or Watch carries its sleeve, a falsifiable claim with kill
 evidence, entry tranches, an exit worked out before the buy and a time stop; cluster size is
