@@ -152,6 +152,7 @@ An expert learns from eight places (Build 68; expert-desk 0.12.0):
 | `CE <expert>: <link or topic>` in any chat that can start helpers | at once | the desk |
 | Web search (TinyFish `search` only while its wallet shows $0) | the weekly CE run | the CE run |
 | The brief's `sources:` pages, two a week through TinyFish `fetch_content`, and one hop past them while the CE job's follow step is on | the weekly CE run | the CE run |
+| Outside reviews that name it (`outside-review` notes from the eval dashboard), re-checked claim by claim against evidence | the weekly CE run (E4a): a lens-note per undisputed change or partial verdict, and one `outside-review-response` note per review | the CE run |
 
 Each lands as a Project State note on `expert-bench` tagged `expert-<slug>`:
 - a **lens-note** (`lens-note`): a change to a line of the brief, one line, in
