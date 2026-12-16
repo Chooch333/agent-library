@@ -6,7 +6,7 @@ profiles: [harness, construction, invest, kids-learning, civic, apps, maker, rea
 call_when: "a fork is low-confidence and expensive to reverse"
 altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:references/charter.md", "agent-library:references/skill-design-framework.md (Q4, Q6, Q10)"]
-version: 0.2.0
+version: 0.2.1
 status: active
 ---
 
