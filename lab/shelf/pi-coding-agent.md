@@ -6,7 +6,7 @@ verdict_note: "free and runs with no screen; serves no speed run today, and use 
 come_back_when: "block 11 has a machine serving an open model that needs an agent to drive it, or a second check must open the real files or run with the PC off; then a test run"
 blocks: [6, 11, 16, 17, 19]
 brief: pi-coding-agent
-report: ""
+report: any-model-agent-pi
 reviewed: 2026-12-16
 draft: false
 gives: [an agent that works with open or hosted models, scripted one-shot runs, a live stream of each step a program can read, saved sessions that can be branched, a code library for building other agents]
