@@ -14,8 +14,8 @@ needs_beside: [a Factory account and plan, a code repo, someone to approve autom
 waits_on: [parallel night builds, an outside event source]
 stack_parts: [build-chats, night-builds, overnight-runner, checker, project-manager, chief-engineer, github-mcp, b02, b03, b06]
 reusable_idea: "Keep the lead agent free of hands-on work so it is always there to talk to, give every worker one shared folder as the record, and cap open pull requests so review keeps up"
-could_unlock: ""
-inferred: [verdict, verdict_note, come_back_when, blocks, gives, needs_beside, waits_on, stack_parts, reusable_idea]
+could_unlock: "Afterward you could hand over one chore that touches every code repo as a single goal, and get back one pull request per repo, all worked on at the same time in the cloud, with any failed check sent back to the agent that wrote it, instead of night builds taking one brief at a time. It joins Factory's lead agent, cloud machines and auto-fix with the anti-slop-factory-practices row (each repo's own typed checks and tests are what auto-fix reacts to), shelf (the goal and its limits), github-mcp (reads the pull requests), checker (grades before merge), s04, s07, s10 and b06. Unlike the infinitary route, it needs no computer left on. First, each repo needs checks that run on its pull requests, and there has to be a yes to the sign-up, the repo access and a price. Inferred."
+inferred: [verdict, verdict_note, come_back_when, blocks, gives, needs_beside, waits_on, stack_parts, reusable_idea, could_unlock]
 ---
 ## Verdict history
 - 2026-12-08 · Shelf (duplicates the harness's builds; account and price needed) · Desk review, no hands-on test: harness check of agent-library against the talk's ideas, 4 followed, 2 in part, 5 missed (delegated-agent-work-factory-workstreams report)
