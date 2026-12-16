@@ -35,7 +35,7 @@ Five starter uses: a standing development partner, finding and fixing security h
 |---|---|---|
 | Factory Workstreams | Shelf | night builds need to fan out to many parallel workers, or outside events need to start work; then a trial account for one migration-sized job, after Charles's yes to the price |
 
-Not Never: it runs from a command line and an app Claude could drive, and nothing about it is unsafe. Price and the account are Charles's call, which makes it a Shelf, not a Never. *Published / Assumed.*
+Not Never: its agent runs from a command line, workstreams run from an app Claude might drive (a guess, not shown), and nothing about it is unsafe. Price and the account are Charles's call, which makes it a Shelf, not a Never. *Published / Assumed.*
 
 ## Where it fits
 
