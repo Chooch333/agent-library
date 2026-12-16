@@ -18,4 +18,5 @@ could_unlock: "Afterward you could find out, on your own finished work, which ro
 inferred: [verdict, verdict_note, come_back_when, blocks, gives, needs_beside, waits_on, stack_parts, reusable_idea, could_unlock]
 ---
 ## Verdict history
+- 2026-12-16 · Shelf (works from a script and its tool list holds; a failed job can still look finished, and nothing stops a loop) · Tested: about 60 scripted runs of Pi 1.10.0 with a stand-in model (tool limits, print and JSON modes on forced failures, instruction files, one of our skills, an outside tool); no real model (any-model-agent-pi report)
 - 2026-12-16 · Shelf · Discovery, unattended (pi-coding-agent)
