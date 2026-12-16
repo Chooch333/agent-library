@@ -50,7 +50,7 @@ Pi does the small file job from a script, and its tool list holds. With read-onl
 
 **5 of 5** kinds of model failure gave an error code in print mode; **0 of 5** did in JSON mode (Tested)
 
-**0** files changed in 13 runs that tried to write or run commands with only the read-only tools (Tested)
+**0** files changed in 16 runs that tried to write or run commands with only the read-only tools (Tested)
 
 **About 1,400 tokens** in the first request with the four default tools: 5,723 characters, at roughly 4 characters a token (size Tested; token count Assumed)
 
