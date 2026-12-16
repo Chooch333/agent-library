@@ -152,7 +152,7 @@ Scripted stand-in, no memory · **Verdict: Shelf** (the baseline, not a new tool
 |---|---|---|---|---|
 | Wakes | 13 to 14 | 22 | 5 to 9 | 28 |
 | Repeated fixes | 0 | 0 | 0 | 19 to 26 |
-| Later changes caught | 2 of 2 | 2 of 2 | 0 of 2 | 1 or 2 of 2 |
+| Later changes caught | 2 of 2 | 2 of 2 | 0 of 2 | 1 or 2 of 2, but page B's fix never held |
 | Page-nights out of date | 9 to 12 | 7 to 9 | 40 to 42 | 12 to 56 |
 | Stopped by itself | On its stop date | On its stop date | When all features passed | Never |
 
