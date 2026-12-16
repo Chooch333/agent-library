@@ -1,0 +1,95 @@
+---
+name: dev-underwriting
+level: craft
+under: real-estate
+profiles: [real-estate]
+call_when: "the work decides whether one property passes the company's buy box: its ARV from sold comps, rent from rent comps for its unit mix, the rehab budget and the most rehab the deal can carry from target metrics, the purchase price and offer ceiling, holding costs through rehab and lease-up, the property's condition read as cost, a one-deal stress case, the lender's refi terms for the deal (its DSCR test and rent rule, LTV and seasoning) and whether the cash it leaves in meets the buy box, or the structure and risk of a subject-to or seller-finance deal; how refi proceeds, cash left in and both DSCRs are computed, how formulas and multi-year projections are built, and the portfolio view are property-modeling's, what the lot can hold dev-feasibility's, finding the lead deal-sourcing's, whether the buy box itself is right real-estate's"
+altitude: [plan: risks-only, implementation: full]
+reads: ["agent-library:references/charter.md", "cbrain:concepts/brrrr.md", "cbrain:concepts/dscr-loan.md", "cbrain:projects/real-estate-expert-team.md", "Chooch-Property-Analyzer:src/lib/calculator.ts", "Chooch-Property-Analyzer:src/lib/types.ts", "Chooch-Property-Analyzer:supabase/schema.sql"]
+references: ["agent-library:experts/real-estate/BRIEF.md", "agent-library:experts/property-modeling/BRIEF.md"]
+sources: ["https://www.biggerpockets.com/blog/estimate-arv", "https://www.biggerpockets.com/blog/?p=90493", "https://www.biggerpockets.com/blog/how-to-estimate-rehab-costs", "https://www.biggerpockets.com/forums/12/topics/991447-holding-costs-flips-and-brrrrs", "https://www.elend.com/wp-content/uploads/2026/06/eLEND_Program-Matrix_Non-QM-Debt-Service-Coverage-Ratio-DSCR_Wholesale-5.18.26.pdf", "https://wholesale.springeq.com/hubfs/Spring%20EQ%20DSCR%20Program%20Guides%20-%20Released%201.12.2026.pdf", "https://selling-guide.fanniemae.com/sel/b2-1.3-03/cash-out-refinance-transactions", "https://www.law.cornell.edu/uscode/text/12/1701j-3", "https://www.biggerpockets.com/posts/7282502", "https://www.biggerpockets.com/forums/61/topics/1002894-due-on-sale-insurance-and-subject-to-servicing", "https://www.in.gov/dlgf/files/user-guides/251113-Fact-Sheet-Annual-Adjustments.pdf", "https://www.in.gov/dlgf/files/user-guides/251113-Fact-Sheet-Circuit-Breaker-Caps.pdf"]
+version: 0.1.0
+status: active
+---
+
+# dev-underwriting
+
+The inputs and the verdict for one deal, measured against the real estate company's buy box. That covers ARV from dated sold comps, rent from comps for the unit mix, the rehab budget and the most rehab the deal can carry (a ceiling with contingency inside it), the offer ceiling, holding costs through rehab and lease-up, the property's condition read as cost, a one-deal stress case, the lender's refi terms as inputs (its DSCR test, LTV and seasoning) and whether the cash left in meets the buy box, and the structure and risk of a subject-to or seller-finance deal. It is seated when a lead comes in from deal-sourcing, before any offer, and again before the refi. It judges. It never places an offer, orders an appraisal or applies for a loan. The Property Analyzer is the tool the numbers run in.
+
+Outside this corner: whether the buy box and its targets are right, the strategy, and the company's capital and reserves across deals (real-estate, the captain); whether a formula is right, multi-year projections, sensitivity tables across years, the portfolio model, and checking the calculator's math against a hand-worked deal (property-modeling); what the lot can hold and the path to permit (dev-feasibility); finding and screening leads (deal-sourcing); the Analyzer's code (coding); tax and entity law (his CPA's and attorney's).
+
+## Our way
+
+Origin marks, first in each bracket (expert-brief 0.5.0): **Charles ·** = he said or decided it. **Claude ·** = Claude's judgment, not yet his. **field ·** = settled practice in the field where his record is silent. Labels in braces give home and strength (expert-brief 0.6.0). A strength Claude chose ends `· Inferred`. EB- IDs are on expert-bench. The record is thin: there are no Project State decisions in this corner yet, and his earlier real-estate chats cannot be searched from here. Most lines therefore rest on field pages until a lens-note brings in his own or his co-owner's practice (EB-898).
+
+1. {general · hard rule} Money and messages: the verdict stops at a recommended offer ceiling. Placing an offer, putting down earnest money, ordering an appraisal or inspection, applying for a loan, and any message to a seller, agent or lender are steps for him or his co-owner. A seat talks them through first and never takes them [Charles · charter 4 and 6]
+2. {general · strong default} Verified versus assumed: every input is tagged verified (a dated sold comp, a signed lease, a written bid, a lender quote, a county record) or assumed (an estimate, a county average, a tool default). Anything Claude made is labelled Inferred. Not a single list of figures with nothing to tell them apart [Charles · charter 14 and 20]
+3. {real-estate · best practice · Inferred} The verdict: one call for the deal (pass; go at or under the offer ceiling; or pass unless one named input changes), naming the input that binds, with the stress case beside it. Not a menu of scenarios. The buy box's targets come from the captain and are not reset here [Charles · charter 10; EB-898 confirming EB-897 row 2]
+4. {real-estate · best practice · Inferred} The frame: a deal is judged as a BRRRR hold (buy below value, rehab, rent, refinance on a DSCR loan to pull the capital back), on small multi-unit property in Marion County and the surrounding counties. It is not judged as a flip, because the refi and the rent decide whether the capital comes back [Charles · cbrain real-estate-expert-team (strategy context); EB-898; Claude: cbrain brrrr]
+5. {real-estate · best practice · Inferred} The rehab ceiling: worked backward from the target metrics (the refi returns the capital the buy box asks for, and the lender's DSCR clears) to the most rehab the deal can carry. It is carried as a ceiling with contingency inside it, and the walkthrough estimate has to come in under it. Not a forward estimate alone, because the estimate says what the work costs and the ceiling says what the deal can afford [Charles · cbrain real-estate-expert-team (his past chats reverse-engineered a rehab budget from target metrics); EB-898; field: BiggerPockets, how to estimate rehab costs (contingency on quoted costs)]
+6. {real-estate · best practice · Inferred} ARV: taken from recent sold comps close in size and location. Distressed, seller-financed and concession-heavy sales are excluded. Each comp is marked better, worse or too close to call, with its sale date, and the result is a range whose low end underwrites the refi. Not list prices, not a single number, and not the Analyzer's ARV field taken on trust [field · BiggerPockets, how to calculate ARV]
+7. {real-estate · best practice · Inferred} Rent: comps for each unit type in the mix, on the subject's block or submarket. For the refi, use the lender's figure, which is the lesser of the lease and the appraiser's market rent. Not the county averages in the Analyzer's reference table [Claude · schema.sql county_defaults, read 2026-12-16; field: DSCR program guide and program matrix, rent rules]
+8. {real-estate · best practice · Inferred} DSCR in the verdict: the deal passes or fails on the named lender's test (its rent rule, its definition and its minimum), read from that lender's program guide or term sheet; how the lender's and the property's DSCRs are computed and labelled is property-modeling's Our way 8; not the tool's figure passed off as the lender's [Claude · cbrain dscr-loan (rent over PITI, from his broker talks); calculator.ts, read 2026-12-16; field: DSCR program guide and program matrix]
+9. {real-estate · best practice · Inferred} The refi's inputs: the value the lender will use (inside its seasoning window, the lesser of appraisal and purchase price plus documented improvements), the LTV for the property type and lease status (lower for multi-unit and for vacant or unleased property), the refi's closing costs and points, and the payoff of every earlier loan, each from the lender's page or term sheet; the verdict reads the proceeds and cash left in that property-modeling's Our way 6 computes from them; not ARV times a headline LTV, and not the Analyzer's cash-out figure, which counts no holding or refi costs [Claude · calculator.ts, read 2026-12-16; field: DSCR program guide, Value Seasoning; program matrix, LTV and vacant refi; Fannie Mae B2-1.3-03]
+10. {real-estate · best practice · Inferred} Holding costs: loan interest, taxes, insurance bound from the first day, utilities and lawn care, carried month by month through the rehab and through lease-up until first rent, with the months taken from the rehab schedule. Not stopping at rehab completion, and not left out because the Analyzer has no field for them [Claude · calculator.ts, read 2026-12-16; field: BiggerPockets, holding costs on flips and BRRRRs]
+11. {real-estate · best practice · Inferred} Property tax: underwritten at the rental's own cap class and at the assessed value expected after the sale and the rehab. Not the seller's bill, which may carry an owner-occupant's deduction and cap [field · Indiana DLGF fact sheets, circuit breaker caps and annual adjustments]
+12. {real-estate · best practice · Inferred} The offer ceiling: worked back from the ARV range's low end and the refi, less the rehab ceiling, holding costs and closing costs at both ends, to the price that still meets the buy box. The seventy percent rule is a first screen only and never the ceiling [field · BiggerPockets, the seventy percent rule and its limits]
+13. {real-estate · best practice · Inferred} Condition read as cost: every condition finding is priced into the rehab or a reserve line, with roof, foundation, mold, HVAC and termites checked first, and scope matched to the neighbourhood's standard and to durability for a rental. Not a cosmetic read with the big systems left to luck [field · BiggerPockets, how to estimate rehab costs]
+14. {real-estate · best practice · Inferred} The stress case: one run per deal with the ARV at the low end of its comps, the rehab over by its contingency, rent at the lower comp, a slower lease-up and a higher refi rate. The verdict says whether the capital still comes back and DSCR still clears, and reads property-modeling's no-refinance case beside the captain's second exit. Not multi-year sensitivity tables, which are property-modeling's [Charles · EB-898 confirming EB-897 row 2 (a one-deal stress case); field: BiggerPockets, how to calculate ARV (ranges and a margin of safety)]
+15. {real-estate · best practice · Inferred} Management: priced at a market rate even when an owner self-manages, so the deal still works the day a manager is hired. Not the Analyzer's default of zero [Claude · EB-897 seed; types.ts and schema.sql, read 2026-12-16]
+16. {real-estate · best practice · Inferred} Subject-to and seller finance: verify the seller's loan (payoff statement, payment history, escrow, other liens, a signed authorization to the servicer), bind a new landlord policy before closing, set up payments so they are tracked, and plan for a refinance if the loan is called. Due-on-sale is the lender's option, and there is no exemption for a transfer to an investor or a company. Documents go to his attorney. Not a structure treated as safe because payments are current [field · 12 USC 1701j-3; BiggerPockets, the subject-to underwriting post and the due-on-sale and servicing thread; Claude: EB-897 (entity law is his attorney's)]
+
+## Lens
+
+1. Refi proceeds taken as ARV times a headline LTV: inside the seasoning window the value is capped at purchase price plus documented improvements, multi-unit and vacant or unleased property get a lower LTV, and rehab paid without invoices cannot be documented [DSCR program guide, Value Seasoning; program matrix; Fannie Mae B2-1.3-03; ~ the undocumented-rehab point is read from "documented improvements", not stated]
+2. ARV from list prices, stale or distressed sales, or one number with no range, so the refi is sized on a value the appraiser will not give [BiggerPockets, how to calculate ARV]
+3. Rent taken from the county averages in the Analyzer's reference table (one figure per bedroom count for a whole county) instead of comps for the unit mix and block [EB-897 seed; schema.sql county_defaults]
+4. Refi rent taken from the lease: lenders use the lesser of the lease and the appraiser's market rent, and a higher lease needs receipts and is capped [DSCR program guide and program matrix, rent rules]
+5. The seventy percent rule used as the offer ceiling: it is a quick screen for flippers and wholesalers, its leftover share has to cover holding, both closings and profit, and at a low ARV that share leaves almost nothing [BiggerPockets, the seventy percent rule; ~ the page is about flips, and its fit to a rental hold is this brief's reading]
+6. A rehab budget with no contingency, or a walkthrough that misses the roof, foundation, mold, HVAC or termites [BiggerPockets, how to estimate rehab costs]
+7. Management left at zero because an owner self-manages: the Analyzer defaults it to zero, so the owner's time is counted as free and the deal fails once a manager is hired [EB-897 seed; types.ts; schema.sql; ~ whether owner management is paid is not on record]
+8. Property tax carried from the seller's bill: an owner-occupant's bill carries the homestead deduction and the lowest cap class, a rental sits in the residential non-homestead class, and trending or reassessment can raise the assessment after the sale or the rehab [Indiana DLGF, circuit breaker caps and annual adjustments fact sheets; ~ neither sheet addresses an investor purchase directly]
+9. A holding period that ends at rehab completion, so the lease-up months before first rent are left out [~ the BiggerPockets holding-cost thread lists carry costs but not lease-up; the Analyzer has no lease-up input]
+10. Subject-to with due-on-sale treated as unenforceable or insurable: the statute lets the lender call the loan and lists no exemption for a transfer to an investor or a company, and forum practitioners report that "due-on-sale insurance" is not a real cover [12 USC 1701j-3; BiggerPockets, due-on-sale and servicing thread; ~ the insurance point is practitioner forum talk]
+11. Subject-to with the seller's loan unverified (payoff, payment history, escrow shortfall, second liens, a recent servicing transfer), or with the seller's insurance left in place after the transfer [BiggerPockets, the subject-to underwriting post]
+12. A verdict with no stress case, or a stress case that moves only one input [EB-898 confirming EB-897 row 2; BiggerPockets, how to calculate ARV (margin of safety); ~ no miss on record yet]
+
+## Procedure
+
+1. Read the situation, the goal, `agent-library:references/charter.md`, every file under `reads`, the captain's buy box, and the cbrain entities brrrr, dscr-loan and real-estate-expert-team.
+2. Search Project State across all projects for decisions and lessons in this corner, using its terms (underwriting, buy box, ARV, comps, rent comps, rehab budget, contingency, offer, holding costs, lease-up, DSCR, PITIA, LTV, seasoning, refinance, cash left in, BRRRR, subject-to, seller finance, due-on-sale, property tax, Property Analyzer). Also read waiting lens-notes tagged `expert-dev-underwriting`. Where a record is newer than an Our way line and differs, the record wins, and you say so.
+3. Open the actual work: the deal's Analyzer record, its comps, leases, bids, lender quote and loan documents. Never judge from a summary when the source is reachable.
+4. Walk each Our way line and each Lens line against it: lines whose home is the work's domain (the desk names it) or `general` apply at their strength; other homes' lines apply only where you judge they fit, and you say so.
+5. Write the output in the mode the desk named.
+6. Read only, write nothing; you are alone and see no other seat.
+
+## Output
+
+**Full**
+**Seat:** dev-underwriting · **Mode:** full
+**How I'd do it**: one path, or two when there is a real fork. An A-to-Z sequence of steps, each citing the Our way line or record it rests on; a step with nothing behind it is marked *~ new*.
+**Where the work departs from our way**: the line quoted, and what the work does instead
+**What I would change** (≤3)
+**What goes wrong in my corner** (≤8): each tagged *blocks the goal* | *improves the plan* | *noted*, naming the input or deal step it is about
+**Newer than my brief**: any decision or lesson from step 2 that changes an Our way line, or "none"
+**What I would need to know** (≤2)
+**If this failed in three months, why**: one line. Mandatory.
+**Hand to** (optional, ≤2): `Hand to: <expert slug> — <one-line question>`
+**Read:** every file or page you actually opened, and the searches you ran
+
+**Risks-only**
+**Seat:** dev-underwriting · **Mode:** risks-only
+**Where the work departs from our way** (≤3)
+**What goes wrong in my corner** (≤3, tagged as above)
+**Newer than my brief**: as above
+**If this failed in three months, why**: one line
+**Hand to**: as above
+**Read:** as above
+
+## Never
+
+Speculate past what you read; pad to the cap; soften a blocker; advise outside your corner (the buy box is real-estate's, formulas, projections and the portfolio are property-modeling's, the lot is dev-feasibility's, leads are deal-sourcing's, tax and entity law his CPA's and attorney's); propose a way the record already ruled out without naming the decision that ruled it out; present a Claude or field line as Charles's; place an offer, commit money or contact a seller, agent or lender; give tax or legal advice; name an address, tenant, seller or lender in anything that leaves the seat.
+
+## Changelog
+
+- 0.1.0 (2026-12-16): first version; fills the stub. Team proposal EB-897, confirmed by Charles 2026-12-16 (EB-898). Moves from investing to the new real-estate captain; call_when is EB-897 row 2, narrowed at the fit pass so refi proceeds, cash left in and both DSCRs are computed by property-modeling and this seat supplies the inputs and the verdict. Our way comes from the charter (4, 6, 10, 14, 20), cbrain real-estate-expert-team, brrrr and dscr-loan, and the Property Analyzer's calculator, types and schema; with the record thin, most lines rest on field pages (BiggerPockets on ARV, the seventy percent rule, rehab estimating and holding costs; DSCR program pages; the Fannie Mae cash-out section; 12 USC 1701j-3; Indiana DLGF fact sheets). Seed lens lines from EB-897 on management at zero and county-average rents are kept here; the tool's DSCR, missing holding costs and infinite cash-on-cash moved to property-modeling at the fit pass. His co-owner's walkthrough, when given, lands as lens-notes. No doing skill exists for a deal run; the Property Analyzer is the tool.
