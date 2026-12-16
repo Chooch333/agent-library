@@ -91,6 +91,7 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.1.5 (2026-12-16): call_when's out-clause hands the real estate company's zoning and entitlement questions to dev-feasibility (new craft, EB-898); profiles adds real-estate, whose card offers this seat (change review EB-901, roster-builder). No Our way or Lens line changed.
 - 0.1.4 (2026-12-15): call_when's out-clause names life-science-mep for the MEP and critical-systems criteria of life-science facilities (new craft, grown on the spot, EB-883). No Our way or Lens line changed.
 - 0.1.3 (2026-12-04): call_when's out-clause names arch-visualization for rendering and model tooling (new craft, EB-564, EB-565; Charles confirmed 2026-12-04). No Our way or Lens line changed.
 - 0.1.2 (2026-12-03): header only: `reads:` split per expert-brief 0.7.0: 3 to references (opened when the work touches them) and 4 outside pages to sources (already distilled into Our way and Lens; not fetched on a review seat). No Our way or Lens line changed. Charles, 2026-12-03: "Yes, go ahead. Proceed."
