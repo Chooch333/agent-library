@@ -2,7 +2,7 @@
 name: premortem
 level: craft
 under: ai-system-design
-profiles: [harness, construction, invest, kids-learning, civic]
+profiles: [harness, construction, invest, kids-learning, civic, apps, maker, real-estate]
 call_when: "a fork is low-confidence and expensive to reverse"
 altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:references/charter.md", "agent-library:references/skill-design-framework.md (Q4, Q6, Q10)"]
