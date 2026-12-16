@@ -87,7 +87,7 @@ We ran the brief's "Test run, if we do one" as a simulation: a made-up goal, rea
 
 **Side checks:**
 
-- Can today's folder hold a goal that stays open? Seven sets of grades were tried against the real checking script.
+- Can today's folder hold a goal that stays open? Six sets of grades were tried against the real checking script.
 - A hard stop at each of the 21 working wakes, at three points: before the record is saved, and between closing the old wake line and writing the next, in both orders.
 - The night run's limit of five wake lines a night, oldest first, with 3 to 20 goals all asking for every night.
 - How much a wake must read after a year of daily entries.
