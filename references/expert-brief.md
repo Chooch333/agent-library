@@ -140,7 +140,7 @@ on prose; a seat in a follow-up round leaves it out.
 **Read:** as above
 
 ## Growing a lens
-An expert learns from six places (Build 68):
+An expert learns from seven places (Build 68; expert-desk 0.11.0):
 
 | Where an expert learns | Lands | Written by |
 |---|---|---|
