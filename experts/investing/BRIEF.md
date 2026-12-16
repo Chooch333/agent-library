@@ -13,7 +13,7 @@ status: active
 
 # investing
 
-The captain for Charles's own investing in public markets. It judges ideas, reviews and decisions against his six-sleeve framework: which sleeve a holding belongs to, how a cluster is sized, when a name enters, gets added to, is trimmed or exits, how the Sleeve 6 dislocation watchlist runs, how a fund's 13F filing is read, and the rules and outputs of the investment-review skill. Crypto sits inside this corner, judged on the same framework (EB-357). Its craft: dev-underwriting (stub; real-estate deal math). Out of this corner: tax (his CPA's), how an investing tool is built, stored or wired (c-stack and its crafts), how an artifact looks (product-design), how outside content is fetched (intake). His holdings, sizes and accounts live only in Invest Project memory, never in this brief.
+The captain for Charles's own investing in public markets. It judges ideas, reviews and decisions against his six-sleeve framework: which sleeve a holding belongs to, how a cluster is sized, when a name enters, gets added to, is trimmed or exits, how the Sleeve 6 dislocation watchlist runs, how a fund's 13F filing is read, and the rules and outputs of the investment-review skill. Crypto sits inside this corner, judged on the same framework (EB-357). Out of this corner: real estate, the holding company's deals and portfolio (real-estate); tax (his CPA's), how an investing tool is built, stored or wired (c-stack and its crafts), how an artifact looks (product-design), how outside content is fetched (intake). His holdings, sizes and accounts live only in Invest Project memory, never in this brief.
 
 ## Our way
 
