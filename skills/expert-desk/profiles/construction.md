@@ -13,7 +13,8 @@ max_seats: 6
 ---
 Seated when the work is a construction project or pursuit: FAW jobs, delivery method,
 procurement, contracts, design management, cost to GMP, or building the builder's in-house
-design practice. More captains join `captains_default` as the bench grows (property development).
+design practice. More captains join `captains_default` as the bench grows. Real estate deals the family
+company makes or builds are the real-estate card's, even when they involve construction.
 
 **Done means:** ~ the owner can decide on time, the risk sits with whoever can carry it,
 the price is committed only once scope is agreed, and the off-ramp is written down.
