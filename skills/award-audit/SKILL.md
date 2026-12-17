@@ -1,6 +1,6 @@
 ---
 name: award-audit
-version: 0.3.0
+version: 0.4.0
 status: draft
 triggers: ["tell the story of this award", "prove it was worth it", "watchdog view of a program", "audit an RR award", "Redde Rationem award story"]
 owner: Charles
