@@ -153,6 +153,14 @@ Plain English in every text field. Charles is not technical. Short
 sentences, numbers with units and years, no jargon without a gloss.
 
 ## Changelog
+- 0.2.0 (2026-12-17) — Output reshaped for the five-tab award page:
+  verdict renamed record; who_got_paid moves to a company file on the
+  organization page (fee and subawards stay with the award's money);
+  not_public and open_questions merged; pairs, split, overbilling and
+  official names added; quote marks reserved for the source's exact
+  words. Charles, 2026-12-17: "I want to be clear when I and others read
+  it what is verbaitum text from the organizations and what is
+  summaries" (decision RR-010).
 - 0.1.0 (2026-12-16) — First version. Charles, 2026-12-16, asked for each
   award to be shown as a watchdog would read it ("prove to me what you're
   doing is worth it") and for the skills to do it (decision RR-008).
