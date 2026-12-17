@@ -6,7 +6,6 @@ tools: [files-to-database-pipeline]
 brief_url: ""
 draft: false
 mode: unattended
-scout: pending
 ---
 
 # Turning Years of Files into a Record Agents Can Query - Files-to-Database Pipeline (Soal Labs)
@@ -63,7 +62,14 @@ Not Never: every tool it names is free and open source, Claude can run all of it
 - Adopt the three-band rule (merge by itself, ask, keep apart) for the intake gate's "who is it?" questions.
 - Check that every stored fact names its source.
 
-**Later:** not judged yet (Tech Scout not seated).
+**Later:**
+- **One answer per name, across both stores** (Inferred; Tech Scout). Afterward you could ask about one person, company or tool and get what the knowledge pages and the graph both hold, with sources. Joins this pipeline's matching step with auditor (which already flags look-alike names), world-graph, cbrain-pages and cbrain-mcp (s02, s11, b15).
+  - **What has to change first:** a private test on the graph's real names, using type, role and shared connections as well as the name; then one shared name list that both stores point to.
+  - **Unsure pairs:** they stay apart, labelled, and hold nothing up.
+- **Years of files loaded once, then questions that add up across them** (Inferred; Tech Scout). Joins this pipeline's dedupe, classify and extract stages with dbos (a long load resumes where it stopped), ontology-guardrails (a fact with no source is refused) and cbrain-index.
+  - **What has to change first:** a real backlog to load, a place the stack can reach it, and a yes to any paid reading.
+- **What could go wrong** (Inferred): a wrong merge would spread to both stores, so matching is rehearsed on a copy and every merge can be undone. Two things can share a name, and versions of one product look alike but must stay apart.
+- **Left out** (Inferred): merging repeated lessons in project-state, which the claude-dreaming row already covers.
 
 **Cannot:**
 - Take a ready-made system: Soal Labs sells custom builds, and no code is public. *Published.*
@@ -79,7 +85,7 @@ Not Never: every tool it names is free and open source, Claude can run all of it
 | Licence and price | The named tools are free and open source; Splink is MIT | Published |
 | Runs with no screen | Every stage is a Python library or a database extension | Published |
 | Age | Talk published on the AI Engineer channel in late 2026; Splink is a long-running UK Ministry of Justice project | Published |
-| Tech Scout | Not seated in this catch-up run: `could_unlock` and the Later line wait for the next night with a helper | — |
+| Tech Scout | Seated 2026-12-17: the Later lines, the shelf row's `could_unlock` and its when | — |
 
 ## What else does this job
 
