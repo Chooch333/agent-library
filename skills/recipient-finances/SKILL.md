@@ -75,9 +75,14 @@ makes. I want to know its profit margin."
   pointers; say so when the first-hand filing could not be read.
 
 ## Output
-A who_got_paid block for the award-audit JSON: exec_pay[], fee {value,
-label, source}, legal_fee_ceiling, revenue[], government_share,
-ownership, lobbying, legal_record[], not_public[], sources[].
+Company facts live on the recipient's organization page, not on each
+award (decision RR-010): rationem-reddere
+programs/data/finance/<org>.json with summary, exec_pay[] ({set, label,
+people, src}), pay_context[], margin, revenue[], ownership, lobbying,
+legal_record[], from_award, updated. Update the file when it exists.
+Award-specific money stays in the award file's money block: fee[]
+(the fee on this award, the contract-wide fee, the legal fee ceiling)
+and subawards {summary, top}.
 
 ## Job boundary
 Public records only. No sign-ins, paid databases, or contacting the
