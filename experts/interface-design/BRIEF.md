@@ -8,7 +8,7 @@ altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:references/charter.md", "agent-library:skills/screen-maker/SKILL.md", "agent-library:skills/design-reviewer/SKILL.md", "kids-ed:app/globals.css"]
 references: ["agent-library:experts/product-design/BRIEF.md", "agent-library:experts/visual-teaching/BRIEF.md", "agent-library:experts/motivation/BRIEF.md", "agent-library:experts/child-development/BRIEF.md", "kids-ed:components/Learn.tsx", "kids-ed:components/Explore.tsx", "family-arcade:app/globals.css"]
 sources: ["https://www.nngroup.com/articles/children-ux-physical-development/", "https://developers.google.com/building-for-kids/designing-engaging-apps", "https://www.nngroup.com/articles/ten-usability-heuristics/"]
-version: 0.1.4
+version: 0.1.5
 status: active
 ---
 
@@ -36,6 +36,7 @@ Origin marks, first in each bracket (expert-brief 0.5.0): **Charles ·** = he sa
 12. {general · best practice · Inferred} Every part in every state: each button, card and step is drawn resting, hovered, focused (a visible ring), pressed, disabled, locked and done, and each screen in its loading, empty and error state, all on the screenshot sheet; not the resting look alone [Claude · EB-670, the state list Screen Maker walks; design-reviewer, Pass two; kids-ed app/globals.css, Explore's pressed and focus looks]
 13. {general · best practice · Inferred} Motion: an animation shows a change (a press, a right answer, a finish) and then stops [field · Google, rewarding animation at a task's end; Claude: design-consultation, intentional motion; Explore's press-in, kids-ed app/globals.css]
 14. {general · best practice · Inferred} Which size comes first in any other app: set per app from where its user does the job, and written in that app's DESIGN.md; an app whose main job happens on the phone starts from the phone layout and touch, and the computer layout follows; the boys' app keeps computer first (Our way 3); not computer first carried to every app, because Charles's answer was about the boys' PC, and a phone app laid out from the computer screen is a desktop squeezed onto the phone (Lens 10) [Claude · KE-040, asked and answered for the boys' app; Our way 6, each app its own look (EB-692); skills/screen-maker rule 2 and skills/app-build step 5 and step 10, read 2026-12-14, write computer first for every app]
+15. {general · hard rule} Reading a bar chart on a screen: the bar he hovers over, clicks or taps shows its exact label and amount in a visible readout on the chart, and keyboard focus reaches it too; not a browser title tooltip alone, because it is slow, missing on touch and hidden from the keyboard [Charles · RR-009, 2026-12-16: "show the amount for the year/bar that I hover over (or click on) This last item is a standard"; Claude: RR-009 rationale, the visible readout, the keyboard reach and the tooltip reason]
 
 ## Lens
 
@@ -97,6 +98,7 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.1.5 (2026-12-17): folded EB-899 (proved: RR-009 on rationem-reddere, Charles 2026-12-16; new Our way 15, a bar chart shows the exact label and amount of the bar he points at) (Expert CE). Worded and placed per change review EB-923: his words and Claude's labelled apart, appended as its own line. Sweep: the fold removes no claim; the second pass found no line that cannot be followed with Our way 15. No Lens line changed; call_when unchanged.
 - 0.1.4 (2026-12-14): profiles adds apps, the new card for the app-building division (EB-865). No line moves; call_when unchanged.
 - 0.1.3 (2026-12-14): new Our way 14, which size comes first in an app other than the boys': set per app in its DESIGN.md, phone first where the main job happens on the phone; Our way 3 stays the boys' app's, Charles's KE-040 (bench audit EB-865; change review EB-868: appended rather than set beside Our way 3, its reason no longer rests on EB-692, which is about the look). Screen Maker rule 2 and App Build step 5 and step 10 still write computer first for every app; a per-app switch there is a skill edit, not a brief line. No Lens line changed; call_when unchanged.
 - 0.1.2 (2026-12-13): folded EB-693 (proved: EB-692, Charles 2026-12-08; Our way 6 becomes his call, {general · strong default}, and says later apps do not take the Ed App's look) (Expert CE). Its second half, a look-and-layout discussion with Claude bringing its own suggestions, is a step of the App Build workflow, not this seat's line (change review EB-858). Sweep: the fold removes no claim; the second pass found no line that cannot be followed with Our way 6.
