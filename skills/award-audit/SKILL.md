@@ -153,8 +153,18 @@ reduce credibility as being biased."
    (leadership pay, fee or profit, revenue, dependence on government
    money, ownership). Top subawards by amount (say that subaward amounts
    in USAspending are often ceilings, not payments).
-9. Open questions. What a purse-string holder would still ask, with
-   where you looked and why it is not answered.
+9. Red flags. The one section where connecting dots and pointing out
+   smoke is the job: irregularities, inconsistencies, openings for waste,
+   fraud, graft or mismanagement, revolving-door moves, books that do
+   not reconcile. Each flag: a plain title, a risk type, the smoke in two
+   or three sentences, the dots (each a fact with its source), why it
+   matters, what would clear it, and anything in the record that cuts
+   the other way. Label every flag inferred. Charles, 2026-12-17: "Its
+   find to point out the smoke here even if the fire isn't clear ... I
+   just wanted didn't want to color the data everywhere. Just the facts.
+   But then connect dots and point out smoke. clearly in this section."
+   Then the open questions: what a purse-string holder would still ask,
+   with where you looked and why it is not answered.
 10. Headline. One or two sentences that say what the award was for, who
    got it, how much was committed and over what years, and how it ended.
    No finding, no adjective, no pick.
