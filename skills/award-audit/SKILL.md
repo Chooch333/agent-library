@@ -105,15 +105,16 @@ reduce credibility as being biased."
    record allows.
 5b. Market prices. When the award bought goods, compare the price per
    unit it paid (from the agency's own value and quantity figures) with
-   (a) manufacturers' asking prices on open trade sites (Alibaba,
-   IndiaMART, TradeIndia, a maker's own price announcement) and (b) US
-   retail (Walmart, pharmacy cash or discount-card prices, list prices).
-   Not NGO or government price lists. Convert currencies at a cited rate.
-   What retailers themselves pay is not public: say so, and give the
-   closest public evidence (Costco's 14% markup cap, reported average
-   markups), labeled inferred. Say plainly that listing prices are not
-   checked for quality approval, may not be the identical version, and
-   exclude shipping, and that retail is not a fair price.
+   manufacturers' asking prices on open trade sites (Alibaba, IndiaMART,
+   TradeIndia, a maker's own price announcement) and, where public, what
+   US wholesalers or retailers pay. No retail shelf prices (Charles,
+   2026-12-17: "I don't need to see US retail. I'd like to see their
+   wholesale if its available. If not, don't worry about it"). Not NGO
+   or government price lists. Convert currencies at a cited rate. Label
+   the agency's per-unit figure as the agency's own report plus our
+   arithmetic, and say whether any invoice-level record exists. Say
+   plainly that listing prices are not checked for quality approval, may
+   not be the identical version, and exclude shipping.
 6. What auditors and courts found. Search oig.usaid.gov (or the agency's
    OIG), gao.gov, justice.gov, oversight committee reports, and quality
    investigative reporting (Devex, ProPublica, TBIJ, etc., as pointers to
