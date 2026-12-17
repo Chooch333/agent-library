@@ -108,11 +108,36 @@ money and not solving problems. ... i need to see the story of the data."
    moral judgment.
 
 ## Output
+The site shows each award in five tabs (decision RR-010): The Record
+(with The deal), The Money, Performance, Findings, Open Questions.
+Company finances go on the recipient's organization page, not the award.
 - Site file: rationem-reddere programs/data/story/<award-id>.json with
-  keys: award, headline, verdict, money {obligated, disbursed, outlays,
-  ceiling_history, by_year}, promised[], delivered[], cost_per_result[],
-  findings[], red_flags[], who_got_paid {}, subawards[], not_public[],
-  open_questions[], sources[]. Each figure: {value, label, source}.
+  keys: award {id, name, names[] (every official name, word for word,
+  with where it was read), short, short_note (says the short name is
+  ours), recipient, recipient_org, pricing, competition, period},
+  headline (our summary; the page labels it "Our words"), record[]
+  (step 10's evidence items; give each a scope when its source covers
+  more than this award), scope_note, money {obligated, obligated_fa,
+  disbursed_site, outlays_usaspending, unspent_at_termination,
+  ceiling_history, by_fy, split {span, total, product} for the
+  product-vs-everything-else bar, overbilling {flagged, examined, scope}
+  when an audit flags it, fee[], subawards {summary, top}}, promised[],
+  delivered[], pairs[] ({p:[promised index], d:[delivered indexes],
+  gap: what is missing when nothing matches}), cost_per_result[],
+  findings[], red_flags[], open_questions[] ({q, where} — "where" is
+  where we looked; empty when not yet researched), method, updated.
+  Each figure: {value, label, source, note?, scope?}.
+- Company file: programs/data/finance/<org>.json from
+  skills/recipient-finances (summary, exec_pay, pay_context, margin,
+  revenue, ownership, lobbying, from_award, updated). Update it, never
+  duplicate it, when a second award of the same recipient is audited.
+- Verbatim vs ours: put the source's exact words in double quote marks
+  and nothing else in quote marks; the page highlights quoted text as
+  verbatim. Everything unquoted is our wording, so keep it to what the
+  source says; a connection or a pick among facts is a summary and goes
+  in headline or record, never in a figure's value.
+- Plain names: say "Redde Rationem", never "this site"; say
+  "USAspending.gov" and "ForeignAssistance.gov" in full.
 - cbrain: one concept note with the same findings and sources, saved
   before the site file (Charles: save to cbrain first).
 - Build on a preview branch; never put it live without Charles's yes.
