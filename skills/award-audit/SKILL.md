@@ -224,6 +224,12 @@ Plain English in every text field. Charles is not technical. Short
 sentences, numbers with units and years, no jargon without a gloss.
 
 ## Changelog
+- 0.4.0 (2026-12-17) — Red Flags as the last tab (step 9), with open
+  questions under it; supply chain cost model (5c); who wrote each
+  source (5d); who checked whom, with a page per checker (5e); wholesale
+  instead of retail prices. Output adds red_flags[], red_flags_note,
+  source_by{}, money.cost_model, findings[].checker and
+  programs/data/checkers.json. Charles, 2026-12-17 (decision RR-014).
 - 0.3.0 (2026-12-17) — No color: neutral headline (step 10); The Record
   lists every independent finding, nothing picked; red flags replaced by
   the same standard checks for every award, answered good or bad; labels
