@@ -1,6 +1,6 @@
 ---
 name: recipient-finances
-version: 0.1.0
+version: 0.2.0
 status: draft
 triggers: ["what does the leadership make", "profit margin of a contractor", "who got paid on this award", "for-profit recipient finances"]
 owner: Charles
