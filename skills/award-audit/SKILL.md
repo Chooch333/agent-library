@@ -120,6 +120,26 @@ reduce credibility as being biased."
    the record). For each: date, report number, who it checked, the
    finding in one plain sentence, the money involved, whether it is
    resolved, and what the agency or recipient said in response.
+5c. Supply chain cost model. When the award bought and moved goods,
+   estimate bottom-up what moving them should cost: packed volume per
+   unit (supplier or catalog shipping specs; say which are assumed),
+   containers, sea freight per container (UNCTAD, Freightos or Drewry
+   rates for the years), port and trucking, an air share, insurance,
+   quality testing, warehousing, and a commercial sourcing-agent rate for
+   buying and managing. Every line is a low-to-high range with its source
+   or the word "Assumed". Compare the total with the money that did not
+   buy product, and state what is left for field offices, head office,
+   overhead and fee (per office per year when the office count is known).
+5d. Who wrote each source. For every source, record in plain words who
+   wrote it, who published it, and whether it is the agency or the
+   recipient speaking about itself (source_by). Say it outright when it
+   is tangled: an agency report posted on the contractor's project site,
+   a project report the contractor wrote for the agency, a document
+   posted by a private site, data the agency entered itself.
+5e. Who checked. For every finding, name who examined whom, who hired or
+   oversees the checker, and who signed (checkers.json). An outside firm
+   hired by the agency's contracting office is not the Inspector General;
+   say which.
 7. Standard checks. Answer the same list for every award, each as found,
    not found, unresolved or not yet checked, with the source: missed its
    own targets; reported results auditors could not verify; spent more
