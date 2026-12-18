@@ -6,7 +6,7 @@ verdict_note: "no local model server yet; the machine is a purchase"
 come_back_when: "a test run of oMLX on a rented or borrowed M5 Mac shows which memory size block 11 needs; then Charles says yes to the price of that size ($5,499 base M5 Ultra with 96 GB, or $2,499 and up for an M5 Max)"
 blocks: [11, 6]
 brief: mac-studio-m5
-report: ""
+report: local-model-machine-mac-studio-m5
 reviewed: 2026-12-18
 draft: false
 gives: [a home machine that serves open models to agent clients, room for several agents or long context at once, a GPU for render jobs through Metal]
@@ -18,4 +18,5 @@ could_unlock: "Afterward you could run two or three open-model workers at once t
 inferred: [verdict, verdict_note, come_back_when, blocks, gives, needs_beside, waits_on, stack_parts, reusable_idea, could_unlock]
 ---
 ## Verdict history
+- 2026-12-18 · Shelf (no local model server yet; the machine is a purchase) · Tested: memory-fit calculation from three open models' published layouts across five Mac Studio sizes, plus a desk re-check of Apple's prices (local-model-machine-mac-studio-m5 report)
 - 2026-12-18 · Shelf · Discovery, unattended (mac-studio-m5)
