@@ -2,11 +2,11 @@
 tool: three.js WebGPU renderer + TSL
 does: "three.js's newer renderer (WebGPU, with its own WebGL 2 fallback) and its JavaScript shading language TSL; seen in a month of open-source interactive browser scenes (Codevember 2026) on React Three Fiber"
 verdict: shelf
-verdict_note: ""
-come_back_when: "test run: Claude rebuilds one Codevember method (water caustics or plants bent on the graphics card) in TSL on three.js's WebGPU renderer, checked on both WebGPU and forced WebGL 2; sooner if the arcade's second game kit is queued"
+verdict_note: "one TSL finish rebuilt and drawn the same on both paths in the cloud; device frame rates untested"
+come_back_when: "a family laptop and phone run the TSL test page on WebGPU and on forced WebGL 2 with frame rates logged; sooner if the arcade's second game kit is queued"
 blocks: [16]
 brief: threejs-webgpu-tsl
-report: ""
+report: browser-3d-finish-threejs-webgpu-tsl
 reviewed: 2026-12-18
 draft: false
 gives: [graphics-card shaders written in JavaScript, one shader source for WebGPU and WebGL 2, real-time light effects in a web page]
@@ -18,4 +18,5 @@ could_unlock: "Afterward you could build kids-ed explainers where light itself i
 inferred: [verdict, verdict_note, come_back_when, blocks, gives, needs_beside, waits_on, stack_parts, reusable_idea, could_unlock]
 ---
 ## Verdict history
+- 2026-12-18 · Shelf (one TSL finish rebuilt and drawn the same on both paths in the cloud; device frame rates untested) · Tested: Kelp-style caustics and fog rebuilt as one TSL function, drawn on WebGPU and forced WebGL 2 in headless Chrome (software devices) and compared pixel by pixel; all thirty day write-ups read as a method source (browser-3d-finish-threejs-webgpu-tsl report)
 - 2026-12-18 · Shelf · Discovery, unattended (threejs-webgpu-tsl)
