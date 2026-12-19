@@ -6,7 +6,6 @@ tools: [mcp-apps, openai-mcp-extensions]
 brief_url: ""
 draft: false
 mode: unattended
-scout: pending
 ---
 
 # Interactive Views Inside the Chat - MCP Apps and OpenAI MCP Extensions
@@ -56,7 +55,10 @@ Not Never: both are free, open-source libraries Claude can install and run with 
 - One Project State tool that answers "what needs me" as a clickable list, where the person's pick is handed back to the model as context.
 - One cbrain search tool that shows results as cards instead of a text dump.
 
-**Later:** not judged yet (Tech Scout not seated; see "What we checked").
+**Later:**
+- MCP Apps: a stop waiting on you (a Next steps card from a night build, a first look or the Stack Repairer) shown in a desktop Claude chat as a page from project-state-mcp with its closed choice as buttons; the click goes to the model, which files the answer with the tool it already has (s03, b04; desk half only, the phone app shows no page). *Inferred.*
+- MCP Apps: a night build's screenshots or a render shown in the chat from github-mcp so you mark what is wrong by clicking, and the marks become the fix list, giving s07 an outside judge instead of Claude grading its own work (night-builds, checker, family-arcade, kids-ed, b08). *Inferred.*
+- OpenAI MCP extensions: once ChatGPT reaches a harness door as the Red Team, @-mentions of cbrain pages, plans and repo files and a side panel let a review point at one passage of one record; adds nothing in Claude. *Inferred.*
 
 **Cannot:**
 - Use the OpenAI extensions in Claude. They are ChatGPT features. *Published.*
@@ -73,7 +75,7 @@ Not Never: both are free, open-source libraries Claude can install and run with 
 | Runs with no screen | The server side is plain Node or Python. The page runs in the chat's browser frame | Published |
 | How the link works | The tool's `_meta.ui.resourceUri` names a `ui://` page served as `text/html;profile=mcp-app`; the page talks to the chat over `postMessage` | Published |
 | Extension metadata | `"openai/ui"` with `entrypoints` (`global`, `thread`, `file`); mentions declared as a server capability | Published |
-| Tech Scout | Not seated in this catch-up run: `could_unlock` and the Later line wait for the next night with a helper | — |
+| Tech Scout | Seated in the night run of 2026-12-19 (catch-up, mode B): filled `could_unlock` on both shelf rows and the Later lines above. Read the shelf rows these join (claude-artifact-desktop-apps, adaptive-mcp, agent-plugins-standard, claude-code-remote-control), the stack briefing of 2026-12-18 and the test report interactive-chat-views-mcp-apps; nothing tried hands-on | Inferred |
 
 ## What else does this job
 
