@@ -3,10 +3,10 @@ tool: Claude changelog (claude.com/changelog)
 does: "Anthropic's single public list of what changed across Claude (apps, Claude Code, Platform), tagged by stage, product, surface and account type, with a titles-only RSS feed"
 verdict: shelf
 verdict_note: "official feed carries no entry text"
-come_back_when: "test run: the community mirror's one-sentence summaries against an entry-page read cut at the \"Earlier updates\" heading, on ten entries, from the GitHub runner"
+come_back_when: "runner check: the GitHub runner gets HTTP 200 on entry pages and the same clean text above the \"Earlier updates\" heading (the cut held on 10 of 10 entries from the cloud workspace, 2026-12-19)"
 blocks: []
 brief: claude-changelog
-report: ""
+report: product-news-claude-changelog
 reviewed: 2026-12-19
 draft: false
 gives: [dated Claude product change entries, launch stage and account-type tags, retirement dates]
@@ -18,4 +18,5 @@ could_unlock: "Afterward you could have a Claude release wake the shelf rows and
 inferred: [verdict_note, come_back_when, blocks, gives, needs_beside, waits_on, stack_parts, reusable_idea, could_unlock]
 ---
 ## Verdict history
+- 2026-12-19 · Shelf (official feed carries no entry text) · Tested: ten entries three ways from the cloud workspace; page cut at "Earlier updates" clean on 10 of 10 (median 103 body words), mirror summary median 21 words; GitHub runner reach not tested (product-news-claude-changelog report)
 - 2026-12-19 · Shelf · Discovery, unattended (claude-changelog)
