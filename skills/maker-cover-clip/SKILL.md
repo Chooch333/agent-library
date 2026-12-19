@@ -68,6 +68,7 @@ Gemini's Drive connection reads only text (Docs), not videos or pictures, and on
 3. Paste the **Video prompt** from the `job` Doc in that same folder. It carries everything this skill says, so nothing else needs reading.
 
 ## Changelog
+- 0.2.1 (2026-12-19): established. Charles ran the herb garden clip through Gemini's Video tool: "video done. Lock this workflow done. THis was perfect."
 - 0.2.0 (2026-12-19): first run in Gemini found its Drive connection returns text only (the clip and stills came back empty) and that a plain chat has no video tool. The carry is now: Video tool, attach the clip and two stills from Drive, paste the job Doc's video prompt.
 - 0.1.2 (2026-12-19): the carry prompt calls Google Drive by name and gives the exact Doc title and folder path (no Doc link: the Doc is rewritten when the skill changes, which would break a link).
 - 0.1.1 (2026-12-19): Gemini finds the files in Drive itself; the carry prompt is one line with nothing to attach (Charles: "are you tell me to navigate through a repo?").
