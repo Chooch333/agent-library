@@ -46,6 +46,10 @@ These are internal controls: checks no single chat can do, because they need eve
 
 **Both on one packet.** Each review is weighed on its own evidence; no step compares the two models' answers, and the Sunday step hides which model wrote a claim. Agreement between them is not proof.
 
+## What Gemini can and can't do
+
+Kept in one place: `references/ask-another-model.md`, section "Gemini: what it can and can't do" (2026-12-19). The short of it: video only in its Video tool; it polishes a Claude-made video faithfully; it can't open 3D files; its Drive connection reads Docs but returns videos and pictures empty, so media is attached; it can't save anywhere, so results come back by download; hand-offs live in Charles's own Drive (cecourtney10), never the relay's.
+
 ## Rules that hold for every role
 
 - **Free.** Runs in Charles's own Gemini and ChatGPT, in his Chrome. No API, no paid model (CB-893; money stop, charter 4).
