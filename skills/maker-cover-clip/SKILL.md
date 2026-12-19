@@ -50,14 +50,15 @@ Compare your clip with the three stills. If a part changed shape, a count change
 
 ## Where to save it
 
-You can't save into Drive yourself, so end your reply with these four things:
+You can't save into Drive yourself, and Gemini's share link doesn't hand the file over either (tried 2026-12-19), so the clip comes back by download. End your reply with these three things:
 
 1. The video.
-2. The file name to give it: `cover-clip-[build].mp4` (for example `cover-clip-herb-garden.mp4`).
-3. This line, filled in: **"Download this video and drop it into Drive: Maker Handoffs / [build] / from-gemini."**
-4. Three short lines: what matches the draft, what you changed on purpose (only the look), and anything that came out differently.
+2. This line, filled in: **"Download this video, then attach it in the build chat or drop it into Drive: Maker Handoffs / [build] / from-gemini."**
+3. Three short lines: what matches the draft, what you changed on purpose (only the look), and anything that came out differently.
 
-Claude picks the clip up from `from-gemini`, checks it against the draft, and puts it on the guide's cover.
+**File format.** The download as Gemini makes it is fine: no renaming, no converting. The first one was an MP4 (H.264, 1280 x 720, 24 frames a second, 9 seconds, about 3 MB, with a sound track). Claude takes any MP4, MOV or WebM, removes the sound, and re-saves it small (about 0.4 MB) for the cover; the original goes in `from-gemini` as the record.
+
+In the build chat, Charles says the video is done (any words) and attaches it or drops it in `from-gemini`; Claude checks it against the draft and puts it on the guide's cover.
 
 ## The carry prompt (what Charles does)
 
