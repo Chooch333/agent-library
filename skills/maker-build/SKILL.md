@@ -1,6 +1,6 @@
 ---
 name: maker-build
-version: 0.5.1
+version: 0.5.2
 status: draft
 triggers: ["New build:" at the start of a message, in any chat, mid-chat included]
 dependencies: [expert-desk, tech-discovery, tech-review, maker-cover-clip]
