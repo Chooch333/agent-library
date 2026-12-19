@@ -1,19 +1,19 @@
 ---
 name: maker-build
-version: 0.4.3
+version: 0.5.0
 status: draft
-triggers: ["New build:" at the start of a message, in any chat, mid-chat included]
-dependencies: [expert-desk, tech-discovery, tech-review]
+triggers: ["New build:" at the start of a message, in any chat, mid-chat included; "Cover clip:" at the start of a message (stage 11 only)]
+dependencies: [expert-desk, tech-discovery, tech-review, maker-cover-clip]
 owner: Charles
-updated: 2026-12-15
+updated: 2026-12-19
 source: The maker lab speed run (infrastructure: Claude Doc "Maker Lab: infrastructure plan", Project State plan b38ca5f6 on total-harness), walked on its first build, the Automated Herb Garden. Charles, 2026-12-09: "Create a skill to run this maker design workflow in the future." and "the speed run was the effort in making the infrastructure decision that allow Maker-Build's design workflows to happen. That workflow ends with a guide."
 requires: [references/project-state.md, references/thread-checkin.md]
 wiring:
   runs: with-you
   starts: "New build: <name>, usually in a Make Space Project chat"
   runs_in: claude-chat
-  reads: [project-state, cbrain, repos, claude-docs, web]
-  writes: [claude-docs, artifacts, repos, decisions, rd-handoffs]
+  reads: [project-state, cbrain, repos, claude-docs, web, google-drive]
+  writes: [claude-docs, artifacts, repos, decisions, rd-handoffs, google-drive]
   stack: [kids-ed]
   origin: yours
   label: Maker Build
@@ -22,7 +22,7 @@ wiring:
 # Maker Build — one physical build, from idea to a guide on the PC
 
 ## What
-Takes one build from Charles's maker list (cbrain `projects/gemini-builds.md`) or a new idea and carries it to the end: what version one is, how it works, the wiring, the containers, a shopping list of real parts he can order, the board's program, the printed-part files, and **the guide**. The guide is the product. A build is not done until the guide is published and he can install it on the PC.
+Takes one build from Charles's maker list (cbrain `projects/gemini-builds.md`) or a new idea and carries it to the end: what version one is, how it works, the wiring, the containers, a shopping list of real parts he can order, the board's program, the printed-part files, **the guide**, and last **the cover clip**: a polished video of the build turning while it works, made by Gemini from Claude's draft and played on the guide's cover. The guide is the product. A build is not done until the guide is published and he can install it on the PC; the workflow ends when the cover clip is on the guide.
 
 The builds are for Charles and his sons, built together. Most have electronics. A build can also be software only (Charles, 2026-12-12: "I want just the software ... packaged in the make build container"; kids-ed decision "Family Cookbook: the recipe software is its own maker build"): it keeps the cover, a What you need page written as "Nothing to buy, nothing to print", one folder per build and a `build.json` with `kind: "software"`, `parts: []`, `prints: []`; stages 4-8, Upload to board, Bambu and the shop rules don't apply; a hardware build that serves it is marked `addon_of`. Example: `docs/maker/builds/family-cookbook/`.
 
@@ -53,8 +53,9 @@ The first reply, before anything is written:
 | 8 | Program and print files | The board's program, written to be read, and built into a ready-to-load file for the guide's Upload to board button; for each printed part, an existing model from the print sites (Print sites first) or else the part drawn in code, with STL and 3MF files | Program compiled and the ready-to-load file built, or marked plainly "not compiled"; each part valid (watertight) and inside the printer's bed | Prints |
 | 9 | The guide | An artifact page that installs on the PC as an app: one step per screen, a check after each step, an "it's not working" branch, the program inside it, a Claude line that knows the step on screen | Published; every wiring line in it matches the reviewed pin plan; its "it's not working" branch carries the faults comparable builds' builders hit; anything untested is labelled in the guide | Installs it |
 | 10 | Hand-off | The build record in the kids' repo; the decision logged; the card updated | Below | — |
+| 11 | Cover clip | Claude films the guide's 3D cover as a plain draft (a third of a turn, the build working) and puts the hand-off in Drive; Gemini polishes it from the carry prompt; Claude checks it and puts it on the cover (section below) | The polished clip plays on the live guide's cover, with the 3D model one switch away | Carries the prompt to Gemini, drops the clip back |
 
-Stages 8 and 9 start the moment the list is final. Parts ship while they are made.
+Stages 8 and 9 start the moment the list is final. Parts ship while they are made. Stage 11 starts the moment the guide's 3D cover is live; a guide with only a drawn cover gets its 3D cover first (as the card scanner and herb garden got theirs).
 
 ## Rules (each from Charles on the first run)
 
@@ -130,12 +131,27 @@ Before the design choices, and again as a review of any build already designed, 
 - Installing it on the PC is the release step for a maker guide. It replaces "Publish" for maker guides only.
 - **Read before you write over a live guide.** Before changing a guide that is already published or on the shelf, read the live page as it is now and today's Project State notes and decisions on that build (`maker`, and `kids-ed` for records before 2026-12-14), then build on what is there. If another chat changed it today, add to its version; never publish an older copy over it. (Two chats rebuilt the herb garden guide side by side on 2026-12-10 and one overwrote the other's wiring; Charles, 2026-12-14: "Yes", to adding this step.)
 
+## The cover clip (stage 11)
+(Charles, 2026-12-19: "hand off the 3D file that's on the front of the guide to Gemini to create a polished model/clip ... The clip that rotates a third of the around it and showing the build in action as appropriate ... This needs to be sort of the final step in the maker work flow.")
+
+Gemini can't open a 3D file: its video tool takes one video and up to five pictures and makes 3 to 10 seconds (Google's Gemini help page, read 2026-12-19). So Claude turns the 3D cover into a plain video and Gemini makes it look real. Gemini's own steps are `skills/maker-cover-clip/SKILL.md`; the tool and where every file lives are in `Chooch333/kids-ed docs/maker/tools/cover-clip/README.md`.
+
+1. **Draft.** Run `capture.mjs` on the build's guide folder: the cover's own animation, the camera turning 120 degrees centred on the cover's home view, 9 s, 1280 x 720, plus start, middle and end stills. Look at the stills: the whole build in frame at both ends, the action visible in the middle. Adjust `--offset`, `--back` or `--speed` until it is.
+2. **Job note.** Write `docs/maker/builds/<slug>/cover-clip-job.md`: what the build is, every part to keep, what moves in what order (read from the cover's animation code and the program), the camera, and a paste-ready video prompt as the fallback.
+3. **Hand-off.** Upload to Drive (the Claude relay account's Drive, shared with Charles): **Maker Handoffs / <slug> / to-gemini**, the clip, the three stills and the job note as a Google Doc named `job`; make an empty **from-gemini** beside it. If `skills/maker-cover-clip/SKILL.md` changed since the last run, rewrite the Doc **Maker Handoffs / Gemini skill - Maker cover clip** from it (without its header lines).
+4. **Carry prompt.** Give Charles the carry prompt from `skills/maker-cover-clip`, filled in with the build's slug, and the Drive folder link. When a chat has his Chrome (references/ask-another-model.md), Claude can run it there itself, same files, same prompt.
+5. **Pick up.** On `Cover clip: <slug>`, or a video he attaches, or the next time the build is touched: take the newest video in **from-gemini** (or the attached one). Check it against the draft on four stills (start, two middle, end): same parts and counts, the turn the right way. A clip that adds or drops parts is not used; say what was wrong and hand back the carry prompt with that fix added.
+6. **On the cover.** Strip the sound, shrink it (H.264, 1280 wide, about 0.5 to 1 MB), make a poster frame, and save `public/maker/<slug>/cover-video.mp4` and `cover-video-poster.jpg`. The cover plays it muted, looping and inline, with a Video / 3D model switch, as the card scanner guide does (copy that markup). Read the live guide first (Read before you write over a live guide). Deploy and check the live page.
+
+The card scanner's cover video came from Charles directly (2026-12-13) and needs no stage 11.
+
 ## Experts
 Seat through the Expert Desk, mode B, unasked: `electronics` on the wiring and parts (stage 4) and on the program, `fabrication` on containers, layout and anything printed (stages 5 and 8), `maker` and `maker-learning` on the guide (stage 9). The maker review card is `skills/expert-desk/profiles/maker.md`.
 
 ## Where a build is saved
 - Design: the Working Doc, "Maker build: <name>".
 - Guide: its artifact.
+- Cover clip: the hand-off in Drive, **Maker Handoffs / <slug> / to-gemini** and **from-gemini**; the job note in `docs/maker/builds/<slug>/cover-clip-job.md`; the finished clip in `public/maker/<slug>/cover-video.mp4`.
 - Program, the code that draws the printed parts, and a README that links all of it: `Chooch333/kids-ed docs/maker/builds/<slug>/`.
 - Decisions, lessons and next moves: Project State, project `maker`, tagged `maker-lab` and the build's slug, from whatever chat the build runs in. Maker records made before 2026-12-14 are on `kids-ed`; read both, write only to `maker`.
 - His list: cbrain `projects/gemini-builds.md`. A change there goes through a brief he approves (`references/chat-capture.md`); the chat never writes to cbrain.
@@ -148,7 +164,8 @@ The build is done when:
 - each tool has a verdict or an R&D setup;
 - the program and the print files (STL and 3MF) exist and he has them;
 - the guide is published and he has the link;
-- one decision on `maker` records the design he chose, tagged `charles-directed` and `maker-lab`.
+- one decision on `maker` records the design he chose, tagged `charles-directed` and `maker-lab`;
+- the cover clip's hand-off is in Drive and he has the carry prompt (stage 11). The card stays open, waiting on him, until the clip is on the cover.
 
 ## Progress tracking
 Follows `references/thread-checkin.md`.
@@ -156,9 +173,10 @@ Follows `references/thread-checkin.md`.
 - build: "<build name> maker build" (thread_key `maker-build:<slug>`)
 - Opens when: the Working Doc exists
 - Checks in: end of every turn; a card waiting on him is a closed choice
-- Closes when: the guide is published and handed over (closed_how "guide published"), or he parks the build (closed_how "parked")
+- Closes when: the cover clip plays on the published guide (closed_how "guide published with its cover clip"), or he parks the build (closed_how "parked")
 
 ## Changelog
+- 0.5.0 (2026-12-19) — Charles: the maker workflow ends with a polished cover clip made by Gemini from the guide's 3D cover. New stage 11 and section "The cover clip": Claude films a plain draft (a third of a turn, the build working; tool `kids-ed docs/maker/tools/cover-clip/capture.mjs`), hands it to Gemini through Drive (Maker Handoffs / <slug> / to-gemini, back in from-gemini) with the new Gemini skill `skills/maker-cover-clip` and a carry prompt, then checks the result and puts it on the cover. Trigger `Cover clip: <slug>` for the pickup. First run: the herb garden, hand-off made 2026-12-19, Gemini not yet run. Seat: none (no helper run in that chat; maker and fabrication not seated).
 - 0.4.3 (2026-12-15) — Charles asked that the new print-sites rule not repeat the comparable-builds check from the night before. They overlapped on one thing, a whole-build search of MakerWorld, Printables and Thingiverse. Now that search happens once, in Comparable builds' Find step, and notes reusable whole-build models; Print sites first keeps the per-part search at stage 8 and the licence rule.
 - 0.4.2 (2026-12-15) — Charles, after browsing MakerWorld: any build with a printed part searches MakerWorld, Printables and Thingiverse for an existing model, whole build and each part, before drawing one. New Design rule "Print sites first"; stage 8 and the guide's Parts to 3D print name each model's source.
 - 0.4.1 (2026-12-14) — Maker is its own division (maker decision "Maker is its own division with its own Project and record book; the experts and the build skill stay shared; no Operator until a build is active"; Charles: "Yes, let's work towards creating that whole project domain."). Decisions, lessons and the hand-off decision are filed on Project State project `maker`, from any chat; records before today stay on `kids-ed`. New guide rule: read the live guide and the day's notes before changing a published guide, after two chats collided on the herb garden guide on 2026-12-10. Build files and the Maker shelf stay in `Chooch333/kids-ed`.
