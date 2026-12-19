@@ -1,6 +1,6 @@
 ---
 name: maker-cover-clip
-version: 0.1.0
+version: 0.1.1
 status: draft
 runs_in: Gemini app (gemini.google.com, Charles's Google account), not Claude
 triggers: ["the carry prompt below, pasted into Gemini with a build's to-gemini files attached"]
@@ -33,7 +33,7 @@ Google Drive, folder **Maker Handoffs**, then the folder named after the build (
 | `ref-3-end.png` | The last frame | The clip ends on this view |
 | `job` (a Google Doc) | The build's name, what it is, what moves and in what order, and a ready video prompt | Read it first |
 
-If the four media files are attached to the message, use the attached ones. If they are not attached and you can't open them from Drive, ask the person to attach them (the + button, then Drive). Never guess the build.
+Find and open these files yourself in Google Drive; the person won't attach them. Only if you truly can't open them, say which ones and stop. Never guess the build.
 
 ## What to make
 
@@ -61,11 +61,12 @@ Claude picks the clip up from `from-gemini`, checks it against the draft, and pu
 
 ## The carry prompt (what Charles pastes)
 
-In Gemini, click **+**, choose **Drive**, pick the four files in *Maker Handoffs / [build] / to-gemini* (the clip and three stills), then paste:
+One line, nothing attached:
 
-> Run my Google Doc "Gemini skill - Maker cover clip" (Drive, folder Maker Handoffs) for the build [build]. The attached files are its hand-off.
+> Open my Google Drive folder "Maker Handoffs" and run the Doc "Gemini skill - Maker cover clip" in it for the build [build].
 
-If Gemini can't read the Doc, paste the "Video prompt" from the build's `job` Doc instead, with the same four files attached.
+If Gemini says it can't reach the files or the Doc, the fallback is to attach the four files in Maker Handoffs / [build] / to-gemini and paste the "Video prompt" from that folder's job Doc.
 
 ## Changelog
+- 0.1.1 (2026-12-19): Gemini finds the files in Drive itself; the carry prompt is one line with nothing to attach (Charles: "are you tell me to navigate through a repo?").
 - 0.1.0 (2026-12-19): first version, written with the herb garden as the first build. Not yet run in Gemini.
