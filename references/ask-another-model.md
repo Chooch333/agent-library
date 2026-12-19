@@ -1,6 +1,6 @@
 # Ask another model
 
-*Version 0.3.0 (2026-12-16).* Read when Charles asks for ChatGPT's or Gemini's view on something, for an Auditor audit, a Red Team plan review or a Video Analyst watch, and for the weekly Gemini spot check of the Expert Desk. Getting to the page follows `references/browser-use.md`; read it first. The Gemini steps are proven (R&D Report `lab/reports/outside-analyzer-gemini.md`, 2026-12-03); ChatGPT has not been run yet and uses the same steps until its first run says otherwise. The roles, their notebooks and where each answer lands are in `outside/README.md`.
+*Version 0.4.0 (2026-12-19).* Read when Charles asks for ChatGPT's or Gemini's view on something, for an Auditor audit, a Red Team plan review or a Video Analyst watch, before handing Gemini any media job (making or polishing a video, using pictures; see "Gemini: what it can and can't do"), and for the weekly Gemini spot check of the Expert Desk. Getting to the page follows `references/browser-use.md`; read it first. The Gemini steps are proven (R&D Report `lab/reports/outside-analyzer-gemini.md`, 2026-12-03); ChatGPT has not been run yet and uses the same steps until its first run says otherwise. The roles, their notebooks and where each answer lands are in `outside/README.md`.
 
 ## Where it runs
 
