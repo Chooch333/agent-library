@@ -6,7 +6,7 @@ verdict_note: "fills block 20; the machine is a monthly subscription"
 come_back_when: "Charles says yes to $10 a month ($7 the first month); then a test run: one long Claude Code build and one GPU render on the machine with the PC off"
 blocks: [20, 3]
 brief: abacus-ai-supercomputer
-report: ""
+report: always-on-cloud-machine-abacus-ai-supercomputer
 reviewed: 2026-12-19
 draft: false
 gives: [an always-on Linux machine with a lasting disk, scheduled jobs that run for hours, a public HTTPS address, one-click Postgres and Redis, 5 or 10 GPU hours a month on a 24 GB NVIDIA card]
@@ -18,4 +18,5 @@ could_unlock: "Afterward you could let a night build that outgrows one cloud tas
 inferred: [verdict, verdict_note, come_back_when, blocks, gives, needs_beside, waits_on, stack_parts, reusable_idea, could_unlock]
 ---
 ## Verdict history
+- 2026-12-19 · Shelf (fills block 20; the machine is a monthly subscription) · Tested: SSH reach from the night run's cloud workspace (fails for every host, so the machine must pull its own work); desk re-check of price, billing and terms; the machine itself not tested because it is a paid subscription (always-on-cloud-machine-abacus-ai-supercomputer report)
 - 2026-12-19 · Shelf · Discovery, unattended (abacus-ai-supercomputer)
