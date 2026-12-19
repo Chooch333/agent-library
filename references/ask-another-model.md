@@ -55,7 +55,34 @@ Once a week, on that week's Expert Desk runs, just before the Sunday fold, so th
 - **Out:** for each upheld miss or clutter, one `lens-note` on `expert-bench` (tags `lens-note`, `expert-<slug>`, `gemini-check`; one line, marked "Inferred", naming the brief line it would change, record id cited). The Sunday fold reads it like any lens-note. Catches go in the receipt as counts, not lens-notes. No answer: the receipt says "not graded", no lens-notes.
 - **Which browser with nobody there:** `references/browser-use.md`, "Nobody at the PC".
 
+## Gemini: what it can and can't do (learned 2026-12-19)
+
+From the first maker cover clip (skills/maker-cover-clip, decision "Established: Gemini polishes Claude-made videos"). Charles: "I want everyone to know about how Gemini can and can't work in the ways we're just learned." Marked: **seen** (happened in that run) or **read** (Google's help page, 2026-12-19).
+
+**Can**
+- Make video only in its **Video tool** (Tools > Video). Model: Gemini Omni 1.2 Flash. In: one video and up to 5 pictures, attached. Out: 3 to 10 seconds (15 on AI Ultra), extendable by 10. *(read)*
+- Polish a video Claude made, video to video: given a plain, exact draft plus start and end stills and a self-contained prompt, it kept every part, the count of parts, the camera path and the motion, and changed only the look. *(seen)*
+- Take a video and pictures together in one message, picked from Drive with **+ > Drive**. *(seen)*
+- Find and read **Google Docs** in Charles's Drive by title through @Google Drive, including Docs shared with him. *(seen)*
+- Return an H.264 MP4: 1280 x 720, 24 frames a second, the draft's length (9 s), with a sound track, about 3 MB. *(seen)*
+
+**Can't**
+- Open a **3D file** (GLB, STL and the like). Claude films the model first and hands over the video. *(read)*
+- Open **videos or pictures through its Drive connection**: they come back empty; only Docs text comes through. Media must be attached. Never write a prompt that tells Gemini to "go get" media from Drive. *(seen)*
+- Make video in an **ordinary chat**: no video tool there. *(seen)*
+- **Save into Drive**, or anywhere: its result comes back only by download. Its **share link** (share.gemini.google, gemini.google.com/share) is a script-drawn page with no file link a fetch can use. *(seen)*
+- Read a GitHub repo's files (code import shows names only) or a pasted GitHub link. *(seen 2026-12-03)*
+
+**So, for any media job given to Gemini**
+- The skill lives in agent-library; Gemini reads a Google Doc copy kept in Charles's Drive.
+- Hand-off files go in **Charles's own Drive (cecourtney10@gmail.com)** through the Drive connection for that account, never the relay account's (he can't see those). This session family has two Drive connections: the relay's and his.
+- The prompt carries every instruction, so nothing depends on Gemini reading the Doc.
+- Media is attached by Charles (+ > Drive), or by Claude driving his Chrome with the steps above.
+- The result comes back as a download: attached in the asking chat, or dropped in a `from-gemini` folder. Any MP4, MOV or WebM is fine; Claude converts what the destination needs.
+- Text written to Drive as Markdown and turned into a Google Doc loses anything in angle brackets: write placeholders as `[build]`, not `<build>`.
+
 ## Changelog
+- **0.4.0** (2026-12-19): new section "Gemini: what it can and can't do", from the first Gemini video job (the maker cover clip). Charles: "make sure all these learnings are made available to the experts and operators."
 
 - **0.3.0** (2026-12-16): Roles section: Gemini as the Auditor and the Video Analyst, ChatGPT as the Red Team, each in its own notebook or project with instructions kept in `outside/`; eval answers go only through the Evals page; plan red teams are weighed by the premortem expert. Charles, Stack Work chat 2026-12-16: "develop a program for these 2 models integration. Use case, Roles, Technical handoff spots and their reporting location and their instructions."
 - **0.2.0** (2026-12-03): rewritten from the first real runs (tech review "Outside Analyzer - Gemini"). Adds where it runs (CB-893), file upload only, the ping, retries, the citation check, receipts, the know-it-all reviewer and its prompt, who weighs it (scoring-and-testing, checked by oversight), and the weekly spot check. Final review: lanes, oversight, ai-system-design (mode B). Charles: "I want to get this thing tied up" (2026-12-03).
