@@ -53,17 +53,17 @@ Compare your clip with the three stills. If a part changed shape, a count change
 You can't save into Drive yourself, so end your reply with these four things:
 
 1. The video.
-2. The file name to give it: `cover-clip-<build>.mp4` (for example `cover-clip-herb-garden.mp4`).
-3. This line, filled in: **"Download this video and drop it into Drive: Maker Handoffs / <build> / from-gemini."**
+2. The file name to give it: `cover-clip-[build].mp4` (for example `cover-clip-herb-garden.mp4`).
+3. This line, filled in: **"Download this video and drop it into Drive: Maker Handoffs / [build] / from-gemini."**
 4. Three short lines: what matches the draft, what you changed on purpose (only the look), and anything that came out differently.
 
 Claude picks the clip up from `from-gemini`, checks it against the draft, and puts it on the guide's cover.
 
 ## The carry prompt (what Charles pastes)
 
-In Gemini, click **+**, choose **Drive**, pick the four files in *Maker Handoffs / <build> / to-gemini* (the clip and three stills), then paste:
+In Gemini, click **+**, choose **Drive**, pick the four files in *Maker Handoffs / [build] / to-gemini* (the clip and three stills), then paste:
 
-> Run my Google Doc "Gemini skill - Maker cover clip" (Drive, folder Maker Handoffs) for the build <build>. The attached files are its hand-off.
+> Run my Google Doc "Gemini skill - Maker cover clip" (Drive, folder Maker Handoffs) for the build [build]. The attached files are its hand-off.
 
 If Gemini can't read the Doc, paste the "Video prompt" from the build's `job` Doc instead, with the same four files attached.
 
