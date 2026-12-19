@@ -1,6 +1,6 @@
 ---
 name: maker-cover-clip
-version: 0.1.1
+version: 0.1.2
 status: draft
 runs_in: Gemini app (gemini.google.com, Charles's Google account), not Claude
 triggers: ["the carry prompt below, pasted into Gemini with a build's to-gemini files attached"]
@@ -63,10 +63,13 @@ Claude picks the clip up from `from-gemini`, checks it against the draft, and pu
 
 One line, nothing attached:
 
-> Open my Google Drive folder "Maker Handoffs" and run the Doc "Gemini skill - Maker cover clip" in it for the build [build].
+> @Google Drive Open the Google Doc titled "Gemini skill - Maker cover clip" in the folder "Maker Handoffs" (Shared with me) and follow it for the build [build]. That build's files are in Maker Handoffs > [build] > to-gemini.
+
+Type "@" and pick Google Drive from the list, so Gemini searches Drive instead of guessing.
 
 If Gemini says it can't reach the files or the Doc, the fallback is to attach the four files in Maker Handoffs / [build] / to-gemini and paste the "Video prompt" from that folder's job Doc.
 
 ## Changelog
+- 0.1.2 (2026-12-19): the carry prompt calls Google Drive by name and gives the exact Doc title and folder path (no Doc link: the Doc is rewritten when the skill changes, which would break a link).
 - 0.1.1 (2026-12-19): Gemini finds the files in Drive itself; the carry prompt is one line with nothing to attach (Charles: "are you tell me to navigate through a repo?").
 - 0.1.0 (2026-12-19): first version, written with the herb garden as the first build. Not yet run in Gemini.
