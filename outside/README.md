@@ -63,4 +63,5 @@ These are internal controls: checks no single chat can do, because they need eve
 - The Saturday spot check of the Expert Desk (ask-another-model, grading prompt v2) is a separate job with its own line format and checker. It runs in a plain Gemini chat, not the Auditor notebook, whose format would break it.
 
 ## Changelog
+- 0.1.1 (2026-12-19): Video Polisher role added and established from a Total Harness chat at Charles's word ("a learning for the expertes and the operators for a video upgrading claude videos via gemini"). Gemini's Drive link reads text only, so its media is attached, never fetched.
 - 0.1.0 (2026-12-16): first version. Charles, Stack Work chat 2026-12-16: "I want to focus on 1 role now which is the reviewer of the new evals board... This persona we're describing is going to be managed by you... Since you mentioned videos, carve out that space and workflow too... think about what Chat GPT could offer... develop a program for these 2 models integration. Use case, Roles, Technical handoff spots and their reporting location and their instructions."
