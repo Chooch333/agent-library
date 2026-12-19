@@ -1,7 +1,7 @@
 ---
 name: maker-cover-clip
-version: 0.2.0
-status: draft
+version: 0.2.1
+status: active
 runs_in: Gemini app (gemini.google.com, Charles's Google account), not Claude
 triggers: ["the carry prompt below, pasted into Gemini with a build's to-gemini files attached"]
 owner: Charles
