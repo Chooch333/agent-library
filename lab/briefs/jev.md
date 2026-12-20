@@ -96,7 +96,7 @@ The expert bench already has a Jev craft seat (`experts/jev/BRIEF.md`). That sea
 | Runs with no screen | Yes: HTTP API, Python and JavaScript SDKs, a Claude Code plugin skill (`typesafe-ai/skills`, MIT), and Vercel AI Gateway | Published |
 | Access | A waitlist was mentioned in a September video. Whether sign-up is open today was not checked | Assumed |
 | Vercel AI Gateway | Supported. Billed through the gateway, with "decision fallbacks" that rerun an unsure answer on another model. One community thread title reports a 403 "no providers available" on a Hobby team | Published |
-| Tech Scout | Not seated by this helper; the night session seats it afterwards | — |
+| Tech Scout | Seated by the night session after the helper (the Later lines and `could_unlock`); no hard error found, verdict stands | — |
 
 ## What else does this job
 
