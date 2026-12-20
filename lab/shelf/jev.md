@@ -6,11 +6,11 @@ verdict_note: "could take the stack's many narrow repeated judgments; no part ne
 come_back_when: "test run: Jev, Claude Haiku and a plain rule on the same labelled examples of one narrow repeated judgment (the first look's own keep-or-drop call on shared items); then Charles's yes to a capped $5/month only if Jev wins"
 blocks: [6, 15, 16, 17]
 brief: jev
-report: ""
+report: fast-typed-judgments-jev
 reviewed: 2026-12-20
 draft: false
 gives: [typed yes/no pick-one and score answers with probabilities, many judgments per call in under a second, image boxes on a preview flag, a per-call model and probability log]
-needs_beside: [a TypeSafe or Vercel AI Gateway key with a spending cap, application code holding one questions-and-thresholds file, a labelled example set to tune thresholds, a generative model for any step that writes]
+needs_beside: [a TypeSafe or Vercel AI Gateway key with a spending cap, network permission for api.typesafe.ai or ai-gateway.vercel.sh from the run place (both blocked from the cloud workspace on 2026-12-20), application code holding one questions-and-thresholds file, a labelled example set to tune thresholds, a generative model for any step that writes]
 waits_on: ["a labelled example set from one running part", "a run point in the night run where events are written", "price: $5/month"]
 stack_parts: [post-reader, video-reader, rd-lab, collector, nightly-loader, auditor, world-graph, cbrain-index, expert-ce, stack-advisor, checker, night-builds, overnight-runner, smoke-tests, cbrain-ui-app, email-watcher, vercel, s07, s10, b06, b15, b16, b17]
 reusable_idea: "Split a judgment into many small typed questions answered with probabilities, let plain code combine them and act only above a threshold set per risk, and send the unsure middle to a slower model or a person"
@@ -18,4 +18,5 @@ could_unlock: "Afterward you could check every unattended write for meaning as w
 inferred: [could_unlock, verdict, verdict_note, come_back_when, blocks, gives, needs_beside, waits_on, stack_parts, reusable_idea]
 ---
 ## Verdict history
+- 2026-12-20 · Shelf (test request ready; needs a capped key and the host allowed) · Tested: built the brief's keep-or-drop request offline with the official SDK and checked reach (both Jev hosts blocked from the cloud workspace) (fast-typed-judgments-jev report)
 - 2026-12-20 · Shelf · Discovery, unattended (jev)
