@@ -37,6 +37,8 @@ Custom GitHub MCP `get_file_contents`, owner `Chooch333`, repo `family-arcade`:
 `kit/README.md` (the rulebook), `kit/template/index.html` (the shape), `kit/arcade-kit.js` (paste it unchanged),
 `kit/cabinet.md` (the cabinet rulebook), `kit/cabinet/cabinet3d.js` and `kit/cabinet/preview.html` (paste unchanged).
 If the repo can't be read, say so and stop — never write a game or cabinet from memory of the kit.
+Then read `skills/game-maker/references/quality-playbook.md` (agent-library) and follow it; where it and this skill
+differ, this skill wins until Charles changes it. If it can't be read, say so and go on.
 
 ## 2. One-shot the whole game
 - One HTML artifact, complete and playable on the first answer: start screen, the game, scoring/levels, win/lose,
