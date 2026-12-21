@@ -18,4 +18,5 @@ could_unlock: "Afterward you could have the overnight run score itself with noth
 inferred: [verdict, verdict_note, come_back_when, blocks, gives, needs_beside, waits_on, stack_parts, reusable_idea, could_unlock]
 ---
 ## Verdict history
+- 2026-12-21 · Shelf (nothing needs it today; the local, free, company-usable choice) · Tested: install and CPU timing with random weights (2 s at 200 rows); accuracy untested, weights host blocked in the night workspace (small-table-predictions-tabicl-tabpfn report)
 - 2026-12-21 · Shelf · Discovery, unattended (tabular-foundation-models)
