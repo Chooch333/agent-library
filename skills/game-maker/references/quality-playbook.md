@@ -50,7 +50,7 @@ Grown by the Gaming Lab harvest; a rule changes only when a newer note or Charle
     MCP server through Quick connect (Claude Code CLI): it builds, playtests and screenshots inside Studio. Each PC
     keeps `references/roblox-claude-md.md` as its CLAUDE.md. A cloud chat working Roblox says so and hands the
     build to that lane. (Charles, TH-843; TH-840, TH-830)
-14. Until then, computer use in Studio: save the place to a file first; paste code into a Script's editor, not the
+14. Fallback only, on a PC not yet connected: computer use in Studio: save the place to a file first; paste code into a Script's editor, not the
     command bar; move instances with code, not Explorer drags; hands off the mouse and the laptop plugged in.
     (TH-838, TH-829)
 15. Free Toolbox models only ("Limit to Free Only"); strip their scripts before Play; avoid models named after real
