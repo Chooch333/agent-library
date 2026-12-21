@@ -52,7 +52,7 @@ Grown by the Gaming Lab harvest; a rule changes only when a newer note or Charle
     build to that lane. (Charles, TH-843; TH-840, TH-830)
 14. Fallback only, on a PC not yet connected: computer use in Studio: save the place to a file first; paste code into a Script's editor, not the
     command bar; move instances with code, not Explorer drags; hands off the mouse and the laptop plugged in.
-    (TH-838, TH-829)
+    Step-by-step method: lesson TH-846. (TH-838, TH-829)
 15. Free Toolbox models only ("Limit to Free Only"); strip their scripts before Play; avoid models named after real
     brands or characters. (TH-831)
 16. People-shaped characters (like the Bros): real Roblox avatars from a HumanoidDescription with catalog hats and
