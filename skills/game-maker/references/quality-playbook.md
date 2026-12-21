@@ -46,9 +46,10 @@ Grown by the Gaming Lab harvest; a rule changes only when a newer note or Charle
 
 ## 4. Roblox (only when the build is in Roblox; not the arcade kit, and Game Maker's Launch does not apply)
 12. Look: Roblox-cartoony, not realistic. Real models for things, bright chunky code shapes for the world. (TH-831)
-13. Best route: Claude connected to Studio's MCP server (build, playtest, screenshot, mesh tools inside Studio).
-    Elliott's laptop needs the manual Claude Desktop config entry, a one-time parent step; get it done before a
-    Roblox session. (TH-840, TH-830)
+13. Roblox work runs in Claude Code on the family PC (Elliott's laptop or the home desktop), connected to Studio's
+    MCP server through Quick connect (Claude Code CLI): it builds, playtests and screenshots inside Studio. Each PC
+    keeps `references/roblox-claude-md.md` as its CLAUDE.md. A cloud chat working Roblox says so and hands the
+    build to that lane. (Charles, TH-843; TH-840, TH-830)
 14. Until then, computer use in Studio: save the place to a file first; paste code into a Script's editor, not the
     command bar; move instances with code, not Explorer drags; hands off the mouse and the laptop plugged in.
     (TH-838, TH-829)
