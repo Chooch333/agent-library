@@ -3,14 +3,14 @@ tool: TabICL (INRIA, TabICLv2)
 does: "An open, permissively licensed pre-trained model that predicts a missing column of a table from the known rows in one pass, with no tuning; a Python package that runs on CPU for small tables, with community MCP servers"
 verdict: shelf
 verdict_note: "nothing needs it today; the local, free, company-usable choice"
-come_back_when: "a stack table needs a prediction and holds at least about 200 labelled outcomes with about 30 failures (today's night-run and first-look tables are likely only a few dozen rows), then a test run in the chat workspace (CPU) against a trees baseline on a time split"
+come_back_when: "a stack table needs a prediction and holds at least about 200 labelled outcomes with about 30 failures (today's night-run and first-look tables are likely only a few dozen rows), then a test run on CPU against a trees baseline on a time split, on a run place that reaches huggingface.co for the weights or with a private copy of the checkpoint (the night workspace cannot reach huggingface.co)"
 blocks: [10, 16, 18]
 brief: tabular-foundation-models
-report: ""
+report: small-table-predictions-tabicl-tabpfn
 reviewed: 2026-12-21
 draft: false
 gives: [predicted labels with probabilities, predicted numbers, time-series forecasts (add-on), per-column explanations (add-on)]
-needs_beside: [a table with a known history, a time-ordered split and a baseline, a Python run place]
+needs_beside: [a table with a known history, a time-ordered split and a baseline, a Python run place, the TabICL checkpoint (huggingface.co or a private copy)]
 waits_on: [a test run, a stack table with a prediction question]
 stack_parts: [project-state, graph-mirror, supabase-mcp, rd-lab, night-builds, overnight-runner, stack-advisor, s09, s10, b10, b16, b18]
 reusable_idea: "One pre-trained model as a tool for every small table, so no model is trained per question and nothing leaves the workspace"
