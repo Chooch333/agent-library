@@ -18,4 +18,5 @@ could_unlock: "Afterward you could ask, from any chat, which queued briefs are l
 inferred: [verdict, verdict_note, come_back_when, blocks, gives, needs_beside, waits_on, stack_parts, reusable_idea, could_unlock]
 ---
 ## Verdict history
+- 2026-12-21 · Shelf (nothing needs it today; newer local weights are non-commercial) · Tested: install only; default 3.5 weights gated (sign-in), v2 fallback host blocked, hosted connector not tried (sign-in) (small-table-predictions-tabicl-tabpfn report)
 - 2026-12-21 · Shelf · Discovery, unattended (tabular-foundation-models)
