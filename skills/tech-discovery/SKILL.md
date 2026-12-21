@@ -146,7 +146,7 @@ Follows `references/thread-checkin.md` (naming convention and when to check in).
 
 ### Example 2: a discovery that ends at Never
 
-"Tech discovery: usecrayon.ai" → no API, connector or command line, so Claude cannot drive it → Never, "Crayon opens an API or connector". The row's `reusable_idea` keeps the pipeline worth copying.
+"Tech discovery: <tool>" → a desktop-only app for another operating system with no API, connector, command line or web version, so Claude has no route to drive it at all → Never, "<tool> opens an API, a connector or a web version". A screen-only web app is not a Never: Claude can drive it in Chrome on his PC, so it is a Shelf whose when is a test run through Claude in Chrome. The row's `reusable_idea` keeps the pipeline worth copying.
 
 ### Example 3: a discovery that ends at Shelf, "maybe, when…"
 
