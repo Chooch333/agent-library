@@ -6,7 +6,7 @@ verdict_note: "nothing needs it today; newer local weights are non-commercial"
 come_back_when: "a stack table needs a prediction (e.g. which first looks or night runs will fail) and holds at least about 200 labelled outcomes with about 30 failures (today's night-run and first-look tables are likely only a few dozen rows), then a test run against a trees baseline on a time split; the connector's free tier for the stack's own data only"
 blocks: [10, 16, 18]
 brief: tabular-foundation-models
-report: ""
+report: small-table-predictions-tabicl-tabpfn
 reviewed: 2026-12-21
 draft: false
 gives: [predicted labels with probabilities, predicted numbers, per-column explanations (add-on)]
