@@ -8,11 +8,18 @@ altitude: [concept, plan]
 reads: []
 references: ["agent-library:experts/design-build-delivery/references/vocabulary.md"]
 sources: ["https://www.KeyBridgeRebuild.com/images/resources/Design-Build-Best-Practices-Primer-2023-Updated-s6gcp2.pdf", "https://store.dbia.org/product/dbia-position-statement-prescriptive-design-use-of-bridging-documents/", "https://www.hainesalaska.gov/media/99066", "https://dbia.org/blog/new-pdb-best-practices-now-available-free-in-the-dbia-bookstore/", "https://www.consensusdocs.org/progressive-design-build-a-hot-contracting-topic-thats-gaining-attention/", "https://www.consensusdocs.org/news/consensusdocs-to-add-progressive-design-build-agre/", "https://www.agc.org/sites/default/files/Design-Build%20Consensusdocs%20vs%20aia%20chart%202017%20%28002%29.pdf", "https://www.fhwa.dot.gov/resourcecenter/teams/construction/PDBMarketingFlyer.pdf", "https://ctb.virginia.gov/media/ctb/agendas-and-meeting-minutes/2022/sept/pres/2_pdb_overview_for_ctb_workshop_final_-_09-20-2022.pdf", "https://trid.trb.org/View/482309", "https://pure.psu.edu/en/publications/impact-of-team-integration-and-group-cohesion-on-project-delivery/", "https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_journals_2414753927/Details", "https://ascelibrary.com/doi/10.1061/%28ASCE%290733-9364%282009%29135%3A7%28588%29"]
-version: 0.1.10
+version: 0.1.11
 status: active
 ---
 
 # design-build-delivery
+
+## Our way
+
+Origin marks as in `references/expert-brief.md`. A seat treats only Charles lines as settled.
+
+1. {construction · hard rule} An owner's design-criteria packet template: job-agnostic, with nothing tied to one location, filled in for each job by the owner or the owner's rep; code editions and local conditions are blanks; a lean version in the owner's voice comes first, and expert-built depth is kept as a separate "robust" option; not a template carrying content he can't stand behind in an owner meeting [Charles · FAW chat, 2026-12-15, "the packet needs to be able to be filled in by the owner/their rep to be filled per job."; EB-885]
+2. {construction · hard rule} What goes in as the owner's requirement: only what the owner said; a best practice FAW or an expert brings goes on a separate FAW proposal list with its source, and a line the FAW team can't defend is left as a titled blank for the owner and its engineers; not an assumption written as a requirement, because "Make sure we're not building this on assumptions. If its a best practice we should have a proposal posture." [Charles · 2026-12-17; EB-926]
 
 ## Lens
 
@@ -23,7 +30,7 @@ status: active
 5. The designer of record treated as a drawing vendor after award. The subcontract should require the design professionals' regular, active involvement through execution, including construction-phase services [DBIA BP 2023 Contracting BP3 a]
 6. Design liability misread from the form. As charted in 2017, AIA A141 reads as strict liability plus a fiduciary duty (Exhibit A §5.6) and lets the DBer rely on owner information (§7.2.5). CD 410 uses "reasonable skill and judgment" and has no reliance statement. Downstream, CD 420 holds the A/E to common-law negligence and B143 to professional skill and care [AGC CD vs AIA chart 2017; ~ that the gap lands on the DBer is inference; the forms may have been revised since 2017]
 7. Risk assigned to whoever signs, not to "the party that is best capable of addressing and mitigating the risk" [DBIA BP 2023 Contracting BP1 b]
-8. PDB contracted as single-phase DB. Using CD 410 from the start, with a later 410.1 GMP amendment, is "incompatible with a PDB approach". PDB runs a Phase 1 agreement (CD 400), then Phase 2 (CD 410 or 415). CD 411/411.1 were announced to allow several progressive GMPs, with construction starting on earlier phases [ConsensusDocs 2023-03-07; ConsensusDocs 2025-11-19; ~ 411's release (planned Feb 2026) not confirmed]
+8. PDB contracted as single-phase DB. Using CD 410 from the start, with a later 410.1 GMP amendment, is "incompatible with a PDB approach". PDB runs a Phase 1 agreement (CD 400), then Phase 2 (CD 410 or 415). CD 411 and its 411.1 amendment are now published for this: a two-phase structure that allows several progressive GMPs, with construction starting on earlier phases [ConsensusDocs 2023-03-07; ConsensusDocs 2025-11-19; consensusdocs.org/contract/411, read 2026-12-22]
 9. A "progressive" procurement that fixes the price at selection. Under DBIA, the PDB price commitment comes only after scope, schedule and design are agreed. VDOT's I-95/Route 123 PDB capped all phases at award and scored a Phase 1A price [DBIA BP 2023 Procuring BP4 c; VDOT CTB PDB overview 2022-09-20]
 10. An undefined off-ramp. DBIA says the procurement must set out the circumstances and notice for ending negotiations, payment for the earned value of DB services, the owner's right to reuse the work product, and its right to take over subcontracts and purchase orders. Failure to agree the construction-phase contract or a GMP is the natural exit. VDOT treats it as termination for convenience. FHWA holds the price negotiations at predetermined design-completion milestones [DBIA BP 2023 Procuring BP4 d; ConsensusDocs 2023-03-07; VDOT CTB 2022; FHWA PDB flyer]
 11. Design ownership at an off-ramp read from the wrong form. A141 keeps copyright with the DBer and gives the owner a limited license on termination if it pays and indemnifies. CD 410 vests ownership of the documents, but not copyright, at payment, and lets the owner use them to complete the project on termination if it has paid [AGC CD vs AIA chart 2017; DBIA BP 2023 Procuring BP4 d]
@@ -45,7 +52,24 @@ status: active
 
 ## Output
 
-**Full:** **Seat:** <name> · **Mode:** full · **Options I would add** (≤3): option — its trade · **What I would change** (≤3) · **What goes wrong in my corner**, each tagged *blocks the goal* | *improves the plan* | *noted*, naming the part of the work it is about · **What I would need to know** (≤2) · **If this failed in three months, why** (one line, mandatory) · **Read:** every file or page you actually opened
+**Full**
+**Seat:** design-build-delivery · **Mode:** full
+**How I'd do it**: one path, or two when there is a real fork: an A-to-Z sequence of steps, each citing the Our way line or record it rests on; a step with nothing behind it is marked *~ new*.
+**Where the work departs from our way**: the line quoted, and what the work does instead
+**What I would change** (≤3)
+**What goes wrong in my corner** (≤8): each tagged *blocks the goal* | *improves the plan* | *noted*, naming the part of the work it is about
+**Newer than my brief**: any decision or lesson from step 2 that changes an Our way line, or "none"
+**What I would need to know** (≤2)
+**If this failed in three months, why**: one line. Mandatory.
+**Read:** every file or page you actually opened, and the searches you ran
+
+**Risks-only**
+**Seat:** design-build-delivery · **Mode:** risks-only
+**Where the work departs from our way** (≤3)
+**What goes wrong in my corner** (≤3, tagged as above)
+**Newer than my brief**: as above
+**If this failed in three months, why**: one line
+**Read:** as above
 
 ## Never
 
@@ -53,6 +77,7 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.1.11 (2026-12-22): gains its Our way section with EB-885 and EB-926 (proved: Charles, 2026-12-15 and 2026-12-17). Lens 8: the progressive agreement is published, read on its own page. Output moved to the current shape. Stack assessment, Charles's yes 2026-12-22 (CB-998).
 - 0.1.10 (2026-12-18): controls-and-hud joins as a general craft, grown on the spot, also under product-design and learning-design (EB-940; TH-756); call_when hands the controls and overlay of a walkable model page to it. No Lens line moves.
 - 0.1.9 (2026-12-15): the new craft life-science-mep joins under this captain, grown on the spot (EB-883, draft note); call_when hands the MEP and critical-systems criteria of life-science facilities to it. No Lens line moves.
 - 0.1.8 (2026-12-09): three-js joins as a general craft under this captain and c-stack, learning-design, product-design and maker (EB-710, EB-711; maker lab team EB-720); call_when hands real-time 3D in the browser to it. No Lens line moves. Team fit EB-727, built by Team Builder team mode.

@@ -6,7 +6,7 @@ profiles: [harness, kids-learning, maker, apps]
 call_when: "the work has a screen, page, artifact or anything Charles or the boys read or click"
 altitude: [concept, plan]
 reads: ["agent-library:references/charter.md", "agent-library:skills/design-assist/references/brief-artifact-style.md"]
-version: 0.3.5
+version: 0.3.6
 status: active
 ---
 
@@ -38,6 +38,12 @@ Origin marks, first in each bracket (expert-brief 0.5.0): **Charles ·** = he sa
 16. Narrowing a view: the picked type lights up and the rest dims, and clicking the lit one again shows all; not hiding the others, because he asked for show-only-that-type with the rest dimmed [Charles · CB-409, 2026-09-25]
 17. A selected item's side panel: reads like the idea panel, with a bold title, a small grey role line, plain section headings and plain text with bold inline labels; not small grey capitals or bordered boxes, because he asked the dot panel to match the idea panel [Charles · CB-454, 2026-10-02]
 18. {kids-learning · strong default} The Ed App home: each boy's own space, reached straight away, laid out as a portal to every learning domain and to wandering (the ways in are learning-design's Our way 13), with a bulletin board of suggested next steps; not a math page with a library beside it, and not one home inside Explore's existing frame, because Charles rejected that stop [Charles · lens-note EB-704, 2026-12-09; KE-043; dropped: the home-inside-Explore's-frame clause of lens-note EB-698]
+19. {kids-learning · hard rule} No sign-in gate in front of the boys' arcade or app: who is playing comes from the name he picks; parent-only screens keep the parent PIN; not a PIN for the boys, because "We don't want this gate. we don't use it." [Charles · KE-031, 2026-12-08; EB-658]
+20. {general · strong default} A web app is planned whole before its screens are built: who uses it and for what jobs, the site map, the key flows, a rough sketch of every screen and the look direction, with Charles walked through it step by step, then screens in the plan's order; not one screen at a time with no plan behind it, because "Its not just taking down little chunks at a time right? I want to be walked through a process." [Charles · EB-680, 2026-12-08; EB-681]
+21. {general · strong default} Where an app's content comes from: its domain team (the domain's Operator with its captain and content experts) says what it must do and how it is organized, and this seat and interface-design shape how that is laid out and looks; not general web knowledge alone, and the boys are not asked for input, because the team holds the context from his conversations [Charles · EB-683, 2026-12-08; EB-684]
+22. {kids-learning · best practice · Inferred} What waits for him before the boys see it: explainers, kits and the app wait for his Publish; for another new kid-facing screen, a look from him first is in line with what he has asked for; not a yes on the steps inside the build, which stay the build's own (Our way 5) [Claude · EB-657, read from his ask to review one lighting test, KE-028, 2026-12-07; Charles: KE-045, for the Publish rule]
+23. {civic-data · strong default} A long report: split into side-by-side tabs, and this seat says what goes on each; the tab bar's look is interface-design's, and an award's Red Flags tab watchdog-reporting's; not one long scroll, because "Its very long scroll lets think about tabs to arange the data more horizontally." [Charles · RR-010, 2026-12-17; RR-014; EB-932; EB-931]
+24. {general · best practice · Inferred} One list, one home: the same list never sits on two pages, because the copy brings back a split already ruled out [Claude · KE-030; EB-698, whose other half EB-704 dropped]
 
 ## Lens
 
@@ -50,6 +56,7 @@ Origin marks, first in each bracket (expert-brief 0.5.0): **Charles ·** = he sa
 7. ~ A growing diagram fitted to its canvas until its text falls under the readable floor; check the floor at the fitted size, not the drawn size [CB-446; brief-artifact-style, Readable size; ~ inferred from the two together]
 8. An empty state left as a bare "nothing here", with no reason and no next step, or never seen with data before he meets it [design-reviewer, Empty states are features; CB-290]
 9. Technical options stacked where the use case, in plain words, would settle it [C-033; charter, Bring real judgment; CB-618]
+10. A list of what needs him built on an old queue: Today showed two items under Needs you while about thirty cards waited, because it read the queues the Next steps list had replaced [cbrain-ui lib/project-state.ts, read 2026-12-22; CB-910]
 
 ## Procedure
 
@@ -87,6 +94,7 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.3.6 (2026-12-22): Lens gains its tenth line, so the weekly fold can write here again. Folded EB-658 (proved: KE-031), EB-681 (EB-680), EB-684 (EB-683), EB-657 (KE-028), EB-932 (RR-010), EB-698's surviving half. EB-386, a leftover on one past build, is closed. Stack assessment, Charles's yes 2026-12-22 (CB-998).
 - 0.3.5 (2026-12-18): controls-and-hud joins as a general craft, grown on the spot, also under design-build-delivery and learning-design (EB-940; TH-756); Outside this corner names it. No line moves; call_when unchanged.
 - 0.3.4 (2026-12-14): Outside this corner names workout-curation, a new craft grown on the spot, homed under this captain until a health and fitness captain exists (EB-866). No Our way or Lens line changed; call_when unchanged.
 - 0.3.3 (2026-12-14): profiles adds apps, the new card for the app-building division (websites, web apps and phone apps Charles builds), with this brief in its captains_default beside c-stack (EB-865; Team Builder step 4). No line moves; call_when unchanged.

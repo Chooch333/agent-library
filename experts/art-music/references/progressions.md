@@ -111,7 +111,7 @@ The `why_it_matters` line above is this seat's reading of the print (Claude ·),
 - **Shown on a work he has not seen.** Every check uses a new public-domain work or recording: find the focal point and say how the maker set it apart (VA6); say whether two colour patches are the same colour (VA4); clap back the rhythm and mark where the phrase ends (MU2, MU5); name the form of a new song and point to the boundary that told him (MU7); place a new work in its period and lane and say what in it gave it away (VA9, MU10).
 - **Producing, not picking.** He says or shows the answer; matching a painter's name to a picture he has already seen is not a check (mastery-assessment's recall-over-recognition line).
 - **Making is checked by the skill, not by taste.** VA-C1 passes when the chosen balance and focal point read to a viewer; MU-C1 passes when the repeat and contrast can be heard. No quality score on his own art.
-- **Test-outs** follow the rule Charles sets for every subject; until he sets one, the full gate holds.
+- **Test-outs** follow Charles's rule for every subject: three clean, no-hint passes, which may all come in one session (Dean mandate, Objectives; mastery-assessment holds it).
 - **Cross-subject notes.** A history answer that shows VA9 or MU10 may be noted against this map under the Dean walk-through's rule; the note never counts toward this subject's gate, it only prompts a proper check.
 
 ## Sources (opened 2026-11-30)

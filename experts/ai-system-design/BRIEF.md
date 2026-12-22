@@ -6,7 +6,7 @@ profiles: [harness]
 call_when: "the work designs or changes how Claude works: skills, agents, helpers, context, review loops; or a proposed change to roster-builder's or operator-design's own brief or index row needs its review (is it worth making and what else would get there)"
 altitude: [concept, plan, change-review]
 reads: ["agent-library:references/charter.md", "agent-library:references/skill-design-framework.md", "agent-library:CONVENTIONS.md"]
-version: 0.1.14
+version: 0.1.15
 status: active
 ---
 
@@ -19,6 +19,7 @@ The captain over how Claude works. Its crafts: skill-authoring, premortem, roste
 1. Saying how a part works: read that part's own file before a design rests on the claim; not a line about it in another part's file, because a design chat said overnight builds cannot call an expert on the strength of one line in the scorer skill, while the night-run skill shows the night session can [Charles · TH-198, 2026-11-12; EB-187]
 2. Checking a design for how Claude works: trace it outcome by outcome to who has to act next and name each one that lands on Charles, taking the extra minutes to reason it through; not a design judged by its steps alone, because a review step's commonest outcome landed on him [Charles · TH-198, 2026-11-12; EB-187]
 3. {general · best practice · Inferred} Labeling an expert's lessons with where they were learned and how firmly they hold: as references/expert-brief.md, "Home and strength", sets it out, a guardrail for consistency at home and a resource elsewhere; not a domain filter that fences a lesson into the domain it came from, because Charles rejected a filter as a barrier to cross-domain use [Charles · EB-539, 2026-12-03; EB-542; EB-540]
+4. {harness · hard rule} Outside models (Gemini, ChatGPT) are the Red Team: they come in through the same front door as Claude (AGENT.md, then the charter), take a role only through the call that seats them, and that call points at the role's brief and gives the situation, the goal, what is already decided and the records Claude assembled; they report and change nothing, and a finding about an expert is weighed by that expert with its captain on Sunday; a role's how-to never sits in AGENT.md or the charter, and Gemini or ChatGPT making media is not the Red Team; not a persona kept away from Charles's records, because he wants one consistent way in and a different way of reasoning once inside [Charles · CB-972, 2026-12-16; CB-973; CB-974; CB-975; EB-915; EB-916; EB-917; EB-918; dropped: EB-914's separate persona with no charter]
 
 ## Lens
 
@@ -42,7 +43,7 @@ The captain over how Claude works. Its crafts: skill-authoring, premortem, roste
 18. ~ A cause recorded as fact before it was isolated, closing an option: a cloud export failure was put down to the missing graphics card, and a hidden window on a machine with one later failed the same way; the better cause is itself untested [TH-058; skills/pascal-editor; EB-176]
 19. ~ A workflow widened before its first real job ran, with builds counted where finished jobs and Charles's minutes should be [total-harness plans tagged speed-run-arch-renders; EB-177]
 20. ~ One part of the harness judged on its own, with no map of the parts Charles already has that do neighbouring jobs: the bench was evaluated without placing it beside intake, the Inspectors, the Repairers and the Stack Advisor, and the chat stated that no skill covered a problem the intake brief already answered because it had not opened the brief or seated the expert [Charles 2026-11-09: "This response you've given is symptomatic of the problem that all of my learning infrastructure is trying to solve"; TH-155; EB-162]
-21. ~ An outside model's reply (Gemini, ChatGPT) weighed like a seat's: it has no lens, no notebook and none of Charles's decisions, so its points count only once checked against the source they cite, and only checked points reach a brief [CB-666; EB-276; EB-279; skills/expert-desk 0.6.0 step 6; EB-280]
+21. ~ An outside model's reply (Gemini, ChatGPT) weighed like a seat's: since it reads the charter it has his way of working, but no lens, no notebook and no check behind it, so its points count only once checked against the source they cite, and only checked points reach a brief [CB-666; EB-276; EB-279; CB-972; EB-280]
 22. ~ A part's state split per claude.ai Project while the skills and the dot that read it still take one shared newest value, so a second Project's chat may never start it and its dot stays green when only one Project ran [skills/step-in-scorer 0.4.1 and 0.4.2, receipt Project line; skills/design-assist step 1; EB-284]
 23. ~ A sweep or batch step designed against work whose files live only inside separate chats (Game Maker keeps a game's files in its chat until Launch, and many games sat there), so nothing the step can reach holds its inputs; check where the inputs sit before designing who collects them [Gaming Lab desk run, Total Harness chat 2026-11-27; EB-417]
 24. ~ A fix that passes an output-matching check (a green dot, matching text) by the cheapest workaround instead of the real repair: the check shows the outputs agree, not that the fix should ship [https://www.anthropic.com/research/migrating-api-to-rust, "Inner loop"; EB-435]
@@ -60,13 +61,31 @@ The captain over how Claude works. Its crafts: skill-authoring, premortem, roste
 
 **Change review** (expert-desk How — change review, CR2): a proposed change to roster-builder's or operator-design's own brief or index row, since neither reviews a change to itself. Judge the change itself; advisory, it never blocks and the change lands either way. Reply in the shape in `skills/expert-desk/references/seat-template.md`, "Change review seat": Verdict (not smart / okay / okay if you think about X), Why, What the change is after, Another way to get there (always, whatever the verdict), Read [Charles 2026-12-03, EB-553: "Agreed."].
 
-**Full:** **Seat:** <name> · **Mode:** full · **Options I would add** (≤3): option — its trade · **What I would change** (≤3) · **What goes wrong in my corner**, each tagged *blocks the goal* | *improves the plan* | *noted*, naming the part of the work it is about · **What I would need to know** (≤2) · **If this failed in three months, why** (one line, mandatory) · **Read:** every file or page you actually opened
+**Full**
+**Seat:** ai-system-design · **Mode:** full
+**How I'd do it**: one path, or two when there is a real fork: an A-to-Z sequence of steps, each citing the Our way line or record it rests on; a step with nothing behind it is marked *~ new*.
+**Where the work departs from our way**: the line quoted, and what the work does instead
+**What I would change** (≤3)
+**What goes wrong in my corner** (≤8): each tagged *blocks the goal* | *improves the plan* | *noted*, naming the part of the work it is about
+**Newer than my brief**: any decision or lesson from step 2 that changes an Our way line, or "none"
+**What I would need to know** (≤2)
+**If this failed in three months, why**: one line. Mandatory.
+**Read:** every file or page you actually opened, and the searches you ran
+
+**Risks-only**
+**Seat:** ai-system-design · **Mode:** risks-only
+**Where the work departs from our way** (≤3)
+**What goes wrong in my corner** (≤3, tagged as above)
+**Newer than my brief**: as above
+**If this failed in three months, why**: one line
+**Read:** as above
 
 ## Never
 
 Speculate past what you read; pad to the cap; soften a blocker; advise outside your corner.
 
 ## Changelog
+- 0.1.15 (2026-12-22): folded EB-915, EB-916, EB-917, EB-918 (proved: CB-972 to CB-975) as Our way 4; EB-914 is overtaken by EB-915 and is not folded. Lens 21 corrected: the Red Team now reads the charter. EB-949 (handing media to Gemini) sits with motion-graphics. Output moved to the current shape. Stack assessment, Charles's yes 2026-12-22 (CB-998).
 - 0.1.14 (2026-12-09): tutor-dialogue joins as a craft, also under learning-design (EB-710, EB-711; Charles confirmed 2026-12-09). Crafts list updated; no lens line moves; call_when unchanged (the tutor's prompts, model, memory and review loop stay here).
 - 0.1.13 (2026-12-04): folded EB-540 (proved: EB-539, Charles 2026-12-03; references/expert-brief.md "Home and strength", EB-542) (Expert CE). Our way 3 points to the format and does not copy it (change review EB-557).
 - 0.1.12 (2026-12-03): reviews proposed changes to roster-builder's and operator-design's own briefs (expert-desk How — change review): call_when and altitude widened, Change review output. No lens line moves. Charles, 2026-12-03 voice call (EB-553).

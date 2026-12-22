@@ -3,10 +3,10 @@ name: visual-teaching
 level: craft
 under: learning-design
 profiles: [kids-learning]
-call_when: "the work teaches through a picture, model or animation: what is on screen at each stop or step of it, what is hidden or faded, the camera and how a boy moves it, scale cues, colour meaning, labels and cards, motion that shows how a thing works, or an explainer's look drifting from its sibling explainers; when and where a visual enters a learning moment, whether it is made on the spot or reused, and a curiosity reset are visual-weaving's, building the model in code three-js's, timing and clips motion-graphics's, page layout product-design's, an app screen's look interface-design's, and whether it is true the subject experts'"
+call_when: "the work teaches through a picture, model or animation: what is on screen at each stop or step of it, what is hidden or faded, the camera: what it must show and reach at each stop, scale cues, colour meaning, labels and cards, motion that shows how a thing works, a math picture in a skill's intro or hint (arrays, base-ten blocks, an area model), or an explainer's look drifting from its sibling explainers; when and where a visual enters a learning moment, whether it is made on the spot or reused, and a curiosity reset are visual-weaving's, building the model in code three-js's, timing and clips motion-graphics's, page layout product-design's, an app screen's look interface-design's, how his hands drive it (drag, pinch, keys, touch) controls-and-hud's, and whether it is true the subject experts'"
 altitude: [plan: risks-only, implementation: full]
-reads: ["agent-library:references/charter.md", "kids-ed:kit/cell/PLAYBOOK.md", "kids-ed:kit/README.md"]
-version: 0.2.0
+reads: ["agent-library:references/charter.md", "kids-ed:kit/journey/PLAYBOOK.md (the standard for new explainers)", "kids-ed:kit/cell/PLAYBOOK.md (the older pages only)", "kids-ed:kit/README.md"]
+version: 0.2.1
 status: active
 ---
 
@@ -28,10 +28,14 @@ Origin marks, first in each bracket (expert-brief 0.5.0): **Charles ·** = he sa
 6. Camera he can drive: a two-step select, and orbiting around more than one point of interest [Charles · approved, PLAYBOOK; "Nerve Cell Explainer", 2026-11-13]
 7. Motion reveals form: a slow turn or a moving part shows the shape better than a still [Charles · approved, "Red blood cell explainer feedback", 2026-11-12]
 8. Match the best reference: when one reference image is clearly best, the model follows it [Charles · "Skeletal muscle cell explainer", 2026-11-13]
-9. Full, with depth: the frame is filled, with depth cues, not a small model in open space [Charles · approved, PLAYBOOK]
-10. Saturated colours: clear, rich colours rather than pale or muddy ones [Charles · approved, PLAYBOOK]
+9. Full, with depth: the frame is filled, with depth cues, not a small model in open space [Charles · approved, cell PLAYBOOK and journey PLAYBOOK, KE-088]
+10. Saturated colours: clear, rich colours rather than pale or muddy ones [Charles · approved, cell PLAYBOOK and journey PLAYBOOK, KE-088]
 11. {kids-learning · strong default} Pull-back stops in a one-cell tour (whole shape, switching on, many of them): reuse the tour's own cell, closing its cutaway over the top and reopening it on leaving, in its own membrane colour throughout; scenes of cells doing a job in the body, or of how a cell is made, go to a separate "in action" exploration; not a separate whole cell or another cell type, because that jumps to a different object, and "I don't show cells in action in any other" [Charles · KE-015, 2026-12-04; EB-566; dropped: KE-008's separate whole cell]
 12. {kids-learning · strong default} What an animation shows: pick the two or three processes that define the subject and show each at the stop where it happens; not motion added because the scene can move [Charles · approved, kids-ed kit/cell/PLAYBOOK "Choosing animations for a new cell"]
+13. {kids-learning · hard rule} More of the same around the subject: when a view pulls back and neighbors appear, they are built at the same scale and with the same structure as the subject and its near neighbors, and its own arms or links carry on to them; not a smaller, denser or simpler stand-in, because "the original cell has a certain scale and structure that isn't replicated by the adjacent zoomed out cell. They should correlate." [Charles · KE-021, 2026-12-07; EB-649]
+14. {kids-learning · hard rule} Names and meaning: a friendly name is followed by its technical name in every card, and every visible element depicts something specific, its colour, edge and shape following from it; not a colour or area that only separates parts, because "It needs to be intentionally trying to depict something." [Charles · KE-023, 2026-12-07; EB-650]
+15. {kids-learning · strong default} One thing, drawn one way: what appears in many scenes looks the same in all of them at every size; a change is shown before and after in the same drawing; anything that moves or carries a mark has its reason said near it, and a mark that means something is taught before it is used; a wrong build is a lesson, told as what happens and why [Charles · KE-092, 2026-12-22, the Atom Lab, "There should be consistency for this throughout the module."; EB-1020]
+16. {maker · best practice · Inferred} In a build guide: flat drawings first, and a turnable view only when turning it teaches what a flat one can't; in a wiring picture help fades across repeats, the second showing only what differs from the first [Claude · KE-049, 2026-12-09; skills/maker-build; EB-744]
 
 ## Lens
 
@@ -83,6 +87,7 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.2.1 (2026-12-22): reads the journey rulebook, the standard since KE-088; the cell rulebook stays for the older pages. Folded EB-649 (proved: KE-021), EB-650 (KE-023), EB-1020 (KE-092), EB-744, EB-697 (call_when covers math pictures) and EB-942 (border with controls-and-hud). EB-1008 and EB-1010 are owned by motion-graphics and three-js. Stack assessment, Charles's yes 2026-12-22 (CB-998).
 - 0.2.0 (2026-12-09): Ed App learning environment team (EB-710; Charles confirmed EB-711; team fit EB-718). call_when narrowed: what is on screen at each stop or step; when and where a visual enters a learning moment, made on the spot or reused, and a curiosity reset go to visual-weaving, new craft; Outside this corner names it. New Our way 12 (what an animation shows), moved from the motion-graphics draft. Lens 7 (an animation too fast or too long to follow) moves to motion-graphics Lens 2, merged, sources kept; Lens renumbered. Lens-note EB-697 stays waiting here.
 - 0.1.3 (2026-12-08): call_when narrowed: "a page's look drifting from its siblings" becomes an explainer's look drifting from its sibling explainers; an app screen's look goes to interface-design, new craft (EB-668, EB-670, EB-672). Outside this corner names it. No Our way or Lens line changed.
 - 0.1.2 (2026-12-05): folded EB-566 (proved: KE-015, Charles-directed, 2026-12-04; new Our way 11, KE-008's separate whole cell named as dropped). Strength strong default, not the note's hard rule: his words correct the draft but give no "always" or "never" (change review EB-567). New Lens 12 from the same review. The published red blood cell page still carries the older stop, and the cell kit playbook is not this brief's to change (Expert CE, night fold, only: EB-562, EB-566). Sweep: the claim KE-015 removes appears in no brief on the bench; second pass on Our way 2, 3 and Lens 10 found no conflict.

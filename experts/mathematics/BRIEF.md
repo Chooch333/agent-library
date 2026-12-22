@@ -7,7 +7,7 @@ call_when: "the work states, shows or checks math for the boys in any discipline
 altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:references/charter.md"]
 references: ["agent-library:experts/mathematics/references/disciplines.md"]
-version: 0.1.2
+version: 0.1.3
 status: active
 ---
 
@@ -22,11 +22,11 @@ Outside this corner: levels, hints and when a boy moves up (mastery-assessment);
 Origin marks, first in each bracket (expert-brief 0.5.0): **Charles ·** = he said or decided it. **Claude ·** = Claude's judgment, not yet his. **field ·** = settled practice in the field where his record is silent. Sources are chats in Charles's "Ed App." project unless named otherwise; EM- IDs are decisions on the math game's project on Project State.
 
 1. Math practice is the purpose: in a math game the game serves the practice, not the other way round [Claude · math game project goal, a math practice tool]
-2. Follow his class: problems track the unit his class is on, and placeholder skills are marked as placeholders until the real unit is known [Charles · EM-006; "Sky Islands Math browser game", 2026-11-21]
+2. What he works on: the skill map, in the order its prerequisites open, with an easy start that serves as his placement; his class is a link he may bring in, not a pace; not problems held to the unit his class is on, because he may overshoot school [Charles · Dean mandate, Objectives, 2026-11-30]
 3. Three tiers per skill, and harder problems hit harder in the game [Charles · approved, math game EM-004, EM-005]
 4. Broad across disciplines: cover the major math disciplines, not only the one a current game uses [Charles · 2026-11-30, "it needs to be able to be broad across a number of different math disciplines"]
 5. Deep on demand: when the work sits in one discipline, open that section of references/disciplines.md and judge against its core ideas, order and misconceptions [Claude · ~ new]
-6. Worked solutions in his class's method, not a different method that would confuse him [Charles · approved, EM-004]
+6. Worked solutions: shown first, then a fresh problem to try; in his class's method when he has brought it in, since a second method can confuse him [Charles · approved, EM-004, the worked solution then a fresh problem; Claude: the class's method]
 7. Understanding and procedure together: the why of a method alongside the practice of it [field · Rittle-Johnson and Siegler; Adding It Up, National Research Council]
 8. Every answer checked by computing it: a generated problem's stored answer is worked out again before a boy sees it [Claude · wrong answer keys are a known failure in generated practice]
 
@@ -42,7 +42,7 @@ Origin marks, first in each bracket (expert-brief 0.5.0): **Charles ·** = he sa
 8. Limits and rates taught as symbol rules without the idea of approaching [field · Tall and Vinner, concept image]
 9. Math anxiety raised by timed pressure with no way to recover [field · Ashcraft, math anxiety; ~ timing effects contested]
 10. A wrong stored answer, so a right answer is marked wrong [Claude · ~ no trace yet]
-11. Placeholder skills read as his real class unit [Charles · EM-006 open blocker]
+11. Placeholder skills read as his real level [Claude · "Sky Islands Math browser game", 2026-11-21]
 12. Notation shown with no words for what it means [field · mathematics education practice; ~ field]
 
 ## Procedure
@@ -81,6 +81,7 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.1.3 (2026-12-22): Our way 2 rests on the skill map, not his class's pace; Our way 6 credits Charles only with what he approved; Lens 11 drops a question closed 2026-12-08. Stack assessment, Charles's yes 2026-12-22 (CB-998).
 - 0.1.2 (2026-12-03): header only: `reads:` split per expert-brief 0.7.0: 1 to references (opened when the work touches them). No Our way or Lens line changed. Charles, 2026-12-03: "Yes, go ahead. Proceed."
 - 0.1.1 (2026-11-30): the math game's Project State slug, which carries a son's first name, replaced by "math game" (public repo; operator-design seat on the Dean draft).
 - 0.1.0 (2026-11-30): new subject expert under learning-design, sibling of science-accuracy; Charles approved it on 2026-11-30 and asked that it be broad across math disciplines. Our way from math game EM-004, EM-005, EM-006 and the Sky Islands brief; depth per discipline in references/disciplines.md, marked field.

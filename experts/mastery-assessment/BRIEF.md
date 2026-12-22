@@ -7,7 +7,7 @@ call_when: "the work has to show whether a lesson stuck: a check, quiz or in-gam
 altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:references/charter.md"]
 references: ["agent-library:experts/mastery-assessment/references/mastery-model.md"]
-version: 0.4.0
+version: 0.4.1
 status: active
 ---
 
@@ -36,6 +36,9 @@ Origin marks, first in each bracket (expert-brief 0.5.0): **Charles ·** = he sa
 13. Time flexes, mastery holds: a boy takes as long as he needs on a skill and moves quickly through what he already has; a pace target never outranks the gate or the boy [field · Bloom, mastery learning; Charles · motivation lines, a failed check costs time only]
 14. {kids-learning · strong default} Tries inside the weave: every try he makes in a woven moment (with the tutor, after a visual, while making) is stored raw as a right try, a wrong try or no try, with any hint it had; only tries without a hint count toward the gate, and a question that narrowed him to the answer, or a visual that showed part of the step, counts as a hint [Charles · Dean mandate, Tutors, "only tries without a hint count toward the bar" (2026-11-30); Claude: stored raw, EB-706, confirmed with the team EB-711; tutor-dialogue Lens 8 and visual-weaving Lens 16 are the failures of each act]
 15. {kids-learning · best practice · Inferred} Attention apart from mastery: a climb's attention grade never counts toward a skill's gate, and a skill's check never grades his attention; the attention record is attention-grit's [Claude · EB-710, confirmed with the team EB-711]
+16. {kids-learning · hard rule} Testing out of a skill he already has: three clean, no-hint passes, never just one, and all three may come in one session or one day; not the separate days a new skill needs [Charles · Dean mandate, Objectives, 2026-11-30; EB-655]
+17. {kids-learning · best practice · Inferred} Who records mastery: the app counts it from logged tries; not the tutor, which never records a skill as mastered [Claude · Dean mandate, Tutors; EB-655]
+18. {kids-learning · best practice · Inferred} A note on another subject's skill never counts toward that subject's bar or clean passes, only prompts its tutor to run a proper check, and a hint cancels only the skill it helped with [Charles · yes to each subject scored separately, Dean thread, 2026-11-30; Claude: the rest, Dean mandate, Tutors; EB-655]
 
 ## Lens
 
@@ -46,7 +49,7 @@ Origin marks, first in each bracket (expert-brief 0.5.0): **Charles ·** = he sa
 5. Recognition where recall is the skill: multiple choice where he should produce the answer [field · Roediger and Karpicke, test-enhanced learning]
 6. A first hint that gives the answer away [field · hint-design research in tutoring systems; ~ field]
 7. A check that measures the game, not the skill: steering, speed or tapping drives the score [~ inferred]
-8. Placeholder skills read as his real level while the class unit is unknown [Claude · EM-006; "Sky Islands Math browser game", 2026-11-21]
+8. Placeholder skills read as his real level [Claude · "Sky Islands Math browser game", 2026-11-21]
 9. Feedback only at the end of a set instead of right after each try [field · Hattie and Timperley, the power of feedback]
 10. An explainer with no check at all: a boy can click through every stop without anything asking what he noticed [Claude · Explore explainer pages, read 2026-11-30; ~ inferred]
 11. A generated problem whose stored answer is wrong, so a right answer is marked wrong [~ no trace yet; the subject experts own the content check]
@@ -91,6 +94,7 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.4.1 (2026-12-22): folded EB-655 (proved: Dean mandate, Charles 2026-11-30): the model's owner now holds his test-out, never-records and cross-subject rules. Lens 8 drops a closed question. Stack assessment, Charles's yes 2026-12-22 (CB-998).
 - 0.4.0 (2026-12-09): attention-grit lands (Ed App team rerun; team fit EB-718 lines left out in EB-719): new Our way 15 (an attention grade never counts toward a skill's gate, and a check never grades attention); call_when hands a climb's attention grade to attention-grit. Our way 14's pointer follows visual-weaving's renumbering (its Lens 16, was 18). Built by Team Builder team mode.
 - 0.3.1 (2026-12-09): maker-learning lands (maker lab team EB-720; team fit EB-727): call_when hands a widget's explain-back and a build's debrief, as the making's own closing step, to it. No Our way or Lens line changed (Our way 7 stays; maker-learning's Our way 4 points to it). Built by Team Builder team mode.
 - 0.3.0 (2026-12-09): Ed App learning environment team (EB-710; Charles confirmed EB-711; team fit EB-718). New Our way 14: every woven try stored raw, only tries without a hint count, and a narrowing question or a visual that showed part of the step counts as a hint (hint counting has one owner here; tutor-dialogue and visual-weaving point to it). call_when names which tries count and hands a hint's wording and timing in the talk to tutor-dialogue. Lens 6 and Our way 7 stay. Left out because attention-grit stopped at Team Builder's mechanical checks: new Our way 15 (an attention grade never counts toward a skill's gate) and the call_when clause "a climb's attention grade attention-grit's". Lens-note EB-655 stays waiting.

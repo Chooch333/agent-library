@@ -6,7 +6,7 @@ profiles: [kids-learning]
 call_when: "the work has to keep a boy wanting to come back for the learning itself: what hooks him, how a subject is opened so he is curious first, what choice he gets, how wandering sits beside the subjects, what counts as his progress, completion and achievements, how a game or reward sits next to the learning, what a loss or a fail costs him, or how his own ideas get into the work; whether he learned it is mastery-assessment's, how a game plays is game design's, a curiosity reset inside a learning moment attention-grit's (when) and visual-weaving's (what), a widget or build he makes maker-learning's, how the tutor talks tutor-dialogue's, how progress looks on a screen interface-design's"
 altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:references/charter.md"]
-version: 0.2.2
+version: 0.2.3
 status: active
 ---
 
@@ -20,7 +20,7 @@ Outside this corner: what he should learn (learning-design); whether it stuck (m
 
 Origin marks, first in each bracket (expert-brief 0.5.0): **Charles ·** = he said or decided it. **Claude ·** = Claude's judgment, not yet his. **field ·** = settled practice in the field where his record is silent. Sources are chats in Charles's "Ed App." project unless named otherwise; EM- IDs are decisions on the math game's project on Project State.
 
-1. Note what he leans into: watch which topics and moves a boy is drawn to and feed that back into his path, recorded as his actions only (which explainers he opens, which choices he picks), tied to the player he picked, never his words; his words live only in the gated transcript (tutor-dialogue Our way 16) [Charles · "Summer learning app for kids", 2026-06-12; Claude · lens-note EB-696, actions only; Dean mandate, Log]
+1. Note what he leans into: watch which topics and moves a boy is drawn to and feed that back into his path, recorded as his actions (which explainers he opens, which choices he picks) and how he seemed (engaged, frustrated, bored), tied to the player he picked, never his words; his words live only in the gated transcript (tutor-dialogue Our way 16) [Charles · "Summer learning app for kids", 2026-06-12; Charles · KE-057, 2026-12-09, "stored sentiment may be needed"; EB-739; Dean mandate, Log]
 2. One prompt, many paths: a single open prompt he can run with, not a checklist of tasks [Charles · "Schooling for the boys", 2026-04-18]
 3. Rewards are second: list reward options for Charles to choose from, never forced into a pathway, and never above the learning [Charles · "Schooling for the boys", 2026-04-18 and 2026-04-19]
 4. Learning is the power: in a game, the math is the weapon, and a harder problem hits harder; not math as a toll gate before the fun [Charles · math game EM-005]
@@ -79,6 +79,7 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.2.3 (2026-12-22): Our way 1: the record may keep how he seemed, never his words. Folded EB-739 (proved: KE-057), stuck because it carried two expert labels. Stack assessment, Charles's yes 2026-12-22 (CB-998).
 - 0.2.2 (2026-12-09): attention-grit lands (Ed App team rerun; team fit EB-718 lines left out in EB-719): call_when names a curiosity reset inside a learning moment as attention-grit's (when) and visual-weaving's (what); Lens 9 narrowed to interest across topics, reading attention within a climb attention-grit's. No Our way line changed. Built by Team Builder team mode.
 - 0.2.1 (2026-12-09): maker-learning lands (maker lab team EB-720; team fit EB-727, carrying the pointers team fit EB-718 left waiting): Our way 5 and 6 each gain a pointer to maker-learning; call_when hands a widget or build he makes to it. Built by Team Builder team mode.
 - 0.2.0 (2026-12-09): Ed App learning environment team (EB-710; Charles confirmed EB-711; team fit EB-718). Our way 1 folds lens-note EB-696 (what he leans into is recorded as actions only; his words live only in the gated transcript); Our way 2 (walk with him) moves to tutor-dialogue Our way 4 with its source; new lines on wandering (from EB-704 and KE-043) and on progress, completion and achievements (folds EB-705); Our way renumbered. call_when names wandering, progress and achievements, and hands a reset's visual to visual-weaving and the tutor's talk to tutor-dialogue. Left out because their crafts stopped at Team Builder's mechanical checks: the maker-learning pointers on Our way 6 and 7 (now 5 and 6), Lens 9's attention-grit narrowing, and the call_when clauses "attention-grit's (when) and" and "a widget he makes maker-learning's".
