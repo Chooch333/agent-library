@@ -18,4 +18,5 @@ could_unlock: "Afterward you could have each night session check and record its 
 inferred: [verdict, verdict_note, come_back_when, blocks, gives, needs_beside, waits_on, stack_parts, reusable_idea, could_unlock]
 ---
 ## Verdict history
+- 2026-12-22 · Shelf (technique; only /goal, hooks and permissions.deny bear on unattended runs, and none is in use) · Tested: Claude Code 2.1.354 in the night's cloud session carries /goal, Stop/PreToolUse/PostToolUse hooks and a Stop-hook block cap; the session's own settings already run a Stop hook and a deny list; a stand-in Stop hook refused a failing check and passed a good one; night repos are not on disk, so repo-level hooks cannot load (night-build-loops-claude-code-power-user-tour report)
 - 2026-12-22 · Shelf · Discovery, unattended (claude-code-power-user-tour)
