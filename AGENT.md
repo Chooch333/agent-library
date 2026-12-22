@@ -76,7 +76,7 @@ Needs the Agent tool. A chat without it answers itself and says in one line whic
 
 | Trigger phrases | Skill |
 |---|---|
-| `New build:` (a message that starts with it, e.g. `New build: desk weather station`; in any chat, mid-chat included); fetch once per chat | `skills/maker-build/SKILL.md` (0.5.1, draft) — carries one physical build with electronics from idea to a guide installed on the PC: version one, comparable builds read for what their builders hit, design choices with cost differences, wiring, containers, a shopping list of parts whose pages were opened and read, the board's program, printed-part files, and the guide (an artifact app with a Claude line). Last step: the cover clip, a draft filmed from the guide's 3D cover and polished by Gemini (`skills/maker-cover-clip/SKILL.md` is Gemini's side; Claude never runs it). The guide is done when published; the workflow ends when the cover clip is on it |
+| `New build:` (a message that starts with it, e.g. `New build: desk weather station`; in any chat, mid-chat included); fetch once per chat | `skills/maker-build/SKILL.md` (0.6.0, draft) — carries one physical build with electronics from idea to a guide installed on the PC: version one, comparable builds read for what their builders hit, design choices with cost differences, wiring, containers, a shopping list of parts whose pages were opened and read, the board's program, printed-part files, and the guide (an artifact app with a Claude line). Last step: the cover film, made by Claude in Blender from the build's own files (`skills/maker-cover-clip/SKILL.md` is the old Gemini route, only if Charles asks). The guide is done when published; the workflow ends when the cover film is on it |
 
 ### Screens (any app)
 

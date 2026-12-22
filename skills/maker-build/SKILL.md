@@ -1,11 +1,11 @@
 ---
 name: maker-build
-version: 0.5.3
+version: 0.6.0
 status: draft
 triggers: ["New build:" at the start of a message, in any chat, mid-chat included]
-dependencies: [expert-desk, tech-discovery, tech-review, maker-cover-clip]
+dependencies: [expert-desk, tech-discovery, tech-review]
 owner: Charles
-updated: 2026-12-19
+updated: 2026-12-22
 source: The maker lab speed run (infrastructure: Claude Doc "Maker Lab: infrastructure plan", Project State plan b38ca5f6 on total-harness), walked on its first build, the Automated Herb Garden. Charles, 2026-12-09: "Create a skill to run this maker design workflow in the future." and "the speed run was the effort in making the infrastructure decision that allow Maker-Build's design workflows to happen. That workflow ends with a guide."
 requires: [references/project-state.md, references/thread-checkin.md]
 wiring:
@@ -22,7 +22,7 @@ wiring:
 # Maker Build — one physical build, from idea to a guide on the PC
 
 ## What
-Takes one build from Charles's maker list (cbrain `projects/gemini-builds.md`) or a new idea and carries it to the end: what version one is, how it works, the wiring, the containers, a shopping list of real parts he can order, the board's program, the printed-part files, **the guide**, and last **the cover clip**: a polished video of the build turning while it works, made by Gemini from Claude's draft and played on the guide's cover. The guide is the product. A build is not done until the guide is published and he can install it on the PC; the workflow ends when the cover clip is on the guide.
+Takes one build from Charles's maker list (cbrain `projects/gemini-builds.md`) or a new idea and carries it to the end: what version one is, how it works, the wiring, the containers, a shopping list of real parts he can order, the board's program, the printed-part files, **the guide**, and last **the cover film**: a finished video of the build turning while it works, made by Claude in Blender from the build's own files and played on the guide's cover. The guide is the product. A build is not done until the guide is published and he can install it on the PC; the workflow ends when the cover film is on the guide.
 
 The builds are for Charles and his sons, built together. Most have electronics. A build can also be software only (Charles, 2026-12-12: "I want just the software ... packaged in the make build container"; kids-ed decision "Family Cookbook: the recipe software is its own maker build"): it keeps the cover, a What you need page written as "Nothing to buy, nothing to print", one folder per build and a `build.json` with `kind: "software"`, `parts: []`, `prints: []`; stages 4-8, Upload to board, Bambu and the shop rules don't apply; a hardware build that serves it is marked `addon_of`. Example: `docs/maker/builds/family-cookbook/`.
 
@@ -53,9 +53,9 @@ The first reply, before anything is written:
 | 8 | Program and print files | The board's program, written to be read, and built into a ready-to-load file for the guide's Upload to board button; for each printed part, an existing model from the print sites (Print sites first) or else the part drawn in code, with STL and 3MF files | Program compiled and the ready-to-load file built, or marked plainly "not compiled"; each part valid (watertight) and inside the printer's bed | Prints |
 | 9 | The guide | An artifact page that installs on the PC as an app: one step per screen, a check after each step, an "it's not working" branch, the program inside it, a Claude line that knows the step on screen | Published; every wiring line in it matches the reviewed pin plan; its "it's not working" branch carries the faults comparable builds' builders hit; anything untested is labelled in the guide | Installs it |
 | 10 | Hand-off | The build record in the kids' repo; the decision logged; the card updated | Below | — |
-| 11 | Cover clip | In the same build chat, right after the guide and its 3D cover: Claude films the 3D cover as a plain draft (a third of a turn, the build working), puts the hand-off in his Drive and gives him the Gemini steps; when he says the video is done, Claude checks it and puts it on the cover (section below) | The polished clip plays on the live guide's cover, with the 3D model one switch away | Runs Gemini; says when the video is done |
+| 11 | Cover film | In the same build chat, right after the guide and its 3D cover: Claude builds the finished build as a Blender scene from the build's own files, renders a short looping film, the shelf card and, where it helps, a turnable 3D cover in the same light, and puts them on the guide (section below) | The film plays on the live guide's cover, with the 3D model one switch away; the card on the shelf is the film's first frame | Nothing |
 
-Stages 8 and 9 start the moment the list is final. Parts ship while they are made. Stage 11 is not a separate start and has no trigger word: the guide is built with its 3D cover model, and the turn that finishes the guide also films the draft, drops it in Drive and hands him the Gemini steps, in the same chat, with the build's context still there (Charles, 2026-12-19: "the cover clip won't be a stand alone step ... the workflow should work through the build, which will eventually produce a 3d model, then it will drop that in drive, give me a prompt"). A guide from before this step, with only a drawn cover, gets its 3D cover first (as the card scanner and herb garden did).
+Stages 8 and 9 start the moment the list is final. Parts ship while they are made. Stage 11 is not a separate start and has no trigger word: it follows the guide in the same chat, with the build's context still there (Charles, 2026-12-19: "the cover clip won't be a stand alone step ... the workflow should work through the build"). A guide from before this step, with only a drawn cover, gets its 3D cover first (as the card scanner and herb garden did).
 
 ## Rules (each from Charles on the first run)
 
@@ -131,18 +131,20 @@ Before the design choices, and again as a review of any build already designed, 
 - Installing it on the PC is the release step for a maker guide. It replaces "Publish" for maker guides only.
 - **Read before you write over a live guide.** Before changing a guide that is already published or on the shelf, read the live page as it is now and today's Project State notes and decisions on that build (`maker`, and `kids-ed` for records before 2026-12-14), then build on what is there. If another chat changed it today, add to its version; never publish an older copy over it. (Two chats rebuilt the herb garden guide side by side on 2026-12-10 and one overwrote the other's wiring; Charles, 2026-12-14: "Yes", to adding this step.)
 
-## The cover clip (stage 11)
-(Charles, 2026-12-19: "hand off the 3D file that's on the front of the guide to Gemini to create a polished model/clip ... The clip that rotates a third of the around it and showing the build in action as appropriate ... This needs to be sort of the final step in the maker work flow.")
+## The cover film (stage 11)
+Claude makes the film itself; nothing goes to Gemini. Charles, 2026-12-22, to "Should I finish every build's cover this way instead of using Gemini?": "yes to both"; the same day on the scoreboard: "I don't think I'm going to use the gemini finishing workflow". What it must show is unchanged from 2026-12-19: the build turning about a third of the way around, "showing the build in action as appropriate".
 
-Gemini can't open a 3D file: its video tool takes one video and up to five pictures and makes 3 to 10 seconds (Google's Gemini help page, read 2026-12-19). So Claude turns the 3D cover into a plain video and Gemini makes it look real. Gemini's own steps are `skills/maker-cover-clip/SKILL.md`; the tool and where every file lives are in `Chooch333/kids-ed docs/maker/tools/cover-clip/README.md`.
+Copy the nearest finished build's `studio/` folder in `Chooch333/kids-ed docs/maker/builds/<slug>/studio/` and change it: `herb-garden` (wood, plants, water; its README lists every command and time) or `live-scoreboard` (a lit screen, dark room). Needs `pip install bpy`.
 
-1. **Draft.** Run `capture.mjs` on the build's guide folder: the cover's own animation, the camera turning 120 degrees centred on the cover's home view, 9 s, 1280 x 720, plus start, middle and end stills. Look at the stills: the whole build in frame at both ends, the action visible in the middle. Adjust `--offset`, `--back` or `--speed` until it is.
-2. **Job note.** Write `docs/maker/builds/<slug>/cover-clip-job.md`: what the build is, every part to keep, what moves in what order (read from the cover's animation code and the program), the camera, and a paste-ready video prompt as the fallback.
-3. **Hand-off.** Upload to Charles's own Google Drive, cecourtney10@gmail.com (use the Drive connection for that account, never the Claude relay account's): **Maker Handoffs / <slug> / to-gemini**, the clip, the three stills and the job note as a Google Doc named `job`; make an empty **from-gemini** beside it. If `skills/maker-cover-clip/SKILL.md` changed since the last run, rewrite the Doc **Maker Handoffs / Gemini skill - Maker cover clip** from it (without its header lines).
-4. **Carry.** Give Charles the three carry steps from `skills/maker-cover-clip` (Video tool, attach the clip and two stills from Drive, paste the job Doc's video prompt), with the video prompt written out and the Drive folder link. When a chat has his Chrome (references/ask-another-model.md), Claude can run it there itself, same files, same prompt.
-5. **Pick up.** When he says the video is done, in whatever words ("video done", "it's done"), in the build's chat, with no trigger word (Charles, 2026-12-19: "When gemini is done, I'll just say what I said here. Its done or video done or something like that"): take the newest video in **from-gemini**, or one he attached; if neither has it, look in his Drive for the newest video and say where it was found. Check it against the draft on four stills (start, two middle, end): same parts and counts, the turn the right way. A clip that adds or drops parts is not used; say what was wrong and hand back the carry prompt with that fix added.
-6. **On the cover.** Take whatever Gemini downloaded (MP4, MOV or WebM; its first was an H.264 MP4, 1280 x 720, 24 fps, 9 s, with sound); put the original in **from-gemini** as the record if he attached it in chat. Strip the sound, shrink it (H.264, 1280 wide, about 0.4 to 1 MB; `ffmpeg -an -c:v libx264 -crf 27 -movflags +faststart`), make a poster frame from the middle, and save `public/maker/<slug>/cover-video.mp4` and `cover-video-poster.jpg`. The cover plays it muted, looping and inline, with a Video / 3D model switch, as the card scanner guide does (copy that markup). Read the live guide first (Read before you write over a live guide). Deploy and check the live page.
-7. **Shelf card.** Take a still from the finished clip for the build's card on the Maker shelf (Charles, 2026-12-19: "take still images from the video and make it the image on the card for the build"). Pull four stills, pick the one where the whole build shows and it is working (a front three-quarter view reads best), crop it to the card's 19:10 shape around the build, and save `public/maker/<slug>/card.jpg` (1140 x 600, about 30 to 40 KB). Point `build.json` `"cover"` at `card.jpg`; keep `cover.svg`, which other pages use as an icon. Look at the shelf after the deploy.
+1. **Scene.** Real sizes, real materials, one believable room and light. Printed parts come from the build's own print files, and any screen shows what the board's program really draws. Test with small stills first; look at each one.
+2. **Film.** 7 to 8 seconds, two shots: the turn while it works, then a close look at the best moment. 24 frames a second, 960 x 540 or larger, no sound, last frames dissolving into the first so it loops. Render about six frames across the film and look at them before starting the full run. Send Charles the first good still while it renders.
+3. **The long render.** About 90 minutes for 180 frames on the chat's own computer, so stay in the turn until it is done: work left running after a reply gets stopped. The script skips frames already made, so it can pick up again. Never pause it with a stop signal. No rented computer without his yes to the price.
+4. **On the cover.** Save `public/maker/<slug>/cover-video.mp4` (H.264, `-an -movflags +faststart`, under about 3 MB) and `cover-video-poster.jpg` (the first frame). It plays muted, looping and inline, with a Video / 3D model switch. Read the live guide first (Read before you write over a live guide). If the film shows something the real build does not do (the herb garden's black box turning clear), the cover says so in one line.
+5. **3D cover.** When the live 3D cover looks plain beside the film, bake the film's light into it (herb garden `bake.py`, `pack.py`, `cover3d.js`; about 4.5 MB). Step pictures keep the simpler look, which reads better with numbers on it.
+6. **Shelf card.** The film's first frame, rendered again sharp in the card's 19:10 shape (`first.py`), saved as `public/maker/<slug>/card.jpg` (1140 x 600), with `build.json` `"cover"` pointing at it (Charles, 2026-12-19 and 2026-12-22). Keep `cover.svg` where a guide has one; other pages use it as an icon.
+7. **Check.** Compare neighbouring frames for flicker, then look at the live guide and the live shelf. Say plainly if the 3D cover was only seen in a test browser.
+
+Gemini is the fallback only if Charles asks for it: `skills/maker-cover-clip/SKILL.md` and `kids-ed docs/maker/tools/cover-clip/README.md`.
 
 The card scanner's first cover video came from Charles directly (2026-12-13). Its gate was redrawn on 2026-12-19, so it went through stage 11 that day like any build. A design change that shows in the 3D cover reruns stage 11.
 
@@ -152,7 +154,7 @@ Seat through the Expert Desk, mode B, unasked: `electronics` on the wiring and p
 ## Where a build is saved
 - Design: the Working Doc, "Maker build: <name>".
 - Guide: its artifact.
-- Cover clip: the hand-off in Drive, **Maker Handoffs / <slug> / to-gemini** and **from-gemini**; the job note in `docs/maker/builds/<slug>/cover-clip-job.md`; the finished clip in `public/maker/<slug>/cover-video.mp4`.
+- Cover film: the scene and its commands in `docs/maker/builds/<slug>/studio/`; the finished film in `public/maker/<slug>/cover-video.mp4`; the shelf card in `public/maker/<slug>/card.jpg`.
 - Program, the code that draws the printed parts, and a README that links all of it: `Chooch333/kids-ed docs/maker/builds/<slug>/`.
 - Decisions, lessons and next moves: Project State, project `maker`, tagged `maker-lab` and the build's slug, from whatever chat the build runs in. Maker records made before 2026-12-14 are on `kids-ed`; read both, write only to `maker`.
 - His list: cbrain `projects/gemini-builds.md`. A change there goes through a brief he approves (`references/chat-capture.md`); the chat never writes to cbrain.
@@ -166,7 +168,7 @@ The build is done when:
 - the program and the print files (STL and 3MF) exist and he has them;
 - the guide is published and he has the link;
 - one decision on `maker` records the design he chose, tagged `charles-directed` and `maker-lab`;
-- the cover clip's hand-off is in Drive and he has the carry prompt (stage 11). The card stays open, waiting on him, until the clip is on the cover.
+- the cover film plays on the live guide and the shelf card shows its first frame (stage 11).
 
 ## Progress tracking
 Follows `references/thread-checkin.md`.
@@ -174,9 +176,10 @@ Follows `references/thread-checkin.md`.
 - build: "<build name> maker build" (thread_key `maker-build:<slug>`)
 - Opens when: the Working Doc exists
 - Checks in: end of every turn; a card waiting on him is a closed choice
-- Closes when: the cover clip plays on the published guide (closed_how "guide published with its cover clip"), or he parks the build (closed_how "parked")
+- Closes when: the cover film plays on the published guide (closed_how "guide published with its cover film"), or he parks the build (closed_how "parked")
 
 ## Changelog
+- 0.6.0 (2026-12-22) — Charles: "yes to both", to Claude finishing every build's cover itself instead of Gemini. Stage 11 is now the cover film: Claude builds a Blender scene from the build's own files and renders the film, the shelf card (its first frame) and, where it helps, a baked 3D cover. He has nothing to carry. The Gemini hand-off stays on file and runs only if he asks. Proven on the herb garden and the live scoreboard.
 - 0.5.3 (2026-12-19) — The card scanner's gate was redrawn (rubber edge, fine adjuster) after its cover video was made, so it now goes through stage 11 like any build; a design change that shows in the 3D cover reruns stage 11. Inferred from Charles asking to send the card scanner's model to Gemini after the change.
 - 0.5.2 (2026-12-19) — Charles: "take still images from the video and make it the image on the card for the build that's on the make shelf." Stage 11 step 7, Shelf card: a still from the finished clip, cropped to 19:10, saved as `card.jpg` and set as the card's picture in `build.json`. Applied the same day to the herb garden and the card scanner (both have cover videos). Seat: none (his stated decision, applied as said).
 - 0.5.1 (2026-12-19) — Charles: the cover clip is not a stand-alone step and has no trigger word. It runs inside the build: the guide comes with its 3D cover, the same turn films the draft, drops it in Drive and gives him the Gemini steps, and when he says the video is done the same chat picks it up. `Cover clip:` trigger removed.

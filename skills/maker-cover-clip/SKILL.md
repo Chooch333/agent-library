@@ -1,14 +1,14 @@
 ---
 name: maker-cover-clip
-version: 0.2.2
-status: active
+version: 0.2.3
+status: fallback, only if Charles asks (since 2026-12-22 Claude makes the cover film itself; maker-build 0.6.0, stage 11)
 runs_in: Gemini app (gemini.google.com, Charles's Google account), not Claude
 triggers: ["the carry prompt below, pasted into Gemini with a build's to-gemini files attached"]
 owner: Charles
 updated: 2026-12-19
 source: Charles, Total Harness chat, 2026-12-19: "hand off the 3D file that's on the front of the guide to Gemini to create a polished model/clip ... The clip that rotates a third of the around it and showing the build in action as appropriate ... This needs to be sort of the final step in the maker work flow."
 copy_for_gemini: Google Doc "Gemini skill - Maker cover clip" in Drive folder "Maker Handoffs". Claude rewrites that Doc from this file whenever this file changes; Gemini reads the Doc, never this repo.
-used_by: skills/maker-build/SKILL.md, stage 11 (Cover clip)
+used_by: nothing by default; skills/maker-build/SKILL.md, stage 11, names it as the fallback
 ---
 
 # Gemini skill: Maker cover clip

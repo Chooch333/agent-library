@@ -23,7 +23,7 @@ Neither model is an expert on the bench. Experts are briefs Claude seats; these 
 | Red Team | ChatGPT project "Red Team" (`outside/chatgpt-red-team.md`) | Second read of the same eval packet | Weekly, same packet | Charles, same flow; pick ChatGPT on the Evals page |
 | Red Team | same project | Red-team a plan before it's built | When Charles asks ("get GPT's take", "red team this"); Claude offers it at a plan's stop when the plan is big and hard to undo | Claude drives Chrome, or Charles pastes |
 | Video Analyst | Gemini notebook "Video Analyst" (`outside/gemini-video.md`) | Say what a video shows | When a chat needs the picture, not just the words | Claude drives Chrome, or Charles drops in a link |
-| Video Polisher (established 2026-12-19) | Gemini's Video tool, plain chat, Charles's account | Turn a plain, exact clip Claude rendered into a polished one (same parts, camera and motion; real materials and light) | Any clip Claude makes; first workflow: a maker guide's cover clip (`skills/maker-cover-clip`, maker-build stage 11) | Charles: attach the draft and stills from his Drive, paste the job's video prompt; or Claude drives Chrome |
+| Video Polisher (established 2026-12-19) | Gemini's Video tool, plain chat, Charles's account | Turn a plain, exact clip Claude rendered into a polished one (same parts, camera and motion; real materials and light) | Any clip Claude makes. Maker covers no longer use it: since 2026-12-22 Claude makes the finished film itself (maker-build stage 11); `skills/maker-cover-clip` is kept as the fallback | Charles: attach the draft and stills from his Drive, paste the job's video prompt; or Claude drives Chrome |
 
 ### The three audits
 
