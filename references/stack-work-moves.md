@@ -1,14 +1,15 @@
-# Stack work moves — bench page for the Chief Engineer and the Harness Pathfinder (0.7.2)
+# Stack work moves — bench page for the Chief Engineer and the Harness Pathfinder (0.8.0)
 
 Moves for the Operators at `operators/chief-engineer/MANDATE.md` and `operators/harness-pathfinder/MANDATE.md` (the Dean, `operators/dean/MANDATE.md`, also runs moves 1 and 4 on its Ed App chats; the Studio Director, `operators/studio-director/MANDATE.md`, runs moves 1 and 4 on its App Dev chats, and its own moves are in `skills/app-build/references/studio-moves.md`), run by `skills/operator-run/SKILL.md`. A run fetches this page only when its Bench picks one of these moves, and reads only that section. No skill owns the Next steps list, the shelf and the board together, so this page sits beside `references/thread-checkin.md` (operator-design seat, 2026-11-24).
 
 ## Rules for every move
-- Writes nothing but the run's own log rows. No card is opened, reworded, closed or reopened here; no brief is shelved.
+- Writes nothing but the run's own log rows, except §5 (a card's project) and §10 step 4 (one `reported` row in the stack fix log). No card is opened, reworded, closed or reopened here; no brief is shelved.
 - In scope means what the running Operator's mandate says under Scope. For the Chief Engineer: a chat of the Stack Work Project, and the card, design-board topic, brief or build that carries that chat's link or board tag. For the Harness Pathfinder: its pushes, including Total Harness records with no chat on them. Anything the mandate does not place is not placed; say how many, once per report, never item by item.
 - Matching a chat to its card. The link alone is not enough: a chat in this Project checks in with its session link, and the past-chat tools list the same chat under a different link (build-day test, 2026-11-24: the one chat that had a card matched nothing by link). Try in this order and stop at the first hit: the same link; the card's board tag (DA-MMDD-slug) found in the chat; the card's chat label equal to the first line of the chat's first message; a card opened within a day of the chat's start whose name plainly names the same work. Say "no card" only after all four miss.
 - Listing the chats. One past-chats call returns only a few chats (five on 2026-11-24, whatever number is asked for). Page back with `before` until twenty chats or fourteen days are covered, five calls at most; say how far back the run saw.
 - What a chat was for is re-read from the chat every time (past-chat tools: find the spot, read one page). Never from the log, a past report or memory.
 - A card's night-run status (stand, done, left, verdict) is read as written. Do not re-derive it.
+- **Run it here** (charter 3b; Charles, 2026-12-17: "Why new chat can't you just run it here?", decision AB-007). Wherever this page, another moves page or a mandate starts something, the chat he is in does it there: it opens that skill and carries on. His yes is needed only for something he did not ask for; "finish", "scope", "start", "plan" or "close" with a thing named is already the yes. He gets a line to send only when the work belongs in another Project, or when the run was started in Duet.
 - At most five pieces of work per report, oldest first; the rest is a count. Never read a list back to Charles.
 - Plain words to Charles: things by their titles, no ids, tags, table or tool names.
 - The day marks below (14 and 7) are Inferred; nobody chose them. Change them in the mandate, not here.
@@ -27,7 +28,7 @@ Moves for the Operators at `operators/chief-engineer/MANDATE.md` and `operators/
 ## 2 Re-test the ask
 **For:** an in-scope card that has waited on Charles for 14 days or more.
 1. Read the card's next step and its night-run status.
-2. Apply the Hand it on test in `references/thread-checkin.md` (Closing out, bin 4): is it a key, sign-in or setting only he has, money, an irreversible change, a change to his rules, a clash between two of his decisions, or a direction no record backs? Search Project State for a decision that already answers it before saying it needs him.
+2. Apply the Hand it on test in `references/thread-checkin.md` (Closing out, bin 4): does the charter keep it for him (its two stop sections: money; his keys, sign-ins and clicks; deleting data with no copy or sending in his name; changing his rules, or two of his decisions that clash)? Search Project State for a decision that already answers it before saying it needs him.
 3. Say one of: it truly needs him (the closed choice, with a recommendation); a record already answers it (name the record in words); Claude could do it (say where it should be queued). Recommend, never act.
 **Log:** one `move` row; `detail.evidence` = the card's age in days and the verdict.
 
@@ -42,8 +43,8 @@ Moves for the Operators at `operators/chief-engineer/MANDATE.md` and `operators/
 **For:** Charles says "finish" or "scope" a thing, in this run.
 1. Find the thing in scope; if two things match his words, ask which, once.
 2. Read its chat (move 1, steps 1 to 2) so the aim is his, not a guess.
-3. Give him one line to say that opens the Design Assist chat for it, with the aim and what is left folded in. The run does not load Design Assist itself.
-4. Log a `wait`: `why` = what will finish it, `clears_when` = the one Project State read that shows it landed (see the mandate's Log section). No brief yet: the wait is on the card for that Design Assist chat appearing.
+3. Say in a line or two what you are scoping, with the aim and what is left folded in, and open Design Assist in this chat in the same turn (Rules, Run it here).
+4. Log a `wait`: `why` = what will finish it, `clears_when` = the one Project State read that shows it landed (see the mandate's Log section). No brief yet: the wait is on the brief appearing.
 **Log:** one `move` row and one `wait` row.
 
 ## 5 Sort the cards
@@ -57,7 +58,7 @@ Moves for the Operators at `operators/chief-engineer/MANDATE.md` and `operators/
 **For:** a lab shelf file reviewed on or after the day of the Operator's newest report and not named in that report, or a lab shelf file that reads `draft: true`.
 1. List `lab/shelf/` and read each file's front matter. Say how many were read; a file that would not read is said, not skipped.
 2. New rows: name up to three, newest review first, each in one line from its own fields: the tool, what it does, its verdict in plain words, and what it waits for. Count the rest. No newest report in the log (or no log door): say it cannot tell what he last heard, and name the three newest by review date.
-3. Draft rows: say how many wait on his approval and name the oldest. Approving is done in the Tech discovery or Tech review chat that wrote the row.
+3. Draft rows: a lab row never waits on his approval (charter 20). A row still marked draft is a leftover mark (`lab/README.md`): treat it as filed, and write nothing to it.
 4. Add nothing to a row: no new verdict, no view on what it could unlock. He asks what a row could make possible → the mandate's Ask the expert row.
 **Log:** one `move` row; `detail.evidence` = how many files read, how many new, how many draft. The `report` row's `detail.named` carries the shelf file names named.
 
@@ -65,15 +66,15 @@ Moves for the Operators at `operators/chief-engineer/MANDATE.md` and `operators/
 **For:** a lab shelf file with verdict `shelf`, come_back_when `test run`, an empty `report` and no draft mark.
 1. Collect those rows. A row named in the Operator's last report is counted, not named again, until its file changes.
 2. Recommend one, by a readable order and no view of its own: first a row whose Discovery Brief ("Test run, if we do one") names a run place a chat already has (the chat workspace, or lab-run); among those, the newest review. A row with no brief comes last.
-3. Give him the one line that starts it: `Tech review: <tool>`, as a new chat's first message. Say how many more are ready. Do not start the test, and do not say which is most promising: he asks which matters most → Ask the expert.
+3. Offer it in one line. On his yes, open `skills/tech-review/SKILL.md` in this chat. Say how many more are ready. Do not start it unasked, and do not say which is most promising: he asks which matters most → Ask the expert.
 4. Nothing new to name: say only the count.
 **Log:** one `move` row; `detail.evidence` = how many rows are ready and the file name recommended.
 
 ## 8 Work the R&D inbox
-**For:** shared posts whose file reads `rd: "waiting"` or `rd: "failed"`. Since Build 94 the night run gives one waiting post a night its first look by itself (`skills/night-run` step 6d), so nothing here waits on him.
-1. Report how many posts wait for their first look and the oldest one's age, in one line; the night takes them one a night. Never the steer he typed: it is private.
-2. Name every `failed` one: who posted it, the day he shared it, the pre-read's one-line account of what it shows, and its `failure_reason` in plain words. For a failed one only, give him the line that starts a chat on it: `Tech discovery: <the post's link>`, as a new chat's first message.
-3. Do not start the discovery and do not mark a post filed or dropped; both are Tech discovery's. He says to drop one → say that a Tech discovery chat does it, or that a "no tech review" steer does it on a new share.
+**For:** shared posts whose file reads `rd: "waiting"` or `rd: "failed"`. The night run gives waiting posts and videos their first look by itself, usually two a night (`skills/night-run` step 6d), so nothing here waits on him.
+1. Report how many posts wait for their first look and the oldest one's age, in one line; the night works through them by itself. Never the steer he typed: it is private.
+2. Name every `failed` one: who posted it, the day he shared it, the pre-read's one-line account of what it shows, and its `failure_reason` in plain words. For a failed one only, offer to look at it here; on his yes, open `skills/tech-discovery/SKILL.md` in this chat.
+3. Do not start the discovery unasked and do not mark a post filed or dropped; both are Tech discovery's. He says to drop one → say that a Tech discovery chat does it, or that a "no tech review" steer does it on a new share.
 4. No Next steps card exists for the inbox; report it here, once, as one piece of work only when a post has failed.
 **Log:** one `move` row; `detail.evidence` = how many posts wait, the oldest one's age in days, and how many failed.
 
@@ -85,7 +86,20 @@ Moves for the Operators at `operators/chief-engineer/MANDATE.md` and `operators/
 4. Never age or chase a combination: the next Advisor run replaces it, and a Declined one never returns.
 **Log:** one `move` row; `detail.evidence` = the brief's file name and how many combinations and missing-piece lines it named. The `report` row's `detail.named` carries the ADV ids named.
 
+## 10 What's off and who's on it
+**For:** Charles asks how the stack stands ("stack status", "what's going on with my stack", "anything broken?"), or a full run whose lights or fix log show something broken. Read-only except step 4. (Folded in from the Stack Chief of Staff, 2026-12-22; Charles, 2026-12-09: "Move the CoS to the Chief Engineer", and only when broken; decision CB-924.)
+1. **Read**, summaries first; a source you can't reach is named, and reading nothing is never "all fine".
+   - Lights (Supabase, cbrain `lpeswznkxzeeyiqaewma`): `select id, kind, label, state, reason, via_allowance, last_seen_at, checked_at from stack_status where (kind in ('dot','allowance') and state in ('failing','late')) or id = '_checker'`. A `_checker` older than an hour means the lights themselves are out of date: say that, and write no row from them. `unknown` is not a problem.
+   - Fix log (same database): open rows only, `select r.id, r.run_at, r.dot_id, r.action, r.finding, r.plan_id, r.detail from stack_repairs r where r.action in ('reported','needs-you','watching','briefed') and r.dot_id <> '_run' and not exists (select 1 from stack_repairs g where g.action = 'graded' and g.detail->>'grades' = r.id::text) order by r.run_at desc limit 60`.
+   - The Repairer's last run (same database): `select max(run_at) from stack_repairs where dot_id = '_run'`. Older than 26 hours: say the Repairer itself has stopped, and count nothing as waiting for its next run.
+   - On an ask only: last night's builds and the queue (`overnight_line`), the newest Stack Advisor run, and the Next steps cards of kind `job` waiting on him.
+2. **Who is on it.** Each failing or late light, and each open `reported` row, gets one of: a fix is queued or being built; it's on his list; it waits on its own; the repairer looks at it at its next run; or **nobody** (no row after a repairer run, or a row whose plan is a draft or blocked). A light with `via_allowance` set is said under that allowance, never alone.
+3. **Say it.** In a full run: two lines at most, and only when something is broken. On an ask: under 200 words, in this order: one line on how it stands; what needs him, in the cards' own words, three at most and the rest a count; what happened since he last heard; what is off and who is on it; what you couldn't see. Name parts as the Stack screen does.
+4. **Nobody on it:** insert one `reported` row in the stack fix log (`skills/stack-repairer/SKILL.md`, Reported problems; `detail.found_by` `chief-engineer`), unless any open row on that part already covers it. Never fix, re-run or queue anything here.
+**Log:** one `move` row; `detail.evidence` = how many lights are off and how many had nobody; `detail.stack_window` = the time you read back to, so the next ask knows what he has heard.
+
 ## Changelog
+- 0.8.0 (2026-12-22): new Rule, Run it here (AB-007): moves 4 and 8 no longer hand Charles an opening line for work the chat can do. New move 10, What's off and who's on it, carries the retired Stack Chief of Staff's read-out (CB-924). The Hand it on test points at the charter's two stop sections in place of "an irreversible change". Move 6 no longer reports lab rows as waiting on his approval (charter 20). Stack assessment, Charles's yes 2026-12-22 (CB-998). Change reviews: EB-728, EB-729, and the 2026-12-22 review. Change review by operator-design the same day; its fixes applied.
 - 0.7.2 (2026-12-15): the Studio Director also runs moves 1 (Read a chat) and 4 (Scope it), on the App Dev chats its mandate's Scope names; its own moves are in `skills/app-build/references/studio-moves.md`. Wording only. Decision AB-004.
 - 0.7.1 (2026-12-08): the Wake-up and recall section moved to its own short page, `operators/chief-engineer/WAKE-UP.md`, so a chat does not load every move at start (operator-design change review).
 - 0.7.0 (2026-12-08): new section Wake-up and recall: every Stack Work chat, before its first reply, reads this Project's recent chats and the matching Next steps cards (two calls), keeps the newest five pieces of work plus the last 48 hours in mind, and digs deeper on demand (memory alias, past chats, Project State, cbrain). No stored recall page. Charles, 2026-12-08: "each chat the Chief Engineer should run... a certain wake up routine... organized around recency bias, but with the ability to dig into something older" (decision CB-914). Seats: operator-design, ai-system-design, data-homes, lanes.

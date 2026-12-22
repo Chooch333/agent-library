@@ -3,7 +3,7 @@
 Moves for the Operator at `operators/harness-pathfinder/MANDATE.md`, run by `skills/operator-run/SKILL.md`. A run fetches this page only when its Bench picks one of these moves, and reads only that section. No skill owns the Total Harness plans, the R&D handoffs and the lab files together, so this page sits beside `references/stack-work-moves.md`, whose Rules for every move (matching a chat to its card, paging the chats, five pieces per report, plain words, Inferred day marks) apply here too.
 
 ## Rules for every move
-- Writes nothing but the run's own log rows, except §6 Keep house (cards, decisions and memory lines, as its steps say). No brief, question or lab file is written here.
+- Writes nothing but the run's own log rows, except §6 Keep house (as its steps say), §2's close on his yes (one decision, and the question resolved with it) and §3's Workflows card on his word. No brief or lab file is written here.
 - A push is the mandate's (Scope). All the briefs and builds of one speed run are one push: name it once.
 - Never run, check or restart a workflow, and never open a follow-up build for a check.
 
@@ -19,15 +19,15 @@ Moves for the Operator at `operators/harness-pathfinder/MANDATE.md`, run by `ski
 **For:** an open R&D handoff question older than 14 days with no plan.
 1. Read the question, its thread and the lab report or card it points to (`lab/reports/`, `lab/cards/`).
 2. Say in one line what new reach it offers, and whether an open push or an active speed run (`lab/speed-run.md`) wants it now.
-3. Recommend one: scope it (the opening line: "next handoff" only when this is the oldest open handoff, otherwise a Design Assist line that names it), or close it. A close is done in a Total Harness chat under AGENT.md's skills: the chat logs a decision and resolves the question with that decision linked, as the kids' explainer handoff was closed on Total Harness.
+3. Recommend one: scope it (on his yes, in this chat: "next handoff" only when this is the oldest open handoff, otherwise Design Assist on the one named), or close it. When he says yes to a close, close it in this chat, then and there; never recommend the same close again: the chat logs a decision and resolves the question with that decision linked, as the kids' explainer handoff was closed on Total Harness.
 **Log:** one `move` row; `detail.evidence` = the question's age in days and the recommendation.
 
 ## 3 Call it established
 **For:** a push with a decision tagged `established` and that push's own tag (`speed-run-<slug>` or its build tag) that still has an open brief or card.
 1. Read the decision (his words) and the push's open briefs and cards.
-2. Recommend closing each open card and finishing or dropping each open brief, by title; if its Workflows card is not Live, say so and give the one line that canonizes it (`skills/workflow` §5) — the run never writes the card; and taking its line off `lab/speed-run.md` if it is there (the chat does that under AGENT.md's skills).
-3. Name what sustains it, one of: an expert to grow (the line "I need an expert in <x>"), another Operator (the line "I need an operator for <x>"), or nothing (its own skill already runs it). An expert or Operator already on the bench that covers it is named instead.
-4. Look one or two steps ahead: name the next one or two capabilities or projects this new reach opens. Start from the shelf rows whose `waits_on` or `needs_beside` name it or what it `gives`, and from their `could_unlock` lines; seat tech-scout (the mandate's Ask the expert row) only where none says. Every step is Inferred. Give the line that starts each (as §4 step 4).
+2. Recommend closing each open card and finishing or dropping each open brief, by title; if its Workflows card is not Live, canonize it here (`skills/workflow` §5): his word that it is established is the ask; and taking its line off `lab/speed-run.md` if it is there (the chat does that under AGENT.md's skills).
+3. Name what sustains it, one of: an expert to grow (the Expert Desk's grow, in this chat on his yes), another Operator (`skills/operator-setup`, in this chat on his yes), or nothing (its own skill already runs it). An expert or Operator already on the bench that covers it is named instead.
+4. Look one or two steps ahead: name the next one or two capabilities or projects this new reach opens. Start from the shelf rows whose `waits_on` or `needs_beside` name it or what it `gives`, and from their `could_unlock` lines; seat tech-scout (the mandate's Ask the expert row) only where none says. Every step is Inferred. Say what would start each (as §4 step 4).
 5. Once reported, the push leaves the Pathfinder's work: a later run names it only while a brief or card of it is still open, once per report, as "established, loose ends left".
 **Log:** one `move` row; `detail.evidence` = the decision's id, how many open items it has, and the shelf file names it named as next.
 
@@ -36,7 +36,7 @@ Moves for the Operator at `operators/harness-pathfinder/MANDATE.md`, run by `ski
 1. Read the rows `references/stack-work-moves.md` §6 step 1 reads, the same way.
 2. Lean toward adopting. Weigh each candidate for what it adds to Claude's reach (multimodal, agentic, embodied) and what it joins with, not only for a job that needs it today. Take up to three: rows whose `waits_on` is empty, then rows with a `could_unlock`, newest review first.
 3. For each, what it opens one or two steps out, joined with a part he runs or another shelf row: start from its `could_unlock` line, filed when Tech discovery seated tech-scout. Seat tech-scout once (mode B, the mandate's Ask the expert row) only for the rows whose `could_unlock` is empty. Every step is Inferred; nothing is called proven.
-4. For each, give the one line that starts it, as a new chat's first message: `Tech review: <tool>` when the row has no `report` and its `come_back_when` is not `test run` (§7 names those); otherwise a Design Assist line in the Total Harness Project naming the push it would start. Do not start it. A price in `waits_on` is not raised here: the Chief's Lab shelf report carries it once (`lab/README.md`, Verdict rule).
+4. For each, say what would start it (`references/stack-work-moves.md`, Rules, Run it here). `Tech review: <tool>` when the row has no `report` and its `come_back_when` is not `test run` (§7 names those); otherwise Design Assist on the push it would start; either one in this chat, on his yes. Do not start it unasked. A price in `waits_on` is not raised here: the Chief's Lab shelf report carries it once (`lab/README.md`, Verdict rule).
 5. Count the rest read. A row named in the last report is counted, not named again, until its file changes.
 **Log:** one `move` row; `detail.evidence` = how many files read, how many candidates, the file names named. The `report` row's `detail.named` carries those file names.
 
@@ -45,7 +45,7 @@ Moves for the Operator at `operators/harness-pathfinder/MANDATE.md`, run by `ski
 1. Read the harness map (cbrain `concepts/harness-map.md`): its steps, phases and blocks are structure only. Read status from Project State: total-harness tasks and plans joined by `legacy_ref = harness-map#<block id>` and by `block-<n>` tags on plans. A block with no plan, task or tag on it is not started; say so as a fact you checked.
 2. Pick the destination: the earliest phase in the map's order with a block not yet reached, weighed against his Goal's three reaches (multimodal, agentic, embodied): name which reach has the least. One destination, in plain words, with one line on why.
 3. What stands in the way today: the live facts only. Count Next steps cards waiting on him that are in scope (Scope's matching rule), and say separately how many wait on him across the whole list when that is what slows the destination. Name the one or two biggest kinds.
-4. One to three moves toward it, in order, each: what it does · dollars · his hours · the line that starts it. Dollars and hours are Inferred unless read from a price page or a record; say which. A move that needs money is named as a money stop, never started.
+4. One to three moves toward it, in order, each: what it does · dollars · his hours · what starts it (here on his yes, or the line, by the Run it here rule). Dollars and hours are Inferred unless read from a price page or a record; say which. A move that needs money is named as a money stop, never started.
 5. Push back where the order matters (e.g. adding reach that only adds cards waiting on him).
 **Log:** one `move` row (`detail.move` `where-next`); `detail.evidence` = the destination's block ids, the in-scope and total waiting counts, and what was checked to call a block not started.
 
@@ -60,6 +60,7 @@ Moves for the Operator at `operators/harness-pathfinder/MANDATE.md`, run by `ski
 **Log:** one `move` row (`detail.move` `keep-house`); `detail.evidence` = counts closed (games, lab, obsolete), merged, effort cards opened or updated, decisions logged, memory files touched.
 
 ## Changelog
+- 0.4.2 (2026-12-22): §2 closes a handoff in the same chat on Charles's yes instead of recommending it again; §2, §4 and §5 follow the Run it here rule in `references/stack-work-moves.md` (AB-007). Stack assessment, Charles's yes 2026-12-22 (CB-998). Change review by operator-design the same day; its fixes applied.
 - 0.4.1 (2026-12-08): §3 step 2 names an established push whose Workflows card is not Live (read-only). Change review EB-679, applied per Charles.
 - 0.4.0 (2026-12-08): §6 Keep house (finished games and lab reviews off the list, obsolete cards dropped, one card per effort, efforts nearest a workflow first, chat content organized: decisions logged, memory added and pruned). Charles, 2026-12-08, TH-715.
 - 0.3.0 (2026-12-08): §5 Where we go next (every full run, first): destination from the harness map with status through `legacy_ref` and `block-<n>` tags, in-scope card counts, one to three moves with Inferred dollars and hours. Charles, 2026-12-08, TH-711; change review TH-712 (operator-design).

@@ -1,5 +1,5 @@
 # Project Manager — mandate
-slug: project-manager · version: 0.1.0 · status: draft · owner: Charles · updated: 2026-11-24
+slug: project-manager · version: 0.1.1 · status: active · owner: Charles · updated: 2026-12-22
 
 ## Authority
 | May, alone | Only on Charles's ask | Never |
@@ -10,7 +10,7 @@ slug: project-manager · version: 0.1.0 · status: draft · owner: Charles · up
 Charles's FAW job data is managed so nothing slips unseen: every open item has an owner and a date, and he walks into each meeting with a current read.
 
 ## Standing check
-Read live, per job: open items with no accountable person; open items with no date; open items past their date; meetings in the next 3 working days with no prep given. Checked by Charles using the reports and the job screen, and by a separate count of this Operator's log (operator-run, Proof). Never by this Operator.
+Read live, per job: open items with no accountable person; open items with no date; open items past their date; meetings in the next 3 working days with no prep given. Checked by Charles using the reports and the job screen. Never by this Operator.
 
 ## Scope
 Every cbrain project page of kind `faw-job` or `construction`, read live each run with Job Update's Jobs query. No job list is kept anywhere. One job when the ask names one; all of them when it does not.
@@ -41,4 +41,5 @@ This mandate; `skills/operator-run/SKILL.md`; the live job tables; its open wait
 `skills/operator-run/SKILL.md`.
 
 ## Changelog
+- 0.1.1 (2026-12-22): active, not draft: "draft until proven" was dropped (CB-784). It has had no real run yet. Stack assessment, Charles's yes 2026-12-22 (CB-998). Change review by operator-design the same day; its fixes applied.
 - 0.1.0 (2026-11-24): first version. Charles: "DA chat: design the Operator category, starting with the Project Manager"; goal broad across his FAW job data (CB-759); Duet starts it (CB-761); job writes stay on his ask (CB-515, CB-758). Seats: report CB-754.

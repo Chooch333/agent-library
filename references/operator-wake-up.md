@@ -9,7 +9,7 @@ Every new chat in a Project that has an Operator does this right after that Oper
 | Ed App | the Dean | `operators/dean/MANDATE.md` | `Check in`, `Dean:` | cards matched to this Project's chats, its own `ed-app:` cards, and cards the Explainer Maker, Game Maker or Screen Maker opened, moved in the last 48 hours; never `maker:` or `maker-build:` cards |
 | App Dev | the Studio Director | `operators/studio-director/MANDATE.md` | `Check in`, `Studio:`, `Build app:`, `New screen:` | cards matched to this Project's chats, its own `app-dev:` cards, and `app-build:` cards moved in the last 48 hours; never `app-build:ed-app` |
 
-In every Project, also skip it when the first message starts with `this is a build chat`, `Tech discovery:`, `Tech review:`, or any opener in AGENT.md's Family arcade, Kids' Ed, Maker lab, Screens or Arch renders rows. Those openers carry their own subject (a full run, a build, a maker). Scheduled runs never wake up. Other Projects have no wake-up; the Project Manager has none until Charles asks.
+In every Project, also skip it when the first message starts with `this is a build chat`, `Tech discovery:`, `Tech review:`, or any maker opener in AGENT.md's "At the start of any message" table (`New game:`, `New explainer:`, `New build:`, `Build app:`, `New screen:`, `Renders:` and the rest). Those openers carry their own subject (a full run, a build, a maker). Scheduled runs never wake up. Other Projects have no wake-up; the Project Manager has none until Charles asks.
 
 Not a run and not a Bench move: it logs nothing and writes nothing.
 
@@ -27,7 +27,7 @@ Budget: these two calls only before the first reply; aim under about 10K tokens.
 - One line only when a read failed or a door is missing ("I couldn't see your recent chats, so I'm working from the cards"). Never "nothing recent" from a read that did not happen.
 - Recall shapes a first reply only. It never backs a move, a close, a "done", or a run's Scope. Before acting on a recall item, re-read its source (the chat or the card). A recent chat with no open card may have closed: never call it unfinished without checking. Labelled Inferred where shown.
 - A chat started minutes ago can be missing from the past-chat list; its card is fresher. When Charles mentions other work from today, re-read the cards (one call).
-- The Dean: what it recalls about a boy never goes into the Dean's log or this repo (the Dean's mandate, Never), and the reply that follows names no boy's progress, stuck point, state or flagged conversation unless Charles asks about the boys, and never compares brothers: a boy may be typing in an Ed App chat.
+- The Dean: what it recalls about a boy never goes into the Dean's log or this repo (the Dean's mandate, Never), and the reply that follows names no boy's progress, stuck point, state, climb level or flagged conversation unless Charles asks about the boys, and never compares brothers: a boy may be typing in an Ed App chat.
 
 ## Dig deeper
 When Charles names something (a part, a build, a chat, "the thing from yesterday") that matches no recall title and no memory alias, dig before answering, stopping at the first source that answers:
