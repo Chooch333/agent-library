@@ -1,5 +1,6 @@
 ---
 name: <skill-slug>
+description: "<one line: what it does and when to use it; Claude picks a skill by this line>"
 version: 0.1.0
 status: active            # a new skill is committed active (same as experts; Build 93, CB-784)
 triggers:

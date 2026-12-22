@@ -2,6 +2,8 @@
 
 History of routing changes to `AGENT.md`, newest first. Moved out of AGENT.md on 2026-10-15 (Build 39). Older lines keep their original wording.
 
+- **2026-12-22** — The front door is rewritten short: 32.4 KB to 12.5 KB, every phrase still routed (Charles: "If its just your description, instructions then yes", CB-998). The charter stays its own page, whole. Quotes and dates moved to `references/front-door-sources.md`. New: a ruling is finished only when every page that says the old thing is fixed (CB-997, charter 18a); a lens-note carries one expert tag, never two; rows carry no version numbers. `stack status` and `Chief of Staff` now open the Chief Engineer (`operator-run`, one move alone); the Stack Chief of Staff, Stack Manager, Next steps sweep and Advisor critic skills are deleted, and the expired `roles/` stubs with them. Tested before landing: a fresh helper sorted 30 sample messages with each page; the short page got all 30 right, the long one missed two (adding a key, wiring a new app) and treated a stack question as a plain lookup. On five real questions, two runs each, both pages scored the same (9 step-ins).
+
 - **2026-12-22** — Maker Build 0.6.0: its row now ends with the cover film, made by Claude in Blender, in place of the Gemini cover clip. `maker-cover-clip` runs only if Charles asks. Charles, 2026-12-22: "yes to both".
 
 - **2026-12-22** — Explainer Maker 0.2.0: its row gains `Upgrade explainer: <name>` and any ask to refine, update or rebuild an explainer on Explore. The journey kit (kids-ed `kit/journey/`) is the standard for cells and tissue. Charles, 2026-12-21: "This is the new standard!"; 2026-12-22, asking whether other chats will know how to reach the same level.
