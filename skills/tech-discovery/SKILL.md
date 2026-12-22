@@ -1,11 +1,11 @@
 ---
 name: tech-discovery
-version: 0.10.0
-status: draft
+version: 0.10.1
+status: active
 triggers: ["Tech discovery:"]
 dependencies: []
 owner: Charles
-updated: 2026-12-08
+updated: 2026-12-22
 source: "Split out of tech-review 0.2.1 by Charles, 2026-10-14 (R&D lab chat). Steps and brief format are the tech-review 0.1.1 review and tech card, minus the hands-on test."
 requires: [references/project-state.md, references/thread-checkin.md]
 wiring:
@@ -34,6 +34,7 @@ There is no hands-on test here. Testing is Tech Review (`skills/tech-review/SKIL
 
 **Fire this skill when:**
 - A chat's first message starts `Tech discovery:`, for example "Tech discovery: https://github.com/storytold/effectcraft". That one line is the whole trigger, in any chat or project.
+- He says yes, mid-chat, to running it here (the chat asked in one line, or an Operator offered it).
 - The night run's First look step starts it (unattended mode). Never started by a phrase in that mode.
 
 **Do NOT fire this skill when:**
@@ -62,7 +63,7 @@ AT THE START OF EVERY CHAT (my first message is only "Tech discovery: <name or l
 - Read AGENT.md as usual, then the files this skill's `requires:` header names.
 - Harness status: Project State project total-harness (list_plans, latest notes) and the map at Chooch333/cbrain concepts/harness-map.md.
 - The stack today (second lens): Chooch333/cbrain `docs/advisor/stack-briefing.md`, read that day.
-- Past work: read every `lab/shelf/*.md`, the list of `lab/briefs/` and `lab/reports/`, and `lab/speed-run.md`. If this tech already has a brief, say so and ask whether to update it or stop.
+- Past work: list `lab/shelf/`, `lab/briefs/` and `lab/reports/` by name and open only the shelf rows that match this tech, its job or its parts (the whole shelf is Tech Scout's to read), and `lab/speed-run.md`. If this tech already has a brief, say so and ask whether to update it or stop.
 - Shared posts: also list `Chooch333/yt-relay` `posts/*.json` with `rd: "waiting"` (a private repo — read it through Custom GitHub). These are X and Instagram posts Charles shared from his phone; the Post Reader (`skills/post-reader`) saved each one with a `pre_read`. Field reference: yt-relay `posts/README.md`. The night's First look takes one a night by itself; a chat may still take one.
 
 SHARED POSTS IN A CHAT
@@ -159,6 +160,7 @@ A tool that does what a part already does: not Never. Shelf, "maybe, when <the p
 
 ## Changelog
 
+- **0.10.1** (2026-12-22): reads the lab shelf by name and opens only the matching rows, not all of them. Stack assessment, Charles's yes 2026-12-22 (CB-998).
 - **0.10.0** (2026-12-08) — With-you mode files the brief when it is done, never held for Charles's approval: a use-case answer he has not given is labelled Inferred, the brief is filed `draft: false`, and the card closes on filing, so a lab review never waits on him on the Next steps list (What, brief marks, Filing, Progress tracking, Example 1; `references/thread-checkin.md` 0.6.0). Charles, 2026-12-08: "Remove finished games from the list. That should be standard. That is not what that list is for. Lab reviews should also not be on that list." Decision TH-715. Applied as his stated words; no seat.
 
 - **0.9.0** (2026-12-08) — Unattended mode also runs on a YouTube video Charles shared (yt-relay `queue/`, read from its transcript, steer from its `guidance`), and drops an item with no tech in it (`rd_reason: "no tech in it"`) instead of guessing one. A filed first look is followed by an R&D Report (`skills/tech-review` 0.7.0 Unattended mode). Charles, 2026-12-08 voice call: "I want everything I sent in from X.com or YouTube or Instagram to go through a review" (decision TH-692). Applied as his stated words; no seat.

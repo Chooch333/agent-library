@@ -1,7 +1,7 @@
 ---
 name: office-hours
-version: 0.4.2
-status: draft
+version: 0.4.3
+status: active
 triggers:
   - "business concept"
   - "office hours"
@@ -12,7 +12,7 @@ triggers:
   - "what should I build"
 dependencies: []
 owner: Charles
-updated: 2026-10-22
+updated: 2026-12-22
 requires: [references/thread-checkin.md]
 source: >-
   Adapted from Garry Tan's gstack /office-hours (https://github.com/garrytan/gstack/blob/main/office-hours/SKILL.md). Stripped: gstack runtime bash, telemetry, ~/.gstack/ filesystem ops, Codex CLI integration, design-doc auto-write to ~/.gstack/projects/. Kept: two modes (startup/builder), specificity rules, anti-sycophancy posture, six forcing questions, premise challenge, alternatives generation.
@@ -127,7 +127,7 @@ Smart routing — not all six are needed every time. Pre-product → Q1, Q2, Q3.
 
 ### Phase 2C: Market research (Startup mode — required on a Business Concept run)
 
-After the forcing questions and before the premise challenge, research the market yourself. Do not ask Charles to look things up. Use web search (and TinyFish deep research for anything thin). Cover:
+After the forcing questions and before the premise challenge, research the market yourself. Do not ask Charles to look things up. Use web search and read the pages it finds; TinyFish's paid tools are a money stop. Cover:
 
 1. **Competitors** — who already sells something close? Name them, what they charge, how big they look.
 2. **Status quo cost** — what the target user pays today (money or time) for the workaround.
@@ -301,6 +301,7 @@ Follows `references/thread-checkin.md` (naming convention and when to check in).
 
 ## Changelog
 
+- **0.4.3** (2026-12-22): market research uses the built-in web search; TinyFish's paid research was named with no money stop. Stack assessment, Charles's yes 2026-12-22 (CB-998).
 - **0.4.2** (2026-10-22) — Progress tracking per thread-checkin 0.3.1: the build is this card's own name (the idea plus the run), not a shared group; Charles sets the project.
 - **0.4.1** (2026-10-22) — Progress tracking per thread-checkin 0.3.0: the build is the idea itself (shared with a later CEO Reviewer run); plain_name names the office hours run.
 - **0.4.0** (2026-10-22) — "Check in" section becomes the standard **Progress tracking** section (CONVENTIONS.md, thread-checkin 0.2.0): project_label is the Claude project's name, plain_name is the idea itself, chat link via `recent_chats` on the first turn, Business Concept close wording.

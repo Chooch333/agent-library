@@ -7,7 +7,7 @@ come_back_when: ""
 blocks: [16, 17, 19]
 report: artcraft
 reviewed: 2026-10-09
-draft: true
+draft: false
 gives: [drawings and diagrams]
 needs_beside: [the ArtCraft suite]
 waits_on: []

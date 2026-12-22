@@ -1,5 +1,7 @@
 # Outside reviewers: Gemini and ChatGPT
 
+> **Replaced 2026-12-16.** The roles below are the old plan. Gemini and ChatGPT are now one Red Team that comes in through AGENT.md and the charter; images and video are a separate program (Charles, decisions CB-972 to CB-975). This folder is deleted when the Red Team skill lands.
+
 *Version 0.1.0 (2026-12-16).* Managed by the Chief Engineer. How two outside models work with Charles's stack: what each is for, who starts it, how work is handed over and back, and where the answer lands. How Claude drives either model in the browser is `references/ask-another-model.md`.
 
 > "We don't know we have blindspots. That's why they're called BLINDspots." (Charles, 2026-12-16)

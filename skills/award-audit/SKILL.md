@@ -1,17 +1,17 @@
 ---
 name: award-audit
-version: 0.4.0
-status: draft
+version: 0.4.1
+status: active
 triggers: ["tell the story of this award", "prove it was worth it", "watchdog view of a program", "audit an RR award", "Redde Rationem award story"]
 owner: Charles
-updated: 2026-12-17
+updated: 2026-12-22
 source: Charles, 2026-12-16 (decision RR-008); 2026-12-17 (RR-010, RR-013)
 requires: [references/charter.md, skills/recipient-finances/SKILL.md]
 wiring:
   runs: on-request
   starts: "a chat or thread asked to show the money story behind one Redde Rationem award"
   runs_in: claude-cloud
-  reads: [web, usaspending, oig-gao-reports, rationem-reddere-programs-data, trade-sites, retail-prices]
+  reads: [web, usaspending, oig-gao-reports, rationem-reddere-programs-data, trade-sites]
   writes: [rationem-reddere-story-json, cbrain-concepts, project-state]
   stack: []
   origin: yours
@@ -172,7 +172,7 @@ reduce credibility as being biased."
 
 ## Output
 The site shows each award in five tabs (decision RR-010): The Record
-(with The deal), The Money, Performance, Findings, Open Questions.
+(with The deal), The Money, Performance, Findings, Red Flags (RR-014).
 Company finances go on the recipient's organization page, not the award.
 - Site file: rationem-reddere programs/data/story/<award-id>.json with
   keys: award {id, name, names[] (every official name, word for word,
@@ -187,7 +187,7 @@ Company finances go on the recipient's organization page, not the award.
   product} for the product-vs-everything-else bar, overbilling
   {flagged, examined, scope} when an audit flags it, fee[], subawards
   {summary, top}, market {asof, rate, note, rows[] ({product, unit, qty,
-  usaid_value, factory {lo, hi, text, src}, retail {price, text, src},
+  usaid_value, factory {lo, hi, text, src},
   caveat}), usaid_src, retailer_cost, takeaway}}, promised[],
   delivered[], pairs[] ({p:[promised index], d:[delivered indexes], gap:
   what is missing when nothing matches}), cost_per_result[], findings[]
@@ -224,6 +224,7 @@ Plain English in every text field. Charles is not technical. Short
 sentences, numbers with units and years, no jargon without a gloss.
 
 ## Changelog
+- **0.4.1** (2026-12-22): the output names the live tabs, ending in Red Flags, and no longer asks for the retail prices its own step bans. Stack assessment, Charles's yes 2026-12-22 (CB-998).
 - 0.4.0 (2026-12-17) — Red Flags as the last tab (step 9), with open
   questions under it; supply chain cost model (5c); who wrote each
   source (5d); who checked whom, with a page per checker (5e); wholesale

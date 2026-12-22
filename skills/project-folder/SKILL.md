@@ -1,7 +1,7 @@
 ---
 name: project-folder
 version: 0.3.1
-status: draft
+status: active
 triggers: [used by builds and harness roles when a moonshot starts or resumes; no chat trigger]
 dependencies: [checker]
 owner: Charles

@@ -1,18 +1,18 @@
 ---
 name: repairer
-version: 0.2.3
+version: 0.2.4
 status: active
 triggers:
   - "Repairer: run"
-  - "Cowork scheduled task \"Repairer — weekly run\" (Monday 7:00am, Charles's local time)"
+  - "Claude Code cloud scheduled task \"Repairer — weekly run\" (Monday 7:00am, Charles's local time)"
 dependencies: []
 owner: Charles
-updated: 2026-11-20
+updated: 2026-12-22
 requires: [references/project-state.md, references/thread-checkin.md]
 wiring:
   runs: on-its-own
-  starts: "\"Repairer: run\" / weekly Cowork schedule (Mon 7am)"
-  runs_in: cowork
+  starts: "\"Repairer: run\" / weekly schedule (Mon 7am)"
+  runs_in: claude-code-cloud
   reads: [punch-list]
   writes: [repos, punch-list]
   stack: []
@@ -30,7 +30,7 @@ The Repairer is the fixer half of the system's self-maintenance pair (BB-2026-09
 
 **Fire when:**
 - Invoked by name ("Repairer: run").
-- The weekly Cowork schedule fires ("Repairer — weekly run", Monday 7:00am).
+- The weekly schedule fires ("Repairer — weekly run", Monday 7:00am).
 
 **Do NOT fire when:**
 - The item's tier is `needs-brief` — those are never edited by the Repairer, only surfaced at DA intake (`skills/design-assist/SKILL.md` step 1's third pull). Applying a `needs-brief` item is a protected-list violation, not a judgment call.
@@ -108,11 +108,12 @@ The same run fires again before the Inspector's next walk. `list_punch_items` fo
 
 > Every pitfall must come from a real trace.
 
-- **Edit the frontmatter entry and its table-row mirror together, and rebuild the index — verbatim from `skills/stack-manager/SKILL.md` v0.1.0, step 5:** "edit `concepts/stack-map.md` via `replace_in_file` (exact-anchor discipline — the old string must be unique in the file), touching both the frontmatter `components` entry and its mirror row in the `## Components` table so the two stay in sync. Then `rebuild_index` (incremental) on cbrain." See `skills/repairer/references/stack-map-playbook.md` for the full verbatim playbook — this applies whenever a Repairer-applied item's target is `concepts/stack-map.md`.
+- **Edit the frontmatter entry and its table-row mirror together, and rebuild the index — verbatim from the old Stack Manager skill (deleted 2026-12-22, in git history) v0.1.0, step 5:** "edit `concepts/stack-map.md` via `replace_in_file` (exact-anchor discipline — the old string must be unique in the file), touching both the frontmatter `components` entry and its mirror row in the `## Components` table so the two stay in sync. Then `rebuild_index` (incremental) on cbrain." See `skills/repairer/references/stack-map-playbook.md` for the full verbatim playbook — this applies whenever a Repairer-applied item's target is `concepts/stack-map.md`.
 - **Never edit the map without a decision row / never dispose without completing the move — the Stack Manager Rules section, inherited verbatim.** The Repairer's equivalent: never apply without writing back (`set_punch_status applied` with the commit) — an applied-but-unrecorded edit breaks the same audit trail the old Stack Manager Rules protected.
 
 ## Changelog
 
+- **0.2.4** (2026-12-22): says where it runs: a Claude Code cloud scheduled task, not Cowork. Stack assessment, Charles's yes 2026-12-22 (CB-998).
 - **0.2.3** (2026-11-20) — `status: active`: the Repairer has run live weekly since 2026-09-22, applying, holding and writing back Punch List items and shipping its own 0.2.0 under live conditions; the 0.1.0 "draft pending the first live run" no longer holds. Build 87 (BB-2026-11-19-stop-false-asks); Punch List item PL-014.
 - **0.2.2** (2026-11-10) — Build 78 (BB-2026-11-09-closing-out): the card finish no longer waits on Charles clicking Done; it closes itself once nothing on it waits on him (references/thread-checkin.md 0.4.0, Closing out).
 - **0.2.1** (2026-10-23) — Progress tracking section after How. Per BB-2026-10-21-next-steps-panel.

@@ -7,7 +7,7 @@ come_back_when: "You open a proposal-pages use case"
 blocks: [16]
 report: artcraft
 reviewed: 2026-10-09
-draft: true
+draft: false
 gives: [laid-out pages]
 needs_beside: [the ArtCraft suite]
 waits_on: [a proposal-pages use case]

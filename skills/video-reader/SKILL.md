@@ -1,16 +1,16 @@
 ---
 name: video-reader
-version: 0.5.1
-status: draft
+version: 0.5.2
+status: active
 triggers: ["video-reader run"]
 owner: Charles
-updated: 2026-11-20
+updated: 2026-12-22
 source: BB-2026-10-06-video-reader (Build 17.1); pattern copied from skills/world-graph-reader v1.3.0
 requires: [references/charter.md, references/project-state.md]
 wiring:
   runs: on-its-own
-  starts: "daily 11 pm Indianapolis schedule"
-  runs_in: cowork
+  starts: "nightly schedule (the live task holds the time)"
+  runs_in: claude-code-cloud
   reads: [video-queue, transcripts, graph-mirror]
   writes: [world-graph-load-file]
   stack: []
@@ -21,7 +21,7 @@ wiring:
 # Video Reader
 
 ## What
-Once a day (11 pm Indianapolis), read waiting YouTube transcripts from
+Once a night (the live task holds the time), read waiting YouTube transcripts from
 world-graph's video to-do list, pull out facts against the 8-type entity
 registry, check each fact against its transcript, write a summary for the
 Reader on cbrain's Stack screen, and leave them for the nightly loader
@@ -143,13 +143,14 @@ Read `references/charter.md` before the first step.
 None. This skill finishes in one run and leaves nothing open.
 
 ## Setup
-Cowork scheduled task on Charles's plan -- card at
+Claude Code cloud scheduled task on Charles's plan -- card at
 Chooch333/world-graph/docs/reader/VIDEO-SETUP.md.
 
 ## Language
 Plain English in the note and the summaries. Charles is not technical.
 
 ## Changelog
+- **0.5.2** (2026-12-22): run time and place corrected; the time is kept only on the live task. Stack assessment, Charles's yes 2026-12-22 (CB-998).
 - v0.5.1 (2026-11-20) -- Every run reads `references/charter.md` before
   the first step (CB-613). Build 87 (BB-2026-11-19-stop-false-asks).
 - v0.5.0 (2026-11-10) -- Deeper mining. Step 3c gains three lines:

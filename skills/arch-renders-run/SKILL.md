@@ -1,7 +1,7 @@
 ---
 name: arch-renders-run
 version: 0.3.4
-status: draft
+status: active
 triggers: ["the Arch renders runner scheduled task fires with run: <uuid> and action: <name>; no chat trigger"]
 dependencies: [arch-massing, arch-render, pascal-editor, wake]
 owner: Charles

@@ -1,15 +1,15 @@
 ---
 name: stack-advisor
-version: 2.4.1
+version: 2.4.2
 status: active
 triggers: ["Stack Advisor run"]
 owner: Charles
-updated: 2026-11-30
+updated: 2026-12-22
 source: BB-2026-08-27-stack-advisor (DA session 2026-08-27); pool/scoring system per BB-2026-09-03-advisor-idea-pool; run packet per BB-2026-10-05-advisor-reads-smarter; briefing, focus days and Frontier lane per BB-2026-10-05-advisor-thinks-bigger; new-capability lane per BB-2026-10-19-advisor-new-capability; done for you, two lenses and plainer writing per BB-2026-10-28-advisor-done-for-you; expert seats, field notes and the critic's retirement per BB-2026-11-12-funnel-advisor-seats; lab shelf, Combinations and nominations per BB-2026-11-29-advisor-combinations
 requires: [references/charter.md, references/project-state.md]
 wiring:
   runs: on-its-own
-  starts: "Mon/Wed/Fri schedule"
+  starts: "weekly schedule (Monday, a four-week trial from 2026-12-28)"
   runs_in: claude-code-cloud
   reads: [world-graph, project-state, cbrain, expert-bench, lab-shelf]
   writes: [idea-pool, advisor-tables, email, plans, rd-inbox]
@@ -125,12 +125,15 @@ whole.** Shapes: `cbrain/docs/advisor/README.md`.
   after the live check and the trim — never straight from the source.
 - Quoting an auto-caption spelling as a product name.
 
-## Focus by day
-The run's day in America/Indiana/Indianapolis picks the section:
-**Mon → `intake`**, **Wed → `build-machine`**, **Fri → `app`**. Any other
-day uses the most recent of those (Tue → intake, Thu → build-machine,
-Sat/Sun → app). The focus aims skim ratings and graph questions; a strong
-idea for another section is still allowed.
+## Focus
+One run a week covers all three sections: **`intake`**, **`build-machine`**
+and **`app`**. Read all three section files at step 2b and ask the graph at
+least one question for each at step 3. A strong idea wins on its merits, not
+its section; say in the 6d note how many ideas each section got. (Charles,
+2026-12-22: once a week for four weeks, in place of Mon/Wed/Fri. The runs of
+2026-12-28 to 2027-01-18 are the trial. The run of 2027-01-18 says, in the
+brief's opening, how many ideas he answered and how many were built, beside
+the four weeks before, and recommends keep or change.)
 
 ## Each run, in order
 Read `references/charter.md` before the first step (the agent-library root `references/`, not this skill's own folder).
@@ -160,14 +163,14 @@ Read `references/charter.md` before the first step (the agent-library root `refe
    run you started completes, at most 10 polls. It rebuilds the packet,
    the briefing, the section files and the shelf digest. If it has not
    finished by then, carry on with the files there and say so in the 6d
-   note. Then read exactly four files from
+   note. Then read exactly these files from
    Chooch333/cbrain, live:
    a. `docs/advisor/stack-briefing.md` — "How you're set up today" (where
       things run, what thinks and how it's paid, the doors chats have), one
       line per part (what it does, how it runs, what AI it uses and how
       it's paid, what it feeds, its weak spot, last changed) and "Where
       Charles is headed" (every harness step's *stops me* and *today*).
-   b. `docs/advisor/sections/<focus>.md` — full detail for today's section.
+   b. `docs/advisor/sections/intake.md`, `build-machine.md` and `app.md` — full detail for each section.
    c. `docs/advisor/run_packet.json` — live ideas, `index`,
       `ledger_status`, `next_pool_id`, `next_adv_id`, `last_brief`,
       `field_notes_read_through`, `last_seats`, the waiting `items`, and
@@ -189,7 +192,7 @@ Read `references/charter.md` before the first step (the agent-library root `refe
    briefing or section file is missing or its "Generated" date is over 3
    days old, say so in the 6d note and carry on with what exists.
 3. READ THE GRAPH. Dispatch Chooch333/world-graph workflow `query.yml`
-   (ref `main`, mandatory) 1–3 times with questions about today's section's
+   (ref `main`, mandatory) 3 times, one question for each section's
    weak spots and harness gaps. Read the new files in `answers/`. "The
    graph doesn't know" is a real answer.
 3b. INTAKE — skim, then deep-read. The packet holds only your sources,
@@ -197,7 +200,7 @@ Read `references/charter.md` before the first step (the agent-library root `refe
    over 10 KB carry start/middle/end slices; a `digest` item is one feed's
    whole batch and gets one rating.
    a. **Skim** up to 30 items. Rate each high / medium / low: could it
-      change a part in today's section, a harness step, or something on the
+      change a part in any section, a harness step, or something on the
       shelf? `title_only` = a speechless video: judge by title, channel and
       date; never deep-read it.
    b. **Deep-read** the top ~6 (highs first) in full from `path`
@@ -498,7 +501,7 @@ Read `references/charter.md` before the first step (the agent-library root `refe
 ## Progress tracking
 None. This skill finishes in one run and leaves nothing open.
 
-Changelog: `references/changelog.md`. Latest: **v2.4.1** (2026-11-30) — night
+Changelog: `references/changelog.md`. Latest: **v2.4.2** (2026-12-22) — one weekly run covering all three sections, a four-week trial. Before that, **v2.4.1** (2026-11-30) — night
 seat after Build 95 (report CB-866): 4c(a) waits on the packet's `waits_met_new`,
 4c(c) drops a combination in `closed_combination_keys`, 2d drops a digest entry
 missing from the listing, 4d matches the maker's address on nominations and brief

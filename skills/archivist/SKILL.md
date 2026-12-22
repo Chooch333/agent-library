@@ -1,7 +1,7 @@
 ---
 name: archivist
 version: 0.3.0
-status: draft
+status: active
 triggers: [an approved brief conforming to cbrain/contracts/BRIEF_SCHEMA.md, "file this brief", "archive approved brief", a brief sealed by seal_brief (the automated filing trigger)]
 dependencies: []
 owner: Charles

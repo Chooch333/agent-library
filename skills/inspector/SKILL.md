@@ -1,18 +1,18 @@
 ---
 name: inspector
-version: 0.2.2
+version: 0.2.4
 status: active
 triggers:
   - "Inspector: walk"
-  - "Cowork scheduled task \"Inspector — weekly walk\" (Sunday 9:00pm, Charles's local time)"
+  - "Claude Code cloud scheduled task \"Inspector — weekly walk\" (Sunday 9:00pm, Charles's local time)"
 dependencies: []
 owner: Charles
-updated: 2026-11-20
+updated: 2026-12-22
 requires: [references/project-state.md, references/thread-checkin.md]
 wiring:
   runs: on-its-own
-  starts: "\"Inspector: walk\" / weekly Cowork schedule (Sun 9pm)"
-  runs_in: cowork
+  starts: "\"Inspector: walk\" / weekly schedule (Sun 9pm)"
+  runs_in: claude-code-cloud
   reads: [project-state, step-in records, step-in receipts, fixed-set-run notes, tests/fixed-set.md, cbrain, stack-map]
   writes: [punch-list]
   stack: []
@@ -30,7 +30,7 @@ The Inspector is the finder half of the system's self-maintenance pair (BB-2026-
 
 **Fire when:**
 - Invoked by name ("Inspector: walk").
-- The weekly Cowork schedule fires ("Inspector — weekly walk", Sunday 9:00pm).
+- The weekly schedule fires ("Inspector — weekly walk", Sunday 9:00pm).
 
 **Do NOT fire when:**
 - You are the Repairer, or any session that just applied a Punch List item — the Inspector's `verified` call must come from a separate walk, never the same run that applied the fix (enforced in code: `set_punch_status` rejects a `verified` call whose author matches the most recent `applied` note's author, and additionally requires author `inspector` for `verified`/`regressed`/`open`, per decision A-077).
@@ -60,7 +60,7 @@ Precondition / Action / Success evidence / Recovery for every step (Skill Design
     - **Verified:** a `fixed-set-run` note dated after the fix ran the item's fixed-set task and it scored 0 step-ins on both runs of every setup that note ran, **and** at least two clean receipts whose window began after the fix (the receipt before each one has a `Read through` later than the fix) show no step-in record for this cluster. → `set_punch_status verified` (author `inspector`), `add_punch_note` naming the run note and the two receipts.
     - **Regressed:** a step-in record for this cluster dated after the fix, confirmed by opening the record and reading that chat turn (`read_conversation` when the walk has it; else the record's own situation, and say so in the note). → `set_punch_status regressed` (author `inspector`), then file the cluster again (step 6) with what the new record shows the fix missed.
     - **Waiting:** anything else — fewer than two clean receipts since the fix, no replay of its task yet, a week the scorer read nothing, a skill used mostly outside this Project's chats. → leave the item `applied`, `add_punch_note` (author `inspector`) saying which part is still missing; never change its status. A count that moved by one is never the reason for verified or regressed.
-  - **2b — `held`, `failed`, and `needs-brief` items (Amendment 1, decision A-077):** `list_punch_items` status `["held","failed"]`. Re-check the live target. Still true and now safe → `set_punch_status open` (author `inspector`) with a fresh `add_punch_note` (author `inspector`) carrying an updated draft. No longer true, or unsafe to touch → `set_punch_status refused` (author `inspector`) with the reason. Separately, `list_punch_items` status `["needs-brief"]`: for each, read its notes for a DA-added Build Brief id (a `da`-authored note naming a `BB-...` id, per `skills/design-assist/SKILL.md` step 1's third intake pull); if that brief's plan has reached `succeeded`, `set_punch_status verified` (author `inspector`) — the brief's own build is the "repair," so the item closes as verified directly rather than passing through `applied`. No BB id yet, or the named brief hasn't succeeded → leave as `needs-brief`, no action.
+  - **2b — `held`, `failed`, and `needs-brief` items (Amendment 1, decision A-077):** `list_punch_items` status `["held","failed"]`. Re-check the live target. Still true and now safe → `set_punch_status open` (author `inspector`) with a fresh `add_punch_note` (author `inspector`) carrying an updated draft. No longer true, or unsafe to touch → `set_punch_status refused` (author `inspector`) with the reason. Separately, `list_punch_items` status `["open"]`, keeping rows whose `tier` is `needs-brief` (they are filed as open; no row ever carries needs-brief as its status): for each, read its notes for a DA-added Build Brief id (a `da`-authored note naming a `BB-...` id, per `skills/design-assist/SKILL.md` step 1's third intake pull); if that brief's plan has landed (`succeeded`, and its newest night row is not `deploy-red`) and the item's finding, read live now, no longer holds, `set_punch_status verified` (author `inspector`) with what you read; landed but the finding still holds → leave it open with a note saying so. No BB id yet, or the named brief hasn't succeeded → check its target once: the fix has landed some other way → `set_punch_status verified` with the reason; else leave it open. A `[TEST]` row is never re-checked twice: `set_punch_status refused` ("planted test, done").
 - *Success evidence:* every `applied`/`held`/`failed` item from before the checkpoint has a new status or, for a step-in item, a waiting note; every `needs-brief` item was checked against its named brief's status.
 - *Recovery (Amendment 2, decision A-080):* a target file that 404s → leave the status unchanged and `add_punch_note` (author `inspector`) explaining what couldn't be read; never guess, and never call `set_punch_status held` here — `held` is Repairer-only under A-077. If the target is permanently gone (repo deleted, path will never come back), `set_punch_status refused` (author `inspector`) with the reason. The receipts, run notes or `tests/fixed-set.md` can't be read → the step-in item is waiting, never verified.
 
@@ -141,7 +141,7 @@ Two step-in records from different chats, both `pattern-cant-reach`, `skill-none
 
 > Every pitfall must come from a real trace.
 
-- **A suggestion can be true and still get rejected**, if a more considered prior decision already covers the ground and the suggestion doesn't add a reason to revisit it. Accuracy is necessary, not sufficient — always check `get_decision_chain` on a related prior `stack-map` decision before filing a map item that would reverse it. (Verbatim from `skills/stack-manager/SKILL.md` v0.1.0, the skill the Inspector's map-comparison job was split from — see `skills/inspector/references/map-review-checklist.md`.)
+- **A suggestion can be true and still get rejected**, if a more considered prior decision already covers the ground and the suggestion doesn't add a reason to revisit it. Accuracy is necessary, not sufficient — always check `get_decision_chain` on a related prior `stack-map` decision before filing a map item that would reverse it. (Verbatim from the old Stack Manager skill (deleted 2026-12-22, in git history) v0.1.0, the skill the Inspector's map-comparison job was split from — see `skills/inspector/references/map-review-checklist.md`.)
 - **Role enforcement was added after the first design pass** (decision A-077, ABO-J-002): the original `set_punch_status` let any author set any status, so "verifier ≠ applier" rested only on a text-convention scan. Don't assume a text convention is sufficient protection for a safety invariant — prefer enforcing it in the tool itself when the cost of a second migration is avoidable.
 - **Two outcomes misread a fix.** With only verified or regressed, a step-in fix would read as regressed on the first walk after it landed (a record filed late, dated before the fix), and a week the scorer read no chats would read as proof it worked. Hence the three outcomes, dating by chat turn, and clean receipts only. (Scoring-and-testing seat, TH-160 finding 1.)
 - **`find_by_tags` expands tags fuzzily**: `step-in` also returns `step-in-receipt` and `step-in-unsure` rows. Keep only rows whose own tags hold exactly `step-in`. (skills/step-in-scorer, Pitfalls.)
@@ -149,6 +149,8 @@ Two step-in records from different chats, both `pattern-cant-reach`, `skill-none
 
 ## Changelog
 
+- **0.2.4** (2026-12-22): step 2b finds the repairs that wait for a brief: it read a status no row has, so every recent walk reported none while 21 waited. Planted test rows are closed after one check. Stack assessment, Charles's yes 2026-12-22 (CB-998). Change review by ai-system-design the same day; its fixes applied.
+- **0.2.3** (2026-12-22): says where it runs: a Claude Code cloud scheduled task, not Cowork. Stack assessment, Charles's yes 2026-12-22 (CB-998).
 - **0.2.2** (2026-11-20) — `status: active`: the Inspector has walked live weekly since 2026-09-22 (checkpoints every week, items filed, applied and verified); the 0.1.0 "draft pending the first live walk" no longer holds. Build 87 (BB-2026-11-19-stop-false-asks); Punch List item PL-014.
 - **0.2.1** (2026-11-10) — Build 78 (BB-2026-11-09-closing-out): the card finish no longer waits on Charles clicking Done; it closes itself once nothing on it waits on him (references/thread-checkin.md 0.4.0, Closing out).
 - **0.2.0** (2026-11-10) — Reads step-in records and checks fixes by effect. Step 4 gains an all-time step-in bucket (newest 40, outside the 60 cap; `unchecked` and `step-in-unsure` set aside). Step 5 clusters step-ins by what was missed, never by tag alone, and treats a step-in dated after a direct fix as still open. Step 6 files a step-in cluster (two or more chats) as a rule edit plus its fixed-set task with `From:` and `Touches:` lines, each on its own tier. Step 2a: a step-in item is verified only after a clean replay and two clean receipts, regressed only on a confirmed later step-in, and otherwise waiting. Step 7's first line is the step-in count. Examples 3 and 4 are this build's dry walks. Per Build 76 (BB-2026-11-09-inspector-reads-step-ins).

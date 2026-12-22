@@ -1,7 +1,7 @@
 ---
 name: speed-run
 version: 0.1.1
-status: draft
+status: active
 triggers: [loaded by skills/workflow when a new workflow has steps or tools nobody has proven yet]
 dependencies: [workflow, tech-discovery, tech-review]
 owner: Charles

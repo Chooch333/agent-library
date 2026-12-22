@@ -59,7 +59,7 @@ Every Session Log includes a status snapshot and a next-action line, even if the
 
 **What I'll do:** [plain English — e.g., "Log 4 items to Family Trip App: 2 decisions, 1 next step, 1 learning. Write a status snapshot."]
 
-**What you'll do:** [e.g., "Review entries below, edit wording, approve."]
+**What you'll do:** [only what is his to do; leave the line out when nothing is]
 
 ---
 
@@ -115,7 +115,7 @@ For anything that breaks — and the fix. Break and solution live on the same ti
 
 **What could go wrong:** [risks, side effects, anything else that might be affected]
 
-**What you'll do:** [review and approve, provide info, run a command, etc.]
+**What you'll do:** [only what is his to do; leave the line out when nothing is]
 
 ---
 
@@ -141,7 +141,7 @@ A Build Brief is both a handoff payload and a queue entry. At authoring it is co
 
 **What I'll do:** [what the sub-chat is expected to produce]
 
-**What you'll do:** [approve the Brief, paste it into the sub-chat, any other context-setting]
+**What you'll do:** [only what is his to do; leave the line out when nothing is]
 
 ---
 

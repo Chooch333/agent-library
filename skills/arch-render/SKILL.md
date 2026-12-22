@@ -1,11 +1,11 @@
 ---
 name: arch-render
-version: 0.3.3
+version: 0.3.4
 status: active
 triggers: ["Renders:"]
-dependencies: [arch-massing, arch-materials, pascal-editor, arch-renders-run]
+dependencies: [arch-massing, pascal-editor]
 owner: Charles
-updated: 2026-12-08
+updated: 2026-12-22
 requires: [references/thread-checkin.md, references/browser-use.md]
 wiring:
   runs: chat
@@ -149,6 +149,7 @@ Follows `references/thread-checkin.md` (naming convention and when to check in).
 - Closes when: nothing on it waits on Charles (`close_thread`, closed_how "nothing left for you"; Closing out in `references/thread-checkin.md`)
 
 ## Changelog
+- **0.3.4** (2026-12-22): the dead dependency on a skill that never existed and on the retired runner is gone. The card's Start form and runner go together in one night build. Stack assessment, Charles's yes 2026-12-22 (CB-998).
 - 0.3.3 (2026-12-08) — Plaza move and manual finish (build "Arch renders: move the plaza job into the FAW home"; Charles 2026-12-08, TH-710): the worked example's front door is now `faw-renders` `jobs/campus-plaza/HANDOFF.md`; slot 6 is Charles's step by hand, Claude-run automation noted only; ChatGPT and Gemini keep their GitHub access to faw-renders (0.3.1–0.3.2's "never ask them to read or write faw-renders" withdrawn); the slot 6 stop is now the hand-off of approved renders; the overlay check runs when Charles asks, and on every Claude-run finish once automated.
 - 0.3.2 (2026-12-08) — night seat revision, round two (BB-2026-12-07-render-kit; seats c-stack, arch-visualization): `finish-chatgpt` route B now says never ask ChatGPT or Gemini to read or write faw-renders, since they reach GitHub through the same open GitHub MCP address as the chats; `read-dwg` step 4 runs `cad_frame.py` with `--origin`, `--rot` and `--shift` (or `to_model`) and records all three in HANDOFF.md; "Only Charles redefines a settled (non-draft) view" here (slot 4) and in `standard-views`; AGENT.md's `Renders:` row names this version.
 - 0.3.1 (2026-12-08) — night seat revision (BB-2026-12-07-render-kit; seats c-stack, arch-visualization): `finish-chatgpt` route B is for personal jobs only, FAW jobs use route A and no outside AI's GitHub connection is given faw-renders; the overlay check also confirms signs and lettering are unchanged (here and in `finish-chatgpt`); How the walk works also asks for any input a picked part needs that didn't come; draft Camera Views may be adjusted until slot 4 settles them, logged in `change_log`, and a dropped draft's number is retired (here and in `standard-views`); the fit threshold in `read-dwg` and `building-into-site` is marked assumed with its source; `photo-solved-views` says render_view's stretch FLAG goes in HANDOFF.md.

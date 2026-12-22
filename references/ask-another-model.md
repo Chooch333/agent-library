@@ -10,6 +10,9 @@
 
 ## Roles (0.3.0)
 
+> **Replaced 2026-12-16, don't run this section.** Gemini and ChatGPT are the Red Team: they read AGENT.md and the charter, take a role from its brief, and report without changing anything; a finding about an expert is weighed by that expert with its captain on Sunday (Charles, decisions CB-972 to CB-975). This section is cut when the Red Team skill lands.
+
+
 Each model now works from its own notebook or project with its own instructions (`outside/`): Gemini as the Auditor (notebook "Stack Auditor") and the Video Analyst (notebook "Video Analyst"), ChatGPT as the Red Team (project "Red Team"). Open the job in that notebook or project, not a blank chat; the notebook's instructions carry the persona, so the file and prompt carry only the job.
 
 - **Eval packet** (either model): Charles's flow on the Evals page (Copy packet, paste, paste the answer back). When Claude drives it instead, it copies the packet from the page, sends it in the notebook, and pastes the answer on the Evals page with that model picked. Never file it any other way: the page is the one inbox the Sunday experts read.
@@ -39,6 +42,9 @@ Tested 2026-12-03: Everyday help answered in under a minute with 22 of 22 lines 
 
 ## Who weighs it
 
+> **Replaced 2026-12-16, don't run this section.** Gemini and ChatGPT are the Red Team: they read AGENT.md and the charter, take a role from its brief, and report without changing anything; a finding about an expert is weighed by that expert with its captain on Sunday (Charles, decisions CB-972 to CB-975). This section is cut when the Red Team skill lands.
+
+
 Gemini is a second read, not the judge. The scoring-and-testing expert reviews Gemini's critiques and decides each line; the oversight expert reviews scoring-and-testing's own answers, so it never grades itself ("Yes." Charles, 2026-12-03, to that split). Both are seated mode B through the Expert Desk. They decide each line knowing the persona leans toward "the expert was wrong" (in the first run 16 of 22 lines said overruled, several only because Charles chose differently). Charles choosing another path is not by itself the expert being wrong.
 
 - **Two measures** (Charles, 2026-12-03): did the expert find something the others missed; did it avoid clutter (points that added nothing).
@@ -46,6 +52,9 @@ Gemini is a second read, not the judge. The scoring-and-testing expert reviews G
 - **What each verdict becomes:** missed → a miss; caught → a catch; a noise point other than "none" → clutter. Overruled, held and no signal file nothing on their own.
 
 ## Weekly spot check of the Expert Desk
+
+> **Replaced 2026-12-16, don't run this section.** Gemini and ChatGPT are the Red Team: they read AGENT.md and the charter, take a role from its brief, and report without changing anything; a finding about an expert is weighed by that expert with its captain on Sunday (Charles, decisions CB-972 to CB-975). This section is cut when the Red Team skill lands.
+
 
 Once a week, on that week's Expert Desk runs, just before the Sunday fold, so the critique feeds the brief updates ("Yes. Weekly is correct." Charles, 2026-12-03).
 

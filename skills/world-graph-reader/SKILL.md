@@ -1,10 +1,10 @@
 ---
 name: world-graph-reader
-version: 1.6.4
+version: 1.6.5
 status: active
 triggers: ["world-graph-reader run"]
 owner: Charles
-updated: 2026-12-07
+updated: 2026-12-22
 source: BB-2026-09-13-world-graph-reader (DA session 2026-09-13, feed-reader redesign); pattern copied from skills/stack-advisor/SKILL.md v1.3.0
 requires: [references/charter.md, references/project-state.md]
 wiring:
@@ -21,14 +21,14 @@ wiring:
 # World Graph Reader
 
 ## What
-Every scheduled run (daily ~13:00 UTC), read pending RSS/Atom articles from
+Every scheduled run (once a day; the live task holds the time), read pending RSS/Atom articles from
 the world-graph collector's queue, extract facts against the 8-type entity
 registry, self-audit each fact's faithfulness against its source text,
 dedupe against the live Supabase graph mirror, hand a mechanical loader
 (BB-2026-09-13-feed-reader-collector-and-loader) everything it needs to
 write to FalkorDB, and leave a short Project State note of what it found (no
 email -- the Stack Repairer's evening recap carries it). Runs on Charles's Claude
-subscription via a Cowork scheduled task, not the world-graph API key --
+subscription via a Claude Code cloud scheduled task, not the world-graph API key --
 this is the whole point (WG-088): RSS extraction/audit spend drops to $0
 against the API.
 
@@ -270,9 +270,9 @@ Ids: never type a uuid; make them with the Bash call in 3c.
 ## Progress tracking
 None. This skill finishes in one run and leaves nothing open.
 
-## Setup (Cowork scheduled task)
+## Setup (Claude Code cloud scheduled task)
 
-Runs as a Cowork scheduled task on Charles's subscription, not a GitHub
+Runs as a Claude Code cloud scheduled task on Charles's subscription, not a GitHub
 Action. Exact prompt, cadence, and connector list are in this brief's
 closing deliverable (`docs/advisor/SETUP.md`-style card), delivered
 alongside this SKILL.md by BB-2026-09-13-world-graph-reader.
@@ -282,6 +282,7 @@ Plain English in the Project State note. Charles is not
 technical. One technical clause per point, max.
 
 ## Changelog
+- **1.6.5** (2026-12-22): run time and place corrected; the time is kept only on the live task. Stack assessment, Charles's yes 2026-12-22 (CB-998).
 - **v1.6.4** (2026-12-07) -- Step 3c: a reused entity stays out of
   `entities[]`; its facts name its `uuid` directly, and `entities[]`
   lists only new entities. Re-listing an existing entity under another

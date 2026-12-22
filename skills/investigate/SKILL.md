@@ -1,7 +1,7 @@
 ---
 name: investigate
 version: 0.1.1
-status: draft
+status: active
 requires: [references/thread-checkin.md]
 triggers:
   - "investigate this bug"

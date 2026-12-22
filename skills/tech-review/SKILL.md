@@ -1,11 +1,11 @@
 ---
 name: tech-review
-version: 0.8.0
-status: draft
+version: 0.8.1
+status: active
 triggers: ["Tech review:"]
 dependencies: []
 owner: Charles
-updated: 2026-12-08
+updated: 2026-12-22
 source: "Lab rules from the R&D Lab Notebook (read 2026-10-09). Designed in DA chat DA-1009-rd-lab; built in Build 31 (BB-2026-10-09-tech-review-skill). R&D Report format set by Charles 2026-10-14 (Flythrough Renderer - Blender review). Discovery split into tech-discovery by Charles 2026-10-14."
 requires: [references/project-state.md, references/thread-checkin.md]
 wiring:
@@ -29,6 +29,7 @@ The test run of one tech in the R&D lab. Charles's first message is "Tech review
 
 **Fire this skill when:**
 - A chat's first message starts `Tech review:`, for example "Tech review: Blender for flythroughs". That one line is the whole trigger, in any chat or project.
+- He says yes, mid-chat, to running it here (the chat asked in one line, or an Operator offered it).
 
 **Do NOT fire this skill when:**
 - The first message starts `Tech discovery:`. That is the first look, with no test (`skills/tech-discovery/SKILL.md`).
@@ -78,7 +79,7 @@ Keep one Working Document per chat. Findings go in the document. Chat is for cho
    - every capability the use case leans on, not only the headline feature;
    - every item from step 3 still marked Assumed: time it, price it, and try Claude's control route for real;
    - for each test, what it proves and how it is measured.
-   A capability that matters but cannot be tested now is named in the plan with the reason, and shows as untested in the report. Hold everything else fixed. The plan names its **run place**: the chat workspace, or lab-run (`Chooch333/arch-renders` `.github/workflows/lab-run.yml`, which reaches outside AI services the chat workspace cannot); my PC only when `get_device_info` already shows a folder connected in this chat. It uses only run places and keys Claude already holds. A **primary path** always; an **alternate path** only when it gives a real advantage, written as "needs: <app>, <secret>, $<amount>, <my minutes>" and described, not set up, until I say yes. One line: "Needs from Charles: none" (or the alternate's needs). Before the plan is shown, a **reach check** from the run place for every host, key and folder the plan names that the github-action row of the stack map's lanes (`Chooch333/cbrain` `concepts/stack-map.md`, `lanes:`) has not verified in the last 30 days (on lab-run, job `<YYYY-MM-DD>-reach-<slug>`, so it keeps the one-folder-per-test name step 5 uses). Then the **five-reason test** on each step for me: it stays only for money, a credential only I hold, something irreversible, safety, or a settled rule; a step that fails is removed (Claude does it). Seat c-stack plus the matching craft (mode B, two seats) only when "Needs from Charles" is still not "none" or the plan adds a run place, key, account, repo or paid vendor; the seats judge, the chat rewrites. Put the plan in the Working Document with one line on where this review picked up (a strong brief, a thin brief, or no brief) and what step 3 added. Then **run the primary path at once**: no stop for my yes. Money still stops.
+   A capability that matters but cannot be tested now is named in the plan with the reason, and shows as untested in the report. Hold everything else fixed. The plan names its **run place**: the chat workspace, or lab-run (`Chooch333/arch-renders` `.github/workflows/lab-run.yml`, which reaches outside AI services the chat workspace cannot); my PC only when `get_device_info` already shows a folder connected in this chat. It uses only run places and keys Claude already holds. A **primary path** always; an **alternate path** only when it gives a real advantage, written as "needs: <app>, <secret>, $<amount>, <my minutes>" and described, not set up, until I say yes. One line: "Needs from Charles: none" (or the alternate's needs). Before the plan is shown, a **reach check** from the run place for every host, key and folder the plan names that the github-action row of the stack map's lanes (`Chooch333/cbrain` `concepts/stack-map.md`, `lanes:`) has not verified in the last 30 days (on lab-run, job `<YYYY-MM-DD>-reach-<slug>`, so it keeps the one-folder-per-test name step 5 uses). Then the **five-reason test** on each step for me: it stays only for what the charter keeps for me (its two stop sections); a step that fails is removed (Claude does it). Seat c-stack plus the matching craft (mode B, two seats) only when "Needs from Charles" is still not "none" or the plan adds a run place, key, account, repo or paid vendor; the seats judge, the chat rewrites. Put the plan in the Working Document with one line on where this review picked up (a strong brief, a thin brief, or no brief) and what step 3 added. Then **run the primary path at once**: no stop for my yes. Money still stops.
 5. Hands-on test in every environment wherever possible. Tests only. No permanent setup. Drive the tech the way Claude would in the real workflow (connector, API, script or browser), not by a shortcut the workflow could not use. Measure time, cost and quality the same way in each, and make one output per environment (a clip, a still, a file) so I can judge quality by looking. A failed environment still gets its row, with the reason.
    **A test on lab-run:** one folder per test, `lab/<YYYY-MM-DD>-<slug>/` in `Chooch333/arch-renders`, holding `run.sh`; start it with `run_workflow` (input `job` = that folder name). Then find the run (`list_workflow_runs`, workflow `lab-run.yml`, the newest after the dispatch) and check it with `get_workflow_run` (steps above zero). Read outputs only from the commit whose `out/run_id.txt` matches that run's id. A run with zero steps, or no matching commit, is "not run — Actions allowance locked or the run failed": reported as untested, never read from an older `out/`, and not a money stop.
    Save successful test outputs when a later workflow step could use them as input (a model file, an export, stills, the input file that produced them). They become test files for checking the handoff between workflow steps. Store them privately, never in this repo (it is public): for arch-renders, `Chooch333/arch-renders` `lab/<review>/` (private) or a folder on my PC. List each saved file and where it lives under "Experiment parameters".
@@ -117,7 +118,7 @@ FILING (when the report is done; never held for my approval, TH-715)
 - The filed report is the whole report, word for word with the published page: every section, every result row and every evidence mark. Do not condense it. Write each result environment as its own `###` heading with its numbers as bold-labelled bullets, and give each clip an `anchor` in the front matter (the page's row id) so the R&D tab can link to it. Name the comparison image in `image`. Clips and images stay on the published page and in private storage, never in this repo. When the report is revised, edit the page and the filed copy together.
 - Never edit the Discovery Brief. It records the first look; the report records the test.
 - A changed verdict (labelled Inferred until I confirm it) edits the shelf file (`verdict`, `verdict_note`, `come_back_when`, `reviewed`) and adds one dated line at the top of its `## Verdict history`, for example `2026-11-02 · Shelf (was Adopt now) · <reason>`. Never edit or remove a history line.
-- Clear `draft` when the report is approved.
+- A row is never left marked draft: what Claude found is filed and labelled Inferred, not held for approval (charter 20).
 - If the chat cannot write to the repo, file to the Lab Notebook as before (one row on its Shelf tab, the report as a tab beside it, https://claude.ai/code/artifact/f3824046-d946-4da4-bffb-9e68146b619b) and tell me.
 - Do not create a Project State project for the lab.
 - Adopt now also files a question on total-harness: origin charles-directed, Session Log ticket per protocol, titled "R&D handoff: <tool>", with the report in its thread. Tag it rd-handoff, plus speed-run and speed-run-<slug> when it serves a speed run (the slug is that speed run's entry in `lab/speed-run.md`). Give me the ID.
@@ -182,6 +183,7 @@ A later review finds EffectCraft stalled, and Charles approves the change. The c
 
 ## Changelog
 
+- **0.8.1** (2026-12-22): the test on each step for Charles points at the charter's two stop sections; a lab row is never held as a draft for his approval (charter 20). Stack assessment, Charles's yes 2026-12-22 (CB-998).
 - **0.8.0** (2026-12-08) — The report is filed when it is done, never held for Charles's approval: what he has not confirmed (a use-case answer, a verdict or a changed verdict he has not said yes to) is labelled Inferred, and the card closes on filing, so a lab review never waits on him on the Next steps list (What, Filing, Progress tracking; `references/thread-checkin.md` 0.6.0). Charles, 2026-12-08: "Remove finished games from the list. That should be standard. That is not what that list is for. Lab reviews should also not be on that list." Decision TH-715. Applied as his stated words; no seat.
 
 - **0.7.0** (2026-12-08) — New Unattended mode: the night run writes an R&D Report for every shelf row its first look files, and for older rows with no report, as a draft with free safe tests only (or a desk review that says what was not tested), and links it from the row. Charles, 2026-12-08 voice call: "I want everything I sent in from X.com or YouTube or Instagram to go through a review" and "if they've been ingested and they're sitting here with no report yet, then they need to go be gone through and have a review done of them" (decision TH-692). Applied as his stated words; no seat.

@@ -1,7 +1,7 @@
 ---
 name: wake
 version: 0.2.0
-status: draft
+status: active
 triggers: [used by builds and moonshots when work must wait; resumed by the night run (skills/night-run step 6c); no chat trigger]
 owner: Charles
 updated: 2026-11-25

@@ -13,7 +13,7 @@ This is **drafting guidance**, not a write-authority. It is the chat equivalent 
 The chat path:
 
 1. Charles prompts a capture ("capture Reece — project engineer at Wilhelm on C92").
-2. Claude, following this reference, asks the SCHEMA questions, derives slugs, surfaces follow-on entities and relationships, and **assembles a brief** conforming to `cbrain/contracts/BRIEF_SCHEMA.md` (v0.2.0).
+2. Claude, following this reference, asks the SCHEMA questions, derives slugs, surfaces follow-on entities and relationships, and **assembles a brief** conforming to `cbrain/contracts/BRIEF_SCHEMA.md` .
 3. Claude shows the brief as an artifact and prompts for approval.
 4. Charles replies **"approved"** in chat. Only then is the brief sealed (assigned `brief_id` + `sealed_at`).
 5. The **Archivist** files the sealed brief's intents into cbrain.
@@ -22,7 +22,7 @@ The chat path:
 
 ## The one structural rule: intents-only
 
-`BRIEF_SCHEMA.md` v0.2.0 has two registers:
+`BRIEF_SCHEMA.md` has two registers:
 
 - **Register 1 — `intents`** — the typed worklist the Archivist files.
 - **Register 2 — `observations`** — a producer's *reasoning pass* output (prose comprehension, conflict flags, conversation suggestion).
@@ -66,11 +66,10 @@ A chat capture has **no reasoning pass** — that is the Watcher's Layer-2 job o
    - If a real, stated relationship fits **no** registered predicate, **proactively propose a new predicate by name** as a Needs-from-you item — never bury it in prose. On Charles's approval, the intent carries `register_predicate: { name, meaning, symmetric }`; the **Archivist** performs the registry edit and tuple declaration at filing time. Drafting proposes the predicate; the Archivist registers it.
    - Predicates are **demand-driven**: propose one only when a genuine stated relationship needs it; never invent speculative predicates. Test: "does a real relationship exist that no predicate captures?" — if yes, propose; if no, do nothing.
 
-8. **Assemble the brief as an artifact.** One brief, all approved intents bundled, `intents` register only (no `observations`). Show the full brief — frontmatter and body — in plain English. Per `references/project-state.md` ("Three ticket types") the artifact is the ticket; discussion stays in chat.
+8. **Assemble the brief as an artifact.** One brief, all approved intents bundled, `intents` register only (no `observations`). Show the full brief — frontmatter and body — in plain English. Per `references/project-state.md` ("Three ticket types") the artifact is the ticket; discussion stays in chat. Give each intent its own `intent_id`, and save the draft in cbrain `_briefs/` as a draft file (never in a Project State note).
 
-9. **Prompt for approval / sealing.** Ask Charles to approve. On "approved," the brief is sealed (assigned `brief_id` + `sealed_at`, `status: approved`) and handed to the Archivist to file. A draft brief (no `brief_id`) is never filed.
+9. **Prompt for approval / sealing.** Ask Charles to approve. On "approved," the brief is sealed (assigned `brief_id` + `sealed_at`, `status: approved`) and handed to the Archivist to file. A draft brief (no `brief_id`) is never filed. Seal it with cbrain's `seal_brief` tool, on that draft file.
 
-10. **Hook check at close (`should-distill`).** Did anything emerge worth capturing — a schema improvement, an alias/slug convention, a new relationship predicate, a workflow note? A relationship that surfaced with no fitting predicate is an explicit distill trigger. If yes, surface as a Needs-from-you item. If no, do nothing — the usual outcome.
 
 ---
 

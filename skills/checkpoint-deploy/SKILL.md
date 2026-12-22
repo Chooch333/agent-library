@@ -1,11 +1,11 @@
 ---
 name: checkpoint-deploy
-version: 0.2.1
+version: 0.2.2
 status: adopted
 triggers: [a Build Brief header lists checkpoint-deploy among its skills]
 dependencies: [orchestrate-build, execute-build-task]
 owner: Charles
-updated: 2026-09-28
+updated: 2026-12-22
 requires: [references/project-state.md]
 wiring:
   runs: on-its-own
@@ -40,7 +40,7 @@ Every commit the build makes to `review` carries a marker in its commit message:
 - **`[deploy]`** — a checkpoint. Vercel builds it (a build always contains everything committed before it, including the skipped `[wip]` commits).
 
 Put a `[deploy]` commit:
-1. Immediately before any step that needs the live preview (smoke tests such as `graph-smoke` / `pm-smoke`, "hit the endpoint" verification).
+1. Immediately before any step that needs the live preview ("hit the endpoint" verification; browser smoke tests are retired, CB-441).
 2. As the build's final commit on `review`.
 
 Target: 2–5 `[deploy]` commits per build, not one per task.
@@ -89,6 +89,7 @@ None. This skill finishes in one run and leaves nothing open.
 
 ## Changelog
 
+- **0.2.2** (2026-12-22): no longer lists retired browser tests as a reason to deploy. Stack assessment, Charles's yes 2026-12-22 (CB-998).
 - **v0.2.1** (2026-10-23) — Progress tracking section ("None" form: an overlay on a build; the build lead checks in). Per BB-2026-10-21-next-steps-panel.
 - **v0.2** (2026-10-04) — Adopted for every cbrain-ui build (DA review of C-J-320). Build 23 pilot: 21 commits to review → 4 [deploy] READY, 17 [wip] skipped, 0 errors. Known cost: display problems only show at checkpoints (two extra fix rounds in Build 23). Not yet covered: project-state-mcp, which deploys to production on every push (28 deploys in Build 23).
 

@@ -7,7 +7,7 @@ come_back_when: "A speed-run piece needs a real multi-clip edit"
 blocks: [16]
 report: artcraft
 reviewed: 2026-10-09
-draft: true
+draft: false
 gives: [edited multi-clip videos]
 needs_beside: [the ArtCraft suite, render clips]
 waits_on: [a multi-clip edit job]

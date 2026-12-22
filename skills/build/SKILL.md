@@ -2,11 +2,11 @@
 name: build
 description: 'Use when the first message says "this is a build chat": work that produces deliverables, decisions or progress on a project, logged to Project State. Carries authority rules, Build Brief defaults, workflow and response format.'
 requires: [references/project-state.md, references/gotchas.md, references/thread-checkin.md]
-version: 1.6.0
+version: 1.6.1
 status: active
 triggers: ["this is a build chat (case-insensitive, very first message only)"]
 owner: Charles
-updated: 2026-11-30
+updated: 2026-12-22
 ---
 
 # SKILL: build (v1.6.0)
@@ -31,7 +31,7 @@ A **build chat** is work that produces deliverables, decisions, or progress on a
 
 **Automatic data intake follows the same rule.** The ingestion pipelines run on their own — ingesting, adding data, moving forward — without per-item approval. Charles course-corrects from what he observes in the accumulated data, not by approving each addition. "On and running with Charles watching the output" is the target state, not "paused pending Charles's review."
 
-- **Staleness.** A Brief is a creation-time snapshot. When a sub-chat starts, it reconciles against the current Project State DB. If the Brief conflicts with current DB state, the sub-chat escalates rather than following stale guidance. The DB is truth; the Brief is guidance.
+- **Staleness.** A Brief is a creation-time snapshot. When a sub-chat starts, it reconciles against the current Project State DB. If the Brief conflicts with current DB state, the sub-chat follows the DB, decides the fix itself and logs it as a judgment call; only what the charter keeps for Charles stops it. The DB is truth; the Brief is guidance.
 
 **When to use a Build Brief vs. execute inline.** No hard rule yet. When inline feels wrong but no Brief is made, or when a Brief is made but feels like overkill, log the observation as a Learning. A rule will emerge from practice.
 
@@ -40,11 +40,11 @@ A **build chat** is work that produces deliverables, decisions, or progress on a
 ## Build Brief protocol defaults
 
 - **Brief ID.** Auto-generated as `BB-YYYY-MM-DD-[slug]`. No need to choose.
-- **The build number leads the handoff.** When the work belongs to a numbered build series (Build 8.4, Build 11.6, …), that number is what Charles orients by — not the Brief ID, plan id, or project slug. So it appears in two fixed places, every time: as the first line of the Handoff Reference block (`**Build:** 11.6`), and as the opening words of the pasteable prompt (`Build 11.6 — execute Build Brief BB-YYYY-MM-DD-slug. …`). It also leads the plan's `plain_title` ("Build 11.6 — …"), per the naming rule (`references/project-state.md`). All the other identifiers stay exactly as they are; the number sits in front of them. If a brief genuinely has no number in a series, the same first line reads `**Build:** unnumbered` rather than being dropped — Charles should never have to work out which it is. Assigning the number is the authoring chat's job, never Charles's.
+- **The build number stays in the machine lines.** When the work belongs to a numbered build series (Build 8.4, Build 11.6, …), that number helps the chats find each other. Charles goes by the plain title (charter 16), so it stays out of anything he reads and appears in two machine-read places: as the first line of the Handoff Reference block (`**Build:** 11.6`), and as the opening words of the pasteable prompt (`Build 11.6 — execute Build Brief BB-YYYY-MM-DD-slug. …`). It never leads the plan's `plain_title`. All the other identifiers stay exactly as they are; the number sits in front of them. If a brief genuinely has no number in a series, the same first line reads `**Build:** unnumbered` rather than being dropped. Assigning the number is the authoring chat's job.
 - **Builds build the workflow; they don't run it.** A brief that builds a workflow (a job Charles will start from a screen) proves it on a test job the build creates, presses the stop buttons and sends pins itself, and hides the test job afterwards. It never puts Charles's review stops, or a real job's start, inside the build. One-time setup only Charles can do (keys, links, a startup file) stays a hard gate. Charles's first real job is a normal job he starts later.
 - **Return contract.** The sub-chat closes with its own Session Log on the same project, referencing the Brief ID. The main chat reads results from the database like any other chat — no special ceremony.
 - **Done receipt gate.** Marking a plan succeeded requires a done receipt: the Session Log id, and every acceptance check either passed with evidence or recorded not-checked with a one-line reason (`skills/orchestrate-build` step 7(c)). No check is handed off to a new plan. The database refuses otherwise.
-- **Advisor-origin closing hook.** A Build Chat executing an advisor-origin brief (its plan carries an `ADV-NNN` tag) closes by writing the **actual response** into `cbrain/docs/advisor/LEDGER.md` — what really landed, if different from the DA chat's intended response — and setting that row's status to `addressed`. This is part of "done," not a follow-up: the LEDGER response is the readable answer that lets the Stack Advisor stop inferring adoption from a `building` status. It rides the existing external-review gate (Reviewing a succeeded plan, below) — a self-certified response is a build defect, caught the same way a self-certified review is.
+- **Advisor-origin closing hook.** A Build Chat executing an advisor-origin brief (its plan carries an `ADV-NNN` tag) closes by writing the **actual response** into `cbrain/docs/advisor/LEDGER.md` — what really landed, if different from the DA chat's intended response — and setting that row's status to `addressed`. This is part of "done," not a follow-up: the LEDGER response is the readable answer that lets the Stack Advisor stop inferring adoption from a `building` status.
 
 Templates for the Session Log, Fix Ticket and Build Brief live in `references/project-state.md`.
 
@@ -57,7 +57,7 @@ Templates for the Session Log, Fix Ticket and Build Brief live in `references/pr
 1. **Git home.** Commit the brief to the target project's repo at `docs/design/BB-YYYY-MM-DD-slug.md`. If the build has no target repo, use `chat-protocol/briefs/` instead.
 2. **Plan.** `write_plan` on the target project's Project State project. Content is the full brief text; the brief header carries the git fetch path (owner, repo, path) so any chat can find the readable copy.
 3. **Status.** When the brief passes the completeness gate and is build-ready, `update_plan_status` → `queued`. Until then it stays `draft`. Queued means on the shelf; nothing else does.
-4. **Overnight.** Every brief gets `target_repo` and `after` (may be empty) and the overnight tag, on unless the build cannot run at night (automatic, Charles 2026-11-09; never asked). Daytime build chats check `overnight_line` before claiming: after 11 pm Indianapolis time, a tagged brief is left to the runner (skill `night-run`, `agent-library/skills/night-run/SKILL.md`). (Build 26, BB-2026-10-04-night-builds, 2026-10-04.)
+4. **Overnight.** Every brief gets `target_repo` and `after` (may be empty) and the overnight tag, on unless the build cannot run at night (automatic, Charles 2026-11-09; never asked). Daytime build chats check `overnight_line` before claiming: from midnight Indianapolis time, an hour before the night run, a tagged brief is left to the runner (skill `night-run`, `agent-library/skills/night-run/SKILL.md`). (Build 26, BB-2026-10-04-night-builds, 2026-10-04.)
 
 Interactive handoff (pasting a prompt into a sub-chat) still works — but the pasteable prompt instructs the sub-chat to fetch the brief from its git home rather than trust pasted text. The plan is the authoritative queue entry; the git copy is the durable, human-readable one. Keep them in sync via `update_plan_content` when a brief is amended.
 
@@ -74,9 +74,9 @@ Interactive handoff (pasting a prompt into a sub-chat) still works — but the p
 Every session that touches Project State follows this loop:
 
 1. **Identify** — Claude identifies what needs to be logged, or what broke.
-2. **Propose** — Claude produces the appropriate ticket as an artifact. Plain English. Specific about what Claude will do and what Charles needs to do.
-3. **Review** — Charles reviews in chat. Edits wording, adjusts buckets, removes items, approves.
-4. **Execute** — Once approved, Claude runs the actual Project State commands (or ships the fix).
+2. **Write it** — Claude runs the Project State commands (or ships the fix) in the same turn, without asking (charter 1, 2 and 18).
+3. **Say it** — one plain line on what was logged or fixed, with no ids. Charles corrects it if it's wrong.
+4. **Stop only** for what the charter keeps for him (its two stop sections).
 5. **Close the ticket** — Claude updates the Result/Resolution section on the artifact with what actually happened.
 6. **Check in** per Progress tracking.
 
@@ -117,6 +117,7 @@ Follows `references/thread-checkin.md` (naming convention and when to check in).
 
 ## Changelog
 
+- **1.6.1** (2026-12-22): a brief that conflicts with the record is settled by the build and logged; records are written without asking first (charter 1, 2, 18); the build number stays in machine-read lines and out of titles (charter 16 replaces C-068); the start cut-off is midnight. Stack assessment, Charles's yes 2026-12-22 (CB-998).
 - **1.6.0** (2026-11-30) — Tool-first item 5: code is copied into the chat workspace, installed, typechecked, tested and built, then pushed; the GitHub connector alone is for files nothing compiles, unattended sessions, and the fallback. Charles, 2026-11-30 ("Yes, make that change."); decision CB-870; seats lanes and coding (report CB-841).
 - **1.5.0** (2026-11-27) — Built means done (Build 93, BB-2026-11-25-built-means-done; decision CB-784): the Done receipt gate and "Succeeded means done" say pass-with-evidence or not-checked-with-reason; no hand-off to a new plan. Authority and hard gates points at the charter's "Gates Claude works within" and "Talk with him first" sections instead of copying the old three-item list, and the "bottleneck" reason becomes the trusted-partner one (Punch List PL-027; CB-615, CB-616). Title line now matches the version.
 - **1.4.0** (2026-11-09) — Closing out (`references/thread-checkin.md` 0.4.0): Needs from you holds only hand-ons, judgment calls are logged not listed; interactive forks Claude can call are decided and logged; ticket caveats are sorted, not discussed in chat; the overnight tag is automatic. Charles, 2026-11-09, Design Assist chat. Edited inline at his direction.

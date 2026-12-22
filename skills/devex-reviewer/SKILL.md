@@ -1,7 +1,7 @@
 ---
 name: devex-reviewer
 version: 0.1.1
-status: draft
+status: active
 requires: [references/thread-checkin.md]
 triggers:
   - "devex review"

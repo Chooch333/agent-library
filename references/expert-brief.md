@@ -165,7 +165,7 @@ Each lands as a Project State note on `expert-bench` tagged `expert-<slug>`:
 
 Every seat reads its waiting lens-notes (no `folded` or `routed` tag) and its latest
 field notes before answering (`skills/expert-desk/references/seat-template.md`). Team
-Builder update mode folds the waiting lens-notes into the brief at the Sunday 01:00 CE
+Builder update mode folds the waiting lens-notes into the brief at the Sunday 00:00 CE
 run (`skills/expert-desk`, CE job): into Our way or the Lens, version bump, changelog.
 A note whose change rests on a record newer than the line (a Charles decision or
 dated statement, a shipped build, a test, a stack fix log row, a cited file read),

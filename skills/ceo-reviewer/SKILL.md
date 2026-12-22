@@ -1,7 +1,7 @@
 ---
 name: ceo-reviewer
-version: 0.2.1
-status: draft
+version: 0.2.2
+status: active
 requires: [references/thread-checkin.md]
 triggers:
   - "business plan"
@@ -14,7 +14,7 @@ triggers:
   - "rethink this"
 dependencies: []
 owner: Charles
-updated: 2026-10-22
+updated: 2026-12-22
 source: >-
   Adapted from Garry Tan's gstack /plan-ceo-review (https://github.com/garrytan/gstack/blob/main/plan-ceo-review/SKILL.md). Runtime-specific bash, telemetry, and file-system operations stripped. Kept: the judgment frame.
 wiring:
@@ -121,7 +121,7 @@ After scope is locked, run all 11 sections. Each section ends in STOP — presen
 
 ### Phase 6B: Business Plan Review (Business Plan run — replaces Phase 6)
 
-Run these eight sections in plain language (Charles is not technical). Research anything checkable yourself — web search, TinyFish deep research — rather than asking Charles. Label every claim **Verified** (with source) or **Assumed**. Each section ends in STOP: present findings, wait for Charles's response.
+Run these eight sections in plain language (Charles is not technical). Research anything checkable yourself — web search and the pages it finds — rather than asking Charles. Label every claim **Verified** (with source) or **Assumed**. Each section ends in STOP: present findings, wait for Charles's response.
 
 1. **Customer & wedge** — the exact first customer, the smallest paid version, and why they buy now
 2. **Market & competition** — competitors, substitutes, the status quo; what makes this hard to copy
@@ -211,6 +211,7 @@ Follows `references/thread-checkin.md` (naming convention and when to check in).
 
 ## Changelog
 
+- **0.2.2** (2026-12-22): market research uses the built-in web search; TinyFish's paid research was named with no money stop. Stack assessment, Charles's yes 2026-12-22 (CB-998).
 - **0.2.1** (2026-10-23) — Progress tracking section after How (kind plan-review). Business Plan path kept. Per BB-2026-10-21-next-steps-panel.
 - **0.2.0** (2026-10-22) — Business Plan run: new trigger "business plan" starts from the Office Hours Vetting Report, swaps the 11-section engineering review for an 8-section Business Plan Review (Phase 6B, incl. a plain-language tech plan), and ends with the Business & Tech Plan report (Phase 7B) as a doc artifact. Software plan reviews unchanged.
 - **0.1.0** (2026-05-13) — Initial draft. Reshaped from Tan's gstack /plan-ceo-review. Stripped: gstack bash preamble, telemetry hooks, gbrain integration, plan-mode detection, ~/.gstack/ filesystem ops, AskUserQuestion-specific format requirements. Kept: posture selection, premise challenge, implementation alternatives, mode-specific review, 11-section review, required outputs.

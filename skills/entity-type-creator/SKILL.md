@@ -1,12 +1,12 @@
 ---
 name: entity-type-creator
-version: 0.1.1
-status: draft
+version: 0.1.2
+status: active
 requires: [references/thread-checkin.md]
 triggers: ["define a new entity type", "new entity type", "add an entity type", "cbrain needs a new type", "add a type to the schema", "create a new KIND of entity", a request to define a new KIND of thing that has no type in SCHEMA.md yet]
 dependencies: [cbrain/contracts/SCHEMA.md]
 owner: Charles
-updated: 2026-06-09
+updated: 2026-12-22
 wiring:
   runs: with-you
   starts: "\"define a new entity type\""
@@ -24,7 +24,7 @@ wiring:
 
 The Entity-Type Creator is the single-approval path for adding a **new entity TYPE** to cbrain — a new KIND of thing, not a new instance of an existing kind. It runs one guided pass to gather the type's `meaning`, `propose_when` triggers, and `key_fields`, bundles those into the exact `SCHEMA.md` additions (the type-enum entry, the type-specific fields section, and the machine-readable per-type guidance stanza), presents the bundle for Charles's single "approved", and on approval commits the `SCHEMA.md` change.
 
-Because the email watcher reads its entity-type vocabulary AND its per-type guidance from `SCHEMA.md` at runtime (E-185, `email-watcher/lib/reasoning.ts` → `resolveEntityTypes`), that one commit AUTO-DEPLOYS the new type to the watcher with no watcher code change and no separate "teach the watcher" step. **Approving the schema addition IS deploying to the watcher.** This is the whole reason the skill exists: it collapses "define a type" + "teach the watcher" into one act.
+Because the email watcher reads its entity-type vocabulary AND its per-type guidance from `SCHEMA.md` at runtime (E-185, `email-watcher/lib/reasoning.ts` → `resolveEntityTypes`), that one commit AUTO-DEPLOYS the new type to the watcher with no watcher code change and no separate "teach the watcher" step. **Approving the schema addition teaches the watcher the type.** Filing pages of a brand-new type also needs a small build, because the filer accepts only its fixed folders. This is the whole reason the skill exists: it collapses "define a type" + "teach the watcher" into one act.
 
 This skill writes ONLY to `SCHEMA.md`. It is not a write-authority for entity instances — those go through the chat-capture → Archivist path. It does not touch the watcher, Project State, or any entity file.
 
@@ -117,5 +117,6 @@ Follows `references/thread-checkin.md` (naming convention and when to check in).
 
 ## Changelog
 
+- **0.1.2** (2026-12-22): says plainly that a new type also needs a small build before pages of it can be filed. Stack assessment, Charles's yes 2026-12-22 (CB-998).
 - **v0.1.1 (2026-10-23)** — Progress tracking section after How. Per BB-2026-10-21-next-steps-panel.
 - **v0.1.0 (2026-06-09)** — Initial skill, `status: draft`. Created alongside the schema-driven entity-type work (E-185): the watcher now reads type names + per-type guidance from `SCHEMA.md` at runtime, which is what makes a single schema commit auto-deploy a new type to the watcher. SOP: confirm new-type (not instance/field) → gather meaning/propose_when/key_fields in one pass → bundle the three SCHEMA.md additions (enum entry, fields section, guidance stanza) + changelog → single "approved" gate → commit with SHA re-fetch and post-write verify. Replaces no prior skill (the retired `cbrain-entity-builder`, E-172/E-173, handled instances, not types). Pitfalls seeded from the SCHEMA.md structure; unrun, so `status` stays `draft` until Charles defines a real new type through it.

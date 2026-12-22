@@ -1,7 +1,7 @@
 ---
 name: document-release
 version: 0.1.1
-status: draft
+status: active
 triggers:
   - "document this release"
   - "update the docs"

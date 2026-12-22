@@ -1,7 +1,7 @@
 ---
 name: autoplan
 version: 0.2.1
-status: draft
+status: active
 triggers:
   - "autoplan"
   - "auto plan"

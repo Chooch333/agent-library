@@ -22,7 +22,7 @@ Written by `Tech discovery:` chats (`skills/tech-discovery/SKILL.md`, the first 
 | `brief` | File name in `briefs/` without `.md`. May be empty (tools reviewed before 2026-10-14 have none). A test run finds the brief through this field. |
 | `report` | File name in `reports/` without `.md`. Empty until the tool has a test run or, since 2026-12-08, the night's unattended review (`skills/tech-review` Unattended mode), which every row gets. (Was `card` before 2026-10-14.) |
 | `reviewed` | Date of the latest review, `YYYY-MM-DD`. |
-| `draft` | One meaning only: a with-you discovery Charles has not approved yet (`true`). Remove it or set `false` on approval. An unattended row (the night's automatic first look) is `draft: false` with `inferred` filled. |
+| `draft` | No longer used: a lab row is filed and labelled Inferred, never held for Charles's approval (charter 20). Leave it out or `false`. An unattended row (the night's automatic first look) is `draft: false` with `inferred` filled. |
 
 **Building-block fields** (since 2026-11-29, Build 94; each optional). They let a row be read as a piece that joins with others, not only as a tool for one job.
 

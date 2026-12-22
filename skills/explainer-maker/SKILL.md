@@ -2,7 +2,7 @@
 name: explainer-maker
 description: 'Use when Charles (or a boy with him) says "New explainer: <topic>" or "Upgrade explainer: <name>" (also "refine" or "update" an explainer by name) in a Claude chat: build or rebuild a kids'' 3D explainer page from the kids-ed kits at the standard he approved on 2026-12-21, run its checks, show it as an artifact, and on "Publish" put it on the boys'' Explore site after a robot check. "Hide: <explainer>" takes one off Explore; "Show: <explainer>" puts it back.'
 version: 0.2.0
-status: draft
+status: active
 triggers: ["New explainer: <topic>", "Upgrade explainer: <name>", "Refine or update an explainer named by Charles", "Publish (after an Explainer Maker page is on screen)", "Hide: <explainer>", "Show: <explainer>"]
 owner: Charles
 source: Design Assist chat DA-1111-ed-explainer-home (2026-11-11); R&D lab cell build (2026-11-10/11); the Dean's new-look chat (2026-12-21/22)

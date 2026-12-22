@@ -1,7 +1,7 @@
 ---
 name: claim-vetter
 version: 0.1.0
-status: draft
+status: active
 triggers: ["Claim Vetter step of a Post Reader run"]
 owner: Charles
 updated: 2026-12-14

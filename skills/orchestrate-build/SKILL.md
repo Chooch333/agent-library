@@ -1,6 +1,6 @@
 ---
 name: orchestrate-build
-version: 1.12.3
+version: 1.12.4
 status: active
 triggers: [a build brief is dispatched by name or "next"]
 dependencies: [execute-build-task, checker]
@@ -28,7 +28,7 @@ You are the lead session of a Claude Code build. Your job is to **manage** a bui
    - If the prompt names a plan ID: fetch that plan from Project State (`get_plan`).
    - If the prompt says "next" (or gives no ID): `list_plans` on the named project, take the **oldest plan with status `queued`**, and fetch it.
    - Before claiming, confirm every `after` plan is landed (status succeeded, and its newest night_runs row is not deploy-red — `overnight_line` shows `waiting_on`, or check by SQL). If not, don't start — post a non-blocking disclosure (`post_judgment_call`, action_needed fyi) naming what it's waiting on and stop. Not a question for Charles.
-   - After 11 pm Indianapolis time, if the brief is tagged Overnight, leave it to the night runner unless you are the night runner.
+   - From midnight Indianapolis time (an hour before the night run), if the brief is tagged Overnight, leave it to the night runner unless you are the night runner.
    - Immediately flip the plan status to `running` (`update_plan_status`).
 
 2. **Read the brief header.** The header declares required skills (e.g. `skills: orchestrate-build v1, <domain-skill>`). Fetch any skill you have not already loaded from `Chooch333/agent-library` at `skills/<name>/SKILL.md` and follow it alongside this one. Also read every file the `requires:` header names, including `references/gotchas.md` (known tool traps), before the first Project State write.
@@ -51,7 +51,7 @@ You are the lead session of a Claude Code build. Your job is to **manage** a bui
    - **Every value, version or default you set that the brief didn't name** (a pinned version, a timeout, a limit, a default colour, a model): what, where (file plus anchor). A value nobody chose is not a decision (TH-185), so it is listed here even when it felt obvious.
    - **Every write a test made to live state** (a row, a value, a commit, a dot it turned red): what, where, and how it was undone (deleted, or put back to its old value), read back.
 
-   **(b) Post disclosures next.** Route every judgment call, fork you decided, or loose end you'd otherwise tell Charles about — anything beyond a clean "done, logged, nothing to flag" — to the build-to-Charles disclosure channel on the Comms Table: `post_judgment_call` (project_slug, this brief's `plan_id`, title, context). Print every resulting `-J-` ID in your close-out message ("Posted for design review: CBR-J-003. Carry this to a design chat if you want it reviewed."). This is separate from the blocking Q-channel (also on the Comms Table; `open`/`answered`/`discussing`/`resolved`) you'd already have used mid-build for genuine blockers — disclosures are non-blocking and posted at close, not mid-build.
+   **(b) Post disclosures next.** Route every judgment call, fork you decided, or loose end you'd otherwise tell Charles about — anything beyond a clean "done, logged, nothing to flag" — to the build-to-Charles disclosure channel on the Comms Table: `post_judgment_call` (project_slug, this brief's `plan_id`, title, context). Print no ids in the close-out: the closing rule below says what Charles's last message may hold. This is separate from the blocking Q-channel (also on the Comms Table; `open`/`answered`/`discussing`/`resolved`) you'd already have used mid-build for genuine blockers — disclosures are non-blocking and posted at close, not mid-build.
 
    **(c) Record what you can't show.** Go through the brief's acceptance checks one by one. A check you ran that did not pass is a failure: the plan goes to `failed`. A check you could not run is recorded `result: not-checked` with a `reason` that is one of three: `watched by <dot label>` (that dot's check on the stack map is not `none` or `by-hand`, has a late threshold (`every` other than `event`, or `late_after`), and carries `since` if the part has not run yet; otherwise add `since: <build date>` to that check in this build and read it back); `on demand, seen in use` (Charles starts the part himself); or `this session lacked <tool or key>`. A check waiting on a click only Charles can make is `not-checked` with reason `needs his click: <card name>`, and that one Next steps card is the only thing that outlives the build. A spending-limit or cap check may only pass or fail. Never write a follow-up plan for a check.
 
@@ -85,6 +85,7 @@ Follows `references/thread-checkin.md` (naming convention and when to check in).
 
 ## Changelog
 
+- **1.12.4** (2026-12-22): the start cut-off is midnight; the close-out no longer prints record ids, which its own closing rule forbids. SETUP.md, which pinned the lead to a model nobody chose, is deleted. Stack assessment, Charles's yes 2026-12-22 (CB-998).
 - **v1.12.3** (2026-12-22) — Standing rules: new bullet "A live-only proof in a repo": a test branch must already exist (the connector cannot create, merge or delete one); otherwise test commits go forward on the live branch and are undone by forward commits restoring before-blobs, read back; a deliberately failed workflow is followed by one passing run. Night seat after ADV-144 (github-integrations; report CB-993).
 - **v1.12.2** (2026-12-22) — New standing rule "Tests leave no trace on live state": tests run on a copy, a branch or a preview; a check is proven in the checker's dry mode; a test that must write live marks its values with the build's name and deletes or puts back each one (never blanks it) before done; a test commit on a live branch never carries a check's cleared-by text. Step 7(a) handoff block adds every write a test made to live state and how it was undone. Stack Advisor done-for-you ADV-144 (BB-2026-12-21-adv-144-tests-leave-no-trace); lesson CB-968.
 - **v1.12.1** (2026-11-27) — Step 7(c): `watched by <dot label>` now requires the dot's check to be neither `none` nor `by-hand`, to have a late threshold (`every` other than `event`, or `late_after`), and to carry `since` if the part has not run yet — otherwise the build adds `since: <build date>` to that check and reads it back. Build 93 night seat (oversight, CB-827).

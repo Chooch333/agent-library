@@ -1,7 +1,7 @@
 ---
 name: checker
 version: 0.1.0
-status: draft
+status: active
 triggers: [dispatched by a build lead or project-folder Close to grade one feature; no chat trigger]
 dependencies: [project-folder]
 owner: Charles

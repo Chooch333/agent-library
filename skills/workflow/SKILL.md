@@ -1,7 +1,7 @@
 ---
 name: workflow
 version: 0.3.0
-status: draft
+status: active
 triggers: [loaded by Design Assist when the thing being designed is a new workflow]
 dependencies: [design-assist, speed-run, checker, project-folder, wake]
 owner: Charles

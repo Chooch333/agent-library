@@ -7,7 +7,7 @@ come_back_when: "It leaves early alpha, or a render needs touch-up Claude cannot
 blocks: [16]
 report: artcraft
 reviewed: 2026-10-09
-draft: true
+draft: false
 gives: [touched-up images]
 needs_beside: [the ArtCraft suite]
 waits_on: [a PhotoCraft release past early alpha]

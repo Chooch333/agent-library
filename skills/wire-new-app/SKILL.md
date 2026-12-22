@@ -1,7 +1,7 @@
 ---
 name: wire-new-app
 version: 0.2.0
-status: draft
+status: active
 triggers:
   - "wire up"
 owner: Charles

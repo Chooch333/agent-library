@@ -1,11 +1,11 @@
 ---
 name: team-builder
-version: 0.11.4
-status: draft
+version: 0.11.5
+status: active
 triggers: ["Loaded by the Expert Desk at grow step G3 (expert mode)", "Loaded by skills/operator-setup at its Build step, pointed at an operator-draft note (operator mode)", "Loaded by the Expert Desk at team grow step T4 (team mode)", "Loaded by a build chat when its Build Brief names a new skill under Skills: (skill mode)", "Loaded by the Expert Desk's CE job at its Fold step (after the Sunday 00:00 Run all or the 01:00 catch-up of the scheduled task \"Expert CE\"), pointed at the waiting lens-notes on expert-bench (update mode)", "Loaded by a helper of the night run at its fold step 6b, with only: the day's lens-notes that cite a charles-correction decision (update mode with only:)"]
 dependencies: []
 owner: Charles
-updated: 2026-12-16
+updated: 2026-12-22
 requires: [references/expert-brief.md, CONVENTIONS.md, references/chat-capture.md, references/thread-checkin.md]
 wiring:
   runs: with-you
@@ -39,7 +39,7 @@ and only what it may not write goes to him.
 notes and a fit note (team mode); a build chat is executing a Build Brief whose `Skills:` header or
 scope names a new skill, or the Expert Desk's grow step G3 hands it a `skill-spec` note
 from a skill-authoring seat (skill mode); or the Expert Desk's CE job reaches its Catch-up
-and fold step (the Sunday 01:00 firing of the scheduled task "Expert CE") with lens-notes
+and fold step (the Sunday 00:00 firing, or the 01:00 catch-up, of the scheduled task "Expert CE") with lens-notes
 waiting on `expert-bench` (update mode); or a helper of the night run reaches its fold
 step 6b with `only:` the day's correction lens-notes (update mode with `only:`).
 **Don't fire when:** deciding whether an expert is needed (the Roster Builder); editing
@@ -78,7 +78,8 @@ scope; rule 4 builds each brief from main with only the in-scope notes' lines. T
 `only:`, unchanged: every waiting note is sorted.
 
 **Rules**
-1. **Waiting** = a note on `expert-bench` whose tags hold `lens-note` and one `expert-<slug>`, and neither `folded` nor `routed`. `find_by_tags` expands tags fuzzily: keep only rows whose own tags match exactly. A note with no `expert-` tag, with two, or whose slug has no `experts/<slug>/BRIEF.md` (or only a stub row) is left waiting and listed in the receipt.
+1. **Waiting** = a note on `expert-bench` whose tags hold `lens-note` and one `expert-<slug>`, and neither `folded` nor `routed`. `find_by_tags` expands tags fuzzily: keep only rows whose own tags match exactly. A note with **two or more** `expert-` tags belongs to one of them, the one its text names first ("lens-note for <x>", "Expert: <x>", "Home: <x>"), else its first tag; it folds there, and the others are readers who find it in that brief. A note with **none** whose plain tags or first line name an expert on the index gets that `expert-<slug>` tag (`add_tags`) and is sorted now. Only a note naming no expert, or one with no brief, is left waiting and listed in the receipt.
+   Before folding any note, search Project State once for a newer decision on its subject: one that overturns it → tag the note `routed`, name that decision in the receipt, and fold the newer ruling instead.
 2. **Never** edit an Our way line, or a line whose source is Charles's own record, except by sort (e) Proved or its sweep. Never edit the header (except `version`) or any section but Our way, Lens and Changelog. Never write a figure into a brief. Never write an Our way line without its origin mark (`references/expert-brief.md`). Never change a note's text or delete it; tags are the only write to a note. Never seal or file a cbrain brief.
 3. **Sort each note.** Check in this order, (t), (a), (e), (c), (b), (d); the first that fits wins, so a proved change folds even when it touches an Our way line or carries a tool fact, and an unproved Our way change reaches Charles (its tool fact, if any, is still filed as a field note in the same run).
    - **(t) Trial marks, checked first** (`skills/expert-desk`, Outside reviews, Two-way doors; tags matched exactly, since `find_by_tags` expands `trial`). A note tagged `trial` sorts on as usual, but the line it writes ends its bracket with the note's `trial · review <id> claim <n>`, and its Changelog entry and commit message name that review id and claim. A `trial-kept` note removes that `trial ·` clause from the line it names (Changelog `kept EB-… (trial EB-…)`). A `trial-rollback` note is confirmed by reading the brief at the SHA it cites (`get_file_contents` with that ref): the quoted prior text must be there; then only what the trial changed is restored, in a new commit (Changelog `rolled back EB-… (trial EB-…; <evidence>)`). A quote not found, or a line changed again since the trial, is not written: it sorts to (c). (t) counts as (e) for rule 2.
@@ -96,7 +97,7 @@ scope; rule 4 builds each brief from main with only the in-scope notes' lines. T
    - A conflict (409, sha mismatch): re-read the file, layer this run's changes on top of what is there now (bump from the version now there; a note now named in its Changelog becomes (a)), rerun the checks, retry once more. Still failing → stop that brief, leave its notes waiting, list it in the receipt.
    - Fetch the brief from main and compare it to what was sent. Identical → tag each folded note `folded` and `folded-<sha7>`. A mismatch → no tags, its notes stay waiting, the receipt says so; never re-commit without saying so.
 5. **Next steps card** (every (c)): one `checkin` per expert per run, kind `job`, `source: job`, thread_key `job:team-builder-ce-<slug>`, plain_name "<expert> brief changes to decide", waiting_on `you`, next_step in plain words with no ids: what the expert's brief would change and that the ask is on the Comms Table. Two notes for one expert in a run share one next_step naming both.
-6. **Receipt** to the caller, per expert: notes folded as proved (display ids, the record each rests on, commit SHA), notes folded as Lens lines (display ids and commit SHA), tool facts filed as field notes (display ids and field-note ids), routed to Charles (display ids and post ids), left waiting and why (no brief, a check FAIL with its lines, a conflict, a read-back mismatch), lines swept (brief, line, record, the note that proved it, commit SHA). Plus any note with no expert or two.
+6. **Receipt** to the caller, per expert: notes folded as proved (display ids, the record each rests on, commit SHA), notes folded as Lens lines (display ids and commit SHA), tool facts filed as field notes (display ids and field-note ids), routed to Charles (display ids and post ids), left waiting and why (no brief, a check FAIL with its lines, a conflict, a read-back mismatch), lines swept (brief, line, record, the note that proved it, commit SHA). Plus any note that names no expert.
 
 ### Operator mode
 Loaded by `skills/operator-setup` at its Build step, pointed at an `operator-draft` note on Project State project `cbrain` (the confirmed walk-through answers, the operator-design seat's verdicts and the mandate text). It writes a new Operator's tech items and judges nothing: whether it should exist and what it may do were settled by the operator-design expert and Charles's confirmation. The tech-item list is the brief's, never this skill's memory: read `experts/operator-design/BRIEF.md` and complete every Our way line marked *category*; copy nothing it marks *first Operator's own*.
@@ -104,7 +105,7 @@ Loaded by `skills/operator-setup` at its Build step, pointed at an `operator-dra
 Steps 1 to 7 above apply, with these writes at step 2 and these registrations at step 4:
 - **Mandate:** `operators/<slug>/MANDATE.md` from the note's mandate text, in `references/operator-mandate.md`'s shape, `status: active`.
 - **Run registration:** one row in the Operator table in `skills/operator-run/SKILL.md` (title, start phrases, mandate path), a patch version bump and one changelog line there.
-- **Start phrases:** added to the AGENT.md Operators row; one Disambiguation line when the note says a phrase could fire another row.
+- **Start phrases:** added to AGENT.md's Operator row under "At the start of any message"; one line under "When two could fire" when the note says a phrase could fire another row.
 - **Bench pages:** each new move the note names becomes a section of a read-only reference page under the skill that owns the data's door, with that skill's pointer line, patch bump and changelog line. A move that needs a new skill, or one that writes, is not written here: stop and say it needs a Build Brief.
 - **Stack Flow:** one dot for the Operator on cbrain `concepts/stack-map.md`, shaped like the newest Operator dot there, with its lines, the two counts in the note text corrected, and one dated paragraph. Pull or re-read the file afterwards and confirm it still parses and no line points at a missing dot.
 - **Expert:** when the note names an expert that is not on `experts/INDEX.md`, the Bench row names the fallback seat the note gives, and the receipt names the missing expert so the calling chat grows it on the spot (`skills/expert-desk/SKILL.md`, How — grow); a calling session that cannot start helpers files one `grow-ask` note on `expert-bench` and opens the Next steps card How — grow names.
@@ -116,7 +117,7 @@ Steps 1 to 7 above apply, with these writes at step 2 and these registrations at
 - Authority: "Never" includes sending to anyone but Charles and judging its own goal.
 - Standing check names a checker that is not the Operator.
 - Bench: at least two rows that are different kinds of move; every "Use when" names a fact a run can read; every File path exists (fetch each); every "Yes" under Writes matches an Authority entry ("May, alone" or "Only on Charles's ask").
-- Each start phrase appears in no other AGENT.md row, or a Disambiguation line is written.
+- Each start phrase appears in no other AGENT.md row, or a line under "When two could fire" is written.
 - The slug is not an existing Operator's, skill's or expert's name; the title is not a locked word.
 - Run by is `skills/operator-run/SKILL.md`.
 A FAIL: stop, report the failing lines, commit nothing.
@@ -180,6 +181,7 @@ Update mode 0.4.0, a dry sort of the seventeen notes behind Comms Table posts EB
 - A line whose author was not recorded reads as settled when it may be an inference; every Our way line carries its origin mark, and a run that cannot tell marks it Claude, never Charles. [BB-2026-11-09-expert-fold-rule]
 
 ## Changelog
+- **0.11.5** (2026-12-22): a note with two expert labels, or none, no longer waits forever: it folds into the expert it names first; and a newer ruling is looked for before each fold. Stack assessment, Charles's yes 2026-12-22 (CB-998).
 - **0.11.4** (2026-12-16): update mode sort (t), checked first, for expert-desk 0.13.0's two-way doors: a `trial` note's line carries `trial · review <id> claim <n>` in its bracket, and its Changelog entry and commit message name the review and claim; `trial-kept` removes the mark; `trial-rollback` restores only what the trial changed, after confirming the quoted prior text at the cited SHA, in a new commit; an unclean rollback sorts to (c). Charles, 2026-12-16 voice call ("these are two-way doors"). Change review EB-910, EB-911.
 - **0.11.3** (2026-12-08): grow on the spot (expert-desk 0.10.0). An expert is written after the Roster Builder's reframe plus Charles's confirmation for a captain only; skill mode also takes a `skill-spec` note from a skill-authoring seat at the desk's grow step G3 in place of a Build Brief; operator mode no longer files a grow-ask itself but names the missing expert for the calling chat to grow (a session without helpers files the grow-ask and a Next steps card). Charles, 2026-12-08: "agreed, change rule" (EB-673).
 - **0.11.2** (2026-12-03): operator-mode checks drop the rule Charles removed on 2026-12-01 (CB-881, "drop the rule altogether. I don't think I like the rule."): a "May, alone" entry may change data the Standing check reads, and a "Yes" under Writes may match a "May, alone" entry. CB-881 recorded this as done library-wide; main still carried it. Same fold as operator-design 0.2.0 (EB-551, EB-553).

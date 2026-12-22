@@ -3,6 +3,7 @@
 Moved out of SKILL.md by BB-2026-10-05-advisor-reads-smarter (Build 28).
 Newest last.
 
+- **2.4.2** (2026-12-22): one run a week for a four-week trial, covering all three sections, in place of Mon/Wed/Fri (Charles, 2026-12-22, replacing his answer of three a week). Stack assessment, Charles's yes 2026-12-22 (CB-998).
 - **v1.0.0** (2026-08-28) — Initial ship: finalized from the BB-2026-08-27-stack-advisor
   design draft (frontmatter set to active, changelog added). Per
   BB-2026-08-27-stack-advisor.

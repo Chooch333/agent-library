@@ -1,7 +1,7 @@
 ---
 name: investment-review
 version: 0.1.1
-status: draft
+status: active
 triggers:
   - "this is an investment review"
 owner: Charles

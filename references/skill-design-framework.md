@@ -34,7 +34,7 @@ Same three-state rule as the brief-completeness framework: each question is **An
 
 9. **Safety (Agent).** A receipt so running twice does no harm; an attempt cap; a scope check (the change touched only what it claimed — ADV-019); hold back when unsure rather than act on a plausible guess (ADV-029); a protected list of things it never touches.
 
-10. **Authority tiers.** Auto / needs a brief / the three hard gates (credentials only Charles can supply, real money, irreversible data change). Charles reads a trail, never a queue he must work.
+10. **Authority tiers.** Auto / needs a brief / what the charter keeps for Charles (money; his keys, sign-ins and clicks; deleting data with no copy or sending in his name; changing his rules). Charles reads a trail, never a queue he must work.
 
 11. **Proof and lifecycle.** One known-answer test in the acceptance run, shown by the build that creates the skill; cost per run and per week (real money flagged). A new skill lands `status: active` (same as experts); pitfalls come only from real traces and are folded into Examples as they happen. If the skill runs on its own, its status light is set on the stack map in the same build.
 

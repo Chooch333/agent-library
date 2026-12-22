@@ -1,7 +1,7 @@
 ---
 name: pascal-editor
 version: 0.2.1
-status: draft
+status: active
 triggers: [used by arch-renders-run and builds that need a Pascal scene loaded or exported; no chat trigger]
 dependencies: []
 owner: Charles

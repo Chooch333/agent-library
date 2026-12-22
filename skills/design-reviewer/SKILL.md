@@ -1,7 +1,7 @@
 ---
 name: design-reviewer
 version: 0.1.2
-status: draft
+status: active
 requires: [references/thread-checkin.md]
 triggers:
   - "design review"

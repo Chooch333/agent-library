@@ -7,7 +7,7 @@ come_back_when: "Maybe, when photography becomes a harness domain"
 blocks: []
 report: artcraft
 reviewed: 2026-10-09
-draft: true
+draft: false
 gives: [an organised photo library]
 needs_beside: [the ArtCraft suite]
 waits_on: [a photography harness domain]

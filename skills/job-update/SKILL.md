@@ -1,11 +1,11 @@
 ---
 name: job-update
-version: 0.2.2
+version: 0.2.3
 status: active
 triggers:
   - "add this" / "log this" / "put this on the job" (or plainly the same ask) in a FAW chat
 owner: Charles
-updated: 2026-11-24
+updated: 2026-12-22
 source: Designed in DA chat DA-1005-faw-chat-input (2026-10-05). Uses the existing graph write door (world-graph docs/contracts/WRITE_PACKAGE.md); no new plumbing.
 requires: [references/project-state.md]
 wiring:
@@ -67,7 +67,7 @@ Supabase project `lpeswznkxzeeyiqaewma`, `execute_sql`.
    Statuses: task `open | in_progress | in_review | done | blocked`; milestone `planned | active | complete`. If Charles gave a date for when something happened, put it on that op's own `true_from` with `"date_basis": "stated"`.
    **Milestones — two rules (Build 24.4):**
    - **Meetings.** Any milestone that is a meeting — standing/weekly or one-off — gets `"kind": "meeting"` on its `create_milestone`. To fix an existing one: `set_milestone` with `field: "kind"`, value `meeting` or `milestone`. The screen puts meetings in their own lane with a calendar icon.
-   - **Charles's own milestones.** Put `"basis": "steer"` on a `create_milestone` only when Charles stated that milestone himself (its name and date). A milestone you worked out on your own — a date you calculated, one you read out of a document or schedule — gets no `basis`; the screen shows it with the dashed "inferred" ring, permanently.
+   - **Charles's own milestones.** Put `"basis": "steer"` on a `create_milestone`, or on a change to a milestone date he set himself, only when Charles stated that milestone himself (its name and date). A milestone you worked out on your own — a date you calculated, one you read out of a document or schedule — gets no `basis`; the screen shows it with the dashed "inferred" ring, permanently.
    `<n>` = 1 for the first package on that job that day; check `select package_id from pm_package_status where package_id like 'CHAT-YYYYMMDD-<job-slug>-%'` and use the next number.
 5. **Save it:** Custom GitHub MCP `create_or_update_file` → owner `Chooch333`, repo `world-graph`, path `data/project_writes/<package_id>.json`, branch `main`. The nightly run applies it (step 6).
 6. **When it lands.** The writer no longer runs on the push: Charles turned that off 2026-10-12 to save GitHub minutes and chose to leave it off (2026-11-24). The package is applied at world-graph's nightly run, so the change shows on the job screen the next day. Tell him that in the receipt; never report a failure because it is not on the screen yet, and never start the writer yourself. To check a past package: `select status, counts, rejected from pm_package_status where package_id='<package_id>';` No row a full day after the push: check `list_workflow_runs` on world-graph for a `nightly` and a `write_protocol` run and say what you found.
@@ -88,6 +88,7 @@ None. This skill finishes in one run and leaves nothing open.
 
 ## Changelog
 
+- **0.2.3** (2026-12-22) — `basis: steer` also marks a change to a milestone date Charles set himself. Stack assessment, Charles's yes 2026-12-22 (CB-998).
 - **0.2.2** (2026-11-24) — A change lands at world-graph's nightly run, not in minutes: the writer's on-push run has been off since 2026-10-12 and Charles chose to leave it off ("Leave it", CB-763). Steps 5 and 6 reworded; a chat never starts the writer itself. New `references/job-moves.md`: four read-only moves (where the job stands, meeting prep, follow-up drafts, gap check) used by the Project Manager Operator (`skills/operator-run`) and by any chat asked the same thing. Edited inline in the Operator design chat at Charles's direction.
 - **0.2.1** (2026-10-23) — Job email address and the new-people rule moved in from the FAW project instructions (now routed through AGENT.md).
 - **0.2.0** (2026-10-23) — Milestone `kind` (meeting) and `basis: "steer"` rules, moved here from the Build 24.4 paste item C-J-403 (Charles: this belongs in skills, not project instructions). `create_milestone` / `set_milestone` op lists updated.

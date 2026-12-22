@@ -7,7 +7,7 @@ come_back_when: "Maybe, when a PDF job needs something Claude's built-in PDF too
 blocks: []
 report: artcraft
 reviewed: 2026-10-09
-draft: true
+draft: false
 gives: [edited PDFs]
 needs_beside: [the ArtCraft suite]
 waits_on: [a PDF job Claude's own tools cannot do]

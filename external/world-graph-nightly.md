@@ -1,6 +1,6 @@
 ---
 name: world-graph-nightly
-description: "Nightly ingest + auditor that builds the temporal knowledge graph."
+description: "Nightly load that builds the temporal knowledge graph. Its fact audit has been off since 2026-11-04."
 source: Chooch333/world-graph/.github/workflows/nightly.yml
 updated: 2026-09-22
 wiring:

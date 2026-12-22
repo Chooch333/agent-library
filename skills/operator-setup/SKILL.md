@@ -1,7 +1,7 @@
 ---
 name: operator-setup
 version: 0.2.1
-status: draft
+status: active
 triggers:
   - "I need an operator for <x>" / "I need an operator to <x>" (a message that starts with it, in any chat that can start helpers, mid-chat included)
 dependencies: [expert-desk, team-builder]

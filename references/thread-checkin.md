@@ -30,10 +30,10 @@ four:
    and it counts only once `overnight_line` shows it); a `reported` row with a
    recheck in the stack fix log (stack-repairer); a design question on the
    Comms Table; rule drift on the Punch List. Never a note to Charles.
-4. **Hand it on.** Only Charles can do it: a key, sign-in or settings click
-   only he has; spending money; an irreversible change; safety; a change to the
-   charter or a settled rule; a clash between two of his decisions; a new
-   direction no record backs. One Next steps card waiting on him (if an open
+4. **Hand it on.** Only what the charter keeps for him: "Gates Claude works
+   within" (money; his passwords, keys, sign-ins and clicks) and "Talk with him
+   first" (deleting data that has no copy or sending in his name; changing one
+   of his rules, or two of his decisions that clash). Nothing else. One Next steps card waiting on him (if an open
    card already asks it, update that card; never a second), its next_step a
    closed choice with a recommendation. The reply shows the same words under
    **Needs from you**.

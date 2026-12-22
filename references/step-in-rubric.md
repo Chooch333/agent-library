@@ -17,7 +17,7 @@ Pick one pattern per step-in. Tag `pattern-<name>`. Add `same-correction-twice` 
 | `asked-to-fetch` | Claude asked him to fetch, paste, test or check what Claude could | "send me the file" when it's in a connected repo |
 | `option-list` | Claude gave a menu where the record or the charter settles one path | three options for where a cron lives |
 | `translated-terms` | Claude swapped his locked words for others | "lead role" for captain |
-| `should-have-asked` | Claude went ahead where the charter keeps the call with Charles: real money, a credential only he can supply, an irreversible data change, or a change to a settled rule | upgraded a paid tier to finish a build |
+| `should-have-asked` | Claude went ahead where the charter keeps the call with Charles: money, his keys, sign-ins or clicks, deleting data that has no copy or sending in his name, or changing one of his rules | upgraded a paid tier to finish a build |
 | `same-correction-twice` | he corrected something he already corrected in an earlier chat (add this tag beside the main pattern) | the second "no transcript" |
 | `other` | none of the above fits; say what in the record. `other` never forms a cluster on its own | |
 

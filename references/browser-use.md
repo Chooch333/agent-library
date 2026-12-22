@@ -15,7 +15,7 @@ This file is only the rules for getting around in the browser: which browser, wh
 
 ## Which browser
 
-Chrome on his PC (the Claude in Chrome tools). One exception: watching a video in a post follows `references/watch-video.md`, which uses the Claude app's built-in browser. Chrome's tools missing from the chat: say "not available here" in one line with the reason, and stop that step.
+Chrome on his PC (the Claude in Chrome tools). One exception: watching a video in a post follows `references/watch-video.md`, which uses the Claude app's built-in browser. Chrome's tools missing from the chat: a page that needs neither his PC nor his Chrome sign-ins can use the cloud browser when the chat has one; otherwise say "not available here" in one line with the reason, and stop that step.
 
 ## Which PC
 
@@ -40,7 +40,7 @@ Chrome lists his browsers only as "Browser 1", "Browser 2", "Browser 3" and so o
    - "None of them": Chrome on the PC he's at isn't connected. Say so in one line and ask him to open the Claude extension there.
 4. **Nobody at the PC** (a run that works while Charles is away, such as the weekly Gemini check in `references/ask-another-model.md`; added 2026-12-03, the one exception to "never pick between browsers yourself"): one browser connected: use it. More than one: open the job's site in each, one at a time, and use the first that shows Charles's personal Google account signed in (the account menu, never a work account); close the other tabs. None connected, none signed in, or no Chrome tools in the session: the job ends as "no answer". Never the three-site sweep: it needs him at the PC.
    - His message already names a PC ("on my work PC") does not skip the sweep when several are connected: the name tells you which row to write, the sweep tells you which id it is.
-4. **Say it**: "Using Chrome on your work PC." One line, before the first real page opens.
+5. **Say it**: "Using Chrome on your work PC." One line, before the first real page opens.
 5. **Re-check before each burst of browser work**: list again; if the browser in use is not the one chosen in this chat, select it again and say so. (Another open chat may have moved it. ~ Whether one chat's choice moves the others is reported publicly, not yet tested here.)
 6. Use the PC he is sitting at unless he says otherwise: a check on the far PC is a click he can't make.
 

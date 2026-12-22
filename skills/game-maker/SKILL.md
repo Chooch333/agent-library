@@ -1,8 +1,8 @@
 ---
 name: game-maker
 description: 'Use when Charles (or a kid with him) says "New game: …" or "New character: <drawing>" in a Claude chat: one-shot a whole 3D web game on the family-arcade kit as an artifact, design its arcade cabinet, turn a drawing into a 3D game character (Character maker, Opus only), drop a character in as a player''s avatar or a game''s hero ("Drop in: …"), run the play and review gates, and on "Launch" first ask whose arcade (Dad''s, Graham''s, Louis'' or Elliott''s) and commit nothing until answered, then send game + cabinet to the family arcade site, placed only in the named arcade(s), with a robot live check; "Remove: <game> from <player>''s arcade" takes a game out of one arcade.'
-version: 0.8.0
-status: draft
+version: 0.8.1
+status: active
 triggers: ["New game: …", "New character: <drawing>", "Drop in: <character> → <player>'s avatar | <game> hero | saved | hide", "Launch (after a game-maker game is on screen)", "Remove: <game> from <player>'s arcade"]
 owner: Charles
 source: BB-2026-10-19-family-arcade-v1 (Build 42); cabinet standard 2026-10-23; Character maker = R&D run E 2026-10-25 (TH-092..096)
@@ -162,8 +162,8 @@ Evidence and every run compared (A–F): R&D report "Likeness Heat Map"
   - *Turned, side-on, or mid-move* (a lunge, a swing): stop before building and ask exactly: **"This picture isn't
     a straight-on front view, so the likeness check can't score it. Can someone draw or pick a front view, or
     should I build it by eye without the check?"** Build nothing until answered. Skip the heat map only on
-    Charles's yes, and write "Heat map skipped — Charles said so" in `log.md`. (The heat map's `--yaw` option
-    has never been used on a turned drawing; don't rely on it.)
+    Charles's yes, and write "Heat map skipped — Charles said so" in `log.md`. (The heat map's `--yaw` option was tried on
+    a turned drawing in November 2026: 44 to 51 percent, and Charles rejected the result; don't use it.)
   Blue Ninja (2026-11-15) skipped it silently on a turned, mid-swing picture; that is the failure this rule stops.
 - **Get the 2D-3D Maker tool:** read every file in Chooch333/agent-library `skills/game-maker/maker/` (Custom
   GitHub MCP `get_file_contents`, or the public raw files), write them into one folder, run its setup line
@@ -370,6 +370,7 @@ Follows `references/thread-checkin.md` (naming convention and when to check in).
   thread_key "game-maker:remove-<game slug>")
 
 ## Changelog
+- **0.8.1** (2026-12-22): the turned-drawing option was tried and rejected; the page said it never had been. Stack assessment, Charles's yes 2026-12-22 (CB-998).
 - 0.8.0 (2026-12-20) — Step 1 also reads `references/quality-playbook.md` (new): 25 short rules on graphics route, smoothness on family devices, Roblox and engine choice, and what the boys reject, each citing its Gaming Lab note or lesson. This skill wins where they differ. From the Gaming Lab harvest of Elliott's Roblox chats (Dec 19-20). Seated skill-authoring and three-js (Expert Desk mode B); their fixes applied (one-shot kept for arcade games, Meshy still needs Charles's say-so, Roblox scoped out of the arcade flow, weight budget and bloom guards added).
 - 0.7.1 (2026-12-08) — A game's card closes once the game is built and playable; Launch is the boys' call in Gaming Lab, never a card waiting on Charles (Progress tracking, per `references/thread-checkin.md` 0.6.0). Charles, 2026-12-08: "Remove finished games from the list. That should be standard. That is not what that list is for. Lab reviews should also not be on that list." Decision TH-715.
 - 0.7.0 (2026-11-15) — Charles's corrections. TH-230: the heat map always runs; the chat cuts a background out itself, and on a turned or mid-move picture stops to ask (front view, or build by eye) and skips only on his yes (9.1, 9.9; Blue Ninja skipped it silently). TH-229: the skill is two cards on the Workflows tab, rows `game-maker` and `character-maker`, kept in step with these sections.
