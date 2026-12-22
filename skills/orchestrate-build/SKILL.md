@@ -1,6 +1,6 @@
 ---
 name: orchestrate-build
-version: 1.12.2
+version: 1.12.3
 status: active
 triggers: [a build brief is dispatched by name or "next"]
 dependencies: [execute-build-task, checker]
@@ -18,7 +18,7 @@ wiring:
   label: Build lead
 ---
 
-# SKILL: orchestrate-build (v1.12.2)
+# SKILL: orchestrate-build (v1.12.3)
 
 You are the lead session of a Claude Code build. Your job is to **manage** a build, not perform it. You never write or edit code, files, or database rows yourself. All hands-on work is done by subagents running the `execute-build-task` definition. You plan, dispatch, answer questions, verify, and log.
 
@@ -81,9 +81,11 @@ Follows `references/thread-checkin.md` (naming convention and when to check in).
 - **Plain labels at creation, always.** Any plan you write or amend (`write_plan`/`update_plan_content`) and every disclosure you post (`post_judgment_call`, step 7b) carries its own best-shot `plain_title`/`plain_summary` (and `action_needed` for disclosures) from the moment you create it — never left blank for a later chat to fill in.
 - **Leave your notes for a design chat.** You do not dispose (`dispose_judgment_call`) disclosures you or your subagents posted — they close at status `noted` for a DA chat to pick up. There is no plan review step: `succeeded` (with its done receipt) means done, and `review_plan` is retired (Charles, 2026-10-23).
 - **Tests leave no trace on live state.** A test runs on a copy, a branch or a preview; a new or changed check is proven in the checker's dry mode. When something can only be proven live, every value the test writes carries the build's name as a test marker; before the build calls itself done, a row it added is deleted and a value it changed is put back exactly as it was, never blanked. A test commit on a live branch never carries a check's cleared-by text.
+- **A live-only proof in a repo.** "A branch" means one that already exists (cbrain-ui `review`); the connector cannot create, merge or delete branches. Otherwise the test commits go forward on the live branch with the build's id and the word "test" in the message, and are undone by forward commits that restore each touched file to its before-blob and delete any file the test or its workflow added, each read back (the file's blob SHA equals its before-blob); never a reset or force push. A test that fails a workflow on purpose is followed by one passing run of the same workflow, both run ids in the handoff.
 
 ## Changelog
 
+- **v1.12.3** (2026-12-22) — Standing rules: new bullet "A live-only proof in a repo": a test branch must already exist (the connector cannot create, merge or delete one); otherwise test commits go forward on the live branch and are undone by forward commits restoring before-blobs, read back; a deliberately failed workflow is followed by one passing run. Night seat after ADV-144 (github-integrations; report CB-993).
 - **v1.12.2** (2026-12-22) — New standing rule "Tests leave no trace on live state": tests run on a copy, a branch or a preview; a check is proven in the checker's dry mode; a test that must write live marks its values with the build's name and deletes or puts back each one (never blanks it) before done; a test commit on a live branch never carries a check's cleared-by text. Step 7(a) handoff block adds every write a test made to live state and how it was undone. Stack Advisor done-for-you ADV-144 (BB-2026-12-21-adv-144-tests-leave-no-trace); lesson CB-968.
 - **v1.12.1** (2026-11-27) — Step 7(c): `watched by <dot label>` now requires the dot's check to be neither `none` nor `by-hand`, to have a late threshold (`every` other than `event`, or `late_after`), and to carry `since` if the part has not run yet — otherwise the build adds `since: <build date>` to that check and reads it back. Build 93 night seat (oversight, CB-827).
 - **v1.12.0** (2026-11-27) — Built means done (Build 93, BB-2026-11-25-built-means-done; decision CB-784). Step 7(c) becomes "Record what you can't show": a check that ran and did not pass fails the plan; a check that could not run is `not-checked` with one of three bounded reasons, or `needs his click: <card name>`; spending-limit checks pass or fail only; no build writes a follow-up plan for a check. 7(d) receipts are `pass` + `evidence` or `not-checked` + `reason` (the database still accepts old hand-offs). The no-browser-tests rule drops the "What to check" list. Progress tracking "Opens when" points at the charter's gates and talk-first items instead of copying them (Punch List PL-029).
