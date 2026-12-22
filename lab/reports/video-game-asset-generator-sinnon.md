@@ -95,6 +95,6 @@ Kids' games is not a listed speed run, so there are no listed requirements to ch
 - Meshy Image to 3D API: https://docs.meshy.ai/en/api/image-to-3d
 - Meshy API quick start: https://docs.meshy.ai/en/api/quick-start
 - Blender Kiln listing: https://mcpmarket.com/tools/skills/blender-kiln-3d-forge
-- Formula-shapes card (Oct 10 2026): lab/cards/formula-shapes.md
+- Formula-shapes card (Oct 10 2026): lab/reports/formula-shapes.md
 - Test repo (private): https://github.com/Chooch333/kids-games
 - Working document: https://claude.ai/artifact/RKEUae3dx7u4wsrH1DuVkg

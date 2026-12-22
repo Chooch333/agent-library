@@ -25,7 +25,7 @@ Four kinds of thing. (1) Work started in chats of the Stack Work Project. Each r
 | What's left | An in-scope draft brief is older than 14 days, or an in-scope build has been running or blocked over 7 days | same file §3 | No |
 | Sort the cards | An open card has no project, or sits in one that no longer fits | same file §5 | Yes, alone |
 | Read the lab shelf | A lab shelf file's `reviewed` date is on or after the day of this Operator's newest report and that report did not name it, or a lab shelf file reads `draft: true` | same file §6 | No |
-| What deserves a test run | A lab shelf file reads verdict `shelf`, come_back_when `test run`, an empty `report` and no draft mark | same file §7 | No (offers it; on his yes this chat runs it) |
+| What deserves a test run | A lab shelf file reads verdict `shelf`, its come_back_when starts with `test run`, and no hands-on test is recorded | same file §7 | No (offers it; on his yes this chat runs it) |
 | Work the R&D inbox | A shared post's file reads `rd: "waiting"` | same file §8 | No |
 | What a combination flagged | The newest Advisor brief has a Combinations section with at least one block, or a missing-piece line, that this Operator's newest report did not name | same file §9 | No |
 | What's off and who's on it | He asks how the stack stands ("stack status", "anything broken?"), or a light is failing or late, or a `reported` row is open | same file §10 | One `reported` row, only for a thing nobody is on |

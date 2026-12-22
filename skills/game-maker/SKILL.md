@@ -312,7 +312,7 @@ round, measured from the drawing like any other.
 - Skip the heat map because the picture isn't a front view (Blue Ninja, 2026-11-15): cut it out or ask (9.1).
 
 ### 9.10 Not proven yet
-One drawing so far. The consistency test is a second, different drawing by one of the boys: under 40 minutes,
+Three drawings so far (two more on record, TH-192 and TH-252). Not yet run as a test of consistency: a different drawing by one of the boys, done in under 40 minutes,
 at least 80%, nothing floating and no stair-stepped edges (judged by eye on the still and the move frames; the
 lab's `checks.py` may be run afterwards as a measuring stick, never as a build step), and Charles judges the face
 right. If Opus misses on it, fix this section first, not the model. After every character, one Project State note

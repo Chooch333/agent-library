@@ -1,11 +1,11 @@
 ---
 name: investment-review
-version: 0.1.1
+version: 0.1.2
 status: active
 triggers:
   - "this is an investment review"
 owner: Charles
-updated: 2026-09-11
+updated: 2026-12-22
 source: Designed in a Design Assist chat 2026-09-11 (BB-2026-09-11-investment-review-role).
 wiring:
   runs: with-you
@@ -41,7 +41,11 @@ Fire when the first message contains "this is an investment review"
 ## Run sequence
 1. **Classify.** Read type + subject from the first message. If type is missing
    or ambiguous, ask ONE closed question (Theme / Fund / Study) and stop.
-2. **Load context.** Read the Invest memory notes (portfolio-framework,
+2. **Load context.** Only a chat in the Invest Project can see his Invest
+   memory. Anywhere else, say so in one line, mark every line about his book
+   Gated ("needs the Invest Project"), and give the review without it: never
+   fill his holdings, targets or caps from a guess or another chat. In the
+   Invest Project: Read the Invest memory notes (portfolio-framework,
    principles-and-learnings) for holdings, sleeves, and rules — label them
    [notes]. Search past chats for a prior review of this subject; if found,
    state what changed. If none found or search unavailable, mark
@@ -97,5 +101,6 @@ None. This skill finishes in one run and leaves nothing open.
 - Theme reviews drifting into candidate lists with no rubric.
 
 ## Changelog
+- **0.1.2** (2026-12-22): outside the Invest Project, anything about his book is marked Gated, never guessed (a to-do open since November 23). Stack assessment, Charles's yes 2026-12-22 (CB-998).
 - **0.1.1** (2026-10-23) — Progress tracking section ("None" form). Per BB-2026-10-21-next-steps-panel.
 - **0.1.0** (2026-09-11) — Initial draft per BB-2026-09-11-investment-review-role.

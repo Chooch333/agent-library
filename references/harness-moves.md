@@ -17,7 +17,7 @@ Moves for the Operator at `operators/harness-pathfinder/MANDATE.md`, run by `ski
 
 ## 2 Handoff waiting
 **For:** an open R&D handoff question older than 14 days with no plan.
-1. Read the question, its thread and the lab report or card it points to (`lab/reports/`, `lab/cards/`).
+1. Read the question, its thread and the lab report or card it points to (`lab/reports/`).
 2. Say in one line what new reach it offers, and whether an open push or an active speed run (`lab/speed-run.md`) wants it now.
 3. Recommend one: scope it (on his yes, in this chat: "next handoff" only when this is the oldest open handoff, otherwise Design Assist on the one named), or close it. When he says yes to a close, close it in this chat, then and there; never recommend the same close again: the chat logs a decision and resolves the question with that decision linked, as the kids' explainer handoff was closed on Total Harness.
 **Log:** one `move` row; `detail.evidence` = the question's age in days and the recommendation.
@@ -36,7 +36,7 @@ Moves for the Operator at `operators/harness-pathfinder/MANDATE.md`, run by `ski
 1. Read the rows `references/stack-work-moves.md` §6 step 1 reads, the same way.
 2. Lean toward adopting. Weigh each candidate for what it adds to Claude's reach (multimodal, agentic, embodied) and what it joins with, not only for a job that needs it today. Take up to three: rows whose `waits_on` is empty, then rows with a `could_unlock`, newest review first.
 3. For each, what it opens one or two steps out, joined with a part he runs or another shelf row: start from its `could_unlock` line, filed when Tech discovery seated tech-scout. Seat tech-scout once (mode B, the mandate's Ask the expert row) only for the rows whose `could_unlock` is empty. Every step is Inferred; nothing is called proven.
-4. For each, say what would start it (`references/stack-work-moves.md`, Rules, Run it here). `Tech review: <tool>` when the row has no `report` and its `come_back_when` is not `test run` (§7 names those); otherwise Design Assist on the push it would start; either one in this chat, on his yes. Do not start it unasked. A price in `waits_on` is not raised here: the Chief's Lab shelf report carries it once (`lab/README.md`, Verdict rule).
+4. For each, say what would start it (`references/stack-work-moves.md`, Rules, Run it here). `Tech review: <tool>` when the row has had no hands-on test and its `come_back_when` does not start with `test run` (the Chief's move 7 names those); otherwise Design Assist on the push it would start; either one in this chat, on his yes. Do not start it unasked. A price in `waits_on` is not raised here: the Chief's Lab shelf report carries it once (`lab/README.md`, Verdict rule).
 5. Count the rest read. A row named in the last report is counted, not named again, until its file changes.
 **Log:** one `move` row; `detail.evidence` = how many files read, how many candidates, the file names named. The `report` row's `detail.named` carries those file names.
 

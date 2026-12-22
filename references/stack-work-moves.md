@@ -14,7 +14,7 @@ Moves for the Operators at `operators/chief-engineer/MANDATE.md` and `operators/
 - Plain words to Charles: things by their titles, no ids, tags, table or tool names.
 - The day marks below (14 and 7) are Inferred; nobody chose them. Change them in the mandate, not here.
 - Two shelves, never mixed up. "The shelf" in moves 1 to 5 is Project State's shelf of briefs. Moves 6 to 8 are about the R&D lab shelf (agent-library `lab/shelf/`, fields in `lab/README.md`) and the shared posts waiting for R&D (yt-relay `posts/`, fields in its `posts/README.md`); to Charles, "the lab shelf" and "the R&D inbox". Only an Operator whose Bench names moves 6 to 8 runs them.
-- A lab shelf row is not unfinished work. Only four things there are ever raised: a row whose own trigger reads "test run" with no report, a row still marked draft, a waiting post, and a Shelf row whose `waits_on` holds a `price:` entry and whose other `waits_on` names are all met, raised once as one money choice with the figure per month. A row resting on any other trigger is never aged, chased or counted as hanging.
+- A lab shelf row is not unfinished work. Only four things there are ever raised: a row whose own trigger starts with "test run" and has had no test run yet (the desk report every row now gets doesn't count as one), a row still marked draft, a waiting post, and a Shelf row whose `waits_on` holds a `price:` entry and whose other `waits_on` names are all met, raised once as one money choice with the figure per month. A row resting on any other trigger is never aged, chased or counted as hanging.
 - For a run with no ask, the lab shelf is two things (its new rows; its rows ready for a test run) and the R&D inbox is one. Never one move per shelf row or per post.
 - Moves 6 to 9 report in the "Lab shelf" part, after the five pieces of work, and never take one of the five places. They log no wait: each fact is read again live at the next run. Move 9 reads the newest Stack Advisor brief (cbrain `docs/advisor/`); only an Operator whose Bench names it runs it.
 
@@ -63,7 +63,7 @@ Moves for the Operators at `operators/chief-engineer/MANDATE.md` and `operators/
 **Log:** one `move` row; `detail.evidence` = how many files read, how many new, how many draft. The `report` row's `detail.named` carries the shelf file names named.
 
 ## 7 What deserves a test run
-**For:** a lab shelf file with verdict `shelf`, come_back_when `test run`, an empty `report` and no draft mark.
+**For:** a lab shelf file with verdict `shelf` whose `come_back_when` starts with `test run`, and whose report records no hands-on test yet (every row now gets a desk report, so an empty `report` matches nothing).
 1. Collect those rows. A row named in the Operator's last report is counted, not named again, until its file changes.
 2. Recommend one, by a readable order and no view of its own: first a row whose Discovery Brief ("Test run, if we do one") names a run place a chat already has (the chat workspace, or lab-run); among those, the newest review. A row with no brief comes last.
 3. Offer it in one line. On his yes, open `skills/tech-review/SKILL.md` in this chat. Say how many more are ready. Do not start it unasked, and do not say which is most promising: he asks which matters most → Ask the expert.

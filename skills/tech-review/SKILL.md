@@ -46,7 +46,7 @@ All in `Chooch333/agent-library`. Formats for every file are in `lab/README.md`.
 
 - Shelf rows: `lab/shelf/<tool>.md`, one file per tool or variant with a verdict. A shelf row's `brief` field names its Discovery Brief.
 - Discovery Briefs (read here, written by tech-discovery): `lab/briefs/<tech>.md`.
-- R&D Reports: `lab/reports/<review>.md`, one file per review. (Older reports may still sit in the old `lab/cards/` folder until it is removed; read both.)
+- R&D Reports: `lab/reports/<review>.md`, one file per review.
 - R&D Report template: `lab/templates/rd-report.html`, the approved layout, as a published page.
 - The speed-run brief: `lab/speed-run.md`, the active speed runs and their requirements.
 
