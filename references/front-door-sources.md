@@ -14,5 +14,6 @@ Charles's own words behind `AGENT.md`, so the page itself can stay short. Not re
 | Never offer a labeled guess | "Don't don't guess. Just check before you take a guess at it." | 2026-12-07, TH-691 |
 | A ruling isn't finished until the pages say so | "What is found and learned needs to be acted on" | 2026-12-22, CB-997 |
 | Experts hold how we do things | "The expert holds onto how we do things, and the expert should cotinually learning." | 2026-12-22, CB-1001 |
+| Experts first on judgment; his decisions are what they learn | "My decisions are learnings for the experts. They are not a separate check apart from the experts." | 2026-12-22, CB-1005 |
 
 Every routing change, with its reason: `CHANGELOG.md`.

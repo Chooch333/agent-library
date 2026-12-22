@@ -1,4 +1,4 @@
-# Expert brief format (0.10.0, draft)
+# Expert brief format (0.10.1)
 
 An expert's brief is the instructions for one seat at the Expert Desk. The desk
 (`skills/expert-desk`) seats it in a fresh helper (subagent) that answers and writes
@@ -12,6 +12,13 @@ for planning and design; they judge, they never execute (TH-135).
 An expert knows two things about its corner: how work there ought to go for Charles
 (Our way) and how it goes wrong (Lens). A brief with only a lens is a critic, not an
 expert (Charles, 2026-11-03).
+
+It is one thing, not two: world expertise in its field, tuned by Charles's decisions. His
+decisions are what it learns, never a second source weighed beside it, so "look in his
+records first" is not an alternative to an expert; reading them is part of being one.
+("My decisions are learnings for the experts. They are not a separate check apart from the
+experts... They are bringing overall world domain expertise and then understand how my
+personal decisions tune that knowledge." Charles, 2026-12-22, CB-1005)
 
 Folder: `experts/<slug>/BRIEF.md`. Longer material may go in `experts/<slug>/references/`.
 Facts about a tool (what it exposes, accepts, refuses or returns) live in the expert's
@@ -177,6 +184,7 @@ A seat still never edits its own brief. A note goes to the expert that owns the 
 no line is owned by two experts.
 
 ## Changelog
+- 0.10.1 (2026-12-22): opening section: an expert is world expertise tuned by Charles's decisions, one thing, not two sources (CB-1005). The leftover "draft" mark is gone. No brief changes.
 - 0.10.0 (2026-12-16): Every expert gains one line: a change it takes from feedback is a two-way door, tried, then re-checked, never erased, and rolled back to its prior text from git if it proves worse (expert-desk 0.13.0, Two-way doors). Charles, 2026-12-16, voice call: "these are two-way doors. You can walk through it, but as long as you can come back, it's not catastrophic." Change review EB-910, EB-911. No brief changes.
 - 0.9.0 (2026-12-16): Every expert gains one line: it takes outside feedback well, welcoming it, changing or keeping a position on the evidence, never deferring because an outside model said it or defending because it is its own past answer. The "Growing a lens" table gains outside reviews (expert-desk 0.12.0, E4a). Charles, 2026-12-16, voice call: "the experts really need to have a posture of being receptive to feedback... They should welcome it. However, they also need to be confident about what they know and what they know to be right." No brief changes.
 - 0.8.0 (2026-12-16): new section Every expert: every expert carries an insatiable desire to learn, inherited from this format and the seat template, never repeated in a brief; the "Growing a lens" table gains the `sources:` pages read through TinyFish and the one hop past them (expert-desk 0.11.0). Charles, 2026-12-16, voice call: "I want them to… keep learning. Like if there's a website and it references another website that's not on the list, have it go and click one more time and be proactive about digging into a topic." No brief changes.
