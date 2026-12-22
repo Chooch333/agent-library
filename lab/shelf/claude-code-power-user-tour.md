@@ -6,7 +6,7 @@ verdict_note: "technique; only /goal, hooks and permissions.deny bear on unatten
 come_back_when: "test run: one queued night build in a cloud session under /goal with a written stop condition and a Stop hook running the checker's commands, beside the usual night-run loop"
 blocks: [2, 5, 6, 19]
 brief: claude-code-power-user-tour
-report: ""
+report: night-build-loops-claude-code-power-user-tour
 reviewed: 2026-12-22
 draft: false
 gives: [a build loop that stops on a stated check, checks run as fixed commands after edits, a deny list for secret files and commands, a measure of what loads at session start]
