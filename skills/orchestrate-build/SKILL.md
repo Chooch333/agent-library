@@ -80,6 +80,7 @@ Follows `references/thread-checkin.md` (naming convention and when to check in).
 - **The closing rule.** Your final chat message to Charles may only say the build is done. Every judgment call, fork you decided, loose end, or FYI — everything you'd otherwise narrate in a close-out message — goes to the Comms Table disclosure channel (step 7b) with a `plain_summary` and `action_needed` flag, never into chat text.
 - **Plain labels at creation, always.** Any plan you write or amend (`write_plan`/`update_plan_content`) and every disclosure you post (`post_judgment_call`, step 7b) carries its own best-shot `plain_title`/`plain_summary` (and `action_needed` for disclosures) from the moment you create it — never left blank for a later chat to fill in.
 - **Leave your notes for a design chat.** You do not dispose (`dispose_judgment_call`) disclosures you or your subagents posted — they close at status `noted` for a DA chat to pick up. There is no plan review step: `succeeded` (with its done receipt) means done, and `review_plan` is retired (Charles, 2026-10-23).
+- **Tests leave no trace on live state.** A test runs on a copy, a branch or a preview; a new or changed check is proven in the checker's dry mode. When something can only be proven live, every value the test writes carries the build's name as a test marker; before the build calls itself done, a row it added is deleted and a value it changed is put back exactly as it was, never blanked. A test commit on a live branch never carries a check's cleared-by text.
 
 ## Changelog
 
