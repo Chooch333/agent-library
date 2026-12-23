@@ -5,7 +5,7 @@ Reference for `skills/investment-review/SKILL.md` — used when the output type 
 | § | Section | Content rule |
 |---|---|---|
 | S0 | Header | Question verbatim · names · date · price as-of · prior review (if found) |
-| S1 | Bottom line | Act / Watch / Pass · sleeve · one-sentence why |
+| S1 | Bottom line + Quick action | The Quick action block first (SKILL standing rule 9): each name's buy and sell prices and what sets them. Then Act / Watch / Pass · sleeve · one-sentence why |
 | S2 | Business snapshot | What it sells, how it earns. Table — revenue growth · margin · FCF · net cash/debt · share count trend (3 yr) |
 | S3 | Thesis & variant view | Market believes / we believe / why we could be right |
 | S4 | Valuation | Multiple vs 5-yr range and peers; what's priced in; bear/base/bull table (key assumption · implied value) |
