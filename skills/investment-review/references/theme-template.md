@@ -5,7 +5,7 @@ Reference for `skills/investment-review/SKILL.md` — used when the output type 
 | § | Section | Content rule |
 |---|---|---|
 | T0 | Header | Theme · date · price as-of · prior review (if found) · confidence legend |
-| T1 | Bottom line | ≤3 sentences: Build / Hold / Trim / Avoid the theme, which sleeve(s), what changed |
+| T1 | Bottom line + Quick action | The Quick action block first (SKILL standing rule 9): every owned and watched name with its buy and sell prices and what sets them. Then ≤3 sentences: Build / Hold / Trim / Avoid the theme, which sleeve(s), what changed |
 | T2 | The shift | One paragraph: what's structurally changing, why now |
 | T3 | Bottleneck map | Table — chain layer · what's scarce · who controls it · pricing power (H/M/L) · public expressions |
 | T4 | Timing | Adoption stage; catalyst calendar (date · event · confirms/kills); priced-in read (drawdown from highs, multiple vs 5-yr range) |
