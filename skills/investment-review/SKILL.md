@@ -89,6 +89,17 @@ Fire when the first message contains "this is an investment review"
 7. Confidence labels: Verified / Interpretive / Estimated / Inferred.
 8. Footer: "Analysis against Charles's own framework — not personalized
    financial advice. Broker screen governs prices; CPA governs tax."
+9. Quick action block. Every output that names stocks to buy, hold, sell or
+   watch opens with it, right under the title and before the analysis. Per
+   name: latest price with its date · buy under · sell half near · sell all
+   if · one plain-words line on what sets each number (P/E against its own
+   history, a moving average, a deal price, a chart level) · trend against a
+   long moving average · when to check again. Watch names carry the buy
+   trigger and expiry instead of sell prices. A price with no sourced basis
+   is written "not set", never guessed. Charles returns to a report weeks or
+   months later and acts from this block alone (his words, 2026-12-23,
+   Project State `invest`: "Every investment report opens with a Quick action
+   block").
 
 ## Progress tracking
 None. This skill finishes in one run and leaves nothing open.
