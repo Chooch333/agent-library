@@ -1,6 +1,6 @@
 ---
 name: investment-review
-version: 0.1.2
+version: 0.2.0
 status: active
 triggers:
   - "this is an investment review"
