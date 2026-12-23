@@ -112,6 +112,7 @@ None. This skill finishes in one run and leaves nothing open.
 - Theme reviews drifting into candidate lists with no rubric.
 
 ## Changelog
+- **0.2.0** (2026-12-23): standing rule 9, the Quick action block at the top of every output; templates T1 and S1 point to it. Charles's direct instruction, 2026-12-23.
 - **0.1.2** (2026-12-22): outside the Invest Project, anything about his book is marked Gated, never guessed (a to-do open since November 23). Stack assessment, Charles's yes 2026-12-22 (CB-998).
 - **0.1.1** (2026-10-23) — Progress tracking section ("None" form). Per BB-2026-10-21-next-steps-panel.
 - **0.1.0** (2026-09-11) — Initial draft per BB-2026-09-11-investment-review-role.
