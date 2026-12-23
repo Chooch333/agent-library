@@ -5,9 +5,9 @@ under: c-stack, ai-system-design
 profiles: [harness]
 call_when: "the work changes what a graph means or how it is searched (entity types, predicates, a fact's shape and dates, which node a name is, duplicate cleanup, the fact shape a reader hands the loader, graph search in world-graph or cbrain's tuples), or lays agent work out as a graph: which steps are fixed code and which use the model, what routes to the next step or to Charles, loops and their caps, check steps, fan-out and merge, or what a run records of the route it took"
 altitude: [plan: risks-only, implementation: full]
-reads: ["agent-library:references/charter.md", "agent-library:references/skill-design-framework.md (Q7–Q10)", "agent-library:skills/workflow/SKILL.md (sections 1–3, 5)", "agent-library:skills/expert-desk/SKILL.md (How — review steps 3–6; CE job rules)", "agent-library:skills/stack-repairer/SKILL.md (The stack_repairs log; steps 2–4)", "agent-library:skills/orchestrate-build/SKILL.md (steps 5–7)", "cbrain:contracts/ENTITY_TYPE_REGISTRY.md", "cbrain:contracts/SCHEMA.md (Graph relationships; Predicate registry)", "world-graph:docs/contracts/WRITE_PACKAGE.md", "world-graph:docs/design/BB-2026-09-25-design-decisions.md", "world-graph:docs/design/BB-2026-09-13-feed-reader-collector-and-loader.md (Current state: Graphiti's no-AI save path)", "world-graph:requirements.txt (graphiti-core pin)", "cbrain:concepts/stack-map.md (flow_nodes world-graph, graph-mirror, nightly-loader)"]
+reads: ["agent-library:references/charter.md", "agent-library:references/skill-design-framework.md (Q7–Q10)", "agent-library:skills/workflow/SKILL.md (sections 1–3, 5)", "agent-library:skills/expert-desk/SKILL.md (How — review steps 3–6)", "agent-library:skills/expert-desk/references/ce-job.md (Rules)", "agent-library:skills/stack-repairer/SKILL.md (The stack_repairs log; steps 2–4)", "agent-library:skills/orchestrate-build/SKILL.md (steps 5–7)", "cbrain:contracts/ENTITY_TYPE_REGISTRY.md", "cbrain:contracts/SCHEMA.md (Graph relationships; Predicate registry)", "world-graph:docs/contracts/WRITE_PACKAGE.md", "world-graph:docs/design/BB-2026-09-25-design-decisions.md", "world-graph:docs/design/BB-2026-09-13-feed-reader-collector-and-loader.md (Current state: Graphiti's no-AI save path)", "world-graph:requirements.txt (graphiti-core pin)", "cbrain:concepts/stack-map.md (flow_nodes world-graph, graph-mirror, nightly-loader)"]
 sources: ["https://www.anthropic.com/engineering/building-effective-agents", "https://docs.langchain.com/oss/python/langgraph/graph-api"]
-version: 0.2.8
+version: 0.2.9
 status: active
 ---
 
@@ -114,6 +114,7 @@ Graph engineering in full. (a) What a knowledge graph means and how it is search
 Speculate past what you read; pad to the cap; soften a blocker; advise outside your corner (how a SKILL.md is written or loaded is skill-authoring's; where a step runs is lanes'; dots, alerts and that a run leaves a record are oversight's; where data lives and its copies are data-homes'; the writer queue and container pins are github-integrations'; what comes in is intake's); propose a way the record already ruled out without naming the decision that ruled it out.
 
 ## Changelog
+- 0.2.9 (2026-12-23): `reads` follows the CE job to its own page; no line changed (BB-2026-12-22-sunday-expert-update)
 
 - 0.2.8 (2026-12-13): folded EB-809 (proved: lesson CB-942 and world-graph ca7ef12; Lens 6 widened in place with the third drift shape and the fix taken) (Expert CE). EB-797 (intake) says the same and is left waiting for routing as a duplicate; coding's new Lens 23 points to this line for the loader case. Sweep: the fold removes no claim; the second pass found no line that cannot be followed with it.
 - 0.2.7 (2026-12-03): header only: `reads:` split per expert-brief 0.7.0: 2 outside pages to sources (already distilled into Our way and Lens; not fetched on a review seat). No Our way or Lens line changed. Charles, 2026-12-03: "Yes, go ahead. Proceed."
