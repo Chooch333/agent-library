@@ -6,11 +6,11 @@ verdict_note: "runs with no screen and is free; today's Claude Code cloud tasks 
 come_back_when: "a night job must keep working across several wake-ups with its own helper agents and budgets beyond what a Claude Code cloud task holds, and a lasting machine exists to host its background service (b20); then a test run on one fixed task with /refine on and off, with a stand-in model unless a model figure gets a yes"
 blocks: [3, 6, 11, 16, 17, 20]
 brief: prime-agent
-report: ""
-reviewed: 2026-12-22
+report: self-improving-long-run-agent-prime-agent
+reviewed: 2026-12-23
 draft: false
 gives: [an unattended agent that survives a closed terminal, child agents started from code, scheduled and heartbeat wake-ups, goals that persist across turns, budgeted autonomous runs with quality gates, kept lessons from /refine with roll-back snapshots, scripted one-shot runs]
-needs_beside: ["a model (Prime Inference, an API key, or a Claude Pro/Max, Copilot or xAI login)", a disposable machine or container to hold it in, a lasting run place for its background service, an outside check of results]
+needs_beside: ["a model (Prime Inference, an API key, or a Copilot or xAI login; it also offers a Claude Pro/Max login, but Anthropic's terms do not permit that in other developers' programs)", a disposable machine or container to hold it in, a lasting run place for its background service, an outside check of results]
 waits_on: [b20, "a job that needs multi-day unattended runs beyond Claude Code cloud tasks", "model access outside the Claude subscription"]
 stack_parts: [overnight-runner, night-builds, build-chats, checker, agent-library, inspector-repairer, project-state, project-state-mcp, github-mcp, s04, s10, s11, b03, b06, b11, b16, b17, b20]
 reusable_idea: "Let an agent keep its own lessons only as small, evidence-backed edits to extra instructions and memories, never to its base instructions, with a snapshot before each edit so any lesson can be rolled back"
@@ -18,4 +18,5 @@ could_unlock: "Afterward you could let the weekly expert and skill folds change 
 inferred: [verdict, verdict_note, come_back_when, blocks, gives, needs_beside, waits_on, stack_parts, reusable_idea, could_unlock]
 ---
 ## Verdict history
+- 2026-12-23 · Shelf (the per-lesson undo is worth copying, with a check for newer edits; the program waits) · Tested: undoing our 40 newest expert-update commits (8 reversed cleanly, 54 of 60 added lines can go back one at a time), and small copies of Prime Agent's undo and skill-loading rules (an older undo erases a newer edit; 5 of our 57 skills load as written); the program itself was not run, as it is not on npm or PyPI (self-improving-long-run-agent-prime-agent report)
 - 2026-12-22 · Shelf · Discovery, unattended (prime-agent)
