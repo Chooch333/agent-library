@@ -1,7 +1,7 @@
 ---
 name: game-maker
 description: 'Use when Charles (or a kid with him) says "New game: …" or "New character: <drawing>" in a Claude chat: one-shot a whole 3D web game on the family-arcade kit as an artifact, design its arcade cabinet, turn a drawing into a 3D game character (Character maker, Opus only), drop a character in as a player''s avatar or a game''s hero ("Drop in: …"), run the play and review gates, and on "Launch" first ask whose arcade (Dad''s, Graham''s, Louis'' or Elliott''s) and commit nothing until answered, then send game + cabinet to the family arcade site, placed only in the named arcade(s), with a robot live check; "Remove: <game> from <player>''s arcade" takes a game out of one arcade.'
-version: 0.8.1
+version: 0.8.2
 status: active
 triggers: ["New game: …", "New character: <drawing>", "Drop in: <character> → <player>'s avatar | <game> hero | saved | hide", "Launch (after a game-maker game is on screen)", "Remove: <game> from <player>'s arcade"]
 owner: Charles
@@ -151,7 +151,8 @@ Evidence and every run compared (A–F): R&D report "Likeness Heat Map"
 `lab/claude-image-to-3d/heatmap-runs/run-e/` (character.js, log.md).
 
 ### 9.1 Before starting
-- **Opus only.** The Character maker runs on Claude Opus 5.5 (Charles, 2026-10-25). If this chat runs another
+- **Opus only.** The Character maker runs on the newest Claude Opus, 5.6 today (Opus only: Charles, 2026-10-25;
+  newest model for all work: Charles, 2026-12-22, CB-999). If this chat runs another
   model, hand the job to an Opus worker with this section as its brief, or ask Charles to switch the chat to
   Opus. Never run it on Fable.
 - **Needs a code workspace** (Node 22+, Python 3.10+). If the chat has none, say so plainly and stop.
@@ -370,6 +371,7 @@ Follows `references/thread-checkin.md` (naming convention and when to check in).
   thread_key "game-maker:remove-<game slug>")
 
 ## Changelog
+- **0.8.2** (2026-12-23): the Character maker names the newest Opus instead of 5.5 (Charles, 2026-12-22, decision CB-999: "move all work to new models"). Night landing check.
 - **0.8.1** (2026-12-22): the turned-drawing option was tried and rejected; the page said it never had been. Stack assessment, Charles's yes 2026-12-22 (CB-998).
 - 0.8.0 (2026-12-20) — Step 1 also reads `references/quality-playbook.md` (new): 25 short rules on graphics route, smoothness on family devices, Roblox and engine choice, and what the boys reject, each citing its Gaming Lab note or lesson. This skill wins where they differ. From the Gaming Lab harvest of Elliott's Roblox chats (Dec 19-20). Seated skill-authoring and three-js (Expert Desk mode B); their fixes applied (one-shot kept for arcade games, Meshy still needs Charles's say-so, Roblox scoped out of the arcade flow, weight budget and bloom guards added).
 - 0.7.1 (2026-12-08) — A game's card closes once the game is built and playable; Launch is the boys' call in Gaming Lab, never a card waiting on Charles (Progress tracking, per `references/thread-checkin.md` 0.6.0). Charles, 2026-12-08: "Remove finished games from the list. That should be standard. That is not what that list is for. Lab reviews should also not be on that list." Decision TH-715.
