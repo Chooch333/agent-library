@@ -18,4 +18,5 @@ could_unlock: "Afterward you could let a night build finish its own clean-up: a 
 inferred: [verdict, verdict_note, come_back_when, blocks, gives, needs_beside, waits_on, stack_parts, reusable_idea, could_unlock]
 ---
 ## Verdict history
+- 2026-12-24 · Shelf (the sorting script still misses two losses; the live half has not run) · Tested: on files only, a safe-list script stopped 35 of 37 planted losses, none of 19 harmless changes and 2 of 12 safe past files; Squawk's drop rules stopped 3 of 37, a word search 18; when the script itself failed it exited 1, which Claude Code lets through by default (unattended-changes-destructive-change-gate report)
 - 2026-12-24 · Shelf · Discovery, unattended (destructive-change-gate)
