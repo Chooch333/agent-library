@@ -216,6 +216,7 @@ The same workflow fails three times in a row with the same `KeyError` in one fil
 
 ## Changelog
 
+- **0.6.12** (2026-12-24): the Expert CE light now judges the whole Sunday run, so its rule is read from the map, not copied here, and step 1's Sunday read stays only for a missing finish or catch-up note. New bullet for the Rulings landed dot. Build BB-2026-12-22-truthful-lights.
 - **0.6.11** (2026-12-23): Expert CE bullet: a fold that stopped or never finished is logged too, with its reason; "two Sundays running" is judged against the `watching` row from the Sunday before, so one Sunday read on two days is not two. Night revision of BB-2026-12-22-sunday-expert-update; seat oversight.
 - **0.6.10** (2026-12-23): Expert CE bullet: the copied run description is now a pointer to `skills/expert-desk/references/ce-job.md`; a stop is read from the notes (fewer picked receipts than picked, no finish note, no catch-up note), `watching` the first Sunday and a short brief the second, never a card. Step 1 reads those notes once after each Sunday even when the light is green, because one receipt turns it green. A stop used to be read as a start note with no receipt, which the 2026-12-20 stop did not leave. Build BB-2026-12-22-sunday-expert-update.
 - **0.6.9** (2026-12-22): the R&D lab light's rules are read from the map, never copied here (EB-741, EB-922); the search rebuild is not re-run when its own page cap stopped it (EB-878); leftover clock times are gone. Stack assessment, Charles's yes 2026-12-22 (CB-998).
