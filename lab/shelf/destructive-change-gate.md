@@ -6,7 +6,7 @@ verdict_note: "technique; today's stop is a written rule plus the database conne
 come_back_when: "test run: a script sorts past and planted database changes into pass and stop with no planted deletion missed; then one live night session shows a session-level hook refusing a planted deletion through the connector, an ordinary change passing, and what the connector's own confirmation does when nobody answers"
 blocks: [4, 19]
 brief: destructive-change-gate
-report:
+report: unattended-changes-destructive-change-gate
 reviewed: 2026-12-24
 draft: false
 gives: [a pass or stop answer on each change, a stop message naming what would be lost, a protected list of data stores]
