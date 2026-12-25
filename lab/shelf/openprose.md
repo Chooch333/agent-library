@@ -6,7 +6,7 @@ verdict_note: "the idea of a result a separate checker can confirm is worth test
 come_back_when: "test run: one repeated job written as today's step list, a one-page plain contract and an OpenProse contract, same inputs, each result scored by a fresh checker"
 blocks: [2, 6, 16, 17]
 brief: openprose
-report:
+report: checkable-agent-contracts-openprose
 reviewed: 2026-12-25
 draft: false
 gives: [a job written as a checkable result, a list of the skills and tools a job needs, contracts that depend on each other, a folder of evidence per run]
@@ -18,4 +18,5 @@ could_unlock: "Afterward you could ask for a repeated night job by its result in
 inferred: [verdict, verdict_note, come_back_when, blocks, gives, needs_beside, waits_on, stack_parts, reusable_idea, could_unlock]
 ---
 ## Verdict history
+- 2026-12-25 · Shelf (the written result needs an outside check; no real agent tried) · Tested: Reactor 0.3.3 with a scripted stand-in and no AI model, 3 of 3 bad results accepted on the agent's word, while its own check called directly refused both bad files; three-way test not run (checkable-agent-contracts-openprose report)
 - 2026-12-25 · Shelf · Discovery, unattended (openprose)
