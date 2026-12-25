@@ -98,6 +98,7 @@ Not Never: it is free, Apache-2.0 licensed, and runs from the command line with 
 ## Risks and cover
 
 - **Model spend outside the subscription.** Cover: test with a mock model first; any real model use waits on a yes to a monthly figure, with an AI Gateway budget cap. *Published / Assumed.*
+- **No default limit on steps in one turn** since version 1.26.0 (checked 2026-12-25), so one runaway turn on a paid model costs more. Cover: set a step cap and a budget cap before any paid model. *Published / Assumed.*
 - **Writes run without approval unless told.** "eve runs a tool call without approval unless you set a policy." Cover: mark every send, delete or publish tool as needing approval. *Published.*
 - **Self-modification** (the agent proposing changes to its own code). Cover: leave it off, or allow draft pull requests only. *Published / Assumed.*
 - **Silent channel failures.** A wrong trigger path means messages never arrive and nothing errors. Cover: a stack-inspector check that pings the agent's channel. *Published / Assumed.*
