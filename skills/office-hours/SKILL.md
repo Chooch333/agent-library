@@ -303,6 +303,8 @@ Follows `references/thread-checkin.md` (naming convention and when to check in).
 
 ## Changelog
 
+- **0.4.4** (2026-12-26): Phase 1 reads the ideas Charles shared from his phone (Project State notes tagged `idea`) and offers them; a used or turned-down one is tagged `idea-used`. BB-2026-12-22-share-anything (CB-998).
+
 - **0.4.3** (2026-12-22): market research uses the built-in web search; TinyFish's paid research was named with no money stop. Stack assessment, Charles's yes 2026-12-22 (CB-998).
 - **0.4.2** (2026-10-22) — Progress tracking per thread-checkin 0.3.1: the build is this card's own name (the idea plus the run), not a shared group; Charles sets the project.
 - **0.4.1** (2026-10-22) — Progress tracking per thread-checkin 0.3.0: the build is the idea itself (shared with a later CEO Reviewer run); plain_name names the office hours run.
