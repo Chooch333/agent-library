@@ -1,10 +1,10 @@
 ---
 name: claim-vetter
-version: 0.1.0
+version: 0.1.1
 status: active
 triggers: ["Claim Vetter step of a Post Reader run"]
 owner: Charles
-updated: 2026-12-14
+updated: 2026-12-26
 source: Charles, 2026-12-14 (decision RR-004)
 requires: [references/charter.md]
 wiring:
@@ -64,7 +64,8 @@ Input: one yt-relay post entry with vet "waiting" and its Post Reader
 fetch (post text, author, date, linked pages, pre_read).
 
 1. Upsert rr_posts on post_key (the post file's name without .json):
-   platform, url, shared_url, author_name, author_handle, posted_at,
+   platform (write "other" for a GitHub repo; the table refuses
+   "github"), url, shared_url, author_name, author_handle, posted_at,
    post_text, media, steer (the entry's guidance), article_id,
    shared_at (requested_at), status "waiting", attempts +1.
 2. Claims. List up to 6 checkable claims, most important first: who
@@ -127,4 +128,5 @@ in hand.
 Plain English in every text field. Charles is not technical.
 
 ## Changelog
+- 0.1.1 (2026-12-26) — A GitHub repo is stored with platform "other", because rr_posts refuses "github". Intake seat's after-build review of BB-2026-12-22-share-anything.
 - 0.1.0 (2026-12-14) — First version. Charles, 2026-12-14, asked for posts he sends from his phone to be checked against a first-hand report or the place a statistic was first reported, stored, and fed to the Redde Rationem site later (decision RR-004). Storage: cbrain Supabase rr_* tables (migration rr_claims_v1).
