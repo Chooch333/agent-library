@@ -1,5 +1,5 @@
 # The Dean — mandate
-slug: dean · version: 0.3.0 · status: active · owner: Charles · updated: 2026-12-22
+slug: dean · version: 0.3.1 · status: active · owner: Charles · updated: 2026-12-26
 
 ## Authority
 | May, alone | Only on Charles's ask | Never |
