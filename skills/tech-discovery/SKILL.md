@@ -161,6 +161,7 @@ A tool that does what a part already does: not Never. Shelf, "maybe, when <the p
 
 ## Changelog
 
+- **0.10.2** (2026-12-26): a GitHub repo Charles shares from his phone is a shared post too; it is read from its README and releases and its code is never run. BB-2026-12-22-share-anything (CB-998).
 - **0.10.1** (2026-12-22): reads the lab shelf by name and opens only the matching rows, not all of them. Stack assessment, Charles's yes 2026-12-22 (CB-998).
 - **0.10.0** (2026-12-08) — With-you mode files the brief when it is done, never held for Charles's approval: a use-case answer he has not given is labelled Inferred, the brief is filed `draft: false`, and the card closes on filing, so a lab review never waits on him on the Next steps list (What, brief marks, Filing, Progress tracking, Example 1; `references/thread-checkin.md` 0.6.0). Charles, 2026-12-08: "Remove finished games from the list. That should be standard. That is not what that list is for. Lab reviews should also not be on that list." Decision TH-715. Applied as his stated words; no seat.
 
