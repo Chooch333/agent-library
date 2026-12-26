@@ -283,6 +283,7 @@ Plain English in the Project State note. Charles is not
 technical. One technical clause per point, max.
 
 ## Changelog
+- **1.6.6** (2026-12-26): step 3a says shared posts include GitHub repos. BB-2026-12-22-share-anything (CB-998).
 - **1.6.5** (2026-12-22): run time and place corrected; the time is kept only on the live task. Stack assessment, Charles's yes 2026-12-22 (CB-998).
 - **v1.6.4** (2026-12-07) -- Step 3c: a reused entity stays out of
   `entities[]`; its facts name its `uuid` directly, and `entities[]`
