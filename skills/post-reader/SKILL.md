@@ -1,6 +1,6 @@
 ---
 name: post-reader
-version: 0.6.0
+version: 0.6.1
 status: active
 triggers: ["Post Reader run"]
 owner: Charles
@@ -48,10 +48,10 @@ Read `references/charter.md` before the first step.
 
 1. LIST yt-relay posts/*.json with status "pending", oldest
    requested_at first. Cap 10 per run. None is a legal, boring run —
-   go to step 4. Read yt-relay posts/README.md: the field reference, and
+   go to step 2h. Read yt-relay posts/README.md: the field reference, and
    "First words (the one list)", the only place the first words are kept.
    If that table can't be read, leave every post pending, say so in the
-   run note and go to step 3b.
+   run note and go to step 2h.
 2. For each post ("post" means a shared repo too):
    0. First word, before anything is opened or written. Match the steer's
       first word against the table by its matching rule, and keep the row
@@ -73,7 +73,10 @@ Read `references/charter.md` before the first step.
       `published_date` or article:published_time. A sign-in wall,
       "post unavailable", or only site chrome is not usable: bump
       attempts, keep pending, and mark failed with failure_reason after
-      the 3rd unusable try. Never guess past an unreadable post.
+      the 3rd unusable try. On that 3rd try, if the post's step 0 row
+      names a note, file it first (f.1, saying the link could not be
+      read), then mark failed; if the note can't be filed, leave the
+      post pending and attempts at 2. Never guess past an unreadable post.
       A repo (platform "github"): fetch the canonical url and
       <url>/releases, with fetch_content only. Usable means the README's
       own text was read; no releases is fine. The author is the owner. The
@@ -134,7 +137,7 @@ Read `references/charter.md` before the first step.
          notes" gives, source "post-reader"); then set `vet`, `rd` and
          `rd_reason` to the row's values. First look for a note already
          filed for this post (find_by_tags on the row's project and tags,
-         its text naming the post file) and don't file a second. If the
+         match_mode all, limit 200, its text naming the post file) and don't file a second. If the
          note can't be filed, leave the post pending for the next run, do
          not count it as an attempt, and say so in the run note. A post
          marked failed after its 3rd unusable read still gets its row's
@@ -205,7 +208,9 @@ Read `references/charter.md` before the first step.
    was vetted, "K vetted (V verified, M misleading, F false, U
    unsupported or unverifiable)", and when a first word sent any
    elsewhere, "J sent to another pile by your first word" (how many to
-   each pile, no titles). Then counts and the paths written.
+   each pile, no titles). For a post whose row saves no article, give
+   the count only: no path, link or steer wording, here or in a commit
+   message. Then counts and the paths written.
 
 ## Progress tracking
 None. This skill finishes in one run and opens no card.
@@ -220,6 +225,7 @@ State connectors.
 Plain English in the note and the pre-read. Charles is not technical.
 
 ## Changelog
+- 0.6.1 (2026-12-26) — An unreadable post's note is filed before it is marked failed; a day with no new posts, or an unreadable first-word table, still runs 2h, 3b and 3c; the run note gives only a count for a post that saves no article, and the duplicate check matches all tags, up to 200. Intake seat's after-build review of BB-2026-12-22-share-anything.
 - 0.6.0 (2026-12-26) — GitHub repos and first words. New step 2.0 reads the first word of the steer against the one table in yt-relay posts/README.md before anything is opened or written, and step 2f.1 does what the row says, so the words are no longer copied here (0.5.0's own first word included). A row that saves no article never reaches world-graph or cbrain. A shared repo is read from its public README and releases with fetch_content, never the GitHub connector. The note is filed before the post is marked, and never twice. BB-2026-12-22-share-anything (CB-998 approved it; TH-692, RR-004); intake seat's path, report CB-1058.
 - **0.5.1** (2026-12-22): a refused page is retried for fourteen days, as the code does, not three nights. Stack assessment, Charles's yes 2026-12-22 (CB-998).
 - 0.5.0 (2026-12-14) — "Vet" steer: a steer whose first word is "Vet" sets `vet: "waiting"` and `rd: "dropped"` (`rd_reason: "sent to vetting"`), so the post waits for fact checking by skills/claim-vetter instead of a tech first look. New step 2h runs skills/claim-vetter on waiting posts each morning (Charles approved, 2026-12-14: "Turn both on"), and the run note counts verdicts. Charles, 2026-12-14: "I want claude to take the posts I send in via my phone (sim to what I do for tech info) and find a first hand report validating it or find where statistics were first reported" (decision RR-004). Applied as his stated words; no seat.
