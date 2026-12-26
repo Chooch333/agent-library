@@ -100,6 +100,7 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.1.15 (2026-12-26): Our way 11 adds that an investing link is never opened (CB-1060) and an unreadable post still gets its pile's note (CB-1061); Our way 17 no longer says only AI and tech are saved. Change review by roster-builder (EB-1045), its fixes applied by the night session.
 - 0.1.14 (2026-12-26): Our way 11 takes in GitHub repo links and the first-word table (post and repo piles beyond tech; investing never saved as an article). Edit by the build BB-2026-12-22-share-anything (CB-998), from this seat's own report CB-1058.
 - 0.1.13 (2026-12-22): Our way 1 says the email move is decided and not built; Our way 11 rewritten to every share gets a look (EB-888, proved: TH-692) and "Vet" (EB-889, proved: RR-004); Lens 18 updated, Build 92 ran. Folded EB-392, EB-797, EB-920. Stack assessment, Charles's yes 2026-12-22 (CB-998).
 - 0.1.12 (2026-12-13): folded EB-796 (proved: lesson CB-926; Lens 6 widened in place with its first half only: draining shows only when the waiting count and the oldest date both move; the merged-queue age-alarm half is oversight's, its Lens 5) (Expert CE). EB-797 left waiting: it repeats graph-engineering's Lens 6, folded there this run from EB-809, and is to be routed as a duplicate, not folded here. EB-392 left waiting: it carries two expert tags (change review EB-858). Sweep: the fold removes no claim; the second pass found no line that cannot be followed with it.
