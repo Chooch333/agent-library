@@ -77,7 +77,8 @@ Read `references/charter.md` before the first step.
       A repo (platform "github"): fetch the canonical url and
       <url>/releases, with fetch_content only. Usable means the README's
       own text was read; no releases is fine. The author is the owner. The
-      date is the newest release's, or requested_at when there is none. A
+      date is the newest release's (GitHub leaves the year off a date in
+      the current year), or requested_at when there is none. A
       404 page, a sign-in page or a file list with no README is not
       usable, and counts the same way.
    c. Links: from the post's own text only (not replies, not
