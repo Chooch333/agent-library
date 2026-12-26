@@ -80,8 +80,9 @@ Ids: never type a uuid; make them with the Bash call in 3c.
       stated focus -- for that feed when it came from a feed, for this
       one post when `kind` is `post`. A post marked `media: video` was
       read from its caption only; never state what the video shows
-      beyond that. (Posts are X and Instagram posts Charles shared from
-      his phone, saved here by the Post Reader, `skills/post-reader`.)
+      beyond that. (Posts are X posts, Instagram posts and GitHub repos
+      Charles shared from his phone, saved here by the Post Reader,
+      `skills/post-reader`; a repo is its README and release notes.)
       **Release roll-ups (v1.6.0).** When the frontmatter has `kind:
       rollup`, the nightly Action has already dropped internal
       housekeeping lines. Keep only changes that touch Charles's stack
