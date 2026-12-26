@@ -54,6 +54,8 @@ This is the most upstream skill in the planning chain: Office Hours → CEO Revi
 
 Understand what the user is trying to build. Read relevant files if any are referenced. Ask one or two clarifying questions if the request is vague — but only the questions whose answers aren't already implied.
 
+**Ideas he shared from his phone.** Run Project State `find_by_tags` with tags `["idea"]`, `all_projects: true`, entity_types `["note"]`, limit 200. Keep the rows tagged exactly `idea` and not `idea-used`. He came without an idea ("what should I build", "brainstorm this"): offer the newest five, one plain line each with the day he shared it, and ask which to take. He came with one: name a saved idea only if it bears on his, else say in one line how many are saved. When he takes one up or turns it down, add the tag `idea-used` to that note (`add_tags`) so it isn't offered again. None found, or no Project State in this chat: go on without a word. (The Post Reader files these notes; the word that sends a share here is in yt-relay `posts/README.md`, First words.)
+
 ### Phase 2: Mode selection
 
 Ask explicitly:
