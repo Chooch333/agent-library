@@ -1,6 +1,6 @@
 ---
 name: post-reader
-version: 0.6.1
+version: 0.6.2
 status: active
 triggers: ["Post Reader run"]
 owner: Charles
