@@ -1,10 +1,10 @@
 ---
 name: post-reader
-version: 0.5.1
+version: 0.6.0
 status: active
 triggers: ["Post Reader run"]
 owner: Charles
-updated: 2026-12-22
+updated: 2026-12-26
 source: BB-2026-10-28-social-post-share (Build 60)
 requires: [references/charter.md, references/project-state.md]
 wiring:
@@ -21,21 +21,25 @@ wiring:
 # Post Reader
 
 ## What
-Once a day, as step 1 of the "World Graph Reader" task, read X and
-Instagram posts Charles shared from his phone (yt-relay posts/*.json,
-status pending), save each one as an article the Collector already
-knows how to read, and mark each post that shows off a tech as waiting
-for its first look (the night run's First look step takes it from
-there; no chat from Charles). Runs on Charles's Claude plan. Reads pages
+Once a day, as step 1 of the "World Graph Reader" task, read the X
+posts, Instagram posts and GitHub repos Charles shared from his phone
+(yt-relay posts/*.json, status pending), send each one where the first
+word of his steer says (the table in yt-relay posts/README.md), save it
+as an article the Collector already knows how to read unless that table
+says not to, and mark the rest as waiting for a first look (the night
+run's First look step takes it from there; no chat from Charles). Runs on Charles's Claude plan. Reads pages
 with TinyFish fetch_content only (free per page) — never TinyFish
 Agent, Browser or Research (metered), never the API key.
 
 ## Job boundary
 - Writes only: yt-relay posts/<key>.json (status and the fields below),
   world-graph data/articles/<article_id>.md and data/queue/<article_id>.json,
-  one Project State note. No Next steps card.
+  one Project State run note, and the note a first-word row names. No
+  Next steps card.
 - Never extracts facts (the Collector does), never writes to the graph,
   never touches queue/ (YouTube) or channels.json.
+- Never opens a shared repo through the GitHub connector, only its public
+  page: the connector can open private repos, and lab briefs are public.
 - Never writes a steer into agent-library (public). yt-relay and
   world-graph are private; the steer may live there.
 
@@ -44,8 +48,21 @@ Read `references/charter.md` before the first step.
 
 1. LIST yt-relay posts/*.json with status "pending", oldest
    requested_at first. Cap 10 per run. None is a legal, boring run —
-   go to step 4. (Field reference: yt-relay posts/README.md.)
-2. For each post:
+   go to step 4. Read yt-relay posts/README.md: the field reference, and
+   "First words (the one list)", the only place the first words are kept.
+   If that table can't be read, leave every post pending, say so in the
+   run note and go to step 3b.
+2. For each post ("post" means a shared repo too):
+   0. First word, before anything is opened or written. Match the steer's
+      first word against the table by its matching rule, and keep the row
+      for this post: it says which note to file, `rd` and `rd_reason`,
+      and whether an article is saved. A row that says no article: do not
+      fetch the link, skip a to f, file the row's note as step f.1 says,
+      then set the post's `rd` and `rd_reason` and flip it to "done" with
+      done_at only (no article_id, title, media or pre_read), commit and
+      read back. Write no data/articles/ or data/queue/ file for it, not
+      even with status "saved": the nightly export copies saved articles
+      into cbrain (EB-358).
    a. Fetch the canonical url with TinyFish fetch_content (format
       markdown, image_links true, page_metadata true, links true,
       per_url_timeout_ms 60000).
@@ -57,39 +74,51 @@ Read `references/charter.md` before the first step.
       "post unavailable", or only site chrome is not usable: bump
       attempts, keep pending, and mark failed with failure_reason after
       the 3rd unusable try. Never guess past an unreadable post.
+      A repo (platform "github"): fetch the canonical url and
+      <url>/releases, with fetch_content only. Usable means the README's
+      own text was read; no releases is fine. The author is the owner. The
+      date is the newest release's, or requested_at when there is none. A
+      404 page, a sign-in page or a file list with no README is not
+      usable, and counts the same way.
    c. Links: from the post's own text only (not replies, not
       "more posts", not comments), fetch up to 3 linked pages that are
       not x.com, twitter.com, instagram.com or sign-in pages. X shows
       links as t.co short links in the metadata and as the real address
       in the post text (e.g. sael.net/light-bucket) — fetch the real
       address. Keep each page's title, url and main text (cut each at
-      3,000 words).
+      3,000 words). A repo: only its home page or docs, as named in the
+      README, up to 3; never badges or other github.com pages.
    d. media: "video" when the page shows a video or reel preview
       (amplify_video_thumb in an image link, og:video, "reel" in the
       canonical link or "Instagram reel" in the twitter title), "image"
-      for photos, "none" otherwise.
+      for photos, "none" otherwise. A repo is "none".
    e. article_id = first 12 hex characters of SHA-256 of the canonical
       url (same rule as world-graph pipeline/article_store.py
       compute_article_id). If data/queue/<article_id>.json already
       exists, skip writing (never overwrite) and go to f.
       Write data/articles/<article_id>.md with YAML frontmatter:
-      article_id, source ("X post" or "Instagram post"), title
+      article_id, source ("X post", "Instagram post" or "GitHub repo"), title
       ("<author> on X: <first 80 characters of the text>" or
-      "<author> on Instagram: <first 80 characters of the caption>"),
+      "<author> on Instagram: <first 80 characters of the caption>" or
+      "<owner>/<repo> on GitHub: <first 80 characters of its one-line
+      description>"),
       url (canonical), published, fetched_at, word_count, text_source
       "post_fetch", kind "post", platform, media, and guidance when the
       post entry has one. Body: the post text; then, for a video, one
       line: "This post has a video. Only its caption and preview image
       were read, not what is said or shown in it."; then one section per
-      linked page ("Linked page: <title> (<url>)" + its text).
+      linked page ("Linked page: <title> (<url>)" + its text). A repo's
+      body: the README text, then "Releases" with the newest five
+      releases' notes, cut at 3,000 words.
       Then write data/queue/<article_id>.json in feed_queue.py's
       write_pending shape (keys sorted, 2-space indent): article_id,
-      url, title, source_name (the same "X post" / "Instagram post" —
-      not a followed feed name, so the Stack screen's quiet-feed check
+      url, title, source_name (the same "X post" / "Instagram post" /
+      "GitHub repo" — not a followed feed name, so the Stack screen's quiet-feed check
       never lists it), published, guidance ("" when none), status
       "pending", loaded false, requested_at, done_at null, loaded_at
       null. Read both back.
-   f. Pre-read and first look. Write pre_read on EVERY shared post:
+   f. Pre-read and first look. Write pre_read on every post that
+      reaches this step:
       {shows: 2-3 plain sentences on what the post shows or claims,
       subject: the one tool, product or technique the post shows off
       or sells, or null, tech: [named tools, models, libraries,
@@ -97,13 +126,19 @@ Read `references/charter.md` before the first step.
       From the fetched text only. Hashtag-only names, passing
       ingredients and things already in the stack stay in `tech`, never
       `subject`. Then set `rd`, testing in this order:
-      0. Vet steer (v0.5.0). A steer whose first word is "Vet" (any
-         case, with or without a colon or period after it, e.g. "Vet",
-         "vet: where did this number come from?") sends the post to fact
-         checking: set `vet` "waiting", `rd` "dropped" with rd_reason
-         "sent to vetting". Its review is the vetting in step 2h, not a
-         tech first look. Charles, 2026-12-14 (RR-004).
-      1. Opt-out first. A steer that says he wants no tech review ("no
+      1. First word (v0.6.0). The post's row from step 0, if it has one,
+         wins over everything below, an opt-out included. Do what the row
+         says, in this order: file the note it names (add_note, exactly
+         the tags and project in the row, the content the README's "The
+         notes" gives, source "post-reader"); then set `vet`, `rd` and
+         `rd_reason` to the row's values. First look for a note already
+         filed for this post (find_by_tags on the row's project and tags,
+         its text naming the post file) and don't file a second. If the
+         note can't be filed, leave the post pending for the next run, do
+         not count it as an attempt, and say so in the run note. A post
+         marked failed after its 3rd unusable read still gets its row's
+         note, saying the link could not be read, so the pile hears of it.
+      2. Opt-out. A steer that says he wants no tech review ("no
          tech review", "not tech", "skip R&D", or words to that effect)
          sets rd "dropped" with rd_reason "your note", whatever the
          subject and even if the same steer also asks for R&D. A steer
@@ -111,14 +146,14 @@ Read `references/charter.md` before the first step.
          as an article as above; it never gets a first look. The phrase
          switches off the automatic first look only, not the separate
          hands-on Tech review.
-      2. Otherwise rd "waiting", every shared post, whatever the
+      3. Otherwise rd "waiting", every shared post, whatever the
          subject (null included: the first look finds the tech in the
          article, or drops it with rd_reason "no tech in it"). Charles,
          2026-12-08, "I want everything I sent in from X.com or YouTube or Instagram to go through a review" (TH-692).
       The night run's First look step (skills/night-run) takes waiting
       posts from there.
-   g. Flip the post entry to status "done" with article_id, title,
-      media, done_at. Commit, read back.
+   g. Last, after any note is filed: flip the post entry to
+      status "done" with article_id, title, media, done_at. Commit, read back.
    h. Vetting (v0.5.0). After all posts in this run, fetch
       skills/claim-vetter/SKILL.md from this repo and follow it for
       posts with `vet` "waiting" (this run's and any left from earlier
@@ -167,7 +202,9 @@ Read `references/charter.md` before the first step.
    by your note (2 waiting for a first look); 0 failed." — always
    "N shared posts, M switched off by your note", and when any post
    was vetted, "K vetted (V verified, M misleading, F false, U
-   unsupported or unverifiable)". Then counts and the paths written.
+   unsupported or unverifiable)", and when a first word sent any
+   elsewhere, "J sent to another pile by your first word" (how many to
+   each pile, no titles). Then counts and the paths written.
 
 ## Progress tracking
 None. This skill finishes in one run and opens no card.
@@ -182,6 +219,7 @@ State connectors.
 Plain English in the note and the pre-read. Charles is not technical.
 
 ## Changelog
+- 0.6.0 (2026-12-26) — GitHub repos and first words. New step 2.0 reads the first word of the steer against the one table in yt-relay posts/README.md before anything is opened or written, and step 2f.1 does what the row says, so the words are no longer copied here (0.5.0's own first word included). A row that saves no article never reaches world-graph or cbrain. A shared repo is read from its public README and releases with fetch_content, never the GitHub connector. The note is filed before the post is marked, and never twice. BB-2026-12-22-share-anything (CB-998 approved it; TH-692, RR-004); intake seat's path, report CB-1058.
 - **0.5.1** (2026-12-22): a refused page is retried for fourteen days, as the code does, not three nights. Stack assessment, Charles's yes 2026-12-22 (CB-998).
 - 0.5.0 (2026-12-14) — "Vet" steer: a steer whose first word is "Vet" sets `vet: "waiting"` and `rd: "dropped"` (`rd_reason: "sent to vetting"`), so the post waits for fact checking by skills/claim-vetter instead of a tech first look. New step 2h runs skills/claim-vetter on waiting posts each morning (Charles approved, 2026-12-14: "Turn both on"), and the run note counts verdicts. Charles, 2026-12-14: "I want claude to take the posts I send in via my phone (sim to what I do for tech info) and find a first hand report validating it or find where statistics were first reported" (decision RR-004). Applied as his stated words; no seat.
 - 0.4.0 (2026-12-08) — Every shared post without an opt-out steer gets `rd: "waiting"`, not only posts with a `subject` or an R&D ask; the first look drops one with no tech in it (`rd_reason: "no tech in it"`). Charles, 2026-12-08 voice call: "I want everything I sent in from X.com or YouTube or Instagram to go through a review" (decision TH-692). Applied as his stated words; no seat.
