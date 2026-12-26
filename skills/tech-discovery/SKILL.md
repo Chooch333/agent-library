@@ -1,11 +1,11 @@
 ---
 name: tech-discovery
-version: 0.10.1
+version: 0.10.2
 status: active
 triggers: ["Tech discovery:"]
 dependencies: []
 owner: Charles
-updated: 2026-12-22
+updated: 2026-12-26
 source: "Split out of tech-review 0.2.1 by Charles, 2026-10-14 (R&D lab chat). Steps and brief format are the tech-review 0.1.1 review and tech card, minus the hands-on test."
 requires: [references/project-state.md, references/thread-checkin.md]
 wiring:
