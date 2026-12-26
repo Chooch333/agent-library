@@ -189,14 +189,21 @@ Read `references/charter.md` before the first step.
    world-graph data/feed_holds.json. For up to 10 held items, oldest
    `first_held` first (the ones nearest their age limit):
    a. Skip one whose data/queue/<article_id>.json already exists.
-   b. Fetch its url with TinyFish fetch_content. Under 100 words, or only
-      site chrome: leave it; the nightly run keeps retrying and marks it
-      failed after fourteen days (world-graph `pipeline/feed_health.py`).
+   b. Find the hold's `source` by name in world-graph feeds.json. Fetch the
+      url with TinyFish fetch_content. When that source has `cut_at`, keep
+      only the page above the heading with exactly that text: other entries
+      follow it. That heading missing, or there twice: leave the item, never
+      save the whole page. Then under the source's `min_words` (100 when it
+      sets none), or only site chrome: leave it. The nightly run keeps
+      retrying what you leave and marks it failed when its hold runs out
+      (world-graph `pipeline/feed_health.py`).
    c. Write data/articles/<article_id>.md (article_id from the hold;
       frontmatter article_id, source, title, url, published, fetched_at,
-      word_count, text_source "tinyfish_fetch") and
-      data/queue/<article_id>.json in write_pending shape, status
-      "pending". Read both back. Never edit data/feed_holds.json: the next
+      word_count, text_source "tinyfish_fetch", and the source's `guidance`
+      when it has one) and data/queue/<article_id>.json in write_pending
+      shape, status "pending", with the same `guidance`. For a `cut_at`
+      source, `published` is the date the page shows above the title, else
+      the hold's. Read both back. Never edit data/feed_holds.json: the next
       nightly run sees the queue entry, marks the url seen and ends the
       hold.
 4. No card and no email, ever. (The R&D inbox card is gone since
