@@ -20,8 +20,8 @@ wiring:
   runs: with-you
   starts: "\"office hours\""
   runs_in: claude-chat
-  reads: []
-  writes: [design-doc, vetting-report]
+  reads: [project-state]
+  writes: [design-doc, vetting-report, project-state]
   stack: []
   origin: imported
   label: Office hours
