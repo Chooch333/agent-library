@@ -1,6 +1,6 @@
 ---
 name: post-reader
-version: 0.6.2
+version: 0.6.3
 status: active
 triggers: ["Post Reader run"]
 owner: Charles
@@ -188,7 +188,9 @@ Read `references/charter.md` before the first step.
    refuses GitHub's machines (HTTP 403), but fetch_content reads it. Read
    world-graph data/feed_holds.json. For up to 10 held items, oldest
    `first_held` first (the ones nearest their age limit):
-   a. Skip one whose data/queue/<article_id>.json already exists.
+   a. Skip one whose data/queue/<article_id>.json already exists, or whose
+      reason is extraction_cut_mark_missing (its heading setting needs a
+      fix). Neither counts toward the 10.
    b. Find the hold's `source` by name in world-graph feeds.json. Fetch the
       url with TinyFish fetch_content. When that source has `cut_at`, keep
       only the page above the heading with exactly that text: other entries
@@ -232,6 +234,7 @@ State connectors.
 Plain English in the note and the pre-read. Charles is not technical.
 
 ## Changelog
+- 0.6.3 (2026-12-26) — Step 3c skips a held item whose reason is `extraction_cut_mark_missing`, and neither that nor an item already queued counts toward the 10: nobody can read those pages until the source's `cut_at` in feeds.json is fixed, and they would crowd out pages this step can read. Intake seat's after-build review of BB-2026-12-22-claude-changelog-reader.
 - 0.6.2 (2026-12-26) — Step 3c follows the held item's own source in feeds.json: its `cut_at` heading (only the page above it is saved), its `min_words` and its `guidance`. Before, a held Claude Changelog entry would have been saved with other entries mixed in. BB-2026-12-22-claude-changelog-reader (intake seat's item 4).
 - 0.6.1 (2026-12-26) — An unreadable post's note is filed before it is marked failed; a day with no new posts, or an unreadable first-word table, still runs 2h, 3b and 3c; the run note gives only a count for a post that saves no article, and the duplicate check matches all tags, up to 200. Intake seat's after-build review of BB-2026-12-22-share-anything.
 - 0.6.0 (2026-12-26) — GitHub repos and first words. New step 2.0 reads the first word of the steer against the one table in yt-relay posts/README.md before anything is opened or written, and step 2f.1 does what the row says, so the words are no longer copied here (0.5.0's own first word included). A row that saves no article never reaches world-graph or cbrain. A shared repo is read from its public README and releases with fetch_content, never the GitHub connector. The note is filed before the post is marked, and never twice. BB-2026-12-22-share-anything (CB-998 approved it; TH-692, RR-004); intake seat's path, report CB-1058.
