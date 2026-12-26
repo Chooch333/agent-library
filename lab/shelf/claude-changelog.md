@@ -18,5 +18,6 @@ could_unlock: "Afterward you could have a Claude release wake the shelf rows and
 inferred: [verdict_note, come_back_when, blocks, gives, needs_beside, waits_on, stack_parts, reusable_idea, could_unlock]
 ---
 ## Verdict history
+- 2026-12-26 · Runner check passed and the source is live: the GitHub runner opened 11 of 11 entry pages (HTTP 200, one "Earlier updates" heading each) and the nightly saved its first 10 entries, each with only its own text (world-graph data/claude-changelog-page-proof-status.md; BB-2026-12-22-claude-changelog-reader)
 - 2026-12-19 · Shelf (official feed carries no entry text) · Tested: ten entries three ways from the cloud workspace; page cut at "Earlier updates" clean on 10 of 10 (median 103 body words), mirror summary median 21 words; GitHub runner reach not tested (product-news-claude-changelog report)
 - 2026-12-19 · Shelf · Discovery, unattended (claude-changelog)
