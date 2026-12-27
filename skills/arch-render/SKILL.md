@@ -125,7 +125,7 @@ jobs/<slug>/
 - **Method code:** once, in `Chooch333/arch-renders` `pipeline/` (`existing-site/`, `pascal/`, `revit-intake/`), called at a pinned commit named in the job's `HANDOFF.md`.
 - **Branches:** one live branch per job; frozen `<slug>/base-vN` branches are the locks (tag pushes are blocked).
 - FAW jobs never use arch-renders' `lab-run` workflow (it commits into the personal repo).
-- Screen jobs (the Architectural renderings screen and its runner, `skills/arch-renders-run`) keep their own fixed order and folders (`arch-renders-runs`); they use the `read-plan-set` / `read-revit`, `model-from-drawings` / `revit-model`, `standard-views` and `cycles-stills` parts.
+- The card: the cbrain `workflows` row `arch-renders` lists this walk's steps and stops on the Workflows tab. A change to either here changes the row in the same edit. Its three past jobs, from the retired screen route, are a read-only record; every job starts here.
 
 ## Worked example: the first plaza job
 Design options on an existing campus plaza (an FAW job, 2026-11). Its front door: `Chooch333/faw-renders`, `main`, `jobs/campus-plaza/HANDOFF.md` (moved from arch-renders with full history on 2026-12-08; old branches are its `campus-plaza/*` branches, old→new map in the front door). Start a chat on it with `Renders: campus plaza`.
