@@ -170,6 +170,10 @@ must choose."). Close the card, or rewrite it as the closed choice he must make.
 
 ## Changelog
 
+- 0.7.5 (2026-12-27) — The project line names `set_card_project`, the Chief's
+  tool for sorting cards; campaign gets its own line (Charles's alone). Bin 4
+  looks for an existing card on the short list and opens it by key. Build
+  BB-2026-12-22-short-card-list (Charles, 2026-12-22: "Approve").
 - 0.7.4 (2026-12-15) — A chat in the App Dev Project with no skill checks in
   as kind `chat` once work can be left open, thread_key `app-dev:<build>`, with
   its `chats` label, so the Studio Director's wake-up and runs can match its
