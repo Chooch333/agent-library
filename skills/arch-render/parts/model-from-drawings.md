@@ -1,6 +1,6 @@
 # Part: model-from-drawings (slot 2 Base)
 
-**Proof:** proven — Build 35 run of 2026-10-11 (two-storey commercial building, Pascal GLB route); the screen route (`skills/arch-renders-run`) runs it end to end.
+**Proof:** proven — Build 35 run of 2026-10-11 (two-storey commercial building, Pascal GLB route).
 
 Part of `skills/arch-render` (slot 2).
 
