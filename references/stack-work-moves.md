@@ -49,10 +49,11 @@ Moves for the Operators at `operators/chief-engineer/MANDATE.md` and `operators/
 
 ## 5 Sort the cards
 **For:** an open Next steps card with no project, or one sitting in a project that no longer fits. The one move on this page that writes, and the Chief does it alone (Charles, 2026-11-25: "it should be able to adjust and reorganize as make sense to it").
-1. Read the central project list (the one the Dev tab's project dropdown reads). Never invent a project name that is not on it; a card that fits none is said in the report as "needs a new project: <name it would give>".
-2. For each such card, pick the project from what the card and its chat say the work is for. A card he sorted himself is moved only when its work plainly changed.
-3. Set it through Project State's tool for a card's project. No such tool exists yet (2026-11-25: the field is written only from the Dev tab): until it does, write nothing and give the sorting in the report, one line per project with a count.
-**Log:** one `move` row; `detail.evidence` = how many cards had no project, how many were set or proposed.
+1. Read the central project list (the one the Dev tab's project dropdown reads), in the cbrain Supabase `lpeswznkxzeeyiqaewma`: `select title from pages where type = 'project' and deleted_at is null and coalesce(frontmatter->>'kind', '') <> '' order by title`. Write a title exactly as it stands there: the tool does not check it. Never invent a project name that is not on it; a card that fits none is said in the report as "needs a new project: <name it would give>".
+2. Find the cards on the short view (a card with no `project` shows none). For each, pick the project from what the card, opened with `thread_keys` when the short view does not settle it, and its chat say the work is for. Nothing records who set a project, so any project already on a card counts as his: it is moved only when its work plainly changed.
+3. Set it with Project State's `set_card_project` (`thread_key`, `project`). It writes that one field; the card's words and date stay. A card already in another project is refused; pass `replace_reason` (what about the work changed) only when step 2 says so. The reason is not stored on the card, so it goes in the `move` row's `why`, naming no card.
+4. This chat doesn't have the tool: one update per card on Supabase `ujditldbqdiqigazkcak`, under the same rule: `update open_threads set project = '<title>' where thread_key = '<key>' and project is null` (for a move under step 2's rule, `and project = '<the old one>'` instead). Change no other column. Then read it back with a separate `select thread_key, project from open_threads where thread_key = '<key>'`. No Supabase either: write nothing and give the sorting in the report, one line per project with a count.
+**Log:** one `move` row; `detail.evidence` = how many cards had no project, how many were set, moved or proposed.
 
 ## 6 Read the lab shelf
 **For:** a lab shelf file reviewed on or after the day of the Operator's newest report and not named in that report, or a lab shelf file that reads `draft: true`.
