@@ -11,7 +11,7 @@ Reads a DWG directly, so its linework and dimensions come in exact, and moves th
 Any DWG comes in. It is a rule as well as a part: a DWG is always read this way. Never ask Charles for a DXF or any other format, never use the DWG's preview image or a screenshot for dimensions ("I don't want that push back ever again." Charles, 2026-12-04).
 
 ## What you need to have
-- The DWG file(s) in the job's `cad/` (or, for a screen job, the Drive file and revision recorded there).
+- The DWG file(s) in the job's `cad/` (or, for one that stays on Drive, its file and revision recorded there).
 - Node and npm in the cloud workspace.
 - `Chooch333/arch-renders` `pipeline/existing-site/` at a pinned commit: `dwg_dump.mjs` and `cad_frame.py` (README there).
 
