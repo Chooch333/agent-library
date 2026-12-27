@@ -111,7 +111,7 @@ Every job, FAW or personal:
 ```
 jobs/<slug>/
   HANDOFF.md        front door; opens with a table of contents
-  cad/              drawings (for screen jobs: records the Drive file and revision, not a copy)
+  cad/              drawings (one that stays on Drive: its file and revision, not a copy)
   source-images/    site photos, survey, Charles's cleaned images
   model/            the model and its build scripts
   cameras/          camera-view-<n>.json + change log
