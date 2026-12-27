@@ -6,7 +6,7 @@ profiles: [harness, apps]
 call_when: "the work decides where a kind of data lives or is read from — cbrain pages, the Supabase index, Project State, the world-graph and its mirror, repo files, Storage — or keeps, rebuilds or removes a copy of it"
 altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:AGENT.md (When two could fire)", "cbrain:concepts/stack-map.md (flow_nodes cbrain-pages, cbrain-index, project-state, world-graph, graph-mirror)", "cbrain:contracts/SCHEMA.md"]
-version: 0.1.11
+version: 0.1.12
 status: active
 ---
 
@@ -18,7 +18,7 @@ Which store holds each kind of data, where readers read it from, and how copies 
 
 1. Knowledge or work-state: anything true about a person, company, project or place goes to a cbrain page through a brief the Archivist files; anything we are doing or deciding goes to Project State. Not a chat committing to cbrain directly, because the Archivist is the only thing allowed to write there [Claude · AGENT.md disambiguation rules]
 2. Knowledge pages: the markdown page is the source, and the Supabase index is rebuilt from it whenever a page changes. Not a database as the home of knowledge, because at this scale Claude does the finding and the vector index only narrows the search [Claude · CB-016; stack-map cbrain-index]
-3. Relationships: declared once, in the page's `relationships` frontmatter. The tuples table is rebuilt from the pages. A two-way relation is stored as one row, with the predicate registry marking it two-way. Not stored in both directions, because two rows drift apart [Charles · CB-049; CB-058; CB-081]
+3. Relationships: declared once, in the page's `relationships` frontmatter. Live tuples are reconciled from the pages; a dropped fact is retired, never deleted, so the table's dated history can't be rebuilt from the pages. A two-way relation has one live row, with the predicate registry marking it two-way. Not stored in both directions, because two rows drift apart [Charles · CB-049; CB-058; CB-081; Claude: E-259; E-293; CB-1069; EB-1044; EB-1046]
 4. Project data (tasks, milestones, team, RACI, waits-on, decisions): the graph is the only home. The mirror builds the app's tables from it, and one write protocol is the only way in. Not tables or cbrain pages as the home, because tables split the truth and the app cannot write the repo [Charles · CB-404]
 5. Reading the graph: read the mirror tables in the cbrain database, and the mirror status file to see how fresh they are. Not a live graph query, because the graph is a saved file that only becomes a running database inside a graph-writing Action [Claude · stack-map world-graph, graph-mirror; WG-051]
 6. Edits to project data from a screen: held as a server-side draft, then sent as one change brief on Update, by the route app → Supabase outbox → cbrain-sync → world-graph. Not one write per edit, and not a new key for the app, because a graph write is slow and the app's token reaches only its own repo [Charles · CB-404; CB-406]
@@ -43,7 +43,7 @@ Which store holds each kind of data, where readers read it from, and how copies 
 6. A copy treated as complete: the graph copy held only a fraction of the items, under inconsistent names [CB-336, alternatives considered]
 7. A home chosen that its reader has no key for: the app cannot write the repo, and the private graph repo is closed to the app [CB-404, alternative b; CB-336]
 8. Search keeps answering from a stale index, with no error, after the sync has failed; the trap is trusting the copy, and watching the sync is oversight's [CB-090]
-9. A rebuilt table that refreshes only when its source page changes: declarations older than a fix never reach the tuples table, a delete-then-insert outside a transaction leaves a gap if it crashes, and a change marker (a content hash, a watermark) saved before the copies it vouches for are built turns one failed build into a permanent one, because every later run reads the marker and skips; write the marker last [CB-398; CB-081; cbrain services/lib/upsert.ts, read 2026-11-22; gbrain v0.60.531.0; EB-309; EB-310]
+9. A rebuilt table that refreshes only when its source page changes: declarations older than a fix never reach the tuples table, a delete-then-insert outside a transaction leaves a gap if it crashes (cbrain's tuples stopped working this way with E-259), and a change marker (a content hash, a watermark) saved before the copies it vouches for are built turns one failed build into a permanent one, because every later run reads the marker and skips; write the marker last [CB-398; CB-081; cbrain services/lib/upsert.ts, read 2026-11-22; gbrain v0.60.531.0; EB-309; EB-310]
 10. A write designed before its read path is read end to end: a table nothing reads is a shelf, and a status filter turns a status change into a disappearance [CB-189]
 11. A fact removed from its home but left in its copies: the index, the mirror, embeddings, run logs and git history [CB-505]
 12. A naming scheme (group id, slug, separator) never run end to end, so it ships a value the store rejects [WG-052]
@@ -54,7 +54,7 @@ Which store holds each kind of data, where readers read it from, and how copies 
 17. ~ A copy built from more than one read of its source (the header from one read, the body from another) mixes two revisions; every read is pinned to one revision, and the copy fails if the source moved in between [gbrain v0.60.560.0, https://github.com/garrytan/gbrain/releases/tag/v0.60.560.0; EB-452]
 18. ~ A source's home (file-first or database-only) re-inferred from a per-row marker instead of recorded once when the source is added, so a missing file lands the write database-only when it should hold it [gbrain v0.60.548.0, https://github.com/garrytan/gbrain/releases/tag/v0.60.548.0; EB-115; EB-453]
 19. ~ A shown-marker set from the digest the same job just rebuilt, not from what the run actually surfaced: a row that first qualifies between a run's start and its end is marked shown without ever reaching the email, and a row that drops out and returns shows as new again [plan e94480c5; CB-867; ~ the revision builder's flag, not yet judged by a seat; EB-491]
-20. ~ Hiding or skipping by name alone: a file saved and another removed under the same name in one push hides the page just saved, a hidden page's links stay in the graph's answers, and an unchanged page whose type changed is never rewritten [plan 11602bc0; CB-962; C-J-523; EB-880]
+20. ~ Hiding or skipping by name alone: a file saved and another removed under the same name in one push hides the page just saved, a hidden page's links stay in the graph's answers, and an unchanged page whose type changed is never rewritten; all three fixed in cbrain 2026-12-26 (CB-1069), though other pages' links to a hidden page stay by design [plan 11602bc0; CB-962; C-J-523; EB-880; EB-1044; EB-1046]
 
 ## Procedure
 
@@ -92,6 +92,7 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.1.12 (2026-12-27): folded EB-1044 and EB-1046 (proved: E-259, E-293, CB-1069 and CB-1072; plan 6a378457, succeeded; Our way 3, Lens 9 and Lens 20 in place, in the wording of change review EB-1045) (Expert CE). Sweep: no other brief says the tuples table is wiped and rebuilt.
 - 0.1.11 (2026-12-22): Lens 13: the share brake is built. Folded EB-880 as a Lens line; its three fixes are briefed for the night builder. Stack assessment, Charles's yes 2026-12-22 (CB-998).
 - 0.1.10 (2026-12-14): profiles adds apps, the new card for the app-building division (EB-865). No line moves; call_when unchanged.
 - 0.1.9 (2026-12-13): folded EB-791 (Lens 13 rewritten in place: positive evidence before a delete and a brake on a large share; its "no miss seen yet" goes, since lesson CB-925 is a real miss, fixed by plan 9c121175), EB-743 (the delete that does not re-check its read's condition, as a clause of Lens 13, no counts) (Expert CE). EB-743's ask to confirm the revision from this corner is an action, not a brief line (change review EB-858). Sweep: "no miss seen yet" stands in no other active brief; the second pass found no line that cannot be followed with Lens 13.
