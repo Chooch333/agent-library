@@ -1,11 +1,11 @@
 ---
 name: arch-render
-version: 0.3.4
+version: 0.3.5
 status: active
 triggers: ["Renders:"]
 dependencies: [arch-massing, pascal-editor]
 owner: Charles
-updated: 2026-12-22
+updated: 2026-12-27
 requires: [references/thread-checkin.md, references/browser-use.md]
 wiring:
   runs: chat
