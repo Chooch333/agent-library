@@ -67,6 +67,7 @@ Follows `references/thread-checkin.md` (naming convention and when to check in).
 - Closes when: the export's counts check passes on a later run, or nothing on it waits on Charles (`close_thread`, closed_how "nothing left for you"; Closing out in `references/thread-checkin.md`)
 
 ## Changelog
+- 0.2.2 (2026-12-27) — The trigger names arch-render's `model-from-drawings` part in place of the retired runner skill. Nothing else changed. BB-2026-12-22-retire-render-runner (CB-998).
 - 0.2.1 (2026-11-10) — Build 78 (BB-2026-11-09-closing-out): the card finish no longer waits on Charles clicking Done; it closes itself once nothing on it waits on him (references/thread-checkin.md 0.4.0, Closing out).
 - 0.2.0 (2026-10-28) — Run on the PC for real (Build 35.1): pane-must-show rule (WebGPU stalls when hidden), version from pascal-start.log, compressed scene transfer, save-prompt `.tmp` handling (see arch-renders pipeline/pascal/export.md). Calibration now also covers the door and Pascal's own slab, roof and site parts by part ownership (arch-renders 031d175, 26b22aa).
 - 0.1.1 (2026-10-23) — Progress tracking section. Per BB-2026-10-21-next-steps-panel.
