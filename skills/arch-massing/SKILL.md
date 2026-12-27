@@ -1,6 +1,6 @@
 ---
 name: arch-massing
-version: 0.2.4
+version: 0.2.5
 status: active
 triggers: [used by the arch-render walk when a plan set comes in (plan set -> takeoff, or a white-box massing model); no chat trigger]
 dependencies: [project-folder, execute-build-task]
@@ -33,14 +33,13 @@ This page records what actually worked on Build 33. The code is in `Chooch333/ar
 ## Inputs
 - One folder holding a vector PDF of the set. A DXF per sheet of the same set is optional; with it, both routes run.
 - Sheets needed: one floor plan per level, an exterior elevation (south used for the side check), and a building section.
-- A run row in cbrain `workflow_runs` (workflow_slug `arch-renders`). Only ever touch rows for that run id.
 - Never give the pipeline an answer key. A grading file (for example `truth.json`) is for the independent checker only.
 
 ## Gate 1: sheet index and scale
 1. Sheet index: for each page, read the sheet number and title from the title block. Classify it as plan, elevation, section or schedule from the title.
 2. Scale: find every `SCALE: ...` note on the page and parse it (1/4" = 1'-0" gives a ratio of 48). Every note on a sheet must agree.
 3. Scale check: on the first plan, take the longest dimension string in each direction. Measure the distance between its extension lines in PDF points, convert with the parsed scale, and compare it to the string's text. The sample measured 30'-0" and 24'-0" with 0 in error.
-4. Write `gate1-result.json` and a `workflow_gate_results` row (gate 1).
+4. Write `gate1-result.json` in the job's folder.
 
 ## Gate 2: PDF route, step by step
 1. Wall linework: take the heaviest stroke weight whose axis-aligned lines form at least 4 wall-thickness pairs. Do not trust layer names or colours in a PDF.
@@ -125,7 +124,7 @@ The check's 2% tolerance never changes. After three failures, stop, record the t
   - Round 1: geometry exact against the answer key; 7 labelling and tidiness flaws.
   - Round 2: all fixed; ready for review.
 
-## Posting assets to cbrain
+## Posting assets to cbrain (retired 2026-12-27; history, do not run)
 - Rows go into `workflow_assets` (overlay, model, side-check; bytea) and `workflow_gate_results` (assumptions `[{item, value, source}]` where source is a sheet or exactly `assumed`, and checks `[{name, passed, detail}]` with short plain details).
 - Then set the run to `waiting-on-charles`.
 - What failed:
@@ -165,11 +164,12 @@ Three failures at the same step (a check, an upload, a route) means stop. Write 
 Follows `references/thread-checkin.md` (naming convention and when to check in).
 - kind: job
 - build: the building's name + "massing", e.g. "Sample duplex massing"
-- Opens when: a gate stops on the stop rule or a scanned set, or the run is set to `waiting-on-charles` for him to check the model
+- Opens when: a gate stops on the stop rule or a scanned set, or the model is shown to him in the chat to check
 - Checks in: when a run leaves something open (thread_key "job:arch-massing-<run slug>")
-- Closes when: Charles passes gate 2 on the run, or nothing on it waits on Charles (`close_thread`, closed_how "nothing left for you"; Closing out in `references/thread-checkin.md`)
+- Closes when: Charles says the model is right, or nothing on it waits on Charles (`close_thread`, closed_how "nothing left for you"; Closing out in `references/thread-checkin.md`)
 
 ## Changelog
+- 0.2.5 (2026-12-27) — The last working steps that wrote to the retired screen route are gone: no run row among the inputs, gate 1 writes its result in the job's folder, "Posting assets to cbrain" is marked history, and the card opens and closes on what Charles says in the chat. BB-2026-12-22-retire-render-runner, night revision.
 - 0.2.4 (2026-12-27) — The screen route and its runner skill are retired: the trigger, reads, writes and the Pascal route line now point at arch-render's walk, and one line says a new job writes to its own folder, not to cbrain run rows. The method is unchanged. BB-2026-12-22-retire-render-runner; Charles's yes 2026-12-22 (CB-998).
 - 0.2.3 (2026-12-08) — One line naming this skill as the `read-plan-set` part of arch-render's slot 1 and the input of its `model-from-drawings` part in slot 2 (arch-render 0.3.0, the six-slot walk; BB-2026-12-07-render-kit). Nothing else changed; it stays its own skill because the screen runner depends on it.
 - 0.2.2 (2026-11-10) — Build 78 (BB-2026-11-09-closing-out): the card finish no longer waits on Charles clicking Done; it closes itself once nothing on it waits on him (references/thread-checkin.md 0.4.0, Closing out).
