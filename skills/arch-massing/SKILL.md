@@ -28,7 +28,7 @@ In the arch render workflow (`skills/arch-render`, the six-slot walk) this skill
 - **The tracer below (PDF and DXF routes) is the backup**: use it when the takeoff checker can't settle a dimension, or to cross-check overall sizes and wall counts.
 - The sheets stay on Drive; read them through the Google Drive connector and never commit them.
 
-This page records what actually worked on Build 33. The code is in `Chooch333/arch-renders/pipeline` (its README has run commands and file roles).
+This page records what actually worked on Build 33. The code is in `Chooch333/arch-renders/pipeline` (its README has run commands and file roles). **Where results go now:** the job's folder. The run rows, gate results and "Posting assets to cbrain" below belong to the screen route retired 2026-12-27; write none for a new job. A stop reaches Charles in the chat.
 
 ## Inputs
 - One folder holding a vector PDF of the set. A DXF per sheet of the same set is optional; with it, both routes run.
