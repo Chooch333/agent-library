@@ -11,7 +11,6 @@ wiring:
   runs: chat
   starts: "\"Renders:\" at the start of a message, in any chat, mid-chat included"
   runs_in: claude-chat
-  runs_in_note: "also used inside builds: arch-renders-run's render recipe is the cycles-stills part (parts/cycles-stills.md)"
   reads: [what Charles drops in (DWG, plan-set PDF, Revit FBX, survey, site photos, an existing job's front door), the job's HANDOFF.md (FAW jobs: Chooch333/faw-renders jobs/<slug>/), cbrain workflows.conventions (cameras, look), asset kit, Chooch333/arch-renders pipeline/]
   writes: [the job's folder in Chooch333/faw-renders (FAW jobs) or Chooch333/arch-renders jobs/ (personal jobs), arch-renders outputs/ (screen runs), cbrain workflow_assets, cbrain workflow_gate_results]
   stack: [total-harness]
