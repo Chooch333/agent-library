@@ -6,7 +6,7 @@ profiles: [harness, apps]
 call_when: "the work adds or changes a Vercel project, function, cron or deploy setting, a Supabase project or its access rules, a custom MCP server or tool, or a key or secret, or paid outside vendors and rented machines, their accounts and keys"
 altitude: [plan: risks-only, implementation: full]
 reads: ["agent-library:skills/wire-new-app/SKILL.md", "agent-library:references/gotchas.md", "cbrain:concepts/stack-map.md (meters:; lanes: vercel-cron; dots cbrain-mcp, project-state-mcp, github-mcp, stack-inspector)"]
-version: 0.1.11
+version: 0.1.12
 status: active
 ---
 
@@ -68,6 +68,7 @@ Setting up and changing hosted parts (Vercel projects, functions and crons; Supa
 22. A write route that answers anyone who has its address: the Maker items route takes writes from any caller, so a shared list can be filled or changed by a stranger, and anything kept on it can be read the same way [KE-069, noted and parked, raised to Charles; KE-078, his recipes kept off the shared list because anyone with its address can read it]
 23. ~ A Claude help line on its own API key with only a per-instance hourly cap: each running copy of the function keeps its own count, so the cap bounds no monthly spend; a capped key is c-stack's Our way 2 [KE-070; KE-059, a hard monthly budget on the key recommended; ~ that the count is not shared across copies is inferred from the cap's wording]
 24. ~ A cost line that counts one deploy for a brief that prescribes several commits: each commit to a git-connected project deploys by itself, so four commits were four production deploys; and the cbrain sync service runs none of its tests on deploy [disclosure C-J-521; CB-825; EB-753]
+25. ~ A project's lock assumed from its setting's name: Vercel sign-in set to all but custom domains can leave the plain production address open to anyone while other addresses ask for sign-in, and an app's own password gate can go in a rebuild without anyone noticing (cbrain-ui's did; its production address was open until it was locked on 2026-12-25); every production address is opened signed out before a project goes live and after a rebuild [BY-011; CB-110; CB-1047; CB-1053; EB-1038; ~ E-386 saw the same setting ask for sign-in; the standing check is oversight's Lens 27]
 
 ## Procedure
 
@@ -105,6 +106,7 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.1.12 (2026-12-27): folded EB-1038 (new Lens 25) (Expert CE). Our way 14 stays: it is Charles's choice (CB-093), and cbrain-ui departs from it; worded per change review EB-1050. The open address the note saw was closed the same night (CB-1053).
 - 0.1.11 (2026-12-22): header matches the index row (EB-195, proved: Build 84). Our way 7 names the one project that does read commit markers. Folded EB-951 (proved: Charles, 2026-12-19), EB-420 (proved: receipts), EB-753. Lens 19's table status re-read. Stack assessment, Charles's yes 2026-12-22 (CB-998).
 - 0.1.10 (2026-12-14): profiles adds apps, the new card for the app-building division (EB-865). No line moves; call_when unchanged.
 - 0.1.9 (2026-12-14): bench audit EB-865, change review EB-868. New Our way 23, an app holding one person's private data: real locks and no public route, no PIN or account gate in front of its user unless Charles asks; labelled general · best practice · Inferred, since KE-031 is his word for the boys' app and EB-708 his word on a proposed expert, and the locks point to Our way 3 and 4 and a gate he asks for to Our way 14. New Lens 22 (a write route answering anyone, KE-069) and Lens 23 (~ a Claude help line with only a per-instance cap, KE-070).
