@@ -23,7 +23,7 @@ wiring:
 Makes still images of buildings and sites for Charles: design options on an existing site, a new building from drawings, or a new building on a real site. One workflow, six slots walked in order. At each slot this skill picks the part (or parts) that fit what Charles dropped in and what he asked for, says which and why in one line, and asks only what the files can't answer. No route through the slots is fixed in advance: parts are picked per job and may be combined (Charles, 2026-12-07: "I don't like committing to 3 paths… I do like the slots though"; slots locked the same day).
 
 ## Trigger
-`Renders:` at the start of a message, in any chat, mid-chat included, with a job's files or a link, or the name of an existing job. Mentioning renders without it loads nothing. Inside builds, arch-renders-run uses the `cycles-stills` part as its render recipe; that use has no trigger.
+`Renders:` at the start of a message, in any chat, mid-chat included, with a job's files or a link, or the name of an existing job. Mentioning renders without it loads nothing.
 
 ## How the walk works
 1. **Read what came in and the direction.** Charles drops material and gives direction together; more direction can come at any slot. Read every file before asking anything. Never ask for another file format (a DWG is read directly).
