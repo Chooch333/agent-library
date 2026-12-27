@@ -1,11 +1,11 @@
 ---
 name: pascal-editor
-version: 0.2.1
+version: 0.2.2
 status: active
-triggers: [used by arch-renders-run and builds that need a Pascal scene loaded or exported; no chat trigger]
+triggers: [used by arch-render's model-from-drawings part and builds that need a Pascal scene loaded or exported; no chat trigger]
 dependencies: []
 owner: Charles
-updated: 2026-11-10
+updated: 2026-12-27
 requires: [references/thread-checkin.md]
 wiring:
   runs: inside-builds
