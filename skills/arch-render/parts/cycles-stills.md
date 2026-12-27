@@ -2,7 +2,7 @@
 
 **Proof:** proven — render lab of 2026-10-10 (Total Harness chat; Charles judged the result "great" and settled the rendering route), Build 35 Pascal GLB run 2026-10-11, and the first plaza job's stills.
 
-Part of `skills/arch-render` (slot 5). Also the render recipe `skills/arch-renders-run` uses inside builds (gate 3 materials stills, gate 4 output stills). Moved here unchanged in substance from arch-render 0.2.6.
+Part of `skills/arch-render` (slot 5). Moved here unchanged in substance from arch-render 0.2.6.
 
 ## What it's for
 Turns a passed model plus its material assignment into photo-like exterior stills: real textures, real sky, aimed sun, site, trees, grass, haze.
