@@ -34,8 +34,9 @@ four:
    within" (money; his passwords, keys, sign-ins and clicks) and "Talk with him
    first" (deleting data that has no copy or sending in his name; changing one
    of his rules, or two of his decisions that clash). Nothing else. One Next steps card waiting on him (if an open
-   card already asks it, update that card; never a second), its next_step a
-   closed choice with a recommendation. The reply shows the same words under
+   card already asks it, update that card; never a second: look with
+   `list_open_threads`, `view: "short"`, and open the match with `thread_keys`
+   before you change it), its next_step a closed choice with a recommendation. The reply shows the same words under
    **Needs from you**.
 
 Never a hand-on: "glance at", "read and confirm", "click Done", "try the new
