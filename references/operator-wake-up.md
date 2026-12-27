@@ -1,4 +1,4 @@
-# Operator wake-up and recall (0.2.4)
+# Operator wake-up and recall (0.2.5)
 
 Every new chat in a Project that has an Operator does this right after that Operator's mandate and before its first reply, unasked, with no phrase from Charles, so he picks up where he left off. ("each chat the Chief Engineer should run... a certain wake up routine... organized around recency bias, but with the ability to dig into something older if I start discussing it." Charles, 2026-12-08, decision CB-914. "I don't want to have a special prompt for this to run." CB-917. "I need all the chats in the total harness project to wake up as the Pathfinder, The Ed Ap project wake up as the Dean." CB-918.)
 
@@ -17,7 +17,7 @@ Not a run and not a Bench move: it logs nothing and writes nothing.
 
 ## Steps (two calls)
 1. **Recent chats.** One past-chats call in this Project, n 6. It returns the newest chats (about five, whatever is asked) with titles and what Charles asked; this chat may be one of them or missing. It also serves the first-turn chat-link lookup in `references/thread-checkin.md`: do not call again for that. Fewer than three other pieces of work in it: page back once with `before`.
-2. **Cards.** One Next steps read: `list_open_threads` with `view: "short"` (open cards, each cut down to what finds it). If the reply does not say `view: "short"`, you were given the full list: use it and don't call again. Keep the cards the table names for this Project (matching rule in `references/stack-work-moves.md`, Rules). Cards from other Projects are left out. The short view only finds a card: before acting on, quoting or closing one, open it in full with `thread_keys: ["<its thread_key>"]` (up to 50 at once; closed cards too).
+2. **Cards.** One Next steps read: `list_open_threads` with `view: "short"` (open cards, each cut down to what finds it). If the reply does not say `view: "short"`, you were given the full list: use it and don't call again. Keep the cards the table names for this Project (matching rule in `references/stack-work-moves.md`, Rules: its first three tries, on this one read only; at wake-up no card is opened to compare links and closed cards are not read; a chat still unmatched is simply left without a card). Cards from other Projects are left out. The short view only finds a card: before acting on, quoting or closing one, open it in full with `thread_keys: ["<its thread_key>"]` (up to 50 at once; closed cards too).
 3. **Tiers, kept in mind, never read back to him.** Where he left off: the pieces of work from those chats and cards, newest first, plus anything moved in the last 48 hours, each as what he was after, where it stands, what is next. The rest: title only. Older: nothing. The Project memory listing, already in context with aliases and dates, is the index to older work at no cost.
 
 Budget: these two calls only before the first reply; aim under about 10K tokens.
@@ -39,6 +39,7 @@ When Charles names something (a part, a build, a chat, "the thing from yesterday
 Missing from the recall means "not recent", never "doesn't exist". Not found anywhere: say what was checked. Work done in another Project's chats is not in this Project's chats; Project State is where it shows.
 
 ## Changelog
+- 0.2.5 (2026-12-27): step 2 says how much of the matching rule runs at wake-up: the first three tries on the one short read, no card opened to compare links, no closed cards read. Night review of BB-2026-12-22-short-card-list (c-stack seat).
 - 0.2.4 (2026-12-27): step 2 reads the Next steps list with `view: "short"` (24 open cards: 12,060 characters, down from 56,427) and opens a card in full by its key before acting on, quoting or closing it. Charles, 2026-12-22, on a short form of the card list: "Approve". Build BB-2026-12-22-short-card-list.
 - 0.2.3 (2026-12-15): App Dev row: every App Dev chat wakes up as the Studio Director; `Studio:`, `Build app:` and `New screen:` skip it; the Ed App's build card stays the Dean's. Charles, 2026-12-15: "each chat in that project knows to wake up with the Studio Director Persona" (AB-004). The recall never names an end user's personal or health details in the reply.
 - 0.2.2 (2026-12-14): Maker is its own division: the Dean's wake-up leaves `maker:` and `maker-build:` cards out, and a `New build:` opener skips the wake-up like the other makers' openers. The Maker Project has no Operator and no wake-up. Charles, 2026-12-14: "Yes proceed" (Dean mandate 0.2.3; change review EB-877).
