@@ -115,7 +115,7 @@ Library 2.6.0 · job state in a file · **Verdict: Shelf**
 
 - **Time:** not timed
 - **Cost:** $0 (Tested)
-- **Quality:** connected on 2025-11-25, listed both tools and called both. The long tool gave its plain answer, because the test server was written to check first; without that check the call fails (Tested / Published).
+- **Quality:** connected on 2025-11-25, listed both tools and called both. The long tool gave its plain answer, because the test server was written to check first (Tested); without that check the call fails (Published, not tried).
 - **Verdict note:** an upgrade need not break current connections.
 
 ### Claude Code connection check
