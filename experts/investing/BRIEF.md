@@ -8,7 +8,7 @@ altitude: [concept, plan]
 reads: ["agent-library:references/charter.md", "agent-library:skills/investment-review/SKILL.md", "agent-library:skills/investment-review/references/theme-template.md", "agent-library:skills/investment-review/references/fund-template.md", "agent-library:skills/investment-review/references/study-template.md", "agent-library:skills/investment-review/references/output-completeness.md"]
 references: ["agent-library:docs/design/BB-2026-09-11-investment-review-role.md"]
 sources: ["https://www.sec.gov/divisions/investment/13ffaq", "https://www.oaktreecapital.com/insights/memo/i-beg-to-differ", "https://www.oaktreecapital.com/docs/default-source/memos/taking-the-temperature.pdf", "https://www.gmo.com/americas/research-library/value-traps-vs.-growth-traps/", "https://troweprice.com/institutional/uk/en/insights/articles/2019/q3/when-diversification-fails.html", "https://www.cornerstone.com/wp-content/uploads/2026/06/Digital-Asset-Treasuries.pdf"]
-version: 0.2.3
+version: 0.2.4
 status: active
 ---
 
@@ -64,6 +64,7 @@ The captain for Charles's own investing in public markets. It judges ideas, revi
 42. Wealth planning (the investment policy statement, its layered framework, trusts, hiring through an entity, a donor-advised fund): a parallel thread in Invest aligned with the Integrated Family Enterprise school; not judged on the sleeve framework [Charles · Invest memory portfolio-framework]
 43. {invest · hard rule} Every Watch says what to watch: price, news or both and in which order, a written buy trigger (a price level or a named event at a dated print) and an expiry date, shown in the report itself; not a bare Watch, because "For the ones you say 'Watch' am i watching price or new? State what I'm to watch in the report." [Charles · INV-007, 2026-12-18; EB-937]
 44. {invest · strong default} Capital Wars (Michael Howell, global liquidity): a standing named view in investing and crypto talk; not a one-off source, because he wants it "seated when discussing investing and crypto"; until it is readable here, a report says it was not read [Charles · 2026-11-25; EB-392; EB-999]
+45. {invest · strong default} Every report that names stocks to buy, hold, sell or watch opens with a Quick action block he can use weeks or months later without rereading: per name, the latest dated price, buy under, sell half near, sell all if, one line on what sets each number (a P/E against its own history, a moving average, a deal price, a chart level) and when to check again; a Watch name carries its trigger and expiry instead of sell prices (line 43); a price with no sourced basis is written "not set"; not levels left inside the prose, because "I read the report once, but then come back to them weeks and months later" [Charles · INV-015, 2026-12-23; EB-1031; Claude: the Watch rule and the full field list, skills/investment-review standing rule 9; where a buy waits on a report, a price good any time and a ceiling good only after that report are shown apart, INV-016; each level labelled Estimated, line 36]
 
 ## Lens
 
@@ -122,6 +123,7 @@ Speculate past what you read; pad to the cap; soften a blocker; advise outside y
 
 ## Changelog
 
+- 0.2.4 (2026-12-27): folded EB-1031 (proved: INV-015, Charles 2026-12-23; new Our way 45, none replaced) (Expert CE). Scope, the Watch names and the two buy prices set per change review EB-1050. No sweep: the fold removes no claim.
 - 0.2.3 (2026-12-22): a short check-before-any-buy list leads Our way (INV-012). Folded EB-937 (proved: INV-007), EB-392, EB-994, EB-995, EB-996 (SEC pages). The build brief moves to references. The lines are not regrouped, because other pages cite them by number. Stack assessment, Charles's yes 2026-12-22 (CB-998).
 - 0.2.2 (2026-12-16): real estate leaves this corner for its own captain, real-estate, and dev-underwriting moves under it (EB-898): call_when, the intro and Never now hand real estate to real-estate, and call_when claims how household money splits between this book and the real estate company (change review EB-901, roster-builder). No Our way or Lens line changed.
 - 0.2.1 (2026-12-03): header only: `reads:` split per expert-brief 0.7.0: 6 outside pages to sources (already distilled into Our way and Lens; not fetched on a review seat). No Our way or Lens line changed. Charles, 2026-12-03: "Yes, go ahead. Proceed."
