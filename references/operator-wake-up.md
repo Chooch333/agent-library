@@ -17,7 +17,7 @@ Not a run and not a Bench move: it logs nothing and writes nothing.
 
 ## Steps (two calls)
 1. **Recent chats.** One past-chats call in this Project, n 6. It returns the newest chats (about five, whatever is asked) with titles and what Charles asked; this chat may be one of them or missing. It also serves the first-turn chat-link lookup in `references/thread-checkin.md`: do not call again for that. Fewer than three other pieces of work in it: page back once with `before`.
-2. **Cards.** One Next steps read (open cards). Keep the cards the table names for this Project (matching rule in `references/stack-work-moves.md`, Rules). Cards from other Projects are left out.
+2. **Cards.** One Next steps read: `list_open_threads` with `view: "short"` (open cards, each cut down to what finds it). If the reply does not say `view: "short"`, you were given the full list: use it and don't call again. Keep the cards the table names for this Project (matching rule in `references/stack-work-moves.md`, Rules). Cards from other Projects are left out. The short view only finds a card: before acting on, quoting or closing one, open it in full with `thread_keys: ["<its thread_key>"]` (up to 50 at once; closed cards too).
 3. **Tiers, kept in mind, never read back to him.** Where he left off: the pieces of work from those chats and cards, newest first, plus anything moved in the last 48 hours, each as what he was after, where it stands, what is next. The rest: title only. Older: nothing. The Project memory listing, already in context with aliases and dates, is the index to older work at no cost.
 
 Budget: these two calls only before the first reply; aim under about 10K tokens.
