@@ -1,16 +1,16 @@
 ---
 name: arch-massing
-version: 0.2.3
+version: 0.2.4
 status: active
-triggers: [used by builds when an arch-renders run reaches gate 1 or gate 2 (plan set -> white-box massing model); no chat trigger]
+triggers: [used by the arch-render walk when a plan set comes in (plan set -> takeoff, or a white-box massing model); no chat trigger]
 dependencies: [project-folder, execute-build-task]
 owner: Charles
-updated: 2026-12-08
+updated: 2026-12-27
 requires: [references/thread-checkin.md]
 wiring:
   runs: inside-builds
-  reads: [plan set (vector PDF + DXF), Chooch333/arch-renders pipeline, cbrain workflow_runs]
-  writes: [arch-renders outputs/, cbrain workflow_gate_results, cbrain workflow_assets]
+  reads: [plan set (vector PDF + DXF), Chooch333/arch-renders pipeline]
+  writes: [the job's folder (arch-render, Homes)]
   stack: [total-harness]
   origin: yours
   label: Massing gate
