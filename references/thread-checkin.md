@@ -56,9 +56,11 @@ actually gonna work and has more to do".)
   card; it is not a group, and other chats don't need to match it. It is the
   card's title: send it as `plain_name`. Never the skill's name alone and never
   an id or code.
-- **project** and **campaign** — set by Charles on cbrain's Dev tab, and by the
-  Chief (every Stack Work chat), which organizes cards into projects itself
-  (CB-783). No other chat or job sets them.
+- **project** — set by Charles on cbrain's Dev tab, and by the Chief (every
+  Stack Work chat), which organizes cards into projects itself (CB-783) with
+  Project State's `set_card_project` (how: `references/stack-work-moves.md`,
+  move 5). No other chat or job sets it, and `checkin` never does.
+- **campaign** — Charles's alone, on the Dev tab; no tool writes it.
 - **thread_key** — this chat's tag if it has one (DA-MMDD-slug); otherwise
   "<kind>:<build>" (an Ed App chat with no skill: "ed-app:<build>"), lowercase, words joined by hyphens
   (e.g. "plan-review:backyard-compost-subscription-vetting"). Same key every
