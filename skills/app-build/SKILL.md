@@ -1,12 +1,12 @@
 ---
 name: app-build
 description: 'Walks one of Charles''s web apps from idea to a live release, start to finish, with four stops for him. Use when a message starts "Build app:" (any chat, mid-chat included), or when a chat continues an App Build run. Reads the app''s PLAN.md first and picks up at the next open step. The app''s domain team (its captain and content experts, its Operator''s record read) says what the app is and proposes its shape; product and engineering experts decide layout, look and build; Screen Maker makes the prototype and screens; the checker grades acceptance checks. Not for one screen (New screen:), whether to build at all (office hours), or shaping one build (Design Assist).'
-version: 0.1.2
+version: 0.1.3
 status: active
 triggers: ["Build app: <app> (a message that starts with it, any chat, mid-chat included; new or existing app, e.g. Build app: Ed App)", "no phrase: a chat that continues an App Build run (the run's card or PLAN.md is already in the chat) keeps going under this skill"]
 dependencies: [screen-maker, expert-desk, checker]
 owner: Charles
-updated: 2026-12-22
+updated: 2026-12-27
 requires: [references/thread-checkin.md, references/project-state.md]
 source: 'Stack Work chat "Grow experts on the spot", 2026-12-08. Approved spec "App Build workflow — draft 3" (Charles, 2026-12-08: "1) yes"; decisions EB-683, EB-680, EB-692, EB-694; seat reports EB-685 product-design, EB-686 ai-system-design). Written by the skill-authoring seat.'
 wiring:
@@ -42,7 +42,7 @@ App Build is the workflow for building any of Charles's web apps start to finish
 - **Works means:** the domain captain's review says the release does what the domain brief asked; the checker passes every acceptance check; Charles uses it and says ship.
 - **Touch budget:** four stops for a first release; two for later ones (prototype with its scope, ship). Each stop is a plan-page section plus one closed choice.
 - **Money:** $0 on the subscription; anything paid is a money stop.
-- **Kind:** chat workflow; any chat picks the run up from PLAN.md. A screen job page comes only if chat runs don't hold.
+- **Kind:** chat workflow; any chat picks the run up from PLAN.md.
 - **Who owns the app:** the domain's Operator if one exists (Ed App: the Dean), else the domain captain. App Build never creates an Operator. The Studio Director (the App Dev Project's Operator, `operators/studio-director/MANDATE.md`) tracks every run on Charles's App Dev list and starts the next skill in the chat he is in, but never owns an app, signs off or ships; its bench page is `references/studio-moves.md`.
 
 Ed App (one app, two components: math and Explore) is the first job and the rehearsal that canonizes this workflow; each later app (travel, project management) gets its own look. [EB-683; EB-692]
@@ -206,13 +206,14 @@ No live run yet (0.1.0). These are the expected paths; the Ed App's first run re
 - A skill's own seat step read as breaking AGENT.md's "don't seat while carrying out a skill's steps". [EB-660 item 4]
 - A draft that had the Operator sign off: an Operator has no acceptance authority and never says its goal is met. [EB-686 item 4]
 - A workflow question asked of Charles that was really the app's own scope (what to measure from the boys' use): app-specific scope is the domain team's. [EB-694]
-- A screen runner wakes once a night and is wired to arch renders by name, so a screen-kind run would have crawled. [EB-686 item 1; skills/workflow item 12]
+- The screen runner (retired 2026-12-27) woke once a night and was wired to arch renders by name, so a screen-kind run would have crawled. [EB-686 item 1; skills/workflow 0.4.0]
 - A UI build reported done by a session with no browser; every defect it missed was obvious in seconds of clicking. [CB-142; CB-148]
 - Browser tests kept as a standing gate went stale and cost Actions time. [CB-441]
 - A workflow established while its card still said In design. [skills/workflow 0.3.0]
 
 ## Changelog
 
+- **0.1.3** (2026-12-27): the screen runner is retired, so the Kind line no longer offers a screen job page and the pitfall about it reads as past (BB-2026-12-22-retire-render-runner, night revision).
 - **0.1.2** (2026-12-22): the Studio Director starts the next skill in the chat he is in, it no longer hands him an opening line (AB-007).
 - **0.1.1** (2026-12-15) — The Studio Director, the App Dev Project's Operator, is named beside "Who owns the app": it tracks runs and never owns an app; its bench page `references/studio-moves.md` lands here. An App Dev chat's `Build app:` skips the Studio Director's wake-up; a `Studio:` opener never fires this skill. Charles, 2026-12-15: "each chat in that project knows to wake up with the Studio Director Persona" (AB-004).
 - **0.1.0** (2026-12-08) — First version, from the approved spec "App Build workflow — draft 3" (Charles, 2026-12-08: "1) yes"; decisions EB-683, EB-680, EB-692; seat reports EB-685, EB-686). Sixteen steps, four stops, the resume rule, the PLAN.md template, two-tier change control, the speed-run slots with today's fallbacks. The app's scope and the measures that judge a release are set by its domain team in the domain brief and carried into the measurement plan; app-product-management writes them down, never chooses them (EB-694). Prototype and look steps use Screen Maker 0.2.0's Sketch and Look modes. Written by the skill-authoring seat.
