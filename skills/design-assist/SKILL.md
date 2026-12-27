@@ -1,6 +1,6 @@
 ---
 name: design-assist
-version: 0.9.7
+version: 0.9.8
 status: active
 triggers:
   - "Design Assist"
@@ -68,7 +68,7 @@ So Charles never has to say a thing twice. A chat started with the trigger phras
 10. **Done-when drafted early.** The brief lists only checks the build itself can show before it finishes (a file read back, a deploy READY, a query returning the row, the part's own test passing, on a runner the stack map or record names: for cbrain services, services-test.yml started by the build (TH-153); for cbrain-ui, the deploy's prebuild (Build 79). Never a runner that does not exist). A check that needs a later event (a first scheduled run, a next real email) is never an acceptance check. When the build adds or changes a part that runs on its own, one acceptance check is that the part's status light is set on the stack map in the same build (its `check`, with `since: <build date>`) and reads back.
 11. **Confidence labeled.** Verified-by-checking vs. assumed vs. drafted-unreviewed are visibly distinct in the artifact — rendered per `references/brief-artifact-style.md`'s pill/finding system (verified / assumed / drafted / correction), not just worded differently.
 12. **Builds keep the Stack Flow current.** Any brief that adds, removes, renames or re-routes a running part carries a Stack Flow step that edits `concepts/stack-map.md` (dots, lines, side-panel text) in the same build. A brief that changes nothing on the diagram says `Stack Flow: no change` and why, in one line — the `**Stack Flow:**` header line in `references/build-brief-template.md`. Standing authorization from Charles, 2026-10-07 (`skills/build/SKILL.md`); the Rules Inspector still compares the map to what shipped each week and files anything missed.
-13. **Builds keep the step map current.** Any brief that adds a workflow to the Workflows screen, or adds, removes, renames or reorders a workflow's steps, carries a step that edits that workflow's step list (`definition.steps`) in the same build. Each step has key (the exact name the runner logs), title, who (you | claude | checker | script | pc), uses, makes; stops say where pins go back to (back_to); time only when measured. A brief that changes no steps says `Step map: no change` and why, in one line. The "No step map yet" flag on the Workflows screen is the backstop.
+13. **Builds keep the step map current.** Any brief that adds a workflow to the Workflows screen, or adds, removes, renames or reorders a workflow's steps, carries a step that edits that workflow's step list (`definition.steps`) in the same build. Each step has key (a short name that never changes once used), title, who (you | claude | checker | script | pc), uses, makes; stops say which step his notes go back to (back_to); time only when measured. A brief that changes no steps says `Step map: no change` and why, in one line. The "No step map yet" flag on the Workflows screen is the backstop.
 
 ## The living artifact — draft Build Brief
 
@@ -199,6 +199,7 @@ Fan-out is **Claude-decided, Claude-executed, Claude-aggregated**. Charles is to
 
 ## Changelog
 
+- **0.9.8** (2026-12-27): rule 13, a step's key is a short name that never changes, and a stop says which step his notes go back to; both named the retired runner and its pins (BB-2026-12-22-retire-render-runner, night revision).
 - **0.9.7** (2026-12-27): a new workflow starts with one sentence; the Start form is gone (BB-2026-12-22-retire-render-runner, CB-998).
 - **0.9.6** (2026-12-22): the night run starts at 1 am, so tagged briefs are settled before midnight; plain titles carry no build number (charter 16). Stack assessment, Charles's yes 2026-12-22 (CB-998).
 - **0.9.5** (2026-11-27) — Doctrine rule 10: "the part's own test passing" now names the runner it passes on — for cbrain services, services-test.yml started by the build (TH-153); for cbrain-ui, the deploy's prebuild (Build 79); never a runner that does not exist. The same clause goes into `references/build-brief-template.md` gate 7. Build 93 night seat (c-stack + oversight, CB-827).
