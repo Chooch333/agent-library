@@ -1,13 +1,13 @@
 ---
 name: stack-repairer
-version: 0.6.12
+version: 0.6.13
 status: active
 triggers:
   - "Stack Repairer: run"
   - "Claude Code routine \"Stack Repairer\" (daily 17:29 America/Indiana/Indianapolis)"
 dependencies: [orchestrate-build]
 owner: Charles
-updated: 2026-12-24
+updated: 2026-12-27
 requires: [references/charter.md, references/project-state.md, references/gotchas.md, references/thread-checkin.md]
 wiring:
   runs: on-its-own
