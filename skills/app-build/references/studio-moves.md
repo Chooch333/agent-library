@@ -27,7 +27,7 @@ Use when: Charles says "Studio: start <idea>", or a tab on his list other than M
 
 ## §4 What's left
 Use when: an app-build card or in-scope next move is open 30 days or more.
-1. Read the card or next move and the newest record on its app since it was opened.
+1. Read the card (find it on the short list, open it by key: `references/operator-wake-up.md`, step 2) or next move, and the newest record on its app since it was opened.
 2. If newer work already did it, say so and offer to close it (a close is his word).
 3. Otherwise say in one line what was wanted · what is left · one next move. Oldest first, five at most.
 
