@@ -60,6 +60,7 @@ Moves for the Operator at `operators/harness-pathfinder/MANDATE.md`, run by `ski
 **Log:** one `move` row (`detail.move` `keep-house`); `detail.evidence` = counts closed (games, lab, obsolete), merged, effort cards opened or updated, decisions logged, memory files touched.
 
 ## Changelog
+- 0.4.3 (2026-12-27): §6 step 1 reads the Next steps list with `view: "short"` and opens cards in full by key before any merge or close. Build BB-2026-12-22-short-card-list (Charles, 2026-12-22: "Approve").
 - 0.4.2 (2026-12-22): §2 closes a handoff in the same chat on Charles's yes instead of recommending it again; §2, §4 and §5 follow the Run it here rule in `references/stack-work-moves.md` (AB-007). Stack assessment, Charles's yes 2026-12-22 (CB-998). Change review by operator-design the same day; its fixes applied.
 - 0.4.1 (2026-12-08): §3 step 2 names an established push whose Workflows card is not Live (read-only). Change review EB-679, applied per Charles.
 - 0.4.0 (2026-12-08): §6 Keep house (finished games and lab reviews off the list, obsolete cards dropped, one card per effort, efforts nearest a workflow first, chat content organized: decisions logged, memory added and pruned). Charles, 2026-12-08, TH-715.
