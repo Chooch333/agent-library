@@ -199,6 +199,7 @@ Fan-out is **Claude-decided, Claude-executed, Claude-aggregated**. Charles is to
 
 ## Changelog
 
+- **0.9.7** (2026-12-27): a new workflow starts with one sentence; the Start form is gone (BB-2026-12-22-retire-render-runner, CB-998).
 - **0.9.6** (2026-12-22): the night run starts at 1 am, so tagged briefs are settled before midnight; plain titles carry no build number (charter 16). Stack assessment, Charles's yes 2026-12-22 (CB-998).
 - **0.9.5** (2026-11-27) — Doctrine rule 10: "the part's own test passing" now names the runner it passes on — for cbrain services, services-test.yml started by the build (TH-153); for cbrain-ui, the deploy's prebuild (Build 79); never a runner that does not exist. The same clause goes into `references/build-brief-template.md` gate 7. Build 93 night seat (c-stack + oversight, CB-827).
 - **0.9.4** (2026-11-27) — Built means done (Build 93, BB-2026-11-25-built-means-done; decision CB-784). Doctrine rule 10 becomes "Done-when drafted early": a brief lists only checks the build itself can show before it finishes, never one that needs a later event, and a part that runs on its own gets its status light set (`check` with `since: <build date>`) in the same build. Step 1 drops the walkthrough visibility rule (CB-228): builds no longer write walkthroughs or ask Charles to test. The agents paragraph follows the charter's money gate instead of the old "keeps AI usage on the subscription" line (Punch List PL-028).
