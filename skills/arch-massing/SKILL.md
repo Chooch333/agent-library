@@ -23,7 +23,7 @@ Turns a 2D plan set into a white-box 3D model Charles can check against the shee
 In the arch render workflow (`skills/arch-render`, the six-slot walk) this skill is the `read-plan-set` part of slot 1 (`skills/arch-render/parts/read-plan-set.md`) and its takeoff is the input of the `model-from-drawings` part of slot 2 (`skills/arch-render/parts/model-from-drawings.md`).
 
 ## Default reader: the takeoff (Build 35)
-- On the Pascal route (skill `arch-renders-run`) the sheets are read into a **takeoff**: `arch-renders/pipeline/pascal/takeoff.schema.json`. Every number is `{v, src}` with the sheet it came from, or `src: "assumed"`; finishes map to material library slugs with their sheet.
+- On the Pascal route (`skills/arch-render/parts/model-from-drawings.md`) the sheets are read into a **takeoff**: `arch-renders/pipeline/pascal/takeoff.schema.json`. Every number is `{v, src}` with the sheet it came from, or `src: "assumed"`; finishes map to material library slugs with their sheet.
 - A fresh checker agent grades the takeoff against the sheets, at most two fix rounds. `generate.mjs` turns it into the Pascal scene.
 - **The tracer below (PDF and DXF routes) is the backup**: use it when the takeoff checker can't settle a dimension, or to cross-check overall sizes and wall counts.
 - The sheets stay on Drive; read them through the Google Drive connector and never commit them.
