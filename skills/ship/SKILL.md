@@ -1,24 +1,24 @@
 ---
 name: ship
-version: 0.1.1
+description: 'Takes a finished change from review to checked live: Claude tests it, reviews it, updates the docs, puts it live, looks at the live page, and goes back if it is broken. Use for "ship it", "land it", "deploy the PR", "open the PR" (stops at the open request) and "update the docs" after a change shipped (docs only).'
+version: 1.0.0
 status: active
-requires: [references/thread-checkin.md]
+requires: [references/charter.md, references/thread-checkin.md]
 triggers:
-  - "ship it"
-  - "ship this"
-  - "open the PR"
-  - "ready to ship"
-  - "ship pre-flight"
-dependencies: [pr-reviewer]
+  - "ship it / ship this / ready to ship (review to checked live)"
+  - "land it / land this / land and deploy / merge and deploy / deploy the PR (same; starts at Go live when a request is already open)"
+  - "open the PR (stops at the open request) / ship pre-flight (stops after the review)"
+  - "document this release / update the docs / update docs for what shipped / documentation sweep / doc sync (docs sweep, then stops)"
+dependencies: [pr-reviewer, investigate]
 owner: Charles
-updated: 2026-05-13
-source: Adapted from Garry Tan's gstack /ship (https://github.com/garrytan/gstack/blob/main/ship/SKILL.md). Tan's original is a 3,000-line orchestration covering tests, version bump, CHANGELOG, TODOS, commits, push, doc sync, PR creation, persisted metrics. Most of that depends on Claude Code's local file system and git. This reshape keeps the *order of operations* and *gates*, adapted to Charles's stack — tests run locally by Charles, while review, version bump, CHANGELOG, commits, and PR creation flow through Custom GitHub MCP.
+updated: 2026-12-28
+source: Merges ship, land-and-deploy and document-release, each adapted from Garry Tan's gstack (https://github.com/garrytan/gstack, MIT). His originals are listed in imports/tan-gstack/_AGENTS.md.
 wiring:
   runs: with-you
-  starts: "\"ship it\""
+  starts: "\"ship it\", \"land it\", \"open the PR\" or \"update the docs\""
   runs_in: claude-chat
-  reads: [pr-diff]
-  writes: [changelog, pr]
+  reads: [pr-diff, repo docs, vercel deployments]
+  writes: [code, docs, changelog, pr, live site]
   stack: []
   origin: imported
   label: Ship
@@ -28,173 +28,126 @@ wiring:
 
 ## What
 
-Pre-ship orchestration. Walks through the gates that prevent broken code from leaving the branch: review, version bump, CHANGELOG, commits, push, PR creation. This skill does not run tests — Charles runs tests locally (Vercel preview, manual). It handles everything else through Custom GitHub MCP.
+One path from a finished change to a page Claude has checked live. To Charles "ship" means live, so this ends at the live page, not at an open request. Claude does the testing, the review, the fixes and the look at the live page itself.
 
-The discipline this enforces: never skip the gates. A PR opened without a CHANGELOG entry will be reviewed for the CHANGELOG, slowing the loop. The order is the point.
+**It asks nothing on the normal path.** The only stops are the charter's (`references/charter.md`, "Gates Claude works within" and "Talk with him first"); read them there. Every other fork: decide it, log it (a Project State decision on the work's project, tagged `judgment-call`), keep going.
 
 ## When
 
-**Fire this skill when:**
-- A branch is ready to leave the local environment
-- The user says "ship it," "open the PR," "ready to ship"
-- A feature or fix is complete and tested locally
+| He says | Run |
+|---|---|
+| ship it · ship this · ready to ship | steps 1 to 9 |
+| land it · land this · land and deploy · merge and deploy · deploy the PR | a request is open: step 1, then steps 6 to 9 (run 2 and 3 first if its newest commit was never reviewed). None open: steps 1 to 9 |
+| open the PR | steps 1 to 5, then stop |
+| ship pre-flight, or a question ("is this ready to ship?") | steps 1 to 3, say what was found, then stop |
+| document this release · update the docs · update docs for what shipped · documentation sweep · doc sync | step 1, step 4, commit by the route in step 6 (onto the request's branch while one is open), then stop |
 
-**Do NOT fire this skill when:**
-- The code still has known issues (use investigate first)
-- The plan or design hasn't been reviewed (use pr-reviewer first)
-- The user wants to deploy something already merged (use land-and-deploy)
+**Don't fire when:**
+- **An App Build run is in this chat.** "Ship it" there answers App Build's own Ship stop. App Build's launch step then opens this page at step 6; its testing, review and stop are already done, and its checker does the live check.
+- **"The docs" are not a repo's docs.** The docs phrases mean this page only when this chat changed a repo, or he names a repo or a release. A document he is writing (a Claude doc, a Google Doc, a report) is ordinary work: just edit it.
+- A maker's page is on screen and he says `Publish`: that maker's.
+- A build from a Build Brief, or the night run: it closes by its own page (`skills/orchestrate-build`).
+- The change is known to be broken: `skills/investigate` first.
 
 ## How
 
-### Step 1: Pre-flight
+Tools: GitHub reads and one-file commits are the Custom GitHub connector; deployments are the Vercel connector. **Attached chat only** marks git and `gh`, which work only in a chat with the repo in its code workspace, never in an unattended run. The connector can't open, merge or close a request, or create or delete a branch.
 
-Confirm the basics:
-- Branch name and current state
-- What's in the diff (scope summary)
-- Have tests been run? (Yes/no question. If no, the user should run them before continuing.)
-- Is there a linked plan, build brief, or issue? (Pull context if so.)
+### 1. Know what is shipping
+- Name the repo, the branch and what changed. The diff: `list_pr_files` for a request, `git diff` (attached chat only), else the changed files read with `get_file_contents` at both refs.
+- **The live branch is read, never assumed `main`:** `get_repo` gives the default branch, and the newest production deployment names the branch it was built from (step 7 says how to find it).
+- Write down two things for the way back: the live branch's head SHA and the id of the deployment that is live now.
+- A database change in the diff is named in the report: the way back does not undo it.
 
-### Step 2: PR Review (the gate)
+### 2. Test it yourself
+Run the repo's own build, type-check and tests (attached chat only), and open the changed screen. With no workspace: read the newest `list_workflow_runs` result for the branch, open the branch's preview deployment, and trace the changed code by reading it. Say in the report what could not be run. Never ask Charles to test, and never add a browser test to the repo.
 
-If this branch hasn't been through `pr-reviewer` in its current state, run it now. PR Reviewer produces:
-- Critical findings (must address before ship)
-- Informational findings (judgment call)
-- Adversarial findings (one final pass)
-- The canonical recommendation line
+### 3. Review (the gate)
+Run `skills/pr-reviewer/SKILL.md` on the diff as it stands now, in a fresh helper when the chat can start one, because whoever wrote the change shouldn't be its only reviewer. Called from here, four things differ from that page:
+- The diff is already confirmed (step 1): it asks nobody what is being reviewed.
+- Scope drift is Claude's to settle: keep it when the work needed it and say so in the request; otherwise take it out.
+- This page's card is the only card. The review opens none.
+- Claude applies the fixes.
 
-If critical findings exist, STOP. Address them, then re-run.
+A **critical** finding is fixed, retested and reviewed again until none is left; three rounds on the same one means it isn't ready: stop, say so, and run `skills/investigate`. An **informational** one is decided and logged: fix it if it is cheap and in these files, else carry it and name it in the request.
 
-If only informational findings, present them and ask: "Address before ship, or carry as known?"
+### 4. Docs sweep
+Read the README, the changelog, `docs/`, ARCHITECTURE, CONTRIBUTING, CLAUDE.md and TODOS where they exist, each against the diff.
+- **Fix facts the diff made untrue:** a feature list, a path, a count, a command, a setup step, a name on screen. Check that names and numbers agree across the docs.
+- **Never auto-update** (leave it, and name it in the report with what looks out of date):
+  - README introduction or project positioning
+  - ARCHITECTURE philosophy or design rationale
+  - Security model descriptions
+  - Do not remove entire sections from any document
+- **Changelog,** if the repo keeps one: one entry in its own style (Added, Changed, Fixed, Removed; skip empty ones), in words Charles would use: what someone using it will notice, not how it was coded.
+- **Version,** only if the repo keeps one: patch for a fix, minor for something new, major when something that worked needs changing by its user. Decide it.
+- **TODOS,** if there is one: take out what this finished, add what the review left.
 
-### Step 3: Version bump (auto-decide)
+### 5. Open the request
+Commits on the branch stay as they are; the merge squashes them. Attached chat only: `git push`, then `gh pr create --base <live branch> --title … --body-file …`. No git but Chrome is there: open it on GitHub's site under `references/browser-use.md`. A repo whose own rule is branch pushes (cbrain-ui), or a chat with neither route, has no request: say so and go to step 6 (for "open the PR": say it can't be opened here, and that the change is reviewed and waiting on its branch).
 
-If the repo follows semver and has a VERSION file or version field in package.json:
-- **Patch** — bug fixes, no API changes, no behavior changes user-visible. Most common.
-- **Minor** — new features, backward-compatible. Use when adding a new endpoint, new component, or expanded functionality.
-- **Major** — breaking changes. Use only when an existing user would have to update their code/config.
+Body, six headings: **Summary** · **Changes** · **Test plan** (what Claude ran and saw) · **Pre-Landing Review** (findings and what was done) · **Scope drift** · **Documentation** (what changed, what was left).
 
-Default to **patch** unless the diff clearly warrants more. Auto-decide unless the user wants to override.
+### 6. Go live
+Before merging: the head is still the commit that was reviewed, and its checks are green (`list_workflow_runs`; `gh pr checks --watch`, attached chat only). A red check is read (`get_workflow_run`, then `get_job_logs`) and fixed, never merged over. A conflict is resolved on the branch, then steps 2 and 3 again.
 
-For Charles's apps (Property Analyzer, Family Trip App), this is mostly aesthetic — there are no external consumers requiring strict semver — but it makes the CHANGELOG more readable.
+**Take the first route that applies.** An unattended run uses only 1 or 4.
 
-### Step 4: CHANGELOG (auto-generate)
+1. **The repo's own rule wins.** cbrain-ui: commits go to `review`, `[wip]` on each and `[deploy]` on the last (`skills/checkpoint-deploy`). Never squash, never press a merge button, never commit to `main`. Then read which branch production was last built from:
+   - `main`: going live is the guarded fast-forward, `run_workflow` on `branch-ops.yml` with ref `review` and inputs op `ff_merge`, source `review`, target `main`. It carries everything on `review`, so read `list_commits` first and name what else goes with it. If it refuses, it stays refused: say the change is on the review address and not live.
+   - `review`: the `[deploy]` commit is the go-live. If its deployment comes back as a preview, say it is on the review address and not live yet.
+2. **Git in the workspace** (attached chat only): `gh pr merge <number> --squash --match-head-commit <reviewed sha>`. Use `--merge` instead when the repo's history keeps each commit.
+3. **GitHub in Chrome,** under `references/browser-use.md`: merge the request there, squash.
+4. **Commits straight to the live branch** through the connector, where the repo allows it: `create_or_update_file`, `replace_in_file` or `delete_file`, always passing `branch`, each one read back. On a Vercel repo every commit is its own live build, so only for a change that is safe one file at a time, with the file that uses a new thing going last.
 
-Generate or update CHANGELOG.md entry:
+No route fits: the change stays on its branch. Say plainly that it isn't live and why, and leave the card open.
 
-```markdown
-## [VERSION] — YYYY-MM-DD
+**Marks.** `[skip ci]` skips GitHub workflows only and does not reliably stop a Vercel build. In a repo with workflows that run on a push, put it on every commit but the last. Never quote a check's cleared-by text in a commit message.
 
-### Added
-- [user-visible new things]
+### 7. Check it live, by commit
+1. Find the Vercel project from the repo, since the names can differ: `list_projects` with `repoUrl`, and the team id from `list_teams`.
+2. `list_deployments` with that `projectId` and the pushed `sha`. READY goes on. BUILDING or QUEUED: look again every 30 seconds, for up to 15 minutes. ERROR: read `list_deployment_events` with `builds: 1`. CANCELED: a skip rule stopped the build, so nothing changed. BLOCKED: Vercel refused the commit's author.
+3. `get_deployment`: its target is production and the live address is in its `alias` list. READY alone is not live.
+4. Open the live address (`web_fetch_vercel_url`, and in a browser when the change is how something looks) and find the thing that changed. Prefer the public address: fetching a protected one makes a share link that lasts up to 23 hours.
+5. Then read `get_runtime_errors` for the project since the deploy, and `get_runtime_logs` for that deployment at error level. An error that was there before is named, not blamed on this change.
 
-### Changed
-- [user-visible changed things]
+A new error, a build error or a missing change: diagnose it (`skills/investigate`, answering its questions yourself). The live page is broken for whoever uses it: step 8 first, diagnose after. Otherwise fix forward through steps 2 to 7.
 
-### Fixed
-- [user-visible bug fixes]
+No Vercel project behind the repo: live means the files read back from the live branch match what was sent. Say that is what was checked.
 
-### Removed
-- [things that were removed]
-```
+### 8. The way back
+1. **Put the last good deployment back:** `request_rollback` with the deployment id from step 1. `get_deployment` shows the live address on it again.
+2. **Put the old files back with forward commits,** by the same route: `git revert` (attached chat only), or each file's old content from the SHA in step 1 written back, new files deleted, each read back. Never a reset or a force push.
+3. **Turn normal deploys back on.** After a rollback Vercel stops giving the live address to new pushes until a deployment is promoted ([Vercel, Instant Rollback](https://vercel.com/docs/instant-rollback), read 2026-12-28). When the restoring build is READY, `request_promote` it. Skip this and every later ship looks READY and never goes live.
+4. Run step 7 again on that build, then say it is rolled back.
 
-Pull from the diff and commit messages. Skip empty categories. Use plain English — what a future-Charles would want to read. Not "Bumped version" — say what shipped.
+None of this undoes a database change. Data that would have to be deleted to go back is a talk-first item in the charter.
 
-### Step 5: TODOS.md (auto-update)
-
-If the repo has a TODOS.md:
-- Remove any TODOs this PR completes
-- Add any new TODOs surfaced during review (with what / why / context per the pr-reviewer format)
-
-### Step 6: Commits (bisectable chunks)
-
-Review the commits on the branch. If they're a mess of "wip" and "fix typo" commits, propose squashing into logical chunks:
-- One commit per logical change
-- Commit message in imperative ("Add cash-out refi calculator", not "Added")
-- First line ≤72 chars, blank line, then prose body for context
-
-If the user prefers to ship as-is, that's fine — just confirm.
-
-### Step 7: Push
-
-Push the branch via Custom GitHub MCP (`create_or_update_file` for each commit, or treat the branch as ready if commits were made through other means).
-
-### Step 8: Documentation sync (one-pass)
-
-Did this PR change behavior, APIs, schemas, or env vars? Sweep docs and update what's stale:
-- README.md
-- Any `docs/` files referenced by the changed code
-- API documentation if applicable
-- Inline JSDoc/comments that reference changed signatures
-
-### Step 9: Create PR/MR
-
-Open the PR via Custom GitHub MCP. Body template:
-
-```markdown
-## Summary
-[1-2 sentence what + why]
-
-## Changes
-[bullet list of meaningful changes, in user-visible terms]
-
-## Test plan
-[how was this tested locally — manual, Vercel preview, unit tests]
-
-## Pre-Landing Review
-[link to or summary of pr-reviewer findings]
-
-## Scope drift
-[any mismatch between original plan and diff]
-
-## Documentation
-[docs updated: ✅, or N/A]
-```
-
-### Step 10: Ship report
-
-Final summary:
-- PR URL
-- Version bumped to: X
-- CHANGELOG entry: [paste]
-- TODOs added/removed
-- Anything outstanding for follow-up
+### 9. Report
+In plain words: what is live and its address · what Claude tested and saw · docs changed, and docs left alone and why · anything carried from the review. No ids. If it was rolled back, say that first. Log the ship on the work's Project State project with the commit, the deployment and the decisions.
 
 ## Progress tracking
 Follows `references/thread-checkin.md` (naming convention and when to check in).
 - kind: build-chat
-- build: what the branch ships + "ship", e.g. "Slide dedup fix ship" (thread_key "build-chat:<build in lowercase words joined by hyphens>")
-- Opens when: the first turn, once the branch is named (Step 1)
+- build: what is shipping + "ship", e.g. "Slide dedup fix ship" (thread_key "build-chat:<build in lowercase words joined by hyphens>"). One card for the whole path; the review and an App Build run add none of their own here.
+- Opens when: step 1 has named the change, on the ship, land and "open the PR" ways in
 - Checks in: end of every turn
-- Closes when: the PR is opened and the ship report given (Step 10) (`close_thread`, closed_how "PR opened")
+- Closes when: checked live, or confirmed rolled back (`close_thread`, closed_how "live and checked" or "rolled back"); on "open the PR", at the open request (closed_how "request opened"). "Ship pre-flight" and the docs phrases open no card.
 
 ## Examples
 
-### Example 1: "Ship the family trip app slide dedup fix"
+### Example 1: "Ship it", on a static site's branch (replayed 2026-12-28 from a real release, read only)
+Ten files, five commits, no version file, no workflows. Review: no critical finding. Docs sweep: the README still named the fifth tab "Open Questions" where the page now says "Red Flags", so that one name is fixed. Squash merge. The Vercel project has a different name from the repo; it is found by `repoUrl`, and its deployment by the merge commit: READY, production, live address attached. The live page matches the merged file and shows the new tab; no runtime errors. Card closed. Nothing asked.
 
-→ Pre-flight: tests run (Vercel preview shows fix working), no linked plan since this was an investigate output
-→ PR review: pr-reviewer was run, one informational finding about edge case (0-photo trip), Charles chose to carry as known
-→ Version bump: patch (bug fix only)
-→ CHANGELOG: "Fixed slideshow showing duplicate photos across slides"
-→ TODOs: removed the related TODO
-→ Push → PR opened → ship report
-
-### Example 2: "Ship the property analyzer cash-out refi calculator"
-
-→ Pre-flight: tests run, linked to a build brief
-→ PR review: pr-reviewer flagged divide-by-zero; Charles fixed it; re-ran; clean
-→ Version bump: minor (new feature)
-→ CHANGELOG: "Added cash-out refinance calculator with LTV cap and DSCR feasibility check"
-→ TODOs: added two new TODOs from review (insurance escrow handling, multiple refi scenarios)
-→ Documentation: updated README's feature list, added section on refi math to docs/analyzer.md
-→ PR opened → ship report
+### Example 2: "Update the docs", after a change shipped
+Steps 1 and 4 only. A count and a path are fixed. The README's opening line describes the app the old way: left, and named in the report.
 
 ## Pitfalls
-
-> Pitfalls come from real traces.
-
-(Draft. Tan documents the biggest pitfall: skipping the review gate because "I already reviewed it myself." The shipper is the last person who should review their own code — they're tired and want to ship. The pr-reviewer gate exists for that reason. In Charles's environment, the equivalent is shipping without running pr-reviewer in agent-library — the discipline only works if the gate fires.)
+- A step that names a tool nobody has. The three pages this replaced opened and merged requests through a connector that has no such tool, and read build logs with a Vercel tool that was gone. [seats and build, 2026-12-28]
+- "Documentation: updated" taken as true. The replayed release said so, and its README still carried the old name of a tab. [replay, 2026-12-28]
+- An open request reported as shipped, when Charles meant live. [RR-015]
 
 ## Changelog
-
-- **0.1.1** (2026-10-23) — Progress tracking section after How. Per BB-2026-10-21-next-steps-panel.
-- **0.1.0** (2026-05-13) — Initial draft. Reshaped from Tan's gstack /ship. Stripped: gstack runtime bash, telemetry, ~/.gstack/ filesystem ops, automatic test runner integration, Greptile review, Codex challenge, gstack-version-queue (workspace-aware), persist-ship-metrics file write. Adapted: git/push/PR-create operations now route through Custom GitHub MCP. Kept: pre-flight, review gate, version bump auto-decision, CHANGELOG auto-generation, TODOs sync, commit hygiene, documentation sync, PR body template, ship report.
+- **1.0.0** (2026-12-28): one path from review to checked live. Takes in `land-and-deploy` 0.1.1 and `document-release` 0.1.1, both deleted (their text is in git history). Claude tests, fixes and decides; nothing is asked on the normal path; routes that exist today; live check by commit; a way back that turns deploys on again; guards for App Build and for documents that aren't a repo's. Charles, 2026-12-22: "Approve" (CB-998); seats c-stack and github-integrations (CB-1086); BB-2026-12-22-one-shipping-skill.
+- **0.1.1** (2026-10-23): Progress tracking section.
+- **0.1.0** (2026-05-13): first version, from Tan's gstack /ship.
