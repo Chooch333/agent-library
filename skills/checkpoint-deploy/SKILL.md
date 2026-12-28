@@ -20,7 +20,7 @@ wiring:
 
 # SKILL: checkpoint-deploy (v0.1 — pilot)
 
-An add-on to `orchestrate-build` and `execute-build-task`. It changes one thing: **how often a build triggers a Vercel preview build.** Nothing else about the build loop, evidence rules, forks, close-out, or the done receipt changes.
+An add-on to `orchestrate-build` and `execute-build-task`. It changes one thing: **how often a build triggers a Vercel build.** Nothing else about the build loop, evidence rules, forks, close-out, or the done receipt changes.
 
 Only applies when a Build Brief's header names this skill. Builds that don't name it run exactly as before.
 
