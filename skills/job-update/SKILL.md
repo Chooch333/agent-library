@@ -74,7 +74,7 @@ Supabase project `lpeswznkxzeeyiqaewma`, `execute_sql`.
 7. **Receipt** — three lines, plain words:
    - **Logged to <job>:** what landed (e.g. "2 new tasks, 1 due date moved, 1 note").
    - **Skipped:** anything rejected or left off, and why. "None" if none.
-   - **See it:** `https://cbrain-ui-git-review-chooch333s-projects.vercel.app/projects/<slug>`
+   - **See it:** `https://cbrain-ui.vercel.app/projects/<slug>`
 
 ## Progress tracking
 None. This skill finishes in one run and leaves nothing open.
