@@ -1,6 +1,6 @@
 ---
 name: stack-repairer
-version: 0.6.14
+version: 0.6.15
 status: active
 triggers:
   - "Stack Repairer: run"
