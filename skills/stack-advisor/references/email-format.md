@@ -71,8 +71,8 @@ and the opening and the one Combinations line. A group with nothing in
 it is left out entirely, except Combinations, which always shows at least
 its one line ("COMBINATIONS" in the plain-text `body`).
 
-**STACK_URL** (one place to change at go-live):
-`https://cbrain-ui-git-review-chooch333s-projects.vercel.app/stack`
+**STACK_URL** (the live site since 2026-12-28):
+`https://cbrain-ui.vercel.app/stack`
 
 **HTML template** (`htmlBody`; inline styles only — Gmail strips
 `<style>` blocks). Repeat the item rows per item; escape `&`, `<`, `>`,
