@@ -51,7 +51,7 @@ Invoke them by name (e.g., `/office-hours`).
 
 | Status | Skill | What it does | Notes |
 |---|-------|-------------|-------|
-| ✅ | `/ship` | Run tests, review, push, open PR. Workspace-aware version queue. | Reshaped → `roles/ship/` (git ops via Custom GitHub MCP; tests run by Charles locally) |
+| ✅ | `/ship` | Run tests, review, push, open PR. Workspace-aware version queue. | Reshaped → `skills/ship/` (review to checked live; Claude runs the tests) |
 | ✅ | `/land-and-deploy` | Merge the PR, wait for CI and deploy, verify production health. | Reshaped → `roles/land-and-deploy/` (merge via Custom GitHub MCP, deploy status via Vercel MCP; multi-platform support dropped) |
 | ⏭️ | `/canary` | Post-deploy monitoring loop using the browse daemon. | Skipped — requires browse daemon. Lightweight health check is in `roles/land-and-deploy/` Step 7 |
 | ⏭️ | `/landing-report` | Read-only dashboard for the workspace-aware ship queue. | Skipped — gstack-specific workspace queue not applicable |
