@@ -55,7 +55,7 @@ Invoke them by name (e.g., `/office-hours`).
 | ✅ | `/land-and-deploy` | Merge the PR, wait for CI and deploy, verify production health. | Reshaped, then folded into `skills/ship/` steps 6 to 8 (2026-12-28; Vercel only) |
 | ⏭️ | `/canary` | Post-deploy monitoring loop using the browse daemon. | Skipped — requires browse daemon. The live check is in `skills/ship/` step 7 |
 | ⏭️ | `/landing-report` | Read-only dashboard for the workspace-aware ship queue. | Skipped — gstack-specific workspace queue not applicable |
-| ✅ | `/document-release` | Update all docs to match what you just shipped. | Reshaped → `roles/document-release/` |
+| ✅ | `/document-release` | Update all docs to match what you just shipped. | Reshaped, then folded into `skills/ship/` step 4 (2026-12-28) |
 | ⏭️ | `/setup-deploy` | One-time deploy config detection (Fly.io, Render, Vercel, etc.). | Skipped — Charles's deploys are already Vercel-configured |
 | ⏭️ | `/gstack-upgrade` | Update gstack to the latest version. | Skipped — N/A, agent-library has its own update model |
 
