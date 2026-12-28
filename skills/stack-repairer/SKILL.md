@@ -216,6 +216,7 @@ The same workflow fails three times in a row with the same `KeyError` in one fil
 
 ## Changelog
 
+- **0.6.14** (2026-12-28): the recap email's Stack screen link opens the live site. Build BB-2026-12-25-site-goes-live (Charles, 2026-12-22: "Yes").
 - **0.6.13** (2026-12-27): step 7's Needs you reads the Next steps list with `view: "short"` and opens only the cards whose next step was cut, so the recap still prints each card's own words in full. Build BB-2026-12-22-short-card-list (Charles, 2026-12-22: "Approve").
 - **0.6.12** (2026-12-24): the Expert CE light now judges the whole Sunday run, so its rule is read from the map, not copied here, and step 1's Sunday read stays only for a missing finish or catch-up note. New bullet for the Rulings landed dot. Build BB-2026-12-22-truthful-lights.
 - **0.6.11** (2026-12-23): Expert CE bullet: a fold that stopped or never finished is logged too, with its reason; "two Sundays running" is judged against the `watching` row from the Sunday before, so one Sunday read on two days is not two. Night revision of BB-2026-12-22-sunday-expert-update; seat oversight.
