@@ -37,7 +37,7 @@ cbrain-ui only (`Chooch333/cbrain-ui`, branch `review`). The `cbrain` repo (cbra
 Every commit the build makes to `review` carries a marker in its commit message:
 
 - **`[wip]`** — the default for every commit. Vercel skips building it. The commit is still pushed to GitHub, so nothing is lost if the session dies, and the worker's commit SHA is still valid evidence.
-- **`[deploy]`** — a checkpoint. Vercel builds it (a build always contains everything committed before it, including the skipped `[wip]` commits).
+- **`[deploy]`** — a checkpoint. Vercel builds it (a build always contains everything committed before it, including the skipped `[wip]` commits). Until Charles's one Vercel click (Production, Branch Tracking, `main` to `review`) that build shows at the review address only; after it, the same build goes to the live site, so a `[deploy]` then carries only work that is fit for him to use.
 
 Put a `[deploy]` commit:
 1. Immediately before any step that needs the live preview ("hit the endpoint" verification; browser smoke tests are retired, CB-441).
