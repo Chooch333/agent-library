@@ -61,7 +61,7 @@ Tools: GitHub reads and one-file commits are the Custom GitHub connector; deploy
 - A database change in the diff is named in the report: the way back does not undo it.
 
 ### 2. Test it yourself
-Run the repo's own build, type-check and tests (attached chat only), and open the changed screen. With no workspace: read the newest `list_workflow_runs` result for the branch, open the branch's preview deployment, and trace the changed code by reading it. Say in the report what could not be run. Never ask Charles to test, and never add a browser test to the repo.
+Run the repo's own build, type-check and tests (attached chat only), and open the changed screen. With no workspace: read the newest `list_workflow_runs` result for the branch, open the branch's preview deployment (never push a `[deploy]` to get one when that branch is the live one), and trace the changed code by reading it. Say in the report what could not be run. Never ask Charles to test, and never add a browser test to the repo.
 
 ### 3. Review (the gate)
 Run `skills/pr-reviewer/SKILL.md` on the diff as it stands now, in a fresh helper when the chat can start one, because whoever wrote the change shouldn't be its only reviewer. Called from here, four things differ from that page:
