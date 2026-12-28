@@ -31,7 +31,7 @@ wiring:
 6. **Private stays private.** No boy's name, age, school or words (or any end user's personal details) in the repo, PLAN.md, the plan page, a card or a log; the app's decisions go on its Project State project. Repo visibility is checked at intake and written in the status block. [spec, domain rules; EB-686 item 5]
 7. **What already works keeps working.** Live addresses, existing pages and links (Ed App: Explore's pages, the math check's arcade link) are mapped at intake and before anything moves. [EB-685 risk 4]
 8. **Done means looked at.** A screen, prototype or release is done when it has been rendered and clicked, never from code alone. No committed browser tests. [CB-142; CB-148; CB-441]
-9. **Three skills loaded at most:** this one, Screen Maker, Expert Desk. Design Assist is not loaded (this skill writes its own build briefs from DA's template). eng-reviewer, pr-reviewer, land-and-deploy and wire-new-app are used as hand-off lines in the build chats that need them. [CONVENTIONS hard rules; EB-686 item 6]
+9. **Three skills loaded at most:** this one, Screen Maker, Expert Desk. Design Assist is not loaded (this skill writes its own build briefs from DA's template). eng-reviewer, pr-reviewer, ship and wire-new-app are used as hand-off lines in the build chats that need them. [CONVENTIONS hard rules; EB-686 item 6]
 10. What Charles reads has no ids or codes; one name per thing, from the glossary. [charter 16; EB-685 risk 3]
 
 ## What
