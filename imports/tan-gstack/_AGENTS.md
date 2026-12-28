@@ -52,7 +52,7 @@ Invoke them by name (e.g., `/office-hours`).
 | Status | Skill | What it does | Notes |
 |---|-------|-------------|-------|
 | ✅ | `/ship` | Run tests, review, push, open PR. Workspace-aware version queue. | Reshaped → `skills/ship/` (review to checked live; Claude runs the tests) |
-| ✅ | `/land-and-deploy` | Merge the PR, wait for CI and deploy, verify production health. | Reshaped → `roles/land-and-deploy/` (merge via Custom GitHub MCP, deploy status via Vercel MCP; multi-platform support dropped) |
+| ✅ | `/land-and-deploy` | Merge the PR, wait for CI and deploy, verify production health. | Reshaped, then folded into `skills/ship/` steps 6 to 8 (2026-12-28; Vercel only) |
 | ⏭️ | `/canary` | Post-deploy monitoring loop using the browse daemon. | Skipped — requires browse daemon. Lightweight health check is in `roles/land-and-deploy/` Step 7 |
 | ⏭️ | `/landing-report` | Read-only dashboard for the workspace-aware ship queue. | Skipped — gstack-specific workspace queue not applicable |
 | ✅ | `/document-release` | Update all docs to match what you just shipped. | Reshaped → `roles/document-release/` |
