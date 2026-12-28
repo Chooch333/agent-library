@@ -89,6 +89,7 @@ None. This skill finishes in one run and leaves nothing open.
 
 ## Changelog
 
+- **0.2.3** (2026-12-28): a `[deploy]` build is the review address until Charles's Vercel click and the live site after it. Build BB-2026-12-25-site-goes-live.
 - **0.2.2** (2026-12-22): no longer lists retired browser tests as a reason to deploy. Stack assessment, Charles's yes 2026-12-22 (CB-998).
 - **v0.2.1** (2026-10-23) — Progress tracking section ("None" form: an overlay on a build; the build lead checks in). Per BB-2026-10-21-next-steps-panel.
 - **v0.2** (2026-10-04) — Adopted for every cbrain-ui build (DA review of C-J-320). Build 23 pilot: 21 commits to review → 4 [deploy] READY, 17 [wip] skipped, 0 errors. Known cost: display problems only show at checkpoints (two extra fix rounds in Build 23). Not yet covered: project-state-mcp, which deploys to production on every push (28 deploys in Build 23).
