@@ -52,7 +52,7 @@ If a checkpoint needs a build but the last real change is already committed as `
 - **Dispatch:** include in every worker task: "Commit message must include `[wip]`." Workers never write `[deploy]`; only the lead decides checkpoints.
 - **Verification:** group live-site checks after a checkpoint instead of after every task. File-level checks (read the file back, re-run the query) still happen per task as normal.
 - **Before any live check:** confirm the checkpoint's deployment is READY — Vercel `list_deployments` with `projectId: cbrain-ui`, `sha: <checkpoint SHA>`, `teamId: team_8nMi0Bd6orQHGeTrMZYWCamm`.
-- **Before close-out (step 7):** confirm a READY deployment exists for the **final** `review` SHA. If the final commit was `[wip]`, make a `[deploy]` checkpoint first. A build must never end with the preview behind the code.
+- **Before close-out (step 7):** confirm a READY deployment exists for the **final** `review` SHA. If the final commit was `[wip]`, make a `[deploy]` checkpoint first. A build must never end with the site behind the code.
 
 ## Worker (execute-build-task) changes
 
