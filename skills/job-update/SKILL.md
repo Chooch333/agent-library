@@ -88,6 +88,7 @@ None. This skill finishes in one run and leaves nothing open.
 
 ## Changelog
 
+- **0.2.4** (2026-12-28) — The receipt's link opens the live site. Build BB-2026-12-25-site-goes-live (Charles, 2026-12-22: "Yes").
 - **0.2.3** (2026-12-22) — `basis: steer` also marks a change to a milestone date Charles set himself. Stack assessment, Charles's yes 2026-12-22 (CB-998).
 - **0.2.2** (2026-11-24) — A change lands at world-graph's nightly run, not in minutes: the writer's on-push run has been off since 2026-10-12 and Charles chose to leave it off ("Leave it", CB-763). Steps 5 and 6 reworded; a chat never starts the writer itself. New `references/job-moves.md`: four read-only moves (where the job stands, meeting prep, follow-up drafts, gap check) used by the Project Manager Operator (`skills/operator-run`) and by any chat asked the same thing. Edited inline in the Operator design chat at Charles's direction.
 - **0.2.1** (2026-10-23) — Job email address and the new-people rule moved in from the FAW project instructions (now routed through AGENT.md).
