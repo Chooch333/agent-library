@@ -5,7 +5,7 @@ status: adopted
 triggers: [a Build Brief header lists checkpoint-deploy among its skills]
 dependencies: [orchestrate-build, execute-build-task]
 owner: Charles
-updated: 2026-12-22
+updated: 2026-12-28
 requires: [references/project-state.md]
 wiring:
   runs: on-its-own
