@@ -55,8 +55,9 @@ Tools: GitHub reads and one-file commits are the Custom GitHub connector; deploy
 
 ### 1. Know what is shipping
 - Name the repo, the branch and what changed. The diff: `list_pr_files` for a request, `git diff` (attached chat only), else the changed files read with `get_file_contents` at both refs.
-- **The live branch is read, never assumed `main`:** `get_repo` gives the default branch, and the newest production deployment names the branch it was built from (step 7 says how to find it).
-- Write down two things for the way back: the live branch's head SHA and the id of the deployment that is live now.
+- **The live branch is read, never assumed `main`:** `get_repo` gives the default branch, and the newest production deployment names the branch pushes go live from (`list_deployments` with `target: production`; step 7 finds the project). Use it for the branch only.
+- Write down two things for the way back, both from what the live address serves now: `get_deployment` with the live hostname as `idOrUrl` gives the deployment's id and `githubCommitSha`. Never use the live branch's head (the change may already be on it) or the newest production deployment (after a rollback it isn't the live one). No Vercel project: the last commit on the live branch before this change. If the live deployment is older than the newest READY production one, the site may be rolled back and pushes may not go live: find out why, and promote the new build in step 7 once it is READY.
+- Write down a third: the commit just before this change's first commit on the branch it was made on (once a request is merged, the merge commit's parent). Step 8 takes the old files from it.
 - A database change in the diff is named in the report: the way back does not undo it.
 
 ### 2. Test it yourself
