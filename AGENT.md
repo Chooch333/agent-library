@@ -114,6 +114,7 @@ Match the message to a row, say in one line which skill you are using, open it, 
 - A new kind of thing with no `type` in cbrain's schema → entity-type-creator; a new person, company or project → chat-capture; one more optional field → a small schema edit.
 - "Is this screen any good?" seats the interface-design expert; `Restyle:` changes it. Explainers and games stay with their makers; the screens around them are Screen Maker's.
 - `Publish` belongs to the maker whose page is on screen.
+- "Ship it" in an App Build run answers that run's Ship stop. "Update the docs" is `ship` only for a repo's docs; a document he is writing, just edit.
 - A new workflow is designed in a Design Assist chat (`skills/workflow`, with `skills/speed-run` when its steps are unknown); changing one is an ordinary Design Assist brief.
 - A broken running part you notice outside your job: one `reported` row (shape in `skills/stack-repairer/SKILL.md`, Reported problems).
 - A line an Operator suggests fires only when he sends it.
