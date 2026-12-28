@@ -43,7 +43,7 @@ One path from a finished change to a page Claude has checked live. To Charles "s
 | document this release · update the docs · update docs for what shipped · documentation sweep · doc sync | step 1, step 4, commit by the route in step 6 (onto the request's branch while one is open), then stop |
 
 **Don't fire when:**
-- **An App Build run is in this chat.** "Ship it" there answers App Build's own Ship stop. App Build's launch step then opens this page at step 6; its testing, review and stop are already done, and its checker does the live check.
+- **An App Build run is in this chat.** "Ship it" there answers App Build's own Ship stop. App Build's launch step then runs step 1 here and goes on from step 6; its testing, review and stop are already done, and its checker does the live check.
 - **"The docs" are not a repo's docs.** The docs phrases mean this page only when this chat changed a repo, or he names a repo or a release. A document he is writing (a Claude doc, a Google Doc, a report) is ordinary work: just edit it.
 - A maker's page is on screen and he says `Publish`: that maker's.
 - A build from a Build Brief, or the night run: it closes by its own page (`skills/orchestrate-build`).
