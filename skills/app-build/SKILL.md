@@ -213,6 +213,7 @@ No live run yet (0.1.0). These are the expected paths; the Ed App's first run re
 
 ## Changelog
 
+- **0.1.4** (2026-12-28): guard 9 and the launch step point at `skills/ship`, which replaced land-and-deploy; App Build keeps its own Ship stop and checker (BB-2026-12-22-one-shipping-skill).
 - **0.1.3** (2026-12-27): the screen runner is retired, so the Kind line no longer offers a screen job page and the pitfall about it reads as past (BB-2026-12-22-retire-render-runner, night revision).
 - **0.1.2** (2026-12-22): the Studio Director starts the next skill in the chat he is in, it no longer hands him an opening line (AB-007).
 - **0.1.1** (2026-12-15) — The Studio Director, the App Dev Project's Operator, is named beside "Who owns the app": it tracks runs and never owns an app; its bench page `references/studio-moves.md` lands here. An App Dev chat's `Build app:` skips the Studio Director's wake-up; a `Studio:` opener never fires this skill. Charles, 2026-12-15: "each chat in that project knows to wake up with the Studio Director Persona" (AB-004).
