@@ -105,9 +105,7 @@ Match the message to a row, say in one line which skill you are using, open it, 
 | "autoplan", "run the full plan review", "review chain" (all four in turn) | `autoplan` |
 | "review this PR", "code review", "review the diff", "review before merge" (a diff that exists) | `pr-reviewer` |
 | "investigate this bug", "debug this", "why is this broken", "what's causing", "trace this issue", "find the root cause" | `investigate` |
-| "ship it", "ship this", "open the PR", "ready to ship" | `ship` |
-| "land it", "land this", "land and deploy", "merge and deploy", "deploy the PR" | `land-and-deploy` |
-| "document this release", "update the docs", "documentation sweep", "doc sync" | `document-release` |
+| "ship it", "ship this", "ready to ship", "open the PR", "ship pre-flight", "land it", "land this", "land and deploy", "merge and deploy", "deploy the PR", "document this release", "update the docs", "update docs for what shipped", "documentation sweep", "doc sync" | `ship` |
 | `Inspector: walk` · `Repairer: run` · `Stack Repairer: run` | `inspector` · `repairer` · `stack-repairer` |
 
 **When two could fire**
