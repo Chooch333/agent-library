@@ -1,7 +1,7 @@
 ---
 name: ship
 description: 'Takes a finished change from review to checked live: Claude tests it, reviews it, updates the docs, puts it live, looks at the live page, and goes back if it is broken. Use for "ship it", "land it", "deploy the PR", "open the PR" (stops at the open request) and "update the docs" after a change shipped (docs only).'
-version: 1.0.0
+version: 1.0.1
 status: active
 requires: [references/charter.md, references/thread-checkin.md]
 triggers:
