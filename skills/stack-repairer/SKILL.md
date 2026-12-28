@@ -216,6 +216,7 @@ The same workflow fails three times in a row with the same `KeyError` in one fil
 
 ## Changelog
 
+- **0.6.15** (2026-12-28): the urgent-fix step cites CB-159 (builds land on `review`) in place of CB-185, which the go-live replaced. Night revision of BB-2026-12-25-site-goes-live; seat c-stack.
 - **0.6.14** (2026-12-28): the recap email's Stack screen link opens the live site. Build BB-2026-12-25-site-goes-live (Charles, 2026-12-22: "Yes").
 - **0.6.13** (2026-12-27): step 7's Needs you reads the Next steps list with `view: "short"` and opens only the cards whose next step was cut, so the recap still prints each card's own words in full. Build BB-2026-12-22-short-card-list (Charles, 2026-12-22: "Approve").
 - **0.6.12** (2026-12-24): the Expert CE light now judges the whole Sunday run, so its rule is read from the map, not copied here, and step 1's Sunday read stays only for a missing finish or catch-up note. New bullet for the Rulings landed dot. Build BB-2026-12-22-truthful-lights.
