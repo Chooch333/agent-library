@@ -118,7 +118,7 @@ No Vercel project behind the repo: live means the files read back from the live 
 
 ### 8. The way back
 1. **Put the last good deployment back:** `request_rollback` with the deployment id from step 1. `get_deployment` shows the live address on it again.
-2. **Put the old files back with forward commits,** by the same route: `git revert` (attached chat only), or each file's old content from the SHA in step 1 written back, new files deleted, each read back. Never a reset or a force push.
+2. **Put the old files back with forward commits,** by the same route: `git revert` (attached chat only), or by hand: each file this change touched goes back to how it was just before this change's first commit on that branch (the third thing from step 1; for a merged request, the merge commit's parent), new files deleted, each read back. Keep any later edit to those files that isn't this change. Never copy from the live branch when the work sits on a branch ahead of it (cbrain-ui's `review`): that wipes newer work. Never a reset or a force push.
 3. **Turn normal deploys back on.** After a rollback Vercel stops giving the live address to new pushes until a deployment is promoted ([Vercel, Instant Rollback](https://vercel.com/docs/instant-rollback), read 2026-12-28). When the restoring build is READY, `request_promote` it. Skip this and every later ship looks READY and never goes live.
 4. Run step 7 again on that build, then say it is rolled back.
 
