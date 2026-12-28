@@ -137,7 +137,7 @@ Follows `references/thread-checkin.md` (naming convention and when to check in).
 ## Examples
 
 ### Example 1: "Ship it", on a static site's branch (replayed 2026-12-28 from a real release, read only)
-Ten files, five commits, no version file, no workflows. Review: no critical finding. Docs sweep: the README still named the fifth tab "Open Questions" where the page now says "Red Flags", so that one name is fixed. Squash merge. The Vercel project has a different name from the repo; it is found by `repoUrl`, and its deployment by the merge commit: READY, production, live address attached. The live page matches the merged file and shows the new tab; no runtime errors. Card closed. Nothing asked.
+Ten files, five commits, no version file, no workflows. Review: no critical finding. Docs sweep: the README still named the fifth tab "Open Questions" where the page now says "Red Flags", so that one name is fixed. Squash merge. The Vercel project has a different name from the repo; it is found by `repoUrl`, and its deployment by the merge commit: READY, production, live address attached. The live page matches the merged file and shows the new tab; no runtime errors. Nothing asked. (The live check was run for real; the review was a targeted read; the request, merge and way back were traced, not run.)
 
 ### Example 2: "Update the docs", after a change shipped
 Steps 1 and 4 only. A count and a path are fixed. The README's opening line describes the app the old way: left, and named in the report.
