@@ -149,6 +149,7 @@ Two step-in records from different chats, both `pattern-cant-reach`, `skill-none
 
 ## Changelog
 
+- **0.2.5** (2026-12-28): the timer check reads cbrain-ui's timers from `review`, since the live site is built from it (Charles's yes, CB-1000). Night landing check.
 - **0.2.4** (2026-12-22): step 2b finds the repairs that wait for a brief: it read a status no row has, so every recent walk reported none while 21 waited. Planted test rows are closed after one check. Stack assessment, Charles's yes 2026-12-22 (CB-998). Change review by ai-system-design the same day; its fixes applied.
 - **0.2.3** (2026-12-22): says where it runs: a Claude Code cloud scheduled task, not Cowork. Stack assessment, Charles's yes 2026-12-22 (CB-998).
 - **0.2.2** (2026-11-20) — `status: active`: the Inspector has walked live weekly since 2026-09-22 (checkpoints every week, items filed, applied and verified); the 0.1.0 "draft pending the first live walk" no longer holds. Build 87 (BB-2026-11-19-stop-false-asks); Punch List item PL-014.
