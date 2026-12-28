@@ -11,7 +11,7 @@ Moves for the Operator at `operators/dean/MANDATE.md`, run by `skills/operator-r
 - The day marks below (30, 14 and 7) are Inferred. Change them in the mandate, not here.
 
 ## 1 What's left
-**For:** an in-scope blocker or next move open 30 days or more, or a draft explainer unpublished 14 days or more. A draft explainer is an open Next steps card that the Explainer Maker opened (kind `explainer-maker`) whose explainer has no row in cbrain `ed_explainers` (Inferred: drafts live in chats, a row appears only at Publish).
+**For:** an in-scope blocker or next move open 30 days or more, or a draft explainer unpublished 14 days or more. A draft explainer is an open Next steps card that the Explainer Maker opened (thread_key starts with `explainer-maker:`) whose explainer has no row in cbrain `ed_explainers` (Inferred: drafts live in chats, a row appears only at Publish).
 1. Read the record, and for a card the full card and its chat (find it on the short list, open it by key: `references/operator-wake-up.md`, step 2; its chat: `references/stack-work-moves.md` §1, steps 1 to 2).
 2. Match what it asked for against evidence that exists today: a commit in the learning project's repo, a record, an `ed_explainers` row. A remembered verdict is not evidence.
 3. Say what is proved, what is left, and one recommended next move: finish it (name the chat that would; for an explainer, the Explainer Maker chat where he says Publish), drop it (say why it no longer matters), or it is already done and only the record is behind.
