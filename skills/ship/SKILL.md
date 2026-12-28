@@ -150,6 +150,7 @@ Steps 1 and 4 only. A count and a path are fixed. The README's opening line desc
 - An open request reported as shipped, when Charles meant live. [RR-015]
 
 ## Changelog
+- **1.0.2** (2026-12-28): a change that is already live before the ship is checked on the live deployment, and its way back is the last good production build from before the change (BB-2026-12-22-one-shipping-skill, night revision 2; seat c-stack).
 - **1.0.1** (2026-12-28): the way back starts from what the live address serves and undoes only this change; the cbrain site's go-live commit comes after test, review and docs, and docs alone never go live; the live check looks up the production deployment; App Build runs step 1 first (BB-2026-12-22-one-shipping-skill, night revision; seats c-stack and github-integrations, CB-1093).
 - **1.0.0** (2026-12-28): one path from review to checked live. Takes in `land-and-deploy` 0.1.1 and `document-release` 0.1.1, both deleted (their text is in git history). Claude tests, fixes and decides; nothing is asked on the normal path; routes that exist today; live check by commit; a way back that turns deploys on again; guards for App Build and for documents that aren't a repo's. Charles, 2026-12-22: "Approve" (CB-998); seats c-stack and github-integrations (CB-1086); BB-2026-12-22-one-shipping-skill.
 - **0.1.1** (2026-10-23): Progress tracking section.
