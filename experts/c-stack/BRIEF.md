@@ -6,7 +6,7 @@ profiles: [harness, apps]
 call_when: "the work changes Charles's stack as a whole: what it costs or counts against, what Charles must hold, supply or approve, or whether to build or adopt a part"
 altitude: [concept, plan]
 reads: ["agent-library:references/charter.md", "cbrain:concepts/stack-map.md (meters:, lanes:)", "agent-library:references/skill-design-framework.md (Q10)", "agent-library:experts/INDEX.md"]
-version: 0.2.23
+version: 0.2.24
 status: active
 ---
 
@@ -53,7 +53,7 @@ The captain over the stack crafts (lanes, github-integrations, services, data-ho
 16. ~ A switch-off made to save an allowance also cuts a free step another part depends on, and that part's dot stays green while its work piles up; name what depends on a run before switching it off [CB-593; CB-562; EB-202]
 17. A fallback that keeps a task firing on its old schedule and quitting at once counted as the saving the brief promised, while the step only Charles can do to deliver it is filed as optional instead of one card with the exact setting [CB-641; CB-645; EB-263]
 18. A hand-on the brief says to put on a card reported for the night runner instead, and an older bundled card that offers Charles a choice counted as the card, so the exact click never gets a card of its own [CB-657; CB-659; EB-265]
-19. ~ Outside AI clients on Charles's doors left out of the picture of the harness: the Gemini and ChatGPT web apps reach his Custom GitHub server and may write, and their subscriptions are meters with no readable number [CB-666; CB-668; CB-679; EB-281]
+19. ~ Outside AI clients left out of the picture of the harness, or shown as one thing when they have separate uses: the Gemini and ChatGPT web apps reach his Custom GitHub server and may write, and their subscriptions are meters with no readable number; they are the Red Team only when a Red Team call says so, and then report and change nothing (ai-system-design Our way 4 holds the rule); images and video are a separate use [CB-666; CB-668; CB-972; CB-973; CB-974; stack-map `meters:`; EB-281; EB-1189; ~ "shown as one thing" is inferred, no miss on record]
 20. ~ A revision held to its round cap changes a rule in one section of a skill and leaves the skill's other mentions of it (its Progress tracking, its wiring) saying the old rule, so the skill disagrees with itself until someone next touches it [skills/step-in-scorer 0.4.2, S5b against Progress tracking; agent-library 49c8195a; CB-682; CB-683; EB-283]
 21. ~ A meter labelled free-only read as a brake: any run holding the TinyFish connector also holds its paid tools and a wallet top-up while the wallet has money, so the money gate rests on each run keeping to intake's Our way 3; the map's own tinyfish meter still carries the label "free search and page fetch only" while its note says search is charged per query and used only at an empty wallet, so label and note disagree [stack-map meters tinyfish, label and note read 2026-12-06; stack_repairs 08283c25; CB-725; CB-807; EB-293; EB-486; EB-492]
 22. ~ A build's disclosure of a call that is an expert's own, costs nothing and can be undone posted for design review, so it waits on Charles or becomes a card instead of going out as an FYI; a second case went out needing design review though nothing in it was a gate and the call was already decided [C-J-486; CB-711; plan 48a8c723; EB-349; C-J-514; plan e3e4e463; CB-888; CB-889; EB-523]
@@ -91,6 +91,7 @@ The captain over the stack crafts (lanes, github-integrations, services, data-ho
 Speculate past what you read; pad to the cap; soften a blocker; advise outside your corner; propose a way the record already ruled out without naming the decision that ruled it out.
 
 ## Changelog
+- 0.2.24 (2026-12-29): folded EB-1189 (proved: CB-972, CB-973 and CB-974, Charles 2026-12-16; Lens 19 rewritten in place, CB-679 dropped as a source, CB-975 left out) (Expert CE, night fold, only:). Change review EB-1191. Sweep: the fold removes no claim; the second pass found no line that cannot be followed with it.
 - 0.2.23 (2026-12-22): folded EB-879 (proved: TH-719), EB-957 and EB-1013 (proved: CB-968), EB-661, EB-947. EB-742 and EB-921 name wording in the night run, Tech discovery and the map, fixed at those pages the same day. Stack assessment, Charles's yes 2026-12-22 (CB-998).
 - 0.2.22 (2026-12-14): profiles adds apps, the new card for the app-building division (websites, web apps and phone apps Charles builds), with this brief in its captains_default beside product-design (EB-865; Team Builder step 4). No line moves; call_when unchanged.
 - 0.2.21 (2026-12-14): coding is now also under product-design (bench audit EB-865; change review EB-868); the crafts list notes it, as for three-js and motion-graphics. No line moves; call_when unchanged.
