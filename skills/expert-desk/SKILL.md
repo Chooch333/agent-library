@@ -1,11 +1,11 @@
 ---
 name: expert-desk
-version: 0.14.0
+version: 0.14.1
 status: active
 triggers: ["Expert desk: <situation or plan link> — goal: <one line> — mode: A | A.1 | B (start of a message, in any chat that can start helpers); any chat also seats experts on its own, mode B, when Charles asks for judgment that matches a call_when on the index (AGENT.md, Every chat, every message — experts)", "I need an expert in <x> / for <x> (a message that starts with it, in any chat that can start helpers)", "I need a team of experts for <x> / I need a group of experts for <x> (a message that starts with it, mid-chat included, in any chat that can start helpers)", "CE <expert>: <link or topic> (a message that starts with it, in any chat that can start helpers)", "the scheduled task \"Expert CE\" (Sunday 00:00 and 01:00 Indianapolis; its prompt fetches this file, whose CE job section opens references/ce-job.md)"]
 dependencies: [team-builder]
 owner: Charles
-updated: 2026-12-23
+updated: 2026-12-29
 requires: [skills/expert-desk/references/seat-template.md, skills/expert-desk/references/report-shape.md, skills/expert-desk/references/ce-job.md]
 wiring:
   runs: with-you
@@ -73,7 +73,7 @@ grow runs and in change review.
 | Step | Precondition | Action | Evidence | Recovery |
 |---|---|---|---|---|
 | 1 Read | situation or plan, goal, mode | Open the plan if it's a link. Load the profile card for the work's domain from `profiles/` (`harness` for Charles's stack, `construction` for a construction project or pursuit; one card per domain, named in each captain's `profiles:`). A.1: load the distilled A report if there is one; a Design Assist chat starts stack work at A.1 with no A run (design-assist step 6a). | Goal in one line | No goal: ask one question and stop. Never invent one. |
-| 2 Seat | profile loaded | Read `experts/INDEX.md`. Seat per the mode table, at or under max_seats. | Seat list with mode per seat, plus one expert left out (A) or dropped (A.1) and why | No expert matches, or a craft is named with no brief: grow on the spot (How — grow), then seat what it grew. Never guess a seat. |
+| 2 Seat | profile loaded | Read `experts/INDEX.md`. Seat per the mode table, at or under max_seats. Skip `red-team`: only `skills/red-team` calls it, and Claude never plays it (CB-974). | Seat list with mode per seat, plus one expert left out (A) or dropped (A.1) and why | No expert matches, or a craft is named with no brief: grow on the spot (How — grow), then seat what it grew. Never guess a seat. |
 | 3 Brief | seats chosen; the Agent tool is in this session | One prompt per seat from `references/seat-template.md`. Same context block for every seat, naming the work's domain (the profile card's name), so each seat applies its lines by home (`references/expert-brief.md`, Home and strength). Note the time. | Prompts written; start time | No Agent tool: say "The Expert Desk needs a chat that can start helpers," and stop. Never run seats here; never use the Brainstorm Orchestrator. |
 | 4 Run | prompts written | Start every seat in one message (parallel), `subagent_type: general-purpose`, foreground. Seats are read-only by instruction: the helper tool takes no tool list, so each seat has every tool this chat has. Record tokens per helper. | One reply per seat | A seat fails: say which, retry once, then report without it. |
 | 5 Check | replies in; start time | List what changed since the start time: commits on agent-library and on any repo the work names, and new Project State rows on the calling project. A review run expects none. | Writes found, or "none" | Anything found goes under *Writes during the run* in the report, with what and where (it may be another session's). Never undo it silently. |
