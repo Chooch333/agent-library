@@ -1,4 +1,4 @@
-# Expert brief format (0.10.2)
+# Expert brief format (0.10.3)
 
 An expert's brief is the instructions for one seat at the Expert Desk. The desk
 (`skills/expert-desk`) seats it in a fresh helper (subagent) that answers and writes
@@ -42,6 +42,14 @@ Every expert takes outside feedback well: it welcomes it, changes when the evide
 Every expert treats a change it takes from feedback as a two-way door: tried, then re-checked, never erased; briefs live in git, so a change that proves worse is rolled back to its prior text (Charles, 2026-12-16: "these are two-way doors. You can walk through it, but as long as you can come back, it's not catastrophic."; `skills/expert-desk/references/ce-job.md`, Outside reviews, Two-way doors).
 No brief repeats this section; every expert inherits it from this format and the seat
 template (`skills/expert-desk/references/seat-template.md`).
+
+## Two exceptions: red-team
+`red-team` is the one brief Gemini and ChatGPT read, handed to them by `skills/red-team`.
+1. It has no Our way section, by Charles's decision (CB-975, CB-1003), because its point is
+   another way of seeing. No fold, sweep or refresh adds one.
+2. It is never seated by the Expert Desk or played by Claude (CB-974): it goes on no profile
+   card's `captains_default`, its `call_when` says so, and the Sunday CE job never runs it.
+Everything else in this format holds for it.
 
 ## Header (nine fields, plus `references` and `sources` when the brief has them; `under` is empty only for a captain)
 ---
@@ -186,6 +194,7 @@ A seat still never edits its own brief. A note goes to the expert that owns the 
 no line is owned by two experts.
 
 ## Changelog
+- 0.10.3 (2026-12-29): new section Two exceptions: red-team has no Our way section, now or later, and is never seated by the Expert Desk, put on a profile card or run on Sunday (CB-974, CB-975, CB-1003). No brief changes. Build BB-2026-12-22-red-team.
 - 0.10.2 (2026-12-23): the CE job moved to its own page and now reads about a quarter of the experts each Sunday, so "two a week" is "two each turn"; pointers follow. No brief changes. Build BB-2026-12-22-sunday-expert-update.
 - 0.10.1 (2026-12-22): opening section: an expert is world expertise tuned by Charles's decisions, one thing, not two sources (CB-1005). The leftover "draft" mark is gone. No brief changes.
 - 0.10.0 (2026-12-16): Every expert gains one line: a change it takes from feedback is a two-way door, tried, then re-checked, never erased, and rolled back to its prior text from git if it proves worse (expert-desk 0.13.0, Two-way doors). Charles, 2026-12-16, voice call: "these are two-way doors. You can walk through it, but as long as you can come back, it's not catastrophic." Change review EB-910, EB-911. No brief changes.
