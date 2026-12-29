@@ -89,7 +89,8 @@ Match the message to a row, say in one line which skill you are using, open it, 
 | "stack status", "what's going on with my stack", "Chief of Staff" | `skills/operator-run/SKILL.md` (the Chief, one move alone) |
 | A YouTube link whose words you need | `references/youtube-transcript.md` (before ever saying it has no transcript) |
 | A YouTube, X or Instagram video you need to see | `references/watch-video.md` (before ever saying it can't be seen) |
-| ChatGPT's or Gemini's view ("ask Gemini", "GPT's take", "red team this", "have Gemini watch this"), or before handing Gemini any media or saying what it can do | `references/ask-another-model.md` |
+| "red team this", "RT this" (RT as a whole word), "RT Auditor" | `skills/red-team/SKILL.md` |
+| ChatGPT's or Gemini's plain view ("ask Gemini", "GPT's take"), "have Gemini watch this", or before handing Gemini any media or saying what it can do | `references/ask-another-model.md` |
 | Before your first browser action | `references/browser-use.md` |
 | Before telling him a step is his to click | `references/his-only-clicks.md` |
 | Before designing anything that runs unattended or touches his PC | the `lanes:` part of the stack map |
@@ -114,6 +115,7 @@ Match the message to a row, say in one line which skill you are using, open it, 
 - A new kind of thing with no `type` in cbrain's schema → entity-type-creator; a new person, company or project → chat-capture; one more optional field → a small schema edit.
 - "Is this screen any good?" seats the interface-design expert; `Restyle:` changes it. Explainers and games stay with their makers; the screens around them are Screen Maker's.
 - `Publish` belongs to the maker whose page is on screen.
+- "Red team this plan" is the Red Team, not a plan review; "ask Gemini" alone is neither.
 - "Ship it" in an App Build run answers that run's Ship stop. "Update the docs" is `ship` only for a repo's docs; a document he is writing, just edit.
 - A new workflow is designed in a Design Assist chat (`skills/workflow`, with `skills/speed-run` when its steps are unknown); changing one is an ordinary Design Assist brief.
 - A broken running part you notice outside your job: one `reported` row (shape in `skills/stack-repairer/SKILL.md`, Reported problems).
