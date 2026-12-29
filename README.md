@@ -13,7 +13,6 @@ The instructions Claude works from for Charles: who does what, how, and in whose
 | `skills/` | Step-by-step jobs, one folder each |
 | `references/` | Pages several skills share |
 | `lab/` | The R&D shelf: one row per tech looked at, with its verdict |
-| `outside/` | The old ChatGPT and Gemini plan, kept until the Red Team skill replaces it |
 | `external/` | Short cards for parts that live in other repos, so the skills screen can show them |
 | `tests/` | The fixed question set changes are tested against |
 | `imports/` | Other people's material kept for reference |
