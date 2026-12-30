@@ -18,4 +18,5 @@ could_unlock: "Afterward you could let a night helper file its own finished work
 inferred: [verdict, verdict_note, come_back_when, blocks, gives, needs_beside, waits_on, stack_parts, reusable_idea, could_unlock]
 ---
 ## Verdict history
+- 2026-12-30 · Shelf (server half works on a stand-in; model half untested) · Tested: local practice server and repositories, no AI calls; two files saved and checked in 1 call instead of 4 with 42% less text, and four planned failures each finished on a rerun with no duplicates; not tested: whether a model picks the tool, real token use, live GitHub (workflow-shaped-mcp-tools report)
 - 2026-12-30 · Shelf · Discovery, unattended (workflow-shaped-mcp-tools)
