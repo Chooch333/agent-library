@@ -1,6 +1,6 @@
 ---
 name: night-run
-version: 0.15.0
+version: 0.15.1
 status: active
 updated: 2026-12-30
 requires: [references/charter.md, references/project-state.md, references/thread-checkin.md, skills/expert-desk/SKILL.md]
