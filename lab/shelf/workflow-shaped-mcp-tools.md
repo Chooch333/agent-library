@@ -6,7 +6,7 @@ verdict_note: "free practice; one stack tool already works this way, and code mo
 come_back_when: "test run: one whole-job tool added to a copy of a stack server finishes a real multi-step filing with the same result, in fewer calls and fewer tokens than the small tools; and, when one step is made to fail, it names what landed and a rerun finishes with no duplicates"
 blocks: [16, 19]
 brief: workflow-shaped-mcp-tools
-report: ""
+report: workflow-shaped-mcp-tools
 reviewed: 2026-12-30
 draft: false
 gives: [one-call versions of common multi-step jobs, fewer calls per filing, tool results a script can read]
