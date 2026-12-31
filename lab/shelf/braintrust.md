@@ -6,7 +6,7 @@ verdict_note: "the four-part test is worth copying by hand first; the free plan 
 come_back_when: "test run: one set of questions with known answers, scored with plain file search, meaning search and both, the unused search switched off, each run repeated, cost beside score, by hand with no account; Braintrust itself only if scored tests become regular"
 blocks: [6, 16, 17]
 brief: braintrust
-report: ""
+report: scored-comparison-braintrust
 reviewed: 2026-12-31
 draft: false
 gives: [a scored comparison of two ways of working, a row-by-row list of which tasks changed, a step-by-step record of an agent run]
@@ -18,4 +18,5 @@ could_unlock: "Afterward you could give each kind of question the search route a
 inferred: [verdict, verdict_note, come_back_when, blocks, gives, needs_beside, waits_on, stack_parts, reusable_idea, could_unlock]
 ---
 ## Verdict history
+- 2026-12-31 · Shelf (method first, free tools optional) · Tested: the free tools score locally with no account and nothing sent, but the local summary hides which tasks changed; search comparison and hosted service not tested (scored-comparison-braintrust report)
 - 2026-12-31 · Shelf · Discovery, unattended (braintrust)
