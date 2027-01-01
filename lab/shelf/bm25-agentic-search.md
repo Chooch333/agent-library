@@ -6,8 +6,8 @@ verdict_note: "can be enough when well set up, but not shown to beat meaning sea
 come_back_when: "test run: ranked keyword search added as two lanes (alone, and as a short list for plain file search) in the hand-scored search test waiting on the braintrust row, on about ten questions with known answer pages, half of them reworded"
 blocks: [17]
 brief: bm25-agentic-search
-report: ""
-reviewed: 2026-12-31
+report: finding-the-right-page-bm25
+reviewed: 2027-01-01
 draft: false
 gives: [a ranked list of pages for a keyword search, a visible reason each page matched, a short list of files for an agent to work through]
 needs_beside: [text files or records to index, an agent that can reword and search again, meaning search for questions that use different words]
