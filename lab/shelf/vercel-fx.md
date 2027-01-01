@@ -18,4 +18,5 @@ could_unlock: "Afterward you could open a stop waiting in the app and ask it fol
 inferred: [verdict, verdict_note, come_back_when, blocks, gives, needs_beside, waits_on, stack_parts, reusable_idea, could_unlock]
 ---
 ## Verdict history
+- 2027-01-01 · Shelf (the library keeps to the tools it is given; a blank answer comes back as "Done.", and nothing in it stops a loop) · Tested: about 75 scripted runs of fx's library, libfx 0.0.21, with a stand-in model (tool limits, forced failures, loops, crash recovery, two of our skills); the command-line program and a real model not run (agent-inside-an-app-fx report)
 - 2027-01-01 · Shelf · Discovery, unattended (vercel-fx)
