@@ -6,7 +6,7 @@ verdict_note: "free, and has the permission checks Pi lacks; no part needs it to
 come_back_when: "an app screen needs an agent that looks things up over several steps, which one plain model call cannot do, or a scripted job needs its own small agent; then a test run beside that plain call and Pi, on the same jobs"
 blocks: [6, 11, 16, 19]
 brief: vercel-fx
-report: ""
+report: agent-inside-an-app-fx
 reviewed: 2027-01-01
 draft: false
 gives: [an agent that can sit inside a JavaScript app, one-shot script runs with the answer and each tool call as data, allow and deny rules for commands, a second-model safety review of risky actions]
