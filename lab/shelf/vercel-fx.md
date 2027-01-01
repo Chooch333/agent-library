@@ -2,7 +2,7 @@
 tool: fx (Vercel Labs' small coding agent)
 does: "Free, open-source coding agent (Apache-2.0) in one small program for macOS and Linux: type to it in a terminal, call it once from a script and get the result as data, connect it to a code editor, or put the same agent inside a JavaScript app with only the tools the app hands it"
 verdict: shelf
-verdict_note: "free, and has the permission checks Pi lacks; no part needs it today, it is pre-1.0, and it lists no Claude-plan sign-in, so model use is metered or on another maker's plan"
+verdict_note: "free, and its command-line program has the permission checks Pi lacks (the library has none); no part needs it today, it is pre-1.0, and it lists no Claude-plan sign-in, so model use is metered or on another maker's plan"
 come_back_when: "an app screen needs an agent that looks things up over several steps, which one plain model call cannot do, or a scripted job needs its own small agent; then a test run beside that plain call and Pi, on the same jobs"
 blocks: [6, 11, 16, 19]
 brief: vercel-fx
