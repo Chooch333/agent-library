@@ -18,4 +18,5 @@ could_unlock: "Afterward you could start any job by asking once what was already
 inferred: [verdict, verdict_note, come_back_when, blocks, gives, needs_beside, waits_on, stack_parts, reusable_idea, could_unlock]
 ---
 ## Verdict history
+- 2027-01-01 · Shelf (a lane beside meaning search, not instead of it) · Tested: 20 pages of this library, two searches each; ranked search put the right page first for 17 of 20 own-word searches against 12 for counting words, and in the top five for 7 of 20 reworded ones against 4; small sample; meaning search and repeated searching by an AI not tested (finding-the-right-page-bm25 report)
 - 2026-12-31 · Shelf · Discovery, unattended (bm25-agentic-search)
