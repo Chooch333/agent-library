@@ -6,7 +6,7 @@ verdict_note: "method; build briefs already carry a frozen 'Asked for' block, so
 come_back_when: "test run: a fresh checker compares the 'Asked for' words of about ten finished builds first with the brief's acceptance checks, then with the finished work, including one build known to have closed with its request unmet and one planted miss, and we count real misses, where each began, and false alarms"
 blocks: [2, 6, 17]
 brief: intent-md
-report: ""
+report: builds-match-the-request-intent-md
 reviewed: 2027-01-02
 draft: false
 gives: [a short record of what was asked for and why, a chain of files from request to result, a fixed point to check finished work against]
@@ -18,4 +18,5 @@ could_unlock: "Afterward you could have a night build held to the words of the r
 inferred: [verdict, verdict_note, come_back_when, blocks, gives, needs_beside, waits_on, stack_parts, reusable_idea, could_unlock]
 ---
 ## Verdict history
+- 2027-01-02 · Shelf (method; no separate file needed) · Tested: 13 finished builds read against their requests by one reader, not a fresh checker; the known miss and one possible new miss found, 3 could not be judged (builds-match-the-request-intent-md report)
 - 2027-01-02 · Shelf · Discovery, unattended (intent-md)
